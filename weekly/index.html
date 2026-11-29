@@ -56,13 +56,23 @@
   .phase{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:700;margin-bottom:6px;}
 
   /* 카드 */
-  .card{perspective:1000px;height:230px;margin-bottom:16px;cursor:pointer;}
+  .card{perspective:1000px;height:260px;margin-bottom:16px;cursor:pointer;}
   .cardin{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d;}
   .card.flip .cardin{transform:rotateY(180deg);}
   .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;
     display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 18px;text-align:center;}
   .front{background:#fff;border:1.5px solid var(--line);}
   .front .expr{font-size:26px;font-weight:800;color:var(--navy);line-height:1.25;}
+  .front .ipa{font-family:'Lucida Sans Unicode','Segoe UI',Arial,sans-serif;font-size:15px;color:var(--mute);margin-top:8px;letter-spacing:.2px;}
+  .wrow{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:6px;}
+  .wrow .w{font-size:21px;font-weight:800;color:var(--navy);}
+  .wrow .ipa{margin-top:0;}
+  .spk{display:inline-flex;align-items:center;justify-content:center;gap:4px;border:1.5px solid var(--line);background:#fff;
+    border-radius:999px;padding:5px 11px;font-family:inherit;font-size:13px;color:var(--navy);cursor:pointer;}
+  .spk:active{transform:scale(.95);}
+  .spks{display:flex;gap:8px;justify-content:center;margin-top:12px;}
+  .back-f .spk{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);color:#fff;}
+  .fb .spk{margin-top:8px;}
   .front .tapme{position:absolute;bottom:16px;font-family:'Nanum Pen Script';font-size:17px;color:#C3BBA6;}
   .back-f{background:var(--navy);transform:rotateY(180deg);}
   .back-f .ko{font-size:19px;font-weight:700;color:var(--gold-l);margin-bottom:14px;line-height:1.4;}
@@ -193,7 +203,46 @@ function saveDone(){ try{ localStorage.setItem(DKEY(), JSON.stringify(DONE)); }c
     if(!ds.includes(t)){ ds.push(t); if(ds.length>90) ds=ds.slice(-90);
       localStorage.setItem("dewb:days", JSON.stringify(ds)); } }catch(e){} }
 const app=()=>document.getElementById("app");
-const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ───── 발음 듣기 (기기 내장 음성, 미국 영어) ───── */
+let VOICE=null;
+function pickVoice(){
+  try{
+    const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));
+    const pref=[/Samantha/i,/Google US English/i,/Aria/i,/Jenny/i,/Ava/i,/Allison/i,/Zira/i];
+    for(const r of pref){ const v=vs.find(x=>r.test(x.name)); if(v) return VOICE=v; }
+    VOICE=vs[0]||null;
+  }catch(e){}
+}
+try{ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; }catch(e){}
+function say(text, slow){
+  try{
+    speechSynthesis.cancel();
+    const t=String(text).replace(/\([^)]*\)/g," ").replace(/→/g,". ").replace(/[—–]/g,", ").replace(/📘\s*단어:?/g,"").replace(/\s+/g," ").trim();
+    const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; if(VOICE) u.voice=VOICE;
+    u.rate= slow ? .6 : .9; speechSynthesis.speak(u);
+  }catch(e){}
+}
+function spkBtns(text, cls){
+  const d=esc(text);
+  return `<span class="spks ${cls||""}"><button class="spk" data-say="${d}">🔊 듣기</button><button class="spk" data-say="${d}" data-slow="1">🐢 천천히</button></span>`;
+}
+function bindSpk(root){
+  (root||document).querySelectorAll(".spk").forEach(b=>b.addEventListener("click",e=>{
+    e.stopPropagation(); say(b.dataset.say, !!b.dataset.slow);
+  }));
+}
+function frontHTML(c){
+  const m=String(c.expr).match(/^📘\s*단어:\s*(.+)$/);
+  if(m){
+    const ws=m[1].split("/").map(x=>x.trim()).filter(Boolean);
+    const ipas=Array.isArray(c.ipa)?c.ipa:[];
+    return `<div class="phase" style="margin:0 0 6px">📘 단어</div>`+ws.map((w,n)=>
+      `<div class="wrow"><span class="w">${esc(w)}</span>${ipas[n]?`<span class="ipa">${esc(ipas[n])}</span>`:""}<button class="spk" data-say="${esc(w)}">🔊</button></div>`).join("");
+  }
+  return `<div class="expr">${esc(c.expr)}</div>${c.ipa?`<div class="ipa">${esc(c.ipa)}</div>`:""}${spkBtns(c.expr)}`;
+}
 
 function homeView(){
   const wk = DATA.label ? `${esc(DATA.label)} 퀴즈` : "이번 주 퀴즈";
@@ -267,8 +316,8 @@ function cardView(){
   app().innerHTML = shell(`
     <div class="card" id="cd">
       <div class="cardin">
-        <div class="face front"><div class="expr">${esc(c.expr)}</div><div class="tapme">탭해서 뜻 보기 ↻</div></div>
-        <div class="face back-f"><div class="ko">${esc(c.ko)}</div><div class="ex">${esc(c.ex)}</div></div>
+        <div class="face front">${frontHTML(c)}<div class="tapme">탭해서 뜻 보기 ↻</div></div>
+        <div class="face back-f"><div class="ko">${esc(c.ko)}</div><div class="ex">${esc(c.ex)}</div>${spkBtns(c.ex)}</div>
       </div>
     </div>
     <div class="navrow">
@@ -277,6 +326,7 @@ function cardView(){
       <button class="nav pri" id="next">${S.i===4?"문제 풀기 →":"다음"}</button>
     </div>`, "레벨 선택");
   document.getElementById("cd").addEventListener("click",e=>e.currentTarget.classList.toggle("flip"));
+  bindSpk(document.getElementById("cd"));
   document.getElementById("bk").addEventListener("click",homeView);
   document.getElementById("prev").addEventListener("click",()=>{ if(S.i>0){S.i--;cardView();} });
   document.getElementById("next").addEventListener("click",()=>{
@@ -346,10 +396,12 @@ function after(ok, answer, q){
     <div class="fb ${ok?"ok":"no"}">
       ${ok?"정답이에요!":"아쉬워요."} ${esc(q.note||"")}
       ${ok?"":`<span class="ans">정답: ${esc(answer)}</span>`}
+      ${spkBtns(String(q.q).replace(/_{2,}/,answer))}
     </div>
     <div class="navrow" style="margin-top:12px">
       <button class="nav pri" id="nx">${S.i===4?"결과 보기 →":"다음 문제"}</button>
     </div>`;
+  bindSpk(document.getElementById("fb"));
   document.getElementById("nx").addEventListener("click",()=>{
     if(S.i<4){ S.i++; quizView(); } else resultView();
   });

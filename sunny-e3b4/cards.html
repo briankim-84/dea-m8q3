@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Say It Without Saying It</title>
+<style>
+:root{--n:#0E1D3A;--n2:#16294F;--go:#E2B84A;--cr:#F7F2E7;--fg:#F4EFE4;--mu:#9FB0C6;--ink:#1B2A47}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:var(--n);color:var(--fg);font-family:Georgia,serif;display:flex;flex-direction:column;min-height:100dvh;
+ padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+.k{font:700 11px/1 Calibri,Arial,sans-serif;letter-spacing:.28em;color:var(--go)}
+h1{font-size:26px;margin:10px 0 4px}
+p.s{color:var(--mu);margin:0 0 18px;font-size:15px;line-height:1.45}
+button{font:700 17px/1 Calibri,Arial,sans-serif;border:0;border-radius:12px;padding:17px 16px;width:100%;cursor:pointer}
+.b1{background:var(--go);color:var(--ink)}.b2{background:transparent;color:var(--fg);border:1.5px solid var(--go)}
+.b3{background:transparent;color:var(--mu);border:1px solid #2C426B;font-weight:400;font-size:14px;padding:12px}
+.stack{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--cr);color:var(--ink);border-radius:16px;padding:26px 20px;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:260px;margin:14px 0}
+.word{font-size:46px;font-weight:700;line-height:1.1;word-break:break-word}
+.rule{font:400 14px/1.4 Calibri,Arial,sans-serif;color:#6b7690;margin-top:14px}
+.way{margin-top:20px;padding-top:18px;border-top:1px solid #d9d0bb;width:100%}
+.way .l{font:700 10px/1 Calibri,Arial,sans-serif;letter-spacing:.25em;color:#9A7A14;margin-bottom:8px}
+.way .m{font-size:20px;line-height:1.35}.way .e{font-size:17px;line-height:1.35;color:#4a5670;margin-top:8px;font-style:italic}
+.top{display:flex;justify-content:space-between;align-items:baseline}
+.cnt{font:700 12px/1 Calibri,Arial,sans-serif;color:var(--mu);letter-spacing:.15em}
+[hidden]{display:none!important}
+</style></head><body>
+<div id="pick">
+ <div class="k">SUNNY · CLASS 3</div>
+ <h1>Say It Without Saying It</h1>
+ <p class="s">Open this on your own phone. Keep your screen to yourself.</p>
+ <div class="stack"><button class="b1" data-who="sunny">I'm Sunny</button><button class="b2" data-who="brian">I'm Brian</button></div>
+</div>
+<div id="play" hidden style="display:flex;flex-direction:column;flex:1">
+ <div class="top"><div class="k" id="who"></div><div class="cnt" id="cnt"></div></div>
+ <div class="card" id="card">
+  <div id="idle" class="rule" style="font-size:17px">Tap “New card” when it's your turn.</div>
+  <div id="face" hidden>
+   <div class="word" id="word"></div>
+   <div class="rule" id="rule">Explain it. Don't say the word.</div>
+   <div class="way" id="way" hidden><div class="l">ONE WAY TO SAY IT</div><div class="m" id="m"></div><div class="e" id="e"></div></div>
+  </div>
+  <div id="end" hidden class="rule" style="font-size:17px">That's every card. Nice work.</div>
+ </div>
+ <div class="stack">
+  <button class="b1" id="next">New card</button>
+  <button class="b2" id="show" hidden>Show one way (after the guess)</button>
+  <button class="b3" id="reset">Start over</button>
+ </div>
+</div>
+<script>
+var D={sunny:[
+["prevent","You stop something before it happens.","You wash your hands to prevent a cold."],
+["protect","You keep someone or something safe.","A helmet protects your head."],
+["reduce","You make something smaller or less.","Turn off the lights to reduce the bill."],
+["improve","Something gets better.","If you read every day, your reading improves."],
+["avoid","You stay away from something.","I avoid the big dog on my street."],
+["risk","The chance that something bad happens.","If you run on ice, there's a risk you'll fall."],
+["disease","A sickness that is serious or lasts a long time.","Some diseases spread from person to person."],
+["memory","How well you remember things.","My grandma has a good memory. She knows every birthday."],
+["borrow","You use something that isn't yours, then you give it back.","Can I borrow your eraser?"],
+["promise","You say you will do something, and you mean it.","I promise I'll feed the cat."],
+["share","You let someone have or use some of your thing.","I share my snack with my friend."],
+["worry","You keep thinking something bad will happen.","I worry before a big test."]],
+brian:[
+["strengthen","You make something stronger.","Running strengthens your legs."],
+["healthy","Your body feels good and works well.","Fruit helps you stay healthy."],
+["sickness","When your body doesn't feel well.","He stayed home because of a sickness."],
+["ability","Something you can do.","Birds have the ability to fly."],
+["cell","The tiniest living part of your body.","Your body is made of millions of cells."],
+["pregnant","When a mother has a baby growing inside her.","My aunt is pregnant. The baby comes in May."],
+["postcard","A card with a picture that you mail without an envelope.","I sent a postcard from Jeju."],
+["pen pal","A friend you write letters to, often in another country.","My pen pal lives in Canada."],
+["lend","You let someone use your thing for a while.","I lent him my pencil."],
+["invite","You ask someone to come.","I invited five friends to my party."],
+["forget","You don't remember.","I forgot my homework at home."],
+["explain","You tell someone so they understand.","Can you explain the rule again?"]]};
+var who=null,done=[],cur=null,$=function(i){return document.getElementById(i)};
+function load(){try{return JSON.parse(localStorage.getItem('sunny-c3-'+who)||'[]')}catch(e){return[]}}
+function save(){try{localStorage.setItem('sunny-c3-'+who,JSON.stringify(done))}catch(e){}}
+function count(){$('cnt').textContent=done.length+' / '+D[who].length}
+function start(w){who=w;done=load();$('pick').hidden=true;$('play').hidden=false;$('who').textContent=(w==='sunny'?"SUNNY'S CARDS":"BRIAN'S CARDS");count();if(done.length>=D[who].length)finish()}
+function finish(){$('idle').hidden=true;$('face').hidden=true;$('end').hidden=false;$('show').hidden=true;$('next').hidden=true}
+function next(){if(cur!==null&&done.indexOf(cur)<0){done.push(cur);save()}
+ var left=[];D[who].forEach(function(_,i){if(done.indexOf(i)<0)left.push(i)});count();
+ if(!left.length){cur=null;finish();return}
+ cur=left[Math.floor(Math.random()*left.length)];var c=D[who][cur];
+ $('idle').hidden=true;$('end').hidden=true;$('face').hidden=false;$('word').textContent=c[0];$('m').textContent=c[1];$('e').textContent=c[2];
+ $('way').hidden=true;$('rule').hidden=false;$('show').hidden=false;$('next').textContent='Done · New card'}
+document.querySelectorAll('[data-who]').forEach(function(b){b.onclick=function(){start(b.dataset.who)}});
+$('next').onclick=next;
+$('show').onclick=function(){$('way').hidden=false;$('rule').hidden=true;$('show').hidden=true};
+$('reset').onclick=function(){done=[];cur=null;save();count();$('face').hidden=true;$('end').hidden=true;$('idle').hidden=false;$('show').hidden=true;$('next').hidden=false;$('next').textContent='New card'};
+</script></body></html>
