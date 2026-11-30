@@ -7502,6 +7502,506 @@
    "ans": 1,
    "note": "balcony = 발코니. on the balcony (on!).",
    "wk": "2026-W48"
+  },
+  {
+   "w": "microwave",
+   "ko": "전자레인지",
+   "ex": "Heat it up in the microwave.",
+   "exko": "전자레인지에 데워요.",
+   "use": [
+    [
+     "Microwave popcorn",
+     "전자레인지 팝콘"
+    ],
+    [
+     "Microwave it for 2 minutes.",
+     "2분 돌려요."
+    ]
+   ],
+   "mcq": [
+    "Just put it on the microwave for one minute.",
+    "Just putting it in the microwave for one minute.",
+    "Just put it in the microwave for one minute.",
+    "Just put it in microwave the for one minute."
+   ],
+   "ans": 2,
+   "note": "microwave = 전자레인지 (명사) / 전자레인지에 돌리다 (동사). in the microwave.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "fridge",
+   "ko": "냉장고",
+   "ex": "It's in the fridge.",
+   "exko": "냉장고에 있어요.",
+   "use": [
+    [
+     "Put the milk back in the fridge.",
+     "우유 냉장고에 다시 넣어."
+    ],
+    [
+     "Fridge magnet",
+     "냉장고 자석"
+    ]
+   ],
+   "mcq": [
+    "There's some leftover pizza in the fridge.",
+    "There's some leftover pizzas in the fridge.",
+    "There are some leftover pizza in the fridge.",
+    "There's some leftover pizza on the fridge."
+   ],
+   "ans": 0,
+   "note": "fridge = refrigerator의 줄임 (일상에서 거의 fridge). freezer = 냉동실.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "toothbrush",
+   "ko": "칫솔",
+   "ex": "I forgot my toothbrush.",
+   "exko": "칫솔 깜빡했어요.",
+   "use": [
+    [
+     "Electric toothbrush",
+     "전동 칫솔"
+    ],
+    [
+     "Toothpaste",
+     "치약"
+    ]
+   ],
+   "mcq": [
+    "Don't forget to pack your toothbrush.",
+    "Don't forget to pack you toothbrush.",
+    "Don't forgot to pack your toothbrush.",
+    "Don't forget packing your toothbrush."
+   ],
+   "ans": 0,
+   "note": "toothbrush = 칫솔, toothpaste = 치약. brush your teeth = 양치하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "shampoo",
+   "ko": "샴푸(하다)",
+   "ex": "We're out of shampoo.",
+   "exko": "샴푸 다 떨어졌어요.",
+   "use": [
+    [
+     "Shampoo and conditioner",
+     "샴푸와 린스"
+    ],
+    [
+     "Dry shampoo",
+     "드라이 샴푸"
+    ]
+   ],
+   "mcq": [
+    "I need to buy a shampoos.",
+    "I need to buy some shampoo.",
+    "I need to buying some shampoo.",
+    "I need buy some shampoo."
+   ],
+   "ans": 1,
+   "note": "shampoo = 샴푸. 린스는 conditioner! (rinse는 헹구다).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "parking",
+   "ko": "주차, 주차장",
+   "ex": "Is there parking?",
+   "exko": "주차 돼요?",
+   "use": [
+    [
+     "Free parking",
+     "무료 주차"
+    ],
+    [
+     "Parking lot",
+     "주차장"
+    ]
+   ],
+   "mcq": [
+    "It's hard to find parking at downtown.",
+    "It's hard to find a parkings downtown.",
+    "It's hard to find parking downtown.",
+    "It's hard find parking downtown."
+   ],
+   "ans": 2,
+   "note": "parking = 주차 (셀 수 없음). parking lot (미) / car park (영) = 주차장.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "subway",
+   "ko": "지하철",
+   "ex": "Take the subway",
+   "exko": "지하철을 타다",
+   "use": [
+    [
+     "Subway station",
+     "지하철역"
+    ],
+    [
+     "Subway line 2",
+     "지하철 2호선"
+    ]
+   ],
+   "mcq": [
+    "I take the subway to work every day.",
+    "I take subway to work every day.",
+    "I ride the subway to work every days.",
+    "I taking the subway to work every day."
+   ],
+   "ans": 0,
+   "note": "subway (미) = underground/tube (영). take the subway.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "weekday",
+   "ko": "평일",
+   "ex": "On weekdays",
+   "exko": "평일에",
+   "use": [
+    [
+     "Weekday mornings",
+     "평일 아침"
+    ],
+    [
+     "Weekday vs weekend",
+     "평일 vs 주말"
+    ]
+   ],
+   "mcq": [
+    "I'm busy on weekdays, but free on weekends.",
+    "I'm busy in weekdays, but free on weekends.",
+    "I'm busy on weekday, but free on weekends.",
+    "I busy on weekdays, but free on weekends."
+   ],
+   "ans": 0,
+   "note": "weekday = 평일 (월~금). on weekdays (on!).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "weekend",
+   "ko": "주말",
+   "ex": "Have a nice weekend!",
+   "exko": "주말 잘 보내세요!",
+   "use": [
+    [
+     "This weekend",
+     "이번 주말"
+    ],
+    [
+     "Over the weekend",
+     "주말 동안"
+    ]
+   ],
+   "mcq": [
+    "What did you did over the weekend?",
+    "What did you do over weekend the?",
+    "What you did over the weekend?",
+    "What did you do over the weekend?"
+   ],
+   "ans": 3,
+   "note": "weekend = 주말. on/at the weekend. this weekend 앞엔 전치사 없음.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "cupboard",
+   "ko": "찬장, 수납장",
+   "ex": "It's in the cupboard.",
+   "exko": "찬장에 있어요.",
+   "use": [
+    [
+     "Kitchen cupboard",
+     "부엌 찬장"
+    ],
+    [
+     "Cupboard door",
+     "찬장 문"
+    ]
+   ],
+   "mcq": [
+    "The cups are in the top cupboard.",
+    "The cups are on top the cupboard in.",
+    "The cup are in the top cupboard.",
+    "The cups is in the top cupboard."
+   ],
+   "ans": 0,
+   "note": "cupboard = 찬장 (발음 '커버드', p 묵음).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "stove",
+   "ko": "가스레인지, 레인지",
+   "ex": "Turn off the stove.",
+   "exko": "가스레인지 꺼.",
+   "use": [
+    [
+     "On the stove",
+     "레인지 위에"
+    ],
+    [
+     "Gas stove",
+     "가스레인지"
+    ]
+   ],
+   "mcq": [
+    "Don't leave the stove on when you go out.",
+    "Don't leaving the stove on when you go out.",
+    "Don't leave on the stove on when you go out.",
+    "Don't leave the stove on when you goes out."
+   ],
+   "ans": 0,
+   "note": "stove = 가스레인지(미). gas range는 콩글리시 느낌. leave N on = 켜 두다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "oven",
+   "ko": "오븐",
+   "ex": "Preheat the oven.",
+   "exko": "오븐 예열하세요.",
+   "use": [
+    [
+     "Bake in the oven",
+     "오븐에 굽다"
+    ],
+    [
+     "Oven mitt",
+     "오븐 장갑"
+    ]
+   ],
+   "mcq": [
+    "Bake the cookies on the oven for 12 minutes.",
+    "Bake the cookies in the oven during 12 minutes.",
+    "Bake the cookies in the oven for 12 minutes.",
+    "Baking the cookies in the oven for 12 minutes."
+   ],
+   "ans": 2,
+   "note": "oven = 오븐 (발음 '어븐'). in the oven. preheat = 예열하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "kettle",
+   "ko": "주전자, 전기포트",
+   "ex": "Put the kettle on.",
+   "exko": "물 좀 끓여.",
+   "use": [
+    [
+     "Electric kettle",
+     "전기포트"
+    ],
+    [
+     "The kettle is boiling.",
+     "물 끓고 있어요."
+    ]
+   ],
+   "mcq": [
+    "I'll boil some water on the kettle.",
+    "I'll boil some waters in the kettle.",
+    "I'll boiling some water in the kettle.",
+    "I'll boil some water in the kettle."
+   ],
+   "ans": 3,
+   "note": "kettle = 주전자/전기포트. Put the kettle on = 차 마시게 물 올려 (영국식).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "recycling",
+   "ko": "재활용(품)",
+   "ex": "Take out the recycling",
+   "exko": "재활용 쓰레기를 내놓다",
+   "use": [
+    [
+     "Recycling bin",
+     "재활용 통"
+    ],
+    [
+     "Recycling day",
+     "재활용 버리는 날"
+    ]
+   ],
+   "mcq": [
+    "Plastic bottles goes in the recycling.",
+    "Plastic bottles go in the recycling.",
+    "Plastic bottle go in the recycling.",
+    "Plastic bottles go in recycling the."
+   ],
+   "ans": 1,
+   "note": "recycling = 재활용 / 재활용 쓰레기. recycle = 재활용하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "sofa",
+   "ko": "소파",
+   "ex": "Sit on the sofa.",
+   "exko": "소파에 앉아요.",
+   "use": [
+    [
+     "Sofa bed",
+     "소파 베드"
+    ],
+    [
+     "Couch potato",
+     "소파에 붙어 사는 사람"
+    ]
+   ],
+   "mcq": [
+    "I fell asleep in the sofa last night.",
+    "I fell asleep on the sofa last night.",
+    "I falled asleep on the sofa last night.",
+    "I fell sleep on the sofa last night."
+   ],
+   "ans": 1,
+   "note": "sofa = couch. on the sofa (on!). fall asleep = 잠들다 (fell).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "lamp",
+   "ko": "스탠드, 램프",
+   "ex": "Turn on the lamp.",
+   "exko": "스탠드 켜.",
+   "use": [
+    [
+     "Desk lamp",
+     "책상 스탠드"
+    ],
+    [
+     "Floor lamp",
+     "플로어 스탠드"
+    ]
+   ],
+   "mcq": [
+    "Can you turn off the lamp?",
+    "Can you turn off lamp the?",
+    "Can you turning off the lamp?",
+    "Can you turn the lamp off off?"
+   ],
+   "ans": 0,
+   "note": "lamp = (스탠드형) 조명. 책상 '스탠드'는 영어로 desk lamp!",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "attic",
+   "ko": "다락방",
+   "ex": "It's up in the attic.",
+   "exko": "다락에 있어요.",
+   "use": [
+    [
+     "An old attic",
+     "오래된 다락방"
+    ],
+    [
+     "Attic storage",
+     "다락 수납"
+    ]
+   ],
+   "mcq": [
+    "We keep our old toy in the attic.",
+    "We keeps our old toys in the attic.",
+    "We keep our old toys in the attic.",
+    "We keep our old toys on the attic."
+   ],
+   "ans": 2,
+   "note": "attic = 다락방. basement = 지하실.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "yard",
+   "ko": "마당, 뜰",
+   "ex": "The kids are playing in the yard.",
+   "exko": "애들이 마당에서 놀고 있어요.",
+   "use": [
+    [
+     "Front yard",
+     "앞마당"
+    ],
+    [
+     "Yard sale",
+     "중고 물건 마당 세일"
+    ]
+   ],
+   "mcq": [
+    "We have a big yard with tree a.",
+    "We has a big yard with a tree.",
+    "We have big a yard with a tree.",
+    "We have a big yard with a tree."
+   ],
+   "ans": 3,
+   "note": "yard = 마당 (미). backyard = 뒷마당. 영국은 garden.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "fence",
+   "ko": "울타리",
+   "ex": "Over the fence",
+   "exko": "울타리 너머",
+   "use": [
+    [
+     "A white fence",
+     "하얀 울타리"
+    ],
+    [
+     "On the fence",
+     "결정 못 하고 망설이는"
+    ]
+   ],
+   "mcq": [
+    "The dog jump over the fence yesterday.",
+    "The dog jumpped over the fence.",
+    "The dog jumped above the fence over.",
+    "The dog jumped over the fence."
+   ],
+   "ans": 3,
+   "note": "fence = 울타리. be on the fence = 망설이다 (관용).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "garden",
+   "ko": "정원, 텃밭",
+   "ex": "She loves her garden.",
+   "exko": "그녀는 정원을 아껴요.",
+   "use": [
+    [
+     "Vegetable garden",
+     "텃밭"
+    ],
+    [
+     "Rooftop garden",
+     "옥상 정원"
+    ]
+   ],
+   "mcq": [
+    "My grandma grows tomatoes in her garden.",
+    "My grandma grows tomato in her garden.",
+    "My grandma grows tomatoes on her garden.",
+    "My grandma grow tomatoes in her garden."
+   ],
+   "ans": 0,
+   "note": "garden = 정원/텃밭. in the garden. gardening = 정원 가꾸기.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "package",
+   "ko": "택배, 소포, 패키지",
+   "ex": "I got a package.",
+   "exko": "택배 왔어요.",
+   "use": [
+    [
+     "Package delivery",
+     "택배 배송"
+    ],
+    [
+     "Vacation package",
+     "여행 패키지 상품"
+    ]
+   ],
+   "mcq": [
+    "My package was delivered this morning.",
+    "My package were delivered this morning.",
+    "My package delivered this morning.",
+    "My package was deliver this morning."
+   ],
+   "ans": 0,
+   "note": "package = 택배·소포 (미). parcel (영). be delivered = 배달되다.",
+   "wk": "2026-W49"
   }
  ]
 }

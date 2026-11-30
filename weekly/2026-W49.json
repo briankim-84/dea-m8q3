@@ -1,0 +1,282 @@
+{
+  "week": "2026-W49",
+  "label": "11월 30일 주",
+  "levels": {
+    "warmup": {
+      "cards": [
+        {
+          "expr": "I'm on my way",
+          "ipa": "/aɪm ɑːn maɪ weɪ/",
+          "ko": "지금 가는 중이에요",
+          "ex": "Where are you? — Sorry, I'm on my way! Five more minutes."
+        },
+        {
+          "expr": "📘 단어: dash / scurry",
+          "ipa": [
+            "/dæʃ/",
+            "/ˈskɜːri/"
+          ],
+          "ko": "후다닥 뛰어가다 / 종종걸음으로 서둘러 가다",
+          "ex": "I have to dash. → The kids scurried to their seats. (dash off = 급히 가다, scurry away = 허둥지둥 달아나다)"
+        },
+        {
+          "expr": "Count me in",
+          "ipa": "/kaʊnt mi ɪn/",
+          "ko": "나도 낄게, 나도 할래",
+          "ex": "We're going hiking on Saturday. — Count me in!"
+        },
+        {
+          "expr": "📘 단어: groggy / perky",
+          "ipa": [
+            "/ˈɡrɑːɡi/",
+            "/ˈpɜːrki/"
+          ],
+          "ko": "(잠이 덜 깨서) 몽롱한 / 기운 넘치는, 생기 있는",
+          "ex": "I feel groggy this morning. → She's so perky before coffee! (groggy after a nap, perky and cheerful)"
+        },
+        {
+          "expr": "Don't mention it",
+          "ipa": "/doʊnt ˈmɛnʃən ɪt/",
+          "ko": "별말씀을요, 뭘요",
+          "ex": "Thanks for the ride! — Don't mention it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "I'm leaving the house now. I'm on my ___ !",
+          "options": [
+            "road",
+            "way",
+            "go",
+            "street"
+          ],
+          "answer": 1,
+          "note": "I'm on my way = 지금 가는 중이야. 약속 늦을 때 문자로 자주 써요."
+        },
+        {
+          "q": "Oh no, I'm late! I have to ___ .",
+          "options": [
+            "dash",
+            "perk",
+            "scurry up",
+            "grog"
+          ],
+          "answer": 0,
+          "note": "dash = 급히 뛰어가다. I have to dash = 나 빨리 가봐야 해."
+        },
+        {
+          "q": "Pizza night at my place? — Count me ___ !",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "with"
+          ],
+          "answer": 2,
+          "note": "Count me in = 나도 끼워 줘. 반대는 Count me out."
+        },
+        {
+          "q": "I only slept three hours. I feel so ___ .",
+          "options": [
+            "perky",
+            "groggy",
+            "scurry",
+            "dashing"
+          ],
+          "answer": 1,
+          "note": "groggy = 잠이 덜 깨서 멍한, 몽롱한."
+        },
+        {
+          "q": "Thank you so much for your help! — Don't ___ it.",
+          "options": [
+            "say",
+            "tell",
+            "mention",
+            "speak"
+          ],
+          "answer": 2,
+          "note": "Don't mention it = 별말씀을요. You're welcome보다 편한 느낌."
+        }
+      ]
+    },
+    "intermediate": {
+      "cards": [
+        {
+          "expr": "I'll pass",
+          "ipa": "/aɪl pæs/",
+          "ko": "난 됐어, 이번엔 빠질게",
+          "ex": "Want some more cake? — I'll pass, thanks. I'm full."
+        },
+        {
+          "expr": "📘 단어: mope / pester",
+          "ipa": [
+            "/moʊp/",
+            "/ˈpɛstər/"
+          ],
+          "ko": "울적해서 축 처져 있다 / 자꾸 졸라서 귀찮게 하다",
+          "ex": "Stop moping around. → My kids keep pestering me for a puppy. (mope around, pester 사람 for N)"
+        },
+        {
+          "expr": "Beats me",
+          "ipa": "/biːts mi/",
+          "ko": "나도 몰라, 글쎄",
+          "ex": "Why is the store closed today? — Beats me."
+        },
+        {
+          "expr": "📘 단어: hasty / jittery",
+          "ipa": [
+            "/ˈheɪsti/",
+            "/ˈdʒɪtəri/"
+          ],
+          "ko": "성급한, 서두른 / 초조한, 안절부절못하는",
+          "ex": "Don't make a hasty decision. → I get jittery before auditions. (hasty = 너무 급히 한, jittery = 긴장해서 떨리는)"
+        },
+        {
+          "expr": "Easy does it",
+          "ipa": "/ˈiːzi dʌz ɪt/",
+          "ko": "천천히, 살살 해",
+          "ex": "Easy does it! That box is heavy."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Do you want to go clubbing tonight? — Thanks, but I'll ___ .",
+          "options": [
+            "pass by",
+            "pass",
+            "past",
+            "passing"
+          ],
+          "answer": 1,
+          "note": "I'll pass = 난 됐어 (정중하게 거절). I'll pass on that도 OK."
+        },
+        {
+          "q": "He's been ___ around the house since his team lost.",
+          "options": [
+            "pestering",
+            "moping",
+            "hasty",
+            "jittering"
+          ],
+          "answer": 1,
+          "note": "mope (around) = 울적해서 축 처져 지내다."
+        },
+        {
+          "q": "Where did Jake go? — ___ . I haven't seen him all day.",
+          "options": [
+            "Beats me",
+            "Beat me",
+            "It beats",
+            "Beats you"
+          ],
+          "answer": 0,
+          "note": "Beats me = 나도 몰라 (구어). I have no idea와 같은 뜻."
+        },
+        {
+          "q": "I always get a little ___ before I go on stage.",
+          "options": [
+            "hasty",
+            "pestered",
+            "jittery",
+            "moped"
+          ],
+          "answer": 2,
+          "note": "jittery = 긴장해서 손이 떨리고 안절부절못하는."
+        },
+        {
+          "q": "Slowly, slowly... ___ does it. Don't drop the TV!",
+          "options": [
+            "Easily",
+            "Easy",
+            "Ease",
+            "Easier"
+          ],
+          "answer": 1,
+          "note": "Easy does it = 천천히, 조심조심. 무거운 걸 옮길 때 단골."
+        }
+      ]
+    },
+    "challenge": {
+      "cards": [
+        {
+          "expr": "Break a leg",
+          "ipa": "/breɪk ə lɛɡ/",
+          "ko": "행운을 빌어 (공연·오디션 전에)",
+          "ex": "Your audition is today? Break a leg!"
+        },
+        {
+          "expr": "📘 단어: fickle / brazen",
+          "ipa": [
+            "/ˈfɪkəl/",
+            "/ˈbreɪzən/"
+          ],
+          "ko": "변덕스러운 / 뻔뻔한, 대놓고 하는",
+          "ex": "Fans can be fickle. → a brazen lie (fickle = 마음이 자주 바뀌는, brazen = 부끄러움 없이 대담한)"
+        },
+        {
+          "expr": "Piece of cake",
+          "ipa": "/piːs əv keɪk/",
+          "ko": "식은 죽 먹기, 아주 쉬운 일",
+          "ex": "How was the test? — Piece of cake!"
+        },
+        {
+          "expr": "📘 단어: feisty / grouchy",
+          "ipa": [
+            "/ˈfaɪsti/",
+            "/ˈɡraʊtʃi/"
+          ],
+          "ko": "기운 세고 당찬 / 투덜대는, 심술 난",
+          "ex": "a feisty little girl → Dad is grouchy in the morning. (feisty = 작지만 거침없는, grouchy = 짜증 내는)"
+        },
+        {
+          "expr": "In a nutshell",
+          "ipa": "/ɪn ə ˈnʌtʃɛl/",
+          "ko": "간단히 말해서, 요약하면",
+          "ex": "In a nutshell, we need more time and more money."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Good luck tonight! ___ !",
+          "hint": "다리를 부러뜨려 (공연 전 행운)",
+          "accept": [
+            "break a leg"
+          ],
+          "note": "Break a leg! = 공연·오디션 잘해! Good luck 대신 배우들끼리 쓰는 표현."
+        },
+        {
+          "q": "He lied right to my face. It was a ___ lie.",
+          "hint": "뻔뻔한 (b로 시작)",
+          "accept": [
+            "brazen"
+          ],
+          "note": "brazen = 들킬 걸 알면서도 대놓고 하는. a brazen lie/attempt."
+        },
+        {
+          "q": "Don't worry about the interview. It'll be a ___ .",
+          "hint": "케이크 한 조각",
+          "accept": [
+            "piece of cake"
+          ],
+          "note": "a piece of cake = 아주 쉬운 일. It's a piece of cake!"
+        },
+        {
+          "q": "Don't talk to him before his coffee. He's always ___ .",
+          "hint": "투덜대는, 심술 난 (g로 시작)",
+          "accept": [
+            "grouchy"
+          ],
+          "note": "grouchy = 짜증 내고 투덜대는. grouch = 투덜이."
+        },
+        {
+          "q": "___ , the movie is about a dog who saves his town.",
+          "hint": "호두 껍데기 안에 (요약하면)",
+          "accept": [
+            "in a nutshell"
+          ],
+          "note": "in a nutshell = 한마디로, 요약하면. 문장 맨 앞에 자주."
+        }
+      ]
+    }
+  }
+}

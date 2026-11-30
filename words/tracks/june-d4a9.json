@@ -7502,6 +7502,506 @@
    "ans": 1,
    "note": "enervate = 기운을 빼다 (energize의 반대처럼 들리지만 '약화'의 뜻!).",
    "wk": "2026-W48"
+  },
+  {
+   "w": "forsake",
+   "ko": "저버리다, 버리다",
+   "ex": "Forsake your friends",
+   "exko": "친구들을 저버리다",
+   "use": [
+    [
+     "Forsaken",
+     "버림받은"
+    ],
+    [
+     "Godforsaken place",
+     "황량한 곳"
+    ]
+   ],
+   "mcq": [
+    "He would never forsake his family by money.",
+    "He would never forsook his family for money.",
+    "He would never forsake his family for money.",
+    "He would never forsakes his family for money."
+   ],
+   "ans": 2,
+   "note": "forsake - forsook - forsaken. 격식·문어체. abandon과 비슷.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "harangue",
+   "ko": "장황한 열변(을 토하다)",
+   "ex": "Harangue the crowd",
+   "exko": "군중에게 열변을 토하다",
+   "use": [
+    [
+     "A long harangue",
+     "긴 잔소리"
+    ],
+    [
+     "Harangue someone about N",
+     "~에 대해 장황하게 다그치다"
+    ]
+   ],
+   "mcq": [
+    "The coach harangued the team about their mistakes.",
+    "The coach harangued the team for their mistakes about.",
+    "The coach was harangued the team about their mistakes.",
+    "The coach harangue the team about their mistakes yesterday."
+   ],
+   "ans": 0,
+   "note": "harangue = 화난 듯 길게 훈계하다/열변.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "infer",
+   "ko": "추론하다, 짐작하다",
+   "ex": "What can we infer?",
+   "exko": "여기서 뭘 추론할 수 있죠?",
+   "use": [
+    [
+     "Infer from",
+     "~로부터 추론하다"
+    ],
+    [
+     "Imply vs infer",
+     "암시하다 vs 추론하다"
+    ]
+   ],
+   "mcq": [
+    "From her silence, I inferred what she was upset.",
+    "From her silence, I implied that she was upset.",
+    "From her silence, I inferred that she was upset.",
+    "From her silence, I infered that she was upset."
+   ],
+   "ans": 2,
+   "note": "infer = (듣는 쪽이) 추론하다. imply = (말하는 쪽이) 암시하다. 과거 inferred (r 두 개).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "instigate",
+   "ko": "부추기다, 선동하다",
+   "ex": "Instigate a fight",
+   "exko": "싸움을 부추기다",
+   "use": [
+    [
+     "Instigate change",
+     "변화를 일으키다"
+    ],
+    [
+     "Instigator",
+     "선동자"
+    ]
+   ],
+   "mcq": [
+    "Who did instigate the argument?",
+    "Who instigate the argument?",
+    "Who instigated argument the?",
+    "Who instigated the argument?"
+   ],
+   "ans": 3,
+   "note": "instigate = (나쁜 일을) 시작하게 만들다. 주어를 묻는 의문문은 did 없이: Who instigated?",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "abscond",
+   "ko": "도주하다, 종적을 감추다",
+   "ex": "Abscond with the money",
+   "exko": "돈을 갖고 달아나다",
+   "use": [
+    [
+     "Abscond from custody",
+     "구금에서 도주하다"
+    ],
+    [
+     "Absconder",
+     "도주자"
+    ]
+   ],
+   "mcq": [
+    "The treasurer abscond with the club's funds last year.",
+    "The treasurer was absconded with the club's funds.",
+    "The treasurer absconded with the club's funds.",
+    "The treasurer absconded by the club's funds."
+   ],
+   "ans": 2,
+   "note": "abscond (with N) = 몰래 (돈을 갖고) 달아나다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "decry",
+   "ko": "공공연히 비난하다",
+   "ex": "Decry violence",
+   "exko": "폭력을 규탄하다",
+   "use": [
+    [
+     "Widely decried",
+     "널리 비난받은"
+    ],
+    [
+     "Decry the decision",
+     "결정을 비난하다"
+    ]
+   ],
+   "mcq": [
+    "Many experts decried the new policy as unfairly.",
+    "Many experts decry the new policy as unfair last week.",
+    "Many experts decried the new policy as unfair.",
+    "Many experts decried the new policy like unfair."
+   ],
+   "ans": 2,
+   "note": "decry A as B = A를 B라며 공개 비난하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "elucidate",
+   "ko": "명료하게 설명하다",
+   "ex": "Could you elucidate?",
+   "exko": "좀 더 설명해 주시겠어요?",
+   "use": [
+    [
+     "Elucidate a point",
+     "요점을 밝히다"
+    ],
+    [
+     "Elucidation",
+     "해명, 설명"
+    ]
+   ],
+   "mcq": [
+    "The professor elucidated the theory by simple examples with.",
+    "The professor elucidate the theory with simple examples yesterday.",
+    "The professor elucidated the theory with simple examples.",
+    "The professor elucidated the theory with simple example."
+   ],
+   "ans": 2,
+   "note": "elucidate = 알기 쉽게 풀어 설명하다 (explain의 격식어).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "enumerate",
+   "ko": "하나하나 열거하다",
+   "ex": "Enumerate the reasons",
+   "exko": "이유를 열거하다",
+   "use": [
+    [
+     "Enumerate the steps",
+     "단계를 나열하다"
+    ],
+    [
+     "Enumeration",
+     "열거"
+    ]
+   ],
+   "mcq": [
+    "She enumerated all the problems of the plan with.",
+    "She enumerated all of problems with the plan.",
+    "She enumerate all the problems with the plan yesterday.",
+    "She enumerated all the problems with the plan."
+   ],
+   "ans": 3,
+   "note": "enumerate = 하나씩 세며 나열하다 (list의 격식어).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "eschew",
+   "ko": "피하다, 삼가다",
+   "ex": "Eschew violence",
+   "exko": "폭력을 삼가다",
+   "use": [
+    [
+     "Eschew social media",
+     "SNS를 멀리하다"
+    ],
+    [
+     "Eschew jargon",
+     "전문 용어를 피하다"
+    ]
+   ],
+   "mcq": [
+    "He eschew fancy restaurants for street food.",
+    "He eschews fancy restaurants for street food.",
+    "He eschews to fancy restaurants for street food.",
+    "He eschews fancy restaurants to street food for."
+   ],
+   "ans": 1,
+   "note": "eschew = 의도적으로 피하다 (발음 '이스츄'). avoid의 격식어.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "exhort",
+   "ko": "권고하다, 촉구하다",
+   "ex": "Exhort someone to V",
+   "exko": "~하라고 강력히 권하다",
+   "use": [
+    [
+     "Exhort the troops",
+     "병사들을 독려하다"
+    ],
+    [
+     "Exhortation",
+     "권고"
+    ]
+   ],
+   "mcq": [
+    "The coach exhorted the players keep fighting.",
+    "The coach exhorted the players to keeping fighting.",
+    "The coach exhorted the players to keep fighting.",
+    "The coach exhort the players to keep fighting yesterday."
+   ],
+   "ans": 2,
+   "note": "exhort 사람 to V = 강하게 격려·촉구하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "exude",
+   "ko": "내뿜다, 물씬 풍기다",
+   "ex": "Exude confidence",
+   "exko": "자신감이 넘쳐흐르다",
+   "use": [
+    [
+     "Exude charm",
+     "매력을 풍기다"
+    ],
+    [
+     "Exude warmth",
+     "따뜻함이 느껴지다"
+    ]
+   ],
+   "mcq": [
+    "She exudes confidence at stage on.",
+    "She exudes confident on stage.",
+    "She exudes confidence on stage.",
+    "She exude confidence on stage."
+   ],
+   "ans": 2,
+   "note": "exude = (감정·분위기를) 물씬 풍기다. exude confidence 아주 자주 씀.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "jeopardize",
+   "ko": "위태롭게 하다",
+   "ex": "Jeopardize your career",
+   "exko": "커리어를 위태롭게 하다",
+   "use": [
+    [
+     "Jeopardize safety",
+     "안전을 위협하다"
+    ],
+    [
+     "In jeopardy",
+     "위험에 처한"
+    ]
+   ],
+   "mcq": [
+    "One mistake could jeopardize the whole project.",
+    "One mistake could be jeopardize the whole project.",
+    "One mistake could jeopardizes the whole project.",
+    "One mistake could jeopardize whole the project."
+   ],
+   "ans": 0,
+   "note": "jeopardize = 위험에 빠뜨리다. 명사 jeopardy (in jeopardy).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "obfuscate",
+   "ko": "흐리다, 애매하게 만들다",
+   "ex": "Obfuscate the truth",
+   "exko": "진실을 흐리다",
+   "use": [
+    [
+     "Deliberately obfuscate",
+     "일부러 모호하게 하다"
+    ],
+    [
+     "Obfuscation",
+     "얼버무림"
+    ]
+   ],
+   "mcq": [
+    "The report wrote to obfuscate the real problem.",
+    "The report was written to obfuscating the real problem.",
+    "The report was written to obfuscate the real problem.",
+    "The report was written for obfuscate the real problem."
+   ],
+   "ans": 2,
+   "note": "obfuscate = 일부러 이해하기 어렵게 만들다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "repudiate",
+   "ko": "부인하다, 거부하다",
+   "ex": "Repudiate a claim",
+   "exko": "주장을 부인하다",
+   "use": [
+    [
+     "Repudiate a contract",
+     "계약을 거부하다"
+    ],
+    [
+     "Repudiation",
+     "부인, 거부"
+    ]
+   ],
+   "mcq": [
+    "The minister was repudiated the accusations.",
+    "The minister repudiate the accusations yesterday.",
+    "The minister repudiated to the accusations.",
+    "The minister repudiated the accusations."
+   ],
+   "ans": 3,
+   "note": "repudiate = 공식적으로 사실이 아니라며 거부하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "rescind",
+   "ko": "철회하다, 취소하다",
+   "ex": "Rescind an offer",
+   "exko": "제안을 철회하다",
+   "use": [
+    [
+     "Rescind a law",
+     "법을 폐지하다"
+    ],
+    [
+     "Rescinded",
+     "철회된"
+    ]
+   ],
+   "mcq": [
+    "The company rescind my job offer last week.",
+    "The company was rescinded my job offer.",
+    "The company rescinded to my job offer.",
+    "The company rescinded my job offer."
+   ],
+   "ans": 3,
+   "note": "rescind = (결정·제안·법을) 공식 철회하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "substantiate",
+   "ko": "입증하다",
+   "ex": "Substantiate a claim",
+   "exko": "주장을 입증하다",
+   "use": [
+    [
+     "No evidence to substantiate",
+     "입증할 증거가 없는"
+    ],
+    [
+     "Unsubstantiated",
+     "근거 없는"
+    ]
+   ],
+   "mcq": [
+    "Can you substantiates that claim with data?",
+    "Can you substantiate that claim with data?",
+    "Can you substantiate that claim with a datas?",
+    "Can you substantiate that claim by data with?"
+   ],
+   "ans": 1,
+   "note": "substantiate = 증거로 뒷받침하다. unsubstantiated rumors = 근거 없는 소문.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "supplant",
+   "ko": "대체하다, 밀어내다",
+   "ex": "Supplant the old system",
+   "exko": "기존 시스템을 대체하다",
+   "use": [
+    [
+     "Be supplanted by",
+     "~에 밀려나다"
+    ],
+    [
+     "Supplant a rival",
+     "경쟁자를 밀어내다"
+    ]
+   ],
+   "mcq": [
+    "Smartphones has supplanted digital cameras.",
+    "Smartphones have supplanted to digital cameras.",
+    "Smartphones have supplanted digital cameras.",
+    "Smartphones have supplant digital cameras."
+   ],
+   "ans": 2,
+   "note": "supplant = (기존 것을 밀어내고) 자리를 차지하다. replace의 격식어.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "vindicate",
+   "ko": "정당성을 입증하다",
+   "ex": "I feel vindicated.",
+   "exko": "내가 옳았다는 게 증명됐어.",
+   "use": [
+    [
+     "Vindicate a decision",
+     "결정이 옳았음을 입증하다"
+    ],
+    [
+     "Vindication",
+     "정당성 입증"
+    ]
+   ],
+   "mcq": [
+    "The results vindicate her controversial decision last year.",
+    "The results vindicated her controversial decision.",
+    "The results was vindicated her controversial decision.",
+    "The results vindicated to her controversial decision."
+   ],
+   "ans": 1,
+   "note": "vindicate = 옳았음(무죄)을 증명하다. I feel vindicated! = 거봐, 내 말이 맞았지.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "vacillate",
+   "ko": "망설이다, 오락가락하다",
+   "ex": "Vacillate between A and B",
+   "exko": "A와 B 사이에서 오락가락하다",
+   "use": [
+    [
+     "Stop vacillating",
+     "그만 망설여"
+    ],
+    [
+     "Vacillation",
+     "우유부단"
+    ]
+   ],
+   "mcq": [
+    "I vacillated between the two job offers for weeks.",
+    "I vacillate between the two job offers for weeks last month.",
+    "I vacillated among the two job offers for weeks.",
+    "I vacillated between the two job offer for weeks."
+   ],
+   "ans": 0,
+   "note": "vacillate = 결정 못 하고 왔다 갔다 하다. between A and B.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "usurp",
+   "ko": "찬탈하다, 빼앗다",
+   "ex": "Usurp the throne",
+   "exko": "왕위를 찬탈하다",
+   "use": [
+    [
+     "Usurp power",
+     "권력을 빼앗다"
+    ],
+    [
+     "Usurper",
+     "찬탈자"
+    ]
+   ],
+   "mcq": [
+    "The general try to usurp power from the king yesterday.",
+    "The general tried to usurp power from the king.",
+    "The general tried to usurp power of the king from.",
+    "The general tried to usurping power from the king."
+   ],
+   "ans": 1,
+   "note": "usurp = 불법으로 권력·자리를 빼앗다 (발음 '유저프').",
+   "wk": "2026-W49"
   }
  ]
 }

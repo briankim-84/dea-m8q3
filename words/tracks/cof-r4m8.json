@@ -6002,6 +6002,506 @@
    "ans": 0,
    "note": "hospitality = 손님 접대, 환대. hospital(병원)과 헷갈리지 말기!",
    "wk": "2026-W48"
+  },
+  {
+   "w": "resilience",
+   "ko": "회복력, 버티는 힘",
+   "ex": "She showed amazing resilience.",
+   "exko": "그녀는 대단한 회복력을 보여줬어요.",
+   "use": [
+    [
+     "Build resilience",
+     "회복력을 기르다"
+    ],
+    [
+     "Emotional resilience",
+     "정서적 회복력"
+    ]
+   ],
+   "mcq": [
+    "Kids often has more resilience than adults.",
+    "Kids often have more resilient than adults.",
+    "Kids often have more resilience than adults.",
+    "Kids often have more resilience then adults."
+   ],
+   "ans": 2,
+   "note": "resilience = 힘든 일에서 다시 일어서는 힘. 형용사 resilient.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "compassion",
+   "ko": "연민, 측은지심",
+   "ex": "Show compassion",
+   "exko": "연민을 보이다",
+   "use": [
+    [
+     "Compassion for others",
+     "타인에 대한 연민"
+    ],
+    [
+     "With compassion",
+     "따뜻한 마음으로"
+    ]
+   ],
+   "mcq": [
+    "The nurse treated everyone by compassion with.",
+    "The nurse treated everyone with compassionate.",
+    "The nurse treated everyone with compassion.",
+    "The nurse treat everyone with compassion yesterday."
+   ],
+   "ans": 2,
+   "note": "compassion = 남의 고통을 함께 느끼고 돕고 싶은 마음. 형용사 compassionate.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "sincerity",
+   "ko": "진심, 성실함",
+   "ex": "I doubt his sincerity.",
+   "exko": "그 사람 진심인지 모르겠어요.",
+   "use": [
+    [
+     "In all sincerity",
+     "진심으로 말하는데"
+    ],
+    [
+     "Sincerity matters.",
+     "진심이 중요해요."
+    ]
+   ],
+   "mcq": [
+    "I could heard the sincerity in her voice.",
+    "I could hear the sincere in her voice.",
+    "I could hear the sincerity in her voice.",
+    "I could hear the sincerity on her voice."
+   ],
+   "ans": 2,
+   "note": "sincerity = 진심(명사). 형용사 sincere. 편지 끝 Sincerely, = 올림.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "diligence",
+   "ko": "성실함, 근면",
+   "ex": "Hard work and diligence",
+   "exko": "노력과 성실함",
+   "use": [
+    [
+     "Due diligence",
+     "실사, 사전 조사"
+    ],
+    [
+     "With diligence",
+     "성실하게"
+    ]
+   ],
+   "mcq": [
+    "Her diligence finally paid off.",
+    "Her diligence final paid off.",
+    "Her diligent finally paid off.",
+    "Her diligence finally payed off."
+   ],
+   "ans": 0,
+   "note": "diligence = 꾸준히 성실한 태도. 형용사 diligent. pay off = 결실을 맺다 (paid).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "generosity",
+   "ko": "너그러움, 관대함",
+   "ex": "Thank you for your generosity.",
+   "exko": "베풀어 주셔서 감사해요.",
+   "use": [
+    [
+     "An act of generosity",
+     "관대한 행동"
+    ],
+    [
+     "Generosity of spirit",
+     "넓은 마음"
+    ]
+   ],
+   "mcq": [
+    "We were touched by his generosity.",
+    "We were touched by his generous.",
+    "We touched by his generosity.",
+    "We were touched with his generosities."
+   ],
+   "ans": 0,
+   "note": "generosity = 아낌없이 베푸는 마음. 형용사 generous.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "resentment",
+   "ko": "분노, 원망",
+   "ex": "Hold resentment",
+   "exko": "원한을 품다",
+   "use": [
+    [
+     "Deep resentment",
+     "깊은 원망"
+    ],
+    [
+     "Feel resentment toward",
+     "~에게 서운함/원망을 느끼다"
+    ]
+   ],
+   "mcq": [
+    "He still feel resentment toward his old boss.",
+    "He still feels resentment toward his old boss.",
+    "He still feels resentment to his old boss toward.",
+    "He still feels resentful toward his old boss it."
+   ],
+   "ans": 1,
+   "note": "resentment = 부당하다고 느껴 쌓인 원망. 동사 resent, 형용사 resentful.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "remorse",
+   "ko": "후회, 양심의 가책",
+   "ex": "Show remorse",
+   "exko": "뉘우침을 보이다",
+   "use": [
+    [
+     "Full of remorse",
+     "후회로 가득한"
+    ],
+    [
+     "No remorse",
+     "반성의 기미가 없는"
+    ]
+   ],
+   "mcq": [
+    "He felt deep remorse of what he said for.",
+    "He feeled deep remorse for what he said.",
+    "He felt deep remorseful for what he said.",
+    "He felt deep remorse for what he said."
+   ],
+   "ans": 3,
+   "note": "remorse = 잘못에 대한 깊은 후회. regret보다 도덕적 가책 강조.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "solitude",
+   "ko": "고독, 혼자 있는 시간",
+   "ex": "Enjoy solitude",
+   "exko": "혼자만의 시간을 즐기다",
+   "use": [
+    [
+     "In solitude",
+     "홀로"
+    ],
+    [
+     "Peace and solitude",
+     "평화와 고요"
+    ]
+   ],
+   "mcq": [
+    "I need some solitudes to recharge.",
+    "I need some solitude to recharge.",
+    "I need some solitary to recharge.",
+    "I need some solitude for recharge."
+   ],
+   "ans": 1,
+   "note": "solitude = (원해서) 혼자 있음. loneliness(외로움)와 다름 — 긍정적일 때가 많아요.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "admiration",
+   "ko": "감탄, 존경",
+   "ex": "I have great admiration for her.",
+   "exko": "그녀를 정말 존경해요.",
+   "use": [
+    [
+     "Full of admiration",
+     "감탄하며"
+    ],
+    [
+     "Mutual admiration",
+     "서로에 대한 존경"
+    ]
+   ],
+   "mcq": [
+    "I watched the dancers with admire.",
+    "I watching the dancers with admiration.",
+    "I watched the dancers with admiration.",
+    "I watched the dancers by admiration."
+   ],
+   "ans": 2,
+   "note": "admiration = 감탄/존경(명사). 동사 admire. admiration for N.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "courtesy",
+   "ko": "예의, 호의",
+   "ex": "Common courtesy",
+   "exko": "기본 예의",
+   "use": [
+    [
+     "Courtesy call",
+     "인사차 하는 전화"
+    ],
+    [
+     "Courtesy of ~",
+     "~ 제공"
+    ]
+   ],
+   "mcq": [
+    "It's common courtesy to say thank you.",
+    "It's common courtesy say thank you.",
+    "It common courtesy to say thank you.",
+    "It's common courteous to say thank you."
+   ],
+   "ans": 0,
+   "note": "courtesy = 예의. courtesy of N = ~ 제공 (사진·자료 출처).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "candor",
+   "ko": "솔직함",
+   "ex": "I appreciate your candor.",
+   "exko": "솔직하게 말해 줘서 고마워요.",
+   "use": [
+    [
+     "With candor",
+     "솔직하게"
+    ],
+    [
+     "Refreshing candor",
+     "시원한 솔직함"
+    ]
+   ],
+   "mcq": [
+    "She speaked about her failures with candor.",
+    "She spoke about her failures with candid.",
+    "She spoke her failures about with candor.",
+    "She spoke about her failures with candor."
+   ],
+   "ans": 3,
+   "note": "candor = 거리낌 없는 솔직함 (영국 candour). 형용사 candid.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "discretion",
+   "ko": "재량, 신중함",
+   "ex": "At your discretion",
+   "exko": "재량껏",
+   "use": [
+    [
+     "Use your discretion",
+     "알아서 판단하세요"
+    ],
+    [
+     "Discretion is advised",
+     "주의 요망"
+    ]
+   ],
+   "mcq": [
+    "Tipping are at your discretion.",
+    "Tipping is at you discretion.",
+    "Tipping is on your discretion.",
+    "Tipping is at your discretion."
+   ],
+   "ans": 3,
+   "note": "discretion = 판단·재량 / 입이 무거움. at one's discretion = 재량에 따라.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "perseverance",
+   "ko": "인내, 끈기",
+   "ex": "Perseverance pays off.",
+   "exko": "끈기는 보답받아요.",
+   "use": [
+    [
+     "Through perseverance",
+     "끈기로"
+    ],
+    [
+     "A lesson in perseverance",
+     "끈기에 대한 교훈"
+    ]
+   ],
+   "mcq": [
+    "Learn a language takes perseverance.",
+    "Learning a language takes perseverance.",
+    "Learning a language takes persevere.",
+    "Learning a language take perseverance."
+   ],
+   "ans": 1,
+   "note": "perseverance = 어려워도 계속하는 끈기. 동사 persevere.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "optimism",
+   "ko": "낙관주의, 낙관",
+   "ex": "Cautious optimism",
+   "exko": "조심스러운 낙관",
+   "use": [
+    [
+     "Full of optimism",
+     "낙관으로 가득한"
+    ],
+    [
+     "A reason for optimism",
+     "낙관할 이유"
+    ]
+   ],
+   "mcq": [
+    "There's a lot of optimism for the new project about.",
+    "There's a lot of optimistic about the new project.",
+    "There are a lot of optimism about the new project.",
+    "There's a lot of optimism about the new project."
+   ],
+   "ans": 3,
+   "note": "optimism = 낙관(명사). 형용사 optimistic, 사람 optimist.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "skepticism",
+   "ko": "회의, 의심",
+   "ex": "Healthy skepticism",
+   "exko": "건전한 의심",
+   "use": [
+    [
+     "With skepticism",
+     "미심쩍게"
+    ],
+    [
+     "Public skepticism",
+     "대중의 회의"
+    ]
+   ],
+   "mcq": [
+    "The news met with skepticism.",
+    "The news was met with skepticism.",
+    "The news was met with skeptical.",
+    "The news was meeted with skepticism."
+   ],
+   "ans": 1,
+   "note": "skepticism = 쉽게 믿지 않는 태도. 형용사 skeptical. be met with = ~한 반응을 받다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "complacency",
+   "ko": "안주, 자만",
+   "ex": "Avoid complacency",
+   "exko": "안주하지 마라",
+   "use": [
+    [
+     "A sense of complacency",
+     "현실 안주"
+    ],
+    [
+     "Complacency kills.",
+     "방심은 금물"
+    ]
+   ],
+   "mcq": [
+    "Success can leads to complacency.",
+    "Success can lead to complacent.",
+    "Success can lead to complacency.",
+    "Success can lead complacency to."
+   ],
+   "ans": 2,
+   "note": "complacency = 잘되고 있다고 방심·안주함. 형용사 complacent.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "ambiguity",
+   "ko": "모호함",
+   "ex": "Avoid ambiguity",
+   "exko": "모호함을 피하다",
+   "use": [
+    [
+     "Room for ambiguity",
+     "애매할 여지"
+    ],
+    [
+     "Moral ambiguity",
+     "도덕적 모호함"
+    ]
+   ],
+   "mcq": [
+    "There's some ambiguity on the contract in.",
+    "There's some ambiguous in the contract.",
+    "There's some ambiguity in the contract.",
+    "There are some ambiguity in the contract."
+   ],
+   "ans": 2,
+   "note": "ambiguity = 두 가지 이상으로 해석되는 모호함. 형용사 ambiguous.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "nuance",
+   "ko": "뉘앙스, 미묘한 차이",
+   "ex": "Subtle nuance",
+   "exko": "미묘한 뉘앙스",
+   "use": [
+    [
+     "Lose the nuance",
+     "뉘앙스를 잃다"
+    ],
+    [
+     "Full of nuance",
+     "섬세한"
+    ]
+   ],
+   "mcq": [
+    "It's hard to translate the nuance of this word.",
+    "It's hard translate the nuance of this word.",
+    "It's hard to translate the nuance this word of.",
+    "It hard to translate the nuance of this word."
+   ],
+   "ans": 0,
+   "note": "nuance = 미묘한 차이 (발음 '뉴앙스'). nuanced = 섬세한.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "honesty",
+   "ko": "정직함",
+   "ex": "Honesty is the best policy.",
+   "exko": "정직이 최선이다.",
+   "use": [
+    [
+     "In all honesty",
+     "솔직히 말해서"
+    ],
+    [
+     "Brutal honesty",
+     "뼈 때리는 솔직함"
+    ]
+   ],
+   "mcq": [
+    "I values honesty more than anything.",
+    "I value honesty more than anything.",
+    "I value honesty more then anything.",
+    "I value honest more than anything."
+   ],
+   "ans": 1,
+   "note": "honesty = 정직(명사, h 묵음 '아니스티'). 형용사 honest.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "envy",
+   "ko": "부러움, 부러워하다",
+   "ex": "Green with envy",
+   "exko": "부러워 죽을 것 같은",
+   "use": [
+    [
+     "I envy you.",
+     "부럽다."
+    ],
+    [
+     "The envy of everyone",
+     "모두의 부러움을 사는 것"
+    ]
+   ],
+   "mcq": [
+    "Her new car is envy of the office the.",
+    "Her new car is the envious of the office.",
+    "Her new car is the envy of the office.",
+    "Her new car are the envy of the office."
+   ],
+   "ans": 2,
+   "note": "envy = 부러움/부러워하다. jealousy는 질투(빼앗길까 봐). green with envy.",
+   "wk": "2026-W49"
   }
  ]
 }

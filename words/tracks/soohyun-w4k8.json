@@ -1,0 +1,507 @@
+{
+ "student": "Soohyun",
+ "folder": "soohyun-w4k8",
+ "band": "기초 마무리 + 중급 진입",
+ "words": [
+  {
+   "w": "go",
+   "ko": "가다",
+   "ex": "Let's go!",
+   "exko": "가자!",
+   "use": [
+    [
+     "I go to the gym every day.",
+     "매일 헬스장 가요."
+    ],
+    [
+     "Go ahead.",
+     "먼저 하세요 / 그렇게 하세요."
+    ]
+   ],
+   "mcq": [
+    "I goed to the beach last weekend.",
+    "I go to the beach last weekend.",
+    "I went the beach last weekend.",
+    "I went to the beach last weekend."
+   ],
+   "ans": 3,
+   "note": "go - went - gone. 장소 앞에 to (home, there는 to 없음).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "come",
+   "ko": "오다",
+   "ex": "Come here.",
+   "exko": "이리 와.",
+   "use": [
+    [
+     "Are you coming?",
+     "너 올 거야?"
+    ],
+    [
+     "Come on!",
+     "에이~ / 어서!"
+    ]
+   ],
+   "mcq": [
+    "Can you come to my party in Saturday?",
+    "Can you come to my party on Saturday?",
+    "Can you come my party on Saturday?",
+    "Can you coming to my party on Saturday?"
+   ],
+   "ans": 1,
+   "note": "come - came - come. 상대 쪽으로 갈 때도 I'm coming! (I'm going X).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "see",
+   "ko": "보다, 만나다, 알겠다",
+   "ex": "See you later!",
+   "exko": "나중에 봐!",
+   "use": [
+    [
+     "I see.",
+     "아, 그렇구나."
+    ],
+    [
+     "Let me see...",
+     "어디 보자..."
+    ]
+   ],
+   "mcq": [
+    "I saw him in the mall at yesterday.",
+    "I see him at the mall yesterday.",
+    "I saw him at the mall yesterday.",
+    "I seed him at the mall yesterday."
+   ],
+   "ans": 2,
+   "note": "see - saw - seen. I see = 알겠어요/그렇군요.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "look",
+   "ko": "보다, ~해 보이다",
+   "ex": "Look at this!",
+   "exko": "이것 좀 봐!",
+   "use": [
+    [
+     "You look tired.",
+     "피곤해 보여요."
+    ],
+    [
+     "I'm looking for my keys.",
+     "열쇠 찾고 있어요."
+    ]
+   ],
+   "mcq": [
+    "You look greatly today!",
+    "You look like great today!",
+    "You looks great today!",
+    "You look great today!"
+   ],
+   "ans": 3,
+   "note": "look at N = 보다. look + 형용사 = ~해 보이다. look for = 찾다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "hear",
+   "ko": "듣다, 들리다",
+   "ex": "Can you hear me?",
+   "exko": "제 말 들려요?",
+   "use": [
+    [
+     "I heard that!",
+     "다 들었어!"
+    ],
+    [
+     "Did you hear about Tom?",
+     "톰 소식 들었어?"
+    ]
+   ],
+   "mcq": [
+    "I heared a strange noise last night.",
+    "I listened a strange noise last night.",
+    "I hear a strange noise last night.",
+    "I heard a strange noise last night."
+   ],
+   "ans": 3,
+   "note": "hear - heard - heard. hear는 '들리다', listen to는 '귀 기울여 듣다'.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "say",
+   "ko": "말하다",
+   "ex": "What did you say?",
+   "exko": "뭐라고 했어요?",
+   "use": [
+    [
+     "Say hi to your mom.",
+     "엄마한테 안부 전해 줘."
+    ],
+    [
+     "How do you say this in English?",
+     "이거 영어로 어떻게 말해요?"
+    ]
+   ],
+   "mcq": [
+    "She sayed she was tired.",
+    "She said to she was tired.",
+    "She said me she was tired.",
+    "She said she was tired."
+   ],
+   "ans": 3,
+   "note": "say - said. say (to 사람). tell 사람 (She told me...).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "talk",
+   "ko": "이야기하다",
+   "ex": "Can we talk?",
+   "exko": "얘기 좀 할 수 있어요?",
+   "use": [
+    [
+     "Talk to you later.",
+     "나중에 얘기해요."
+    ],
+    [
+     "Stop talking!",
+     "그만 떠들어!"
+    ]
+   ],
+   "mcq": [
+    "I talked my boss about it.",
+    "I talk to my boss about it yesterday.",
+    "I talked to my boss it about.",
+    "I talked to my boss about it."
+   ],
+   "ans": 3,
+   "note": "talk to/with 사람 about N = ~와 ~에 대해 이야기하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "help",
+   "ko": "돕다",
+   "ex": "Can you help me?",
+   "exko": "도와줄 수 있어요?",
+   "use": [
+    [
+     "Help yourself.",
+     "마음껏 드세요."
+    ],
+    [
+     "Thanks for your help.",
+     "도와줘서 고마워요."
+    ]
+   ],
+   "mcq": [
+    "Can you help me carries this box?",
+    "Can you help me carry this box?",
+    "Can you help me carrying this box?",
+    "Can you help to me carry this box?"
+   ],
+   "ans": 1,
+   "note": "help 사람 (to) V. Help yourself = 맘껏 드세요.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "want",
+   "ko": "원하다",
+   "ex": "What do you want?",
+   "exko": "뭐 원해요?",
+   "use": [
+    [
+     "I want some coffee.",
+     "커피 마시고 싶어요."
+    ],
+    [
+     "Do you want to come?",
+     "올래요?"
+    ]
+   ],
+   "mcq": [
+    "I wants to learn English.",
+    "I want to learning English.",
+    "I want learn English.",
+    "I want to learn English."
+   ],
+   "ans": 3,
+   "note": "want N / want to V. I'd like는 더 공손한 표현.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "need",
+   "ko": "필요하다",
+   "ex": "I need help.",
+   "exko": "도움이 필요해요.",
+   "use": [
+    [
+     "You need to rest.",
+     "쉬어야 해요."
+    ],
+    [
+     "Do you need anything?",
+     "뭐 필요한 거 있어요?"
+    ]
+   ],
+   "mcq": [
+    "I needs to go to the bank.",
+    "I need to go to the bank.",
+    "I need go to the bank.",
+    "I need to going to the bank."
+   ],
+   "ans": 1,
+   "note": "need N / need to V = ~해야 한다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "like",
+   "ko": "좋아하다, ~같은",
+   "ex": "I like it.",
+   "exko": "마음에 들어요.",
+   "use": [
+    [
+     "What's it like?",
+     "그거 어때요?"
+    ],
+    [
+     "Would you like some tea?",
+     "차 드실래요?"
+    ]
+   ],
+   "mcq": [
+    "I'm like watching movies on weekends.",
+    "I likes watching movies on weekends.",
+    "I like watching movies on weekends.",
+    "I like watch movies on weekends."
+   ],
+   "ans": 2,
+   "note": "like V-ing / like to V. Would you like N? = ~드릴까요?",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "know",
+   "ko": "알다",
+   "ex": "I know.",
+   "exko": "알아요.",
+   "use": [
+    [
+     "I don't know.",
+     "몰라요."
+    ],
+    [
+     "You know what?",
+     "있잖아."
+    ]
+   ],
+   "mcq": [
+    "Do you know where the station is?",
+    "Are you know where the station is?",
+    "Do you knows where the station is?",
+    "Do you know where is the station?"
+   ],
+   "ans": 0,
+   "note": "know - knew - known. 간접의문문: where the station is (어순 주의).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "think",
+   "ko": "생각하다",
+   "ex": "I think so.",
+   "exko": "그런 것 같아요.",
+   "use": [
+    [
+     "What do you think?",
+     "어떻게 생각해요?"
+    ],
+    [
+     "Let me think.",
+     "생각해 볼게요."
+    ]
+   ],
+   "mcq": [
+    "I'm think it's going to rain.",
+    "I think it's going rain.",
+    "I thinking it's going to rain.",
+    "I think it's going to rain."
+   ],
+   "ans": 3,
+   "note": "I think (that) S V = ~인 것 같아요. 의견 말할 때 단골.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "use",
+   "ko": "사용하다",
+   "ex": "Can I use your phone?",
+   "exko": "전화 좀 써도 돼요?",
+   "use": [
+    [
+     "It's easy to use.",
+     "쓰기 쉬워요."
+    ],
+    [
+     "I used to live here.",
+     "예전에 여기 살았어요."
+    ]
+   ],
+   "mcq": [
+    "How you use this machine?",
+    "How do you use this machine?",
+    "How do you using this machine?",
+    "How do you uses this machine?"
+   ],
+   "ans": 1,
+   "note": "use = 쓰다. used to V = 예전에 ~했다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "find",
+   "ko": "찾다, 알게 되다",
+   "ex": "I can't find my phone.",
+   "exko": "폰을 못 찾겠어요.",
+   "use": [
+    [
+     "I found it!",
+     "찾았다!"
+    ],
+    [
+     "I find it interesting.",
+     "저는 그게 재밌어요."
+    ]
+   ],
+   "mcq": [
+    "I finally found my keys under the sofa.",
+    "I finally finded my keys under the sofa.",
+    "I finally find my keys under the sofa yesterday.",
+    "I finally found my keys under sofa the."
+   ],
+   "ans": 0,
+   "note": "find - found - found. look for(찾는 중) vs find(찾아냄).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "write",
+   "ko": "쓰다",
+   "ex": "Write it down.",
+   "exko": "적어 두세요.",
+   "use": [
+    [
+     "I'm writing an email.",
+     "이메일 쓰고 있어요."
+    ],
+    [
+     "Write back soon!",
+     "답장 빨리 줘!"
+    ]
+   ],
+   "mcq": [
+    "Can you write your name here?",
+    "Can you write your name at here?",
+    "Can you writing your name here?",
+    "Can you write you name here?"
+   ],
+   "ans": 0,
+   "note": "write - wrote - written. write down = 적어 두다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "travel",
+   "ko": "여행하다",
+   "ex": "I love to travel.",
+   "exko": "여행하는 거 좋아해요.",
+   "use": [
+    [
+     "Travel light",
+     "짐을 가볍게 다니다"
+    ],
+    [
+     "Business travel",
+     "출장"
+    ]
+   ],
+   "mcq": [
+    "I want to travel to Europe at next year.",
+    "I want to travel Europe to next year.",
+    "I want traveling to Europe next year.",
+    "I want to travel to Europe next year."
+   ],
+   "ans": 3,
+   "note": "travel (to 장소). trip은 명사(a trip). travel은 주로 동사.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "meet",
+   "ko": "만나다",
+   "ex": "Nice to meet you.",
+   "exko": "만나서 반가워요.",
+   "use": [
+    [
+     "Let's meet at 7.",
+     "7시에 만나요."
+    ],
+    [
+     "Meet me at the cafe.",
+     "카페에서 만나."
+    ]
+   ],
+   "mcq": [
+    "We met in a friend's party.",
+    "We met at a friend's party.",
+    "We meet at a friend's party last year.",
+    "We meeted at a friend's party."
+   ],
+   "ans": 1,
+   "note": "meet - met - met. Nice to meet you(처음), Nice to see you(다시).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "live",
+   "ko": "살다",
+   "ex": "Where do you live?",
+   "exko": "어디 살아요?",
+   "use": [
+    [
+     "I live alone.",
+     "혼자 살아요."
+    ],
+    [
+     "Live and learn.",
+     "살면서 배우는 거지."
+    ]
+   ],
+   "mcq": [
+    "I live in Seoul for ten years.",
+    "I've lived in Seoul since ten years.",
+    "I've lived in Seoul for ten years.",
+    "I've lived at Seoul for ten years."
+   ],
+   "ans": 2,
+   "note": "live in 도시. for + 기간, since + 시점.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "study",
+   "ko": "공부하다",
+   "ex": "I study English every day.",
+   "exko": "매일 영어 공부해요.",
+   "use": [
+    [
+     "What did you study?",
+     "전공이 뭐였어요?"
+    ],
+    [
+     "Study hard!",
+     "열심히 공부해!"
+    ]
+   ],
+   "mcq": [
+    "I study for the test all night yesterday.",
+    "I studied for the test all night.",
+    "I studied the test for all night.",
+    "I studyed for the test all night."
+   ],
+   "ans": 1,
+   "note": "study - studied (y→ied). study for a test.",
+   "wk": "2026-W49"
+  }
+ ]
+}

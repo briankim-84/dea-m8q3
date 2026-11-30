@@ -7002,6 +7002,506 @@
    "ans": 0,
    "note": "meek = 조용하고 순종적인. stand up to N = ~에게 맞서다.",
    "wk": "2026-W48"
+  },
+  {
+   "w": "affable",
+   "ko": "상냥한, 붙임성 좋은",
+   "ex": "An affable host",
+   "exko": "상냥한 진행자",
+   "use": [
+    [
+     "Affable and relaxed",
+     "붙임성 있고 편안한"
+    ],
+    [
+     "Easy-going and affable",
+     "무던하고 상냥한"
+    ]
+   ],
+   "mcq": [
+    "Our new neighbor is affable and easy to talk to.",
+    "Our new neighbor are affable and easy to talk to.",
+    "Our new neighbor is affably and easy to talk to.",
+    "Our new neighbor is affable and easy to talk."
+   ],
+   "ans": 0,
+   "note": "affable = 친근하고 말 걸기 편한 (friendly의 격식어).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "brusque",
+   "ko": "퉁명스러운",
+   "ex": "A brusque reply",
+   "exko": "퉁명스러운 대답",
+   "use": [
+    [
+     "Brusque manner",
+     "무뚝뚝한 태도"
+    ],
+    [
+     "Short and brusque",
+     "짧고 퉁명스러운"
+    ]
+   ],
+   "mcq": [
+    "The receptionist were brusque with me.",
+    "The receptionist was brusque with me.",
+    "The receptionist was brusque to me with.",
+    "The receptionist was brusquely with me."
+   ],
+   "ans": 1,
+   "note": "brusque = 말이 짧고 무뚝뚝한 (발음 '브러스크'). brusque with 사람.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "docile",
+   "ko": "온순한, 유순한",
+   "ex": "A docile dog",
+   "exko": "순한 개",
+   "use": [
+    [
+     "Docile students",
+     "말 잘 듣는 학생들"
+    ],
+    [
+     "Calm and docile",
+     "차분하고 온순한"
+    ]
+   ],
+   "mcq": [
+    "This breed is known for being docile.",
+    "This breed is known as being docile for.",
+    "This breed known for being docile.",
+    "This breed is known for be docile."
+   ],
+   "ans": 0,
+   "note": "docile = 시키는 대로 잘 따르는, 순한.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "fastidious",
+   "ko": "까다로운, 꼼꼼한",
+   "ex": "Fastidious about cleanliness",
+   "exko": "청결에 까다로운",
+   "use": [
+    [
+     "A fastidious eater",
+     "입이 짧은 사람"
+    ],
+    [
+     "Fastidious attention to detail",
+     "세심한 주의"
+    ]
+   ],
+   "mcq": [
+    "He fastidious about keeping his desk neat.",
+    "He's fastidious for keeping his desk neat about.",
+    "He's fastidious about keep his desk neat.",
+    "He's fastidious about keeping his desk neat."
+   ],
+   "ans": 3,
+   "note": "fastidious = 디테일에 아주 까다로운. fastidious about N/V-ing.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "garrulous",
+   "ko": "수다스러운",
+   "ex": "A garrulous old man",
+   "exko": "말 많은 할아버지",
+   "use": [
+    [
+     "Garrulous guests",
+     "수다스러운 손님들"
+    ],
+    [
+     "Talkative / garrulous",
+     "말 많은"
+    ]
+   ],
+   "mcq": [
+    "The garrulous taxi driver talked the whole ride long the.",
+    "The garrulous taxi driver talk the whole ride yesterday.",
+    "The garrulously taxi driver talked the whole ride.",
+    "The garrulous taxi driver talked the whole ride."
+   ],
+   "ans": 3,
+   "note": "garrulous = 쓸데없는 말까지 많이 하는 (talkative보다 부정적).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "haughty",
+   "ko": "거만한",
+   "ex": "A haughty look",
+   "exko": "거만한 표정",
+   "use": [
+    [
+     "Haughty attitude",
+     "오만한 태도"
+    ],
+    [
+     "Proud and haughty",
+     "콧대 높은"
+    ]
+   ],
+   "mcq": [
+    "She gave to me a haughty look and walked away.",
+    "She gived me a haughty look and walked away.",
+    "She gave me a haughtily look and walked away.",
+    "She gave me a haughty look and walked away."
+   ],
+   "ans": 3,
+   "note": "haughty = 남을 깔보는 거만한 (발음 '호티').",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "indolent",
+   "ko": "게으른, 나태한",
+   "ex": "An indolent lifestyle",
+   "exko": "나태한 생활",
+   "use": [
+    [
+     "Indolent afternoon",
+     "느긋한 오후"
+    ],
+    [
+     "Lazy / indolent",
+     "게으른"
+    ]
+   ],
+   "mcq": [
+    "He spent an indolent summer by the pool.",
+    "He spent an indolently summer by the pool.",
+    "He spent a indolent summer by the pool.",
+    "He spended an indolent summer by the pool."
+   ],
+   "ans": 0,
+   "note": "indolent = 게으른 (lazy의 격식어).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "jovial",
+   "ko": "쾌활한, 유쾌한",
+   "ex": "A jovial laugh",
+   "exko": "유쾌한 웃음",
+   "use": [
+    [
+     "In a jovial mood",
+     "기분이 좋은"
+    ],
+    [
+     "Jovial host",
+     "쾌활한 주인"
+    ]
+   ],
+   "mcq": [
+    "Grandpa was in a jovial mood at dinner.",
+    "Grandpa was in jovial a mood at dinner.",
+    "Grandpa were in a jovial mood at dinner.",
+    "Grandpa was on a jovial mood at dinner."
+   ],
+   "ans": 0,
+   "note": "jovial = 명랑하고 유쾌한. in a jovial mood.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "lethargic",
+   "ko": "무기력한, 축 처진",
+   "ex": "I feel lethargic today.",
+   "exko": "오늘 몸이 축 처져요.",
+   "use": [
+    [
+     "Lethargic after lunch",
+     "점심 먹고 나른한"
+    ],
+    [
+     "Sluggish / lethargic",
+     "굼뜬"
+    ]
+   ],
+   "mcq": [
+    "The heat made everyone to feel lethargic.",
+    "The heat make everyone feel lethargic yesterday.",
+    "The heat made everyone feel lethargic.",
+    "The heat made everyone feel lethargy."
+   ],
+   "ans": 2,
+   "note": "lethargic = 기운 없고 나른한. 명사 lethargy. make 사람 V(원형).",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "magnanimous",
+   "ko": "관대한, 아량 있는",
+   "ex": "Magnanimous in victory",
+   "exko": "이겨도 너그러운",
+   "use": [
+    [
+     "A magnanimous gesture",
+     "아량 있는 행동"
+    ],
+    [
+     "Generous and magnanimous",
+     "너그러운"
+    ]
+   ],
+   "mcq": [
+    "It was magnanimous of him to forgive her.",
+    "It magnanimous of him to forgive her.",
+    "It was magnanimous of him forgive her.",
+    "It was magnanimous for him to forgive her."
+   ],
+   "ans": 0,
+   "note": "magnanimous = 큰 아량으로 용서하는. It's 형용사 of 사람 to V.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "morose",
+   "ko": "시무룩한, 침울한",
+   "ex": "A morose expression",
+   "exko": "침울한 표정",
+   "use": [
+    [
+     "Morose and silent",
+     "시무룩하고 말 없는"
+    ],
+    [
+     "Grow morose",
+     "침울해지다"
+    ]
+   ],
+   "mcq": [
+    "He been morose since he lost his job.",
+    "He's been morose for he lost his job.",
+    "He's been morose since he lost his job.",
+    "He's been morosely since he lost his job."
+   ],
+   "ans": 2,
+   "note": "morose = 기분이 가라앉아 말이 없는. since + 과거 시점/절.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "petulant",
+   "ko": "짜증내는, 토라진",
+   "ex": "A petulant child",
+   "exko": "떼쓰는 아이",
+   "use": [
+    [
+     "Petulant tone",
+     "짜증 섞인 말투"
+    ],
+    [
+     "Petulant behavior",
+     "철없는 행동"
+    ]
+   ],
+   "mcq": [
+    "Stop be so petulant and just eat your dinner.",
+    "Stop being so petulantly and just eat your dinner.",
+    "Stop being so petulant and just eating your dinner.",
+    "Stop being so petulant and just eat your dinner."
+   ],
+   "ans": 3,
+   "note": "petulant = 어린애처럼 토라지고 짜증내는.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "placid",
+   "ko": "잔잔한, 차분한",
+   "ex": "A placid lake",
+   "exko": "잔잔한 호수",
+   "use": [
+    [
+     "Placid nature",
+     "차분한 성격"
+    ],
+    [
+     "Calm and placid",
+     "고요한"
+    ]
+   ],
+   "mcq": [
+    "The lake was placid in the early morning.",
+    "The lake was placid at the early morning.",
+    "The lake were placid in the early morning.",
+    "The lake was placidly in the early morning."
+   ],
+   "ans": 0,
+   "note": "placid = 물·사람이 조용하고 잔잔한.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "reticent",
+   "ko": "말을 아끼는, 과묵한",
+   "ex": "Reticent about his past",
+   "exko": "과거에 대해 말을 아끼는",
+   "use": [
+    [
+     "A reticent person",
+     "과묵한 사람"
+    ],
+    [
+     "Reticent to speak",
+     "말하기를 꺼리는"
+    ]
+   ],
+   "mcq": [
+    "She's reticent about her personal life.",
+    "She's reticent of her personal life about.",
+    "She's reticence about her personal life.",
+    "She reticent about her personal life."
+   ],
+   "ans": 0,
+   "note": "reticent = 자기 얘기를 잘 안 하는. reticent about N.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "stoic",
+   "ko": "극기의, 꿋꿋한",
+   "ex": "A stoic face",
+   "exko": "덤덤한 얼굴",
+   "use": [
+    [
+     "Remain stoic",
+     "꿋꿋함을 유지하다"
+    ],
+    [
+     "Stoic acceptance",
+     "담담한 수용"
+    ]
+   ],
+   "mcq": [
+    "He remain stoic even after hearing the bad news yesterday.",
+    "He remained stoic even after hearing the bad news.",
+    "He remained stoic even after hear the bad news.",
+    "He remained stoically even after hearing the bad news."
+   ],
+   "ans": 1,
+   "note": "stoic = 고통·감정을 드러내지 않고 꿋꿋한. remain + 형용사.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "tenacious",
+   "ko": "끈질긴, 집요한",
+   "ex": "A tenacious reporter",
+   "exko": "집요한 기자",
+   "use": [
+    [
+     "Tenacious grip",
+     "꽉 쥔 손"
+    ],
+    [
+     "Tenacious and determined",
+     "끈질기고 단호한"
+    ]
+   ],
+   "mcq": [
+    "She's tenacious when she wants something.",
+    "She's tenacious when she want something.",
+    "She's tenaciously when she wants something.",
+    "She tenacious when she wants something."
+   ],
+   "ans": 0,
+   "note": "tenacious = 쉽게 포기하지 않는. tenacity = 끈기.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "vain",
+   "ko": "허영심 많은, 헛된",
+   "ex": "A vain person",
+   "exko": "허영심 많은 사람",
+   "use": [
+    [
+     "In vain",
+     "헛되이"
+    ],
+    [
+     "Vain attempt",
+     "헛된 시도"
+    ]
+   ],
+   "mcq": [
+    "He's so vain that he check every mirror.",
+    "He's such vain that he checks every mirror.",
+    "He's so vanity that he checks every mirror.",
+    "He's so vain that he checks every mirror."
+   ],
+   "ans": 3,
+   "note": "vain = 외모에 집착하는 / 헛된. in vain = 헛수고로. 명사 vanity.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "obstinate",
+   "ko": "고집 센",
+   "ex": "An obstinate child",
+   "exko": "고집 센 아이",
+   "use": [
+    [
+     "Obstinate refusal",
+     "완강한 거절"
+    ],
+    [
+     "Stubborn / obstinate",
+     "완고한"
+    ]
+   ],
+   "mcq": [
+    "My father too obstinate to admit he's wrong.",
+    "My father is too obstinate for admit he's wrong.",
+    "My father is too obstinate to admitting he's wrong.",
+    "My father is too obstinate to admit he's wrong."
+   ],
+   "ans": 3,
+   "note": "obstinate = 꺾이지 않는 고집 (stubborn과 비슷, 더 격식). too 형용사 to V.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "pompous",
+   "ko": "거들먹거리는",
+   "ex": "A pompous speech",
+   "exko": "거창한 연설",
+   "use": [
+    [
+     "Pompous attitude",
+     "잘난 척하는 태도"
+    ],
+    [
+     "Pompous and boring",
+     "젠체하고 지루한"
+    ]
+   ],
+   "mcq": [
+    "The pompous professor loved hearing himself to talk.",
+    "The pompous professor loved hearing himself talk.",
+    "The pompous professor love hearing himself talk yesterday.",
+    "The pompously professor loved hearing himself talk."
+   ],
+   "ans": 1,
+   "note": "pompous = 스스로 대단한 줄 알고 거들먹거리는. hear oneself talk = 자기 말에 취하다.",
+   "wk": "2026-W49"
+  },
+  {
+   "w": "capricious",
+   "ko": "변덕스러운",
+   "ex": "Capricious weather",
+   "exko": "변덕스러운 날씨",
+   "use": [
+    [
+     "A capricious boss",
+     "변덕쟁이 상사"
+    ],
+    [
+     "Capricious decisions",
+     "즉흥적인 결정"
+    ]
+   ],
+   "mcq": [
+    "The weather in spring cans be capricious.",
+    "The weather in spring can be capriciously.",
+    "The weather in spring can be capricious.",
+    "The weather in spring can is capricious."
+   ],
+   "ans": 2,
+   "note": "capricious = 예측할 수 없이 자주 바뀌는 (fickle과 비슷).",
+   "wk": "2026-W49"
   }
  ]
 }
