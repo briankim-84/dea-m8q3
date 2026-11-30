@@ -1,0 +1,144 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>June · Class 19 · Three More Videos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}body{background:#10203A;color:#F4EFE3;font-family:"Noto Sans KR","Malgun Gothic",sans-serif;min-height:100vh;padding:18px 30px 40px;-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{font-size:11px;letter-spacing:3px;color:#C9A432;font-weight:700}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tab{padding:7px 13px;border-radius:18px;border:1px solid #2C426B;background:transparent;color:#9AA6BF;font-weight:700;font-size:13px}.tab.on{background:#C9A432;color:#10203A;border-color:#C9A432}.tab small{font-weight:400;opacity:.8;margin-left:4px}
+.sec{display:none;margin-top:14px}.sec.on{display:block}
+.tag{font-size:12px;letter-spacing:3px;color:#C9A432;font-weight:700}.ti{font-family:Georgia,serif;font-size:36px;font-weight:700;margin:4px 0 2px;line-height:1.15}.sub{color:#9AA6BF;font-size:16px;margin-bottom:14px}
+.g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+.vidwrap{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#0b1730;border:1px solid #2C426B}.vidwrap>div,.vidwrap iframe{position:absolute;inset:0;width:100%;height:100%}
+.bar{height:12px;background:#1E3157;border-radius:6px;margin:12px 0 4px;position:relative;cursor:pointer}.bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:#C9A432;border-radius:6px}
+.bar u{position:absolute;top:-6px;bottom:-6px;width:5px;margin-left:-2px;background:#E0695A;border-radius:2px;cursor:pointer}
+.bl{display:flex;justify-content:space-between;font-size:12px;color:#9AA6BF}
+.ctl{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.lost{background:#E0695A;color:#fff;font-weight:700;font-size:19px;border:0;border-radius:12px;padding:12px 28px;letter-spacing:1px}.lost:active{transform:scale(.97)}
+.sp{border:1px solid #2C426B;background:#16273F;color:#F4EFE3;border-radius:10px;padding:9px 13px;font-weight:700;font-size:14px}.sp.on{background:#C9A432;color:#10203A;border-color:#C9A432}
+.marks{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;min-height:32px}.mk{border:1px solid #E0695A;color:#E0695A;background:transparent;border-radius:16px;padding:4px 6px 4px 11px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:6px}.mk b{font-weight:400;color:#9AA6BF;padding:0 5px;cursor:pointer}
+.fallback{font-size:12.5px;color:#9AA6BF;margin-top:8px}.fallback a{color:#6FD3C4}
+.step{display:grid;grid-template-columns:30px 1fr 54px;gap:8px;background:#16273F;border:1px solid #2C426B;border-radius:10px;padding:9px 12px;margin-bottom:7px;cursor:pointer}
+.step b{font-family:Georgia,serif;font-size:20px;color:#E4C05C}.step .t{font-weight:700;font-size:15px}.step .d{color:#C9D2E4;font-size:13px;line-height:1.4;margin-top:1px}.step .m{color:#6FD3C4;font-weight:700;font-size:12px;text-align:right;white-space:nowrap}
+.step.on{border-color:#C9A432;background:#1c3152}.step.done{opacity:.55}
+.q{background:#F6F1E4;color:#10203A;border-radius:10px;padding:9px 13px;margin-top:8px;font-size:15px;line-height:1.5}.q b,.box label{display:block;font-size:10.5px;letter-spacing:2.5px;color:#9A7A1E;font-weight:700;margin-bottom:2px}
+.rp{display:flex;gap:8px;margin-top:8px}.fr{flex:1;border:1px dashed #6FD3C4;border-radius:10px;padding:7px 10px}.fr .e{color:#6FD3C4;font-size:15px;font-weight:500}.fr .k{color:#9AA6BF;font-size:12.5px}
+.box{background:#F6F1E4;border-radius:10px;padding:7px 12px 8px;margin-top:8px;display:flex;flex-direction:column}.box textarea{border:0;background:transparent;resize:vertical;font:inherit;font-size:15.5px;color:#10203A;min-height:64px;outline:none;line-height:1.45}.box.fix label{color:#1E7A6C}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.talk{margin-top:14px;border-top:1px solid #2C426B;padding-top:12px}.talk h4,.h4{margin:0 0 6px;font-size:11px;letter-spacing:3px;color:#C9A432}
+.ql{background:#16273F;border-left:4px solid #C9A432;border-radius:8px;padding:10px 14px;font-family:Georgia,serif;font-size:19px;margin-bottom:8px;line-height:1.35}.ql small{display:block;font-family:"Noto Sans KR",sans-serif;font-size:11px;letter-spacing:2.5px;color:#6FD3C4;font-weight:700;margin-bottom:2px}
+.stage{display:grid;grid-template-columns:150px 1fr;gap:12px;margin-bottom:10px}.stage .l{background:#16273F;border:1px solid #2C426B;border-radius:10px;padding:10px 12px}.stage .l b{display:block;font-size:14px}.stage .l span{color:#6FD3C4;font-size:12px;font-weight:700}
+.frs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+table.bw{width:100%;border-collapse:separate;border-spacing:0 7px}table.bw td{background:#16273F;border:1px solid #2C426B;padding:10px 14px;font-size:17px;width:46%}table.bw td:first-child{border-radius:10px 0 0 10px;color:#6FD3C4}table.bw td:last-child{border-radius:0 10px 10px 0;color:#E4C05C}table.bw td.mid{width:8%;text-align:center;color:#5B6B8C;border-left:0;border-right:0;cursor:pointer;font-size:13px}
+table.bw th{text-align:left;font-size:11px;letter-spacing:2.5px;padding:0 14px;font-weight:700}table.bw td.hid{color:transparent!important;text-shadow:none;background:#0E1B33}
+table.bw input{width:100%;border:0;background:transparent;color:inherit;font:inherit;outline:none}
+.acts{display:flex;gap:10px;align-items:center;margin-top:14px}.acts button{height:40px;padding:0 16px;border-radius:10px;border:1px solid #2C426B;background:#16273F;color:#F4EFE3;font-weight:700}.hint{color:#5B6B8C;font-size:13px}
+@media(max-width:1000px){.g,.two,.frs{grid-template-columns:1fr}.ti{font-size:28px}}
+</style></head><body>
+<div class="top"><div class="brand">DO ENGLISH WITH BRIAN · JUNE · CLASS 19 · NOVEMBER 29</div><div class="tabs" id="tabs"></div></div>
+
+<section class="sec" data-n="Open" data-m="5">
+ <div class="tag">OPENING · 5 MIN</div><div class="ti">Three More Videos</div><div class="sub">A researcher you know, a morning show, and two people talking about feet.</div>
+ <div class="ql">Have you watched anything in English since last time?</div>
+ <div class="ql">How many times did you get lost?</div>
+ <div class="box"><label>NOTES</label><textarea data-k="open"></textarea></div>
+</section>
+
+<section class="sec" data-n="Video 1" data-m="12" data-v="v1"></section>
+<section class="sec" data-n="Video 2" data-m="15" data-v="v2"></section>
+<section class="sec" data-n="Video 3" data-m="15" data-v="v3"></section>
+
+<section class="sec" data-n="Both Ways" data-m="8">
+ <div class="tag">SAYING IT PRECISELY · 8 MIN</div><div class="ti">Hallway English, Paper English</div><div class="sub">Same idea, two registers. Click the arrow to hide one side, then say it.</div>
+ <div class="g"><div>
+  <div class="h4">VIDEO 1 · HE SAID IT THE PAPER WAY → YOU SAY IT THE HALLWAY WAY</div>
+  <table class="bw" id="t1"><tr><th style="color:#6FD3C4">IN THE HALLWAY</th><th></th><th style="color:#E4C05C">IN THE PAPER</th></tr></table>
+  <div class="h4" style="margin-top:14px">VIDEO 2 · MORNING-SHOW ENGLISH, BOTH WAYS</div>
+  <table class="bw" id="t2"><tr><th style="color:#6FD3C4">IN THE HALLWAY</th><th></th><th style="color:#E4C05C">IN THE PAPER</th></tr></table>
+ </div><div>
+  <div class="h4">VIDEO 3 · TWO PEOPLE TALKING, BOTH WAYS</div>
+  <table class="bw" id="t3"><tr><th style="color:#6FD3C4">IN THE HALLWAY</th><th></th><th style="color:#E4C05C">IN THE PAPER</th></tr></table>
+  <div class="box"><label>NOTES</label><textarea data-k="bw_notes" style="min-height:120px"></textarea></div>
+ </div></div>
+</section>
+
+<section class="sec" data-n="Wrap" data-m="5">
+ <div class="tag">BEFORE NEXT TIME · 5 MIN</div><div class="ti">Three Words You Caught</div><div class="sub">From today's videos or from the talking. Yours to keep.</div>
+ <div class="two"><div><div class="box" style="margin-top:0"><label>WORD 1</label><textarea data-k="w1" style="min-height:44px"></textarea></div><div class="box"><label>WORD 2</label><textarea data-k="w2" style="min-height:44px"></textarea></div><div class="box"><label>WORD 3</label><textarea data-k="w3" style="min-height:44px"></textarea></div></div>
+ <div><div class="q" style="margin-top:0"><b>AT HOME</b>Watch one more short video in English this week. Count how many times you get lost.</div>
+ <div class="acts"><button id="dl">기록 저장</button><button id="cp">Copy all notes</button><button id="clr">Clear everything</button><span class="hint" id="msg"></span></div></div></div>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);const KEY="june-c19";const PLAYER="https://briankim-84.github.io/dea-m8q3/yt.html";
+let S={n:{},marks:{v1:[],v2:[],v3:[]},step:{v1:0,v2:0,v3:0},rows:[]};try{const o=JSON.parse(localStorage.getItem(KEY)||"null");if(o&&o.n){S=Object.assign(S,o);["v1","v2","v3"].forEach(k=>{S.marks[k]=S.marks[k]||[];S.step[k]=S.step[k]||0;});}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");};
+
+const V={
+ v1:{id:"LLUsE7hy_IQ",len:99,tag:"REAL-SPEED LISTENING · VIDEO 1 OF 3 · 1:39",ti:"How People With CAI Keep Their Balance",sub:"Erik Wikstrom, on a paper he wrote with Kyeongtak Song. Paper English, read at speed.",
+  lf:["What do people with CAI do differently to keep their balance?","How many people did they test, and with which two tests?"],
+  talk:["Is this the same story as your study, or a different one?","He reads it like a paper. Say his main point the hallway way.","He says we need to find out which interventions restore these strategies. Could foot core training be one?"],tm:[1,"1:39",2,3,2],tk:4},
+ v2:{id:"UNaPcJLkNQk",len:196,tag:"REAL-SPEED LISTENING · VIDEO 2 OF 3 · 3:16",ti:"Black Friday: What's Actually a Deal",sub:"CBS Mornings · this week. Anchors and a guest, laughing and talking over each other.",
+  lf:["How much are people expected to spend online through Cyber Monday?","What's the first tip for telling a real deal from a fake one?"],
+  talk:["Did you buy anything this week?","Do you ever check the price history?","What should wait until December?","Who was harder to follow, the anchors or the guest?"],tm:[1,"3:16",2,4,2],tk:5},
+ v3:{id:"ZatxhmPRueU",len:155,end:155,tag:"REAL-SPEED LISTENING · VIDEO 3 OF 3 · 0:00–2:35",ti:"Going Barefoot",sub:"Peter Attia and Courtney Conley. Two people talking: restarts, corrections, interruptions. We stop at 2:35.",
+  lf:["What did the study of 2,300 children find about shoes and flat feet?","Why do the researchers think bare feet protect the arch?"],
+  talk:["Does “sensory input” fit your foot core story?","He asks about causality. Is it causal? What study would show it?","She says “let research guide you, not shackle you.” Do you agree?"],tm:[1,"2:35",2,4,2],tk:5}};
+const STEPS=[["Listen for two things","Read the two questions first. Nothing else."],["Watch once. Say “lost” when you lose them.","No stopping. Every time June says “lost,” press LOST."],["Tell me what they said","Answer the two questions. Then one comment as a researcher."],["Back to the red marks only","Click a mark: it replays from 5 seconds before, captions on. Say why it slipped, then say it once."],["Once more at 1.25×, then back to 1×","After the fast one, normal speed feels slower."]];
+document.querySelectorAll("section[data-v]").forEach(sec=>{const k=sec.dataset.v,v=V[k];
+ sec.innerHTML=`<div class="tag">${v.tag}</div><div class="ti">${v.ti}</div><div class="sub">${v.sub}</div>
+ <div class="g"><div>
+  <div class="vidwrap"><iframe id="yt_${k}" src="${PLAYER}?v=${v.id}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="${v.ti}"></iframe></div>
+  <div class="bar" id="bar_${k}"><i></i></div><div class="bl"><span id="cur_${k}">0:00</span><span>red = where you got lost · click to replay</span><span>${fmt(v.len)}</span></div>
+  <div class="ctl"><button class="lost" id="lost_${k}">LOST</button><button class="sp" data-r="0.75">0.75×</button><button class="sp on" data-r="1">1×</button><button class="sp" data-r="1.25">1.25×</button><button class="sp" id="cc_${k}">CC off</button><button class="sp" id="rs_${k}">⏮ Start</button></div>
+  <div class="marks" id="marks_${k}"></div>
+  <div class="fallback">Click the video once to start it. If it doesn't load here, open it on YouTube: <a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">youtube.com/watch?v=${v.id}</a></div>
+  <div class="talk"><h4>THEN TALK · ${v.tk} MIN</h4>${v.talk.map(t=>`<div class="ql">${t}</div>`).join("")}</div>
+ </div><div>
+  <div id="steps_${k}"></div>
+  <div class="q"><b>LISTEN FOR</b>1 · ${v.lf[0]}<br>2 · ${v.lf[1]}</div>
+  <div class="rp"><div class="fr"><div class="e">You lost me at ~</div><div class="k">~부터 못 따라갔어요</div></div><div class="fr"><div class="e">Did he say ~ or ~?</div><div class="k">방금 ~라고 한 거예요, 아니면 ~예요?</div></div></div>
+  <div class="box"><label>WHAT YOU CAUGHT</label><textarea data-k="${k}_caught"></textarea></div>
+  <div class="box"><label>WHY IT SLIPPED · linking · weak words · speed · wording</label><textarea data-k="${k}_why"></textarea></div>
+  <div class="box fix"><label>SAY IT THIS WAY</label><textarea data-k="${k}_fix"></textarea></div>
+ </div></div>`;
+ const st=$("steps_"+k);const drawSteps=()=>{st.innerHTML="";STEPS.forEach((s,i)=>{const d=document.createElement("div");d.className="step"+(i===S.step[k]?" on":i<S.step[k]?" done":"");d.innerHTML=`<b>${i+1}</b><div><div class="t">${s[0]}</div><div class="d">${s[1]}</div></div><div class="m">${typeof v.tm[i]==="number"?v.tm[i]+" MIN":v.tm[i]}</div>`;d.onclick=()=>{S.step[k]=i;save();drawSteps();};st.appendChild(d);});};drawSteps();
+ const drawMarks=()=>{const bar=$("bar_"+k);bar.querySelectorAll("u").forEach(u=>u.remove());const box=$("marks_"+k);box.innerHTML="";S.marks[k].sort((a,b)=>a-b).forEach((t,i)=>{const u=document.createElement("u");u.style.left=(t/v.len*100)+"%";u.title=fmt(t);u.onclick=e=>{e.stopPropagation();replay(k,t);};bar.appendChild(u);const c=document.createElement("button");c.className="mk";c.innerHTML=`▶ ${fmt(t)}<b>×</b>`;c.onclick=e=>{if(e.target.tagName==="B"){S.marks[k].splice(i,1);save();drawMarks();}else replay(k,t);};box.appendChild(c);});};v.drawMarks=drawMarks;drawMarks();
+ $("lost_"+k).onclick=()=>{const p=P[k];const t=p&&p.getCurrentTime?p.getCurrentTime():0;S.marks[k].push(Math.round(t*10)/10);save();drawMarks();};
+ sec.querySelectorAll(".sp[data-r]").forEach(b=>b.onclick=()=>{sec.querySelectorAll(".sp[data-r]").forEach(x=>x.classList.toggle("on",x===b));const p=P[k];if(p&&p.setPlaybackRate)p.setPlaybackRate(parseFloat(b.dataset.r));});
+ $("cc_"+k).onclick=()=>cc(k);$("rs_"+k).onclick=()=>{const p=P[k];if(p&&p.seekTo){p.seekTo(0,true);p.playVideo();}};
+ $("bar_"+k).onclick=e=>{const r=e.currentTarget.getBoundingClientRect();const p=P[k];if(p&&p.seekTo)p.seekTo((e.clientX-r.left)/r.width*v.len,true);};
+});
+const P={},CC={v1:false,v2:false,v3:false};
+function post(k,m){const f=$("yt_"+k);try{f&&f.contentWindow&&f.contentWindow.postMessage(m,"*");}catch(e){}}
+Object.keys(V).forEach(k=>{P[k]={t:0,ready:false,stopped:false,getCurrentTime(){return this.t;},seekTo(t){this.stopped=false;post(k,{cmd:"seek",t:t,play:false});},playVideo(){post(k,{cmd:"play"});},pauseVideo(){post(k,{cmd:"pause"});},setPlaybackRate(r){post(k,{cmd:"rate",r:r});}};});
+function cc(k,on){CC[k]=on===undefined?!CC[k]:on;$("cc_"+k).textContent=CC[k]?"CC on":"CC off";$("cc_"+k).classList.toggle("on",CC[k]);post(k,{cmd:"cc",on:CC[k]});}
+function replay(k,t){cc(k,true);P[k].stopped=false;post(k,{cmd:"seek",t:Math.max(0,t-5),play:true});}
+window.addEventListener("message",e=>{const m=e.data;if(!m||m.src!=="dewb-yt")return;const k=Object.keys(V).find(x=>V[x].id===m.v);if(!k)return;const p=P[k];
+ if(m.type==="ready"){p.ready=true;return;}
+ if(m.type==="time"){p.t=m.t||0;const b=$("bar_"+k);if(b){b.querySelector("i").style.width=Math.min(100,p.t/V[k].len*100)+"%";$("cur_"+k).textContent=fmt(p.t);}
+  if(V[k].end){if(p.t<V[k].end-1)p.stopped=false;else if(p.t>=V[k].end&&!p.stopped&&m.state===1){p.stopped=true;post(k,{cmd:"pause"});}}}});
+
+// both ways tables
+const T1=[["they don't balance the same way as people who never got hurt","altered sensory organization strategies relative to uninjured controls"],["both tests picked it up","both the laboratory and clinician-oriented tools detected it"]];
+const T2=[["I'm just like a squirrel. I don't know where to go.","consumers are overwhelmed by the volume of promotions"],["getting the best price matters most","finding the best price is paramount"]];
+const T3=[["let research guide you, not shackle you","findings should inform practice, not dictate it"],["if going barefoot really is what makes their feet healthier","if indeed there's causality between time away from shoes and improved foot health"]];
+function table(id,rows,key){const t=$(id);rows.forEach(r=>{const tr=document.createElement("tr");tr.innerHTML=`<td>${r[0]}</td><td class="mid" title="hide a side">⇄</td><td>${r[1]}</td>`;let st=0;tr.querySelector(".mid").onclick=()=>{st=(st+1)%3;tr.children[0].classList.toggle("hid",st===2);tr.children[2].classList.toggle("hid",st===1);};t.appendChild(tr);});
+ for(let i=0;i<1;i++){const tr=document.createElement("tr");tr.innerHTML=`<td><input data-k="${key}h${i}" placeholder="from where you got lost"></td><td class="mid">⇄</td><td><input data-k="${key}p${i}"></td>`;t.appendChild(tr);}}
+table("t1",T1,"a");table("t2",T2,"b");table("t3",T3,"c");
+
+// notes
+document.querySelectorAll("[data-k]").forEach(el=>{const k=el.dataset.k;el.value=S.n[k]||"";el.oninput=()=>{S.n[k]=el.value;save();};});
+// tabs
+const secs=[...document.querySelectorAll(".sec")];let cur=0;try{cur=parseInt(localStorage.getItem(KEY+"-tab")||"0")||0;}catch(e){}
+function go(i){cur=i;secs.forEach((s,j)=>s.classList.toggle("on",j===i));[...$("tabs").children].forEach((b,j)=>b.classList.toggle("on",j===i));try{localStorage.setItem(KEY+"-tab",i);}catch(e){}Object.keys(P).forEach(k=>{const p=P[k];if(p&&p.pauseVideo&&secs[i].dataset.v!==k)try{p.pauseVideo();}catch(e){}});}
+secs.forEach((s,i)=>{const b=document.createElement("button");b.className="tab";b.innerHTML=s.dataset.n+"<small>"+s.dataset.m+"′</small>";b.onclick=()=>go(i);$("tabs").appendChild(b);});go(Math.min(cur,secs.length-1));
+function notesText(){const L={open:"OPEN",v1_caught:"V1 caught",v1_why:"V1 why it slipped",v1_fix:"V1 say it this way",v2_caught:"V2 caught",v2_why:"V2 why it slipped",v2_fix:"V2 say it this way",v3_caught:"V3 caught",v3_why:"V3 why it slipped",v3_fix:"V3 say it this way",ah0:"V1 hallway",ap0:"V1 paper",bh0:"V2 hallway",bp0:"V2 paper",ch0:"V3 hallway",cp0:"V3 paper",bw_notes:"Both ways notes",w1:"WORD 1",w2:"WORD 2",w3:"WORD 3"};let t="June Class 19 · Three More Videos\n";Object.keys(L).forEach(k=>{if((S.n[k]||"").trim())t+="["+L[k]+"] "+S.n[k].trim()+"\n";});Object.keys(S.n).forEach(k=>{if(!L[k]&&(S.n[k]||"").trim())t+="["+k+"] "+S.n[k].trim()+"\n";});["v1","v2","v3"].forEach((k,i)=>{t+="[V"+(i+1)+" lost at] "+S.marks[k].map(fmt).join(", ")+"\n";});return t;}
+$("cp").onclick=()=>{navigator.clipboard.writeText(notesText()).then(()=>$("msg").textContent="Copied",()=>$("msg").textContent="Copy failed");};
+function saveNotes(){const d=new Date(),p=n=>String(n).padStart(2,"0");const name="June_Class19_Record_"+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+".txt";const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+notesText()],{type:"text/plain;charset=utf-8"}));a.download=name;document.body.appendChild(a);a.click();a.remove();$("msg").textContent="Saved: "+name;}
+$("dl").onclick=saveNotes;
+(function(){const f=document.createElement("button");f.textContent="기록 저장";f.onclick=saveNotes;f.style.cssText="margin-left:10px;padding:7px 14px;border-radius:999px;border:1px solid #E2B84A;background:#E2B84A;color:#0E1D3A;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap";document.querySelector(".top").appendChild(f);})();
+let arm=false;$("clr").onclick=()=>{if(!arm){arm=true;$("clr").textContent="Click again to clear";setTimeout(()=>{arm=false;$("clr").textContent="Clear everything";},2500);return;}localStorage.removeItem(KEY);location.reload();};
+</script></body></html>
