@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Expression of the Day · Do English with Brian</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1A2E4C; --navy2:#24406B; --gold:#C9A432; --gold-l:#E3C368;
+    --paper:#FFFEF8; --line:#DCE4EE; --margin:#F2B8B8;
+    --ok:#2E7D5B; --no:#B4453C; --mute:#9B937E;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  body{font-family:'Pretendard',sans-serif;background:#CFC9BA;display:flex;justify-content:center;
+       min-height:100vh;padding:18px 0 40px;}
+  .note{width:100%;max-width:420px;margin:0 12px;background:var(--paper);border-radius:4px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);position:relative;overflow:hidden;min-height:640px;
+    background-image:repeating-linear-gradient(transparent,transparent 31px,var(--line) 31px,var(--line) 32px);
+    padding:40px 22px 34px 52px;}
+  .note::before{content:'';position:absolute;left:38px;top:0;bottom:0;width:1px;background:var(--margin);}
+  .holes i{position:absolute;left:11px;width:12px;height:12px;border-radius:50%;
+    background:#CFC9BA;box-shadow:inset 0 1px 2px rgba(0,0,0,.3);}
+  .tab{position:absolute;top:0;right:20px;background:var(--gold);color:#fff;font-size:10px;
+    letter-spacing:2px;font-weight:700;padding:10px 9px 12px;border-radius:0 0 6px 6px;writing-mode:vertical-rl;}
+  .back{font-family:'Nanum Pen Script';font-size:18px;color:#B0A78E;background:none;border:none;
+    cursor:pointer;display:block;margin-bottom:4px;padding:0;text-decoration:none;}
+  .eyebrow{font-family:'Nanum Pen Script';font-size:19px;color:#B0A78E;}
+  h1{font-family:'Nanum Pen Script';font-size:32px;color:var(--navy);line-height:1.15;margin-bottom:2px;padding-right:30px;}
+  h1 u{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px;}
+  .sub{font-size:12px;color:var(--mute);margin-bottom:14px;line-height:1.5;}
+
+  .dots{display:flex;gap:6px;margin:6px 0 16px;flex-wrap:wrap;}
+  .dot{width:27px;height:27px;border-radius:50%;border:1.5px solid var(--line);background:#fff;
+    font-size:11px;font-weight:700;color:var(--mute);display:flex;align-items:center;justify-content:center;
+    cursor:pointer;font-family:inherit;padding:0;}
+  .dot.done{background:var(--ok);border-color:var(--ok);color:#fff;}
+  .dot.miss{background:#FBEFEE;border-color:#E9C6C2;color:var(--no);}
+  .dot.today{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-l);color:var(--navy);}
+  .dot.lock{opacity:.45;cursor:default;}
+  .dot.sel{outline:2px solid var(--navy);outline-offset:2px;}
+
+  .streak{display:flex;gap:10px;margin-bottom:14px;}
+  .streak div{flex:1;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:9px 8px;text-align:center;}
+  .streak b{display:block;font-family:'Nanum Pen Script';font-size:28px;color:var(--navy);line-height:1;}
+  .streak span{font-size:11px;color:var(--mute);}
+
+  .card{background:var(--navy);border-radius:14px;padding:22px 18px;text-align:center;margin-bottom:12px;}
+  .card .day{font-size:11px;letter-spacing:2px;color:var(--gold-l);font-weight:700;margin-bottom:8px;}
+  .card .expr{font-size:25px;font-weight:800;color:#fff;line-height:1.25;}
+  .card .ipa{font-family:'Lucida Sans Unicode','Segoe UI',Arial,sans-serif;font-size:14px;color:rgba(255,255,255,.65);margin-top:7px;}
+  .card .ko{font-size:16px;font-weight:700;color:var(--gold-l);margin-top:10px;}
+  .spks{display:flex;gap:8px;justify-content:center;margin-top:12px;}
+  .spk{border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;
+    padding:5px 12px;font-family:inherit;font-size:13px;cursor:pointer;}
+  .point{font-size:13.5px;color:var(--navy);line-height:1.65;background:#FDF6E3;border-radius:10px;padding:11px 13px;margin-bottom:12px;}
+  .ex{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;margin-bottom:8px;}
+  .ex .en{font-size:15px;font-weight:600;color:var(--navy);line-height:1.5;}
+  .ex .kr{font-size:12.5px;color:var(--mute);margin-top:3px;}
+  .sspk{border:none;background:none;cursor:pointer;font-size:14px;padding:2px 4px;margin-left:4px;opacity:.75;}
+  .h{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:700;margin:18px 0 8px;}
+  .mission{font-size:14px;color:var(--navy);line-height:1.6;margin-bottom:10px;}
+  textarea{width:100%;min-height:74px;padding:12px 13px;border:1.5px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:16px;color:var(--navy);background:#fff;resize:vertical;line-height:1.5;}
+  textarea:focus{outline:none;border-color:var(--gold);}
+  .row{display:flex;gap:8px;margin-top:8px;}
+  .btn{flex:1;padding:13px;border-radius:10px;border:1.5px solid var(--navy);background:#fff;
+    color:var(--navy);font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;}
+  .btn.pri{background:var(--navy);color:#fff;}
+  .btn.done{background:var(--ok);border-color:var(--ok);color:#fff;}
+  .tip{font-size:12px;color:var(--mute);line-height:1.6;margin-top:8px;}
+  .foot{margin-top:24px;font-family:'Nanum Pen Script';font-size:19px;color:#B0A78E;}
+  .foot b{color:var(--gold);}
+  .loading{font-family:'Nanum Pen Script';font-size:21px;color:#B0A78E;padding:20px 0;}
+  .trow{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;color:var(--navy);padding:8px 0;border-bottom:1px dashed var(--line);}
+  .trow span{color:var(--mute);font-size:12px;flex:none;}
+  .trow .ok{color:var(--ok);font-weight:700;} .trow .no{color:var(--no);font-weight:700;}
+  .tdraft{font-size:12.5px;color:var(--navy2);background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 9px;margin:4px 0 6px;}
+</style>
+<script>/* Brian 확인용 화면에서는 백업 스크립트를 싣지 않는다 (학생 기록에 섞이지 않게) */
+if(!/[?&]view=brian/.test(location.search)) document.write('<script src="../dewb-sync.js"><\/script>');</script>
+</head>
+<body>
+<div class="note">
+  <div class="holes"><i style="top:58px"></i><i style="top:210px"></i><i style="top:362px"></i><i style="top:514px"></i></div>
+  <div class="tab">EXPRESSION</div>
+  <div id="app"><div class="loading">오늘의 표현 불러오는 중… ✎</div></div>
+  <div class="foot">As always, <b>English with Brian</b> ✍</div>
+</div>
+
+<script>
+const P=new URLSearchParams(location.search);
+const FOLDER=(P.get("s")||"").replace(/[^a-z0-9-]/g,"");
+const TEACHER=P.get("view")==="brian";
+const KEY="dewb:eod:"+FOLDER;
+const $=id=>document.getElementById(id);
+const app=()=>$("app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let DATA=null, ST={}, SEL=0;
+
+/* 날짜 (한국 시간 기준) */
+const OPEN_HOUR=8;                              /* 매일 오전 8시(한국 시간)에 새 표현이 열림 */
+function kstToday(){
+  const t=new Date(Date.now()-OPEN_HOUR*3600000);   /* 오전 8시 전이면 아직 '어제' 표현 */
+  return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(t);
+}
+const dnum=s=>{ const [y,m,d]=s.split("-").map(Number); return Math.round(Date.UTC(y,m-1,d)/86400000); };
+function dateOf(i){ const t=new Date((dnum(DATA.start)+i)*86400000); return (t.getUTCMonth()+1)+"/"+t.getUTCDate(); }
+function dowOf(i){ return "일월화수목금토"[new Date((dnum(DATA.start)+i)*86400000).getUTCDay()]; }
+const todayIdx=()=>dnum(kstToday())-dnum(DATA.start);
+
+/* 저장 */
+function load(){ try{ ST=JSON.parse(localStorage.getItem(KEY)||"{}")||{}; }catch(e){ ST={}; } }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(ST)); }catch(e){} }
+const rec=i=>ST[i]||(ST[i]={});
+
+/* 발음 듣기 */
+let VOICE=null;
+function pickVoice(){
+  try{
+    const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));
+    const pref=[/Samantha/i,/Google US English/i,/Aria/i,/Jenny/i,/Ava/i,/Allison/i,/Zira/i];
+    for(const r of pref){ const v=vs.find(x=>r.test(x.name)); if(v) return VOICE=v; }
+    VOICE=vs[0]||null;
+  }catch(e){}
+}
+try{ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; }catch(e){}
+function say(text, slow){
+  try{ speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(String(text)); u.lang="en-US"; if(VOICE) u.voice=VOICE;
+    u.rate=slow?.6:.9; speechSynthesis.speak(u); }catch(e){}
+}
+
+function stats(){
+  const t=Math.min(todayIdx(), DATA.days.length-1);
+  let done=0, streak=0;
+  for(let i=0;i<DATA.days.length;i++) if(ST[i]&&ST[i].done) done++;
+  for(let i=t;i>=0;i--){
+    if(ST[i]&&ST[i].done) streak++;
+    else if(i===t) continue;                   /* 오늘 아직 안 했어도 어제까지의 연속은 유지 */
+    else break;
+  }
+  return {done, streak};
+}
+
+function view(){
+  const n=DATA.days.length, t=todayIdx();
+  if(t<0){
+    app().innerHTML=`<a class="back" href="../${FOLDER}/">← 오늘 할 일로</a>
+      <div class="eyebrow">Do English with Brian ✎</div><h1><u>Expression of the Day</u></h1>
+      <div class="sub">${dateOf(0)}(${dowOf(0)})오전 8시부터 시작해요. 하루에 표현 하나, ${n}일 동안 매일 오전 8시에 새 표현이 열려요.</div>`;
+    return;
+  }
+  if(SEL>Math.min(t,n-1)) SEL=Math.min(t,n-1);
+  const d=DATA.days[SEL], r=ST[SEL]||{}, isToday=(SEL===t), s=stats();
+  const dots=DATA.days.map((_,i)=>{
+    const c = i>t ? "lock" : (ST[i]&&ST[i].done) ? "done" : (i<t ? "miss" : "");
+    return `<button class="dot ${c} ${i===t?"today":""} ${i===SEL?"sel":""}" data-i="${i}" ${i>t?"disabled":""}>${i+1}</button>`;
+  }).join("");
+  app().innerHTML=`
+    <a class="back" href="../${FOLDER}/">← 오늘 할 일로</a>
+    <div class="eyebrow">Do English with Brian ✎</div>
+    <h1><u>Expression of the Day</u></h1>
+    <div class="sub">하루에 표현 하나, 매일 오전 8시에 새 표현이 열려요. 배운 표현으로 문장을 만들어 Brian에게 카톡(글 또는 음성메시지)으로 보내요.</div>
+    <div class="streak">
+      <div><b>${s.streak}</b><span>일 연속</span></div>
+      <div><b>${s.done} / ${n}</b><span>보낸 날</span></div>
+    </div>
+    <div class="dots">${dots}</div>
+    <div class="card">
+      <div class="day">DAY ${SEL+1} · ${dateOf(SEL)} (${dowOf(SEL)})${isToday?" · TODAY":""}</div>
+      <div class="expr">${esc(d.expr)}</div>
+      <div class="ipa">${esc(d.ipa||"")}</div>
+      <div class="ko">${esc(d.ko)}</div>
+      <div class="spks"><button class="spk" id="sp1">🔊 듣기</button><button class="spk" id="sp2">🐢 천천히</button></div>
+    </div>
+    <div class="point">${esc(d.point)}</div>
+    ${d.ex.map(e=>`<div class="ex"><div class="en">${esc(e[0])}<button class="sspk" data-say="${esc(e[0])}">🔊</button></div><div class="kr">${esc(e[1])}</div></div>`).join("")}
+    <div class="h">TODAY'S MISSION</div>
+    <div class="mission">${esc(d.try)}</div>
+    <textarea id="draft" placeholder="여기에 먼저 써 봐도 좋아요 (선택)" autocapitalize="sentences" spellcheck="false">${esc(r.draft||"")}</textarea>
+    <div class="row">
+      <button class="btn" id="copy">문장 복사</button>
+      <button class="btn ${r.done?"done":"pri"}" id="sent">${r.done?"보냈어요 ✓":"카톡으로 보냈어요"}</button>
+    </div>
+    <div class="tip">① 표현을 넣어 내 문장 만들기 → ② 카톡으로 Brian에게 글이나 음성메시지 보내기 → ③ 위 버튼 누르기.${(!isToday&&!r.done)?" 지난 날짜도 늦게라도 보내면 체크할 수 있어요.":""}${t>=n?" 10일 파일럿이 끝났어요. 수고했어요!":""}</div>`;
+  app().querySelectorAll(".dot:not(.lock)").forEach(b=>b.addEventListener("click",()=>{ SEL=+b.dataset.i; view(); window.scrollTo(0,0); }));
+  $("sp1").addEventListener("click",()=>say(d.expr,false));
+  $("sp2").addEventListener("click",()=>say(d.expr,true));
+  app().querySelectorAll(".sspk").forEach(b=>b.addEventListener("click",()=>say(b.dataset.say,false)));
+  const ta=$("draft");
+  ta.addEventListener("input",()=>{ rec(SEL).draft=ta.value; save(); });
+  $("copy").addEventListener("click",async()=>{
+    const v=ta.value.trim(); if(!v){ ta.focus(); return; }
+    try{ await navigator.clipboard.writeText(v); }catch(e){ ta.select(); try{ document.execCommand("copy"); }catch(e2){} }
+    $("copy").textContent="복사됐어요 ✓"; setTimeout(()=>{ const c=$("copy"); if(c) c.textContent="문장 복사"; },1500);
+  });
+  $("sent").addEventListener("click",()=>{
+    const x=rec(SEL);
+    if(x.done){ x.done=false; delete x.t; delete x.late; }
+    else { x.done=true; x.t=Date.now(); x.late=(SEL!==todayIdx()); }
+    save(); try{ window.DEWBSync && window.DEWBSync.push(); }catch(e){}
+    view();
+  });
+}
+
+/* Brian 확인용: ?view=brian — 서버 기록을 읽기만 함 */
+async function teacherView(){
+  let srv={};
+  try{
+    const r=await fetch("https://dewb-talk.khbk0901.workers.dev/sync",{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({op:"get",sid:FOLDER})});
+    const j=await r.json(); srv=JSON.parse((j.data||{})[KEY]||"{}")||{};
+  }catch(e){}
+  const t=todayIdx(), n=DATA.days.length;
+  let done=0; for(let i=0;i<n;i++) if(srv[i]&&srv[i].done) done++;
+  const fmt=ms=>new Intl.DateTimeFormat("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}).format(new Date(ms));
+  app().innerHTML=`
+    <div class="eyebrow">Brian 확인용 ✎</div>
+    <h1><u>${esc(DATA.student)} · Expression of the Day</u></h1>
+    <div class="sub">${dateOf(0)} 시작 · ${n}일 · 지금까지 ${done}일 체크함. 학생이 "보냈어요"를 누른 기록이에요.</div>
+    ${(()=>{
+      const row=(d,i)=>{
+        const r=srv[i]||{};
+        const stt = r.done ? `<span class="ok">✓ ${r.t?fmt(r.t):""}${r.late?" (늦게)":""}</span>` : (i===t?`<span>오늘 · 아직</span>`:`<span class="no">안 함</span>`);
+        return `<div class="trow"><div><b>${i+1}일 차</b> · ${dateOf(i)}(${dowOf(i)})${i===t?" · 오늘":""}<br>${esc(d.expr)}</div>${stt}</div>${r.draft?`<div class="tdraft">✎ ${esc(r.draft)}</div>`:""}`;
+      };
+      const last=Math.min(t,n-1); let h="";
+      if(last<0) return `<div class="sub">아직 시작 전이에요.</div>`;
+      for(let i=last;i>=0;i--) h+=row(DATA.days[i],i);          /* 오늘이 맨 위, 지난 날이 아래로 */
+      const up=DATA.days.map((d,i)=>i>last?`<div class="trow"><div><b>${i+1}일 차</b> · ${dateOf(i)}(${dowOf(i)})<br>${esc(d.expr)}</div></div>`:"").join("");
+      if(up) h+=`<details style="margin-top:14px"><summary style="font-size:12.5px;color:var(--mute);cursor:pointer">앞으로 나올 표현 보기</summary>${up}</details>`;
+      return h;
+    })()}`;
+}
+
+(async()=>{
+  if(!FOLDER){ app().innerHTML='<div class="loading">학생 정보가 없어요. 허브에서 들어와 주세요. ✎</div>'; return; }
+  try{
+    const r=await fetch(FOLDER+".json?t="+Date.now()); if(!r.ok) throw 0; DATA=await r.json();
+  }catch(e){ app().innerHTML='<div class="loading">아직 준비 중이에요. 곧 만나요! ✎</div>'; return; }
+  if(TEACHER){ teacherView(); return; }
+  try{ if(window.DEWBSync) await window.DEWBSync.ready; }catch(e){}
+  load();
+  SEL=Math.max(0,Math.min(todayIdx(), DATA.days.length-1));
+  view();
+})();
+</script>
+</body>
+</html>
