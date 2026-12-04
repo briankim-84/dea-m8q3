@@ -127,9 +127,16 @@ function pickVoice(){
 }
 try{ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; }catch(e){}
 function say(text, slow){
-  try{ speechSynthesis.cancel();
-    const u=new SpeechSynthesisUtterance(String(text)); u.lang="en-US"; if(VOICE) u.voice=VOICE;
-    u.rate=slow?.6:.9; speechSynthesis.speak(u); }catch(e){}
+  try{
+    const S=window.speechSynthesis; if(!S) return;
+    /* 아이폰: cancel() 바로 뒤에 speak()를 부르면 소리가 안 나는 경우가 있어, 말하는 중일 때만 끊는다 */
+    if(S.speaking||S.pending) S.cancel();
+    try{ S.resume(); }catch(e){}
+    const t=String(text).replace(/~ing/g," ").replace(/~/g," ").replace(/\s+/g," ").trim();   /* 빈칸 표시(~)는 읽지 않음 */
+    const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; if(VOICE) u.voice=VOICE;
+    u.rate=slow?.6:.9; window.__utt=u;                 /* 말하는 도중 지워지지 않게 붙잡아 둠 */
+    S.speak(u);
+  }catch(e){}
 }
 
 function stats(){

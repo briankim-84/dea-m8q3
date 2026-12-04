@@ -62,7 +62,7 @@
         text-align:center;line-height:1.15;margin:14px 0 4px;letter-spacing:-.01em;}
   .ipa{font-family:'Lucida Sans Unicode','Segoe UI',Arial,sans-serif;font-size:16px;color:var(--mute);text-align:center;margin:0 0 6px;letter-spacing:.2px;}
   .dipa{font-family:'Lucida Sans Unicode','Segoe UI',Arial,sans-serif;font-size:12px;color:var(--mute);margin-left:6px;font-weight:400;}
-  .sspk{border:none;background:none;cursor:pointer;font-size:14px;padding:2px 4px;margin-left:4px;opacity:.75;}
+  .sspk{border:none;background:none;cursor:pointer;font-size:17px;padding:8px 10px;margin:-6px 0 -6px 0;opacity:.8;touch-action:manipulation;}
   .komean{font-size:17px;font-weight:700;color:var(--gold);text-align:center;margin-bottom:14px;}
   .card{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:18px 16px;margin-bottom:12px;}
   .card .en{font-size:15.5px;color:var(--navy);line-height:1.6;font-weight:600;}
@@ -125,7 +125,8 @@
   .drow{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);
     border-radius:11px;padding:10px 12px;margin-bottom:6px;cursor:pointer;}
   .drow.dknown{opacity:.55;}
-  .dspk{background:none;border:none;font-size:16px;cursor:pointer;padding:2px;flex:none;}
+  .dspk{background:none;border:none;font-size:20px;cursor:pointer;padding:0;flex:none;
+    width:44px;height:44px;margin:-10px 0 -10px -10px;display:flex;align-items:center;justify-content:center;touch-action:manipulation;}
   .dw{font-family:Georgia,serif;font-weight:700;font-size:16px;color:var(--navy);flex:none;}
   .dpron{font-size:11px;}
   .dko{font-size:12.5px;color:var(--mute);margin-left:auto;text-align:right;}
@@ -179,9 +180,15 @@ function pickVoice(){
 }
 try{ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; }catch(e){}
 function say(text, rate){
-  try{ speechSynthesis.cancel();
+  try{
+    const S=window.speechSynthesis; if(!S) return;
+    /* 아이폰: cancel() 바로 뒤에 speak()를 부르면 소리가 안 나는 경우가 있어, 말하는 중일 때만 끊는다 */
+    if(S.speaking||S.pending) S.cancel();
+    try{ S.resume(); }catch(e){}
     const u=new SpeechSynthesisUtterance(String(text)); u.lang="en-US"; if(VOICE) u.voice=VOICE;
-    u.rate=rate||.9; speechSynthesis.speak(u); }catch(e){}
+    u.rate=rate||.9; window.__utt=u;                 /* 말하는 도중 지워지지 않게 붙잡아 둠 */
+    S.speak(u);
+  }catch(e){}
 }
 const ipaOf=w=>IPA[w]||"";
 const ipaLine=w=>ipaOf(w)?`<div class="ipa">${esc(ipaOf(w))}</div>`:"";
@@ -541,9 +548,7 @@ function dictView(){
   bindSay();
   app().querySelectorAll(".dspk").forEach(b=>b.addEventListener("click",e=>{
     e.stopPropagation();
-    try{ speechSynthesis.cancel();
-      const u=new SpeechSynthesisUtterance(b.dataset.w); u.lang="en-US"; u.rate=.85;
-      speechSynthesis.speak(u); }catch(err){}
+    say(b.dataset.w,.85);
   }));
   app().querySelectorAll(".drow").forEach(r=>r.addEventListener("click",()=>{
     const d=document.getElementById("d_"+r.dataset.w);
@@ -576,7 +581,7 @@ function fpView(){
   $("rc").addEventListener("click",()=>{
     if(revealed) return; revealed=true;
     $("en").style.display="block"; $("exx").style.display="block"; $("hint").style.display="none";
-    try{ const u=new SpeechSynthesisUtterance(item.w); u.lang="en-US"; u.rate=.9; speechSynthesis.speak(u); }catch(e){}
+    say(item.w,.9);
   });
   $("nx2").addEventListener("click",()=>{ fpIdx++; fpView(); });
 }
@@ -601,7 +606,7 @@ function reviewView(){
     if(revealed) return; revealed=true;
     $("en").style.display="block"; $("hint").style.display="none";
     $("grade").style.display="flex";
-    try{ const u=new SpeechSynthesisUtterance(cur.w); u.lang="en-US"; u.rate=.9; speechSynthesis.speak(u); }catch(e){}
+    say(cur.w,.9);
   });
   $("hit").addEventListener("click",()=>{
     if(needPron){ phase=4; stageView(); return; }   /* 발음 미완 단어는 복습 때 발음 재도전 */
@@ -626,10 +631,7 @@ function hl(sen){
 function bindTTS(){
   const b=$("tts"); if(!b) return;
   b.addEventListener("click",()=>{
-    try{ speechSynthesis.cancel();
-      const u=new SpeechSynthesisUtterance(cur.w); u.lang="en-US"; u.rate=.85;
-      speechSynthesis.speak(u);
-    }catch(e){}
+    say(cur.w,.85);
   });
 }
 
