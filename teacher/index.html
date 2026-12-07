@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Brian 확인용 · 주간 콘텐츠</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+  :root{ --navy:#1A2E4C; --navy2:#24406B; --gold:#C9A432; --gold-l:#E3C368;
+    --paper:#FFFEF8; --line:#DCE4EE; --ok:#2E7D5B; --no:#B4453C; --mute:#8C8571; --soft:#F6F2E6; }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Pretendard',sans-serif;background:#CFC9BA;color:var(--navy);padding:18px 0 48px;}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px;}
+  .sheet{background:var(--paper);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:26px 26px 34px;}
+  .eyebrow{font-family:'Nanum Pen Script';font-size:20px;color:#B0A78E;}
+  h1{font-family:'Nanum Pen Script';font-size:36px;line-height:1.1;}
+  h1 u{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px;}
+  .weeknav{display:flex;align-items:center;gap:10px;margin:14px 0 16px;flex-wrap:wrap;}
+  .weeknav button{border:1.5px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font-family:inherit;font-size:14px;cursor:pointer;color:var(--navy);}
+  .weeknav button:disabled{opacity:.35;cursor:default;}
+  .weeknav .wk{font-size:18px;font-weight:800;}
+  .weeknav .lbl{font-size:13px;color:var(--mute);}
+  .tabs{display:flex;gap:6px;border-bottom:2px solid var(--line);margin-bottom:18px;flex-wrap:wrap;}
+  .tabs button{border:none;background:none;padding:10px 14px;font-family:inherit;font-size:15px;font-weight:700;color:var(--mute);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;}
+  .tabs button.on{color:var(--navy);border-bottom-color:var(--gold);}
+  .loading{font-family:'Nanum Pen Script';font-size:22px;color:#B0A78E;padding:20px 0;}
+  h2{font-size:18px;margin:22px 0 10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
+  h2 .sub{font-size:13px;font-weight:500;color:var(--mute);}
+  .lvtag{display:inline-block;font-size:11px;letter-spacing:1.5px;font-weight:800;color:#fff;background:var(--navy);border-radius:4px;padding:3px 7px;}
+  .lvtag.b{background:var(--navy2);} .lvtag.c{background:var(--gold);}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;}
+  .card{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 13px;}
+  .card .e{font-size:16px;font-weight:800;}
+  .card .i{font-family:'Lucida Sans Unicode','Segoe UI',Arial,sans-serif;font-size:12.5px;color:var(--mute);margin-top:2px;}
+  .card .k{font-size:13.5px;color:var(--navy2);margin-top:6px;font-weight:600;}
+  .card .x{font-size:13px;color:#4A5568;margin-top:6px;line-height:1.5;}
+  .q{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;margin-bottom:8px;}
+  .q .qt{font-size:14.5px;font-weight:700;line-height:1.5;}
+  .q .opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;}
+  .q .opt{font-size:13px;border:1.5px solid var(--line);border-radius:999px;padding:3px 10px;color:#4A5568;}
+  .q .opt.ans{border-color:var(--ok);background:#E9F5EF;color:var(--ok);font-weight:700;}
+  .q .acc{font-size:13px;margin-top:6px;color:var(--ok);font-weight:700;}
+  .q .hint{font-size:12.5px;color:var(--mute);margin-top:4px;}
+  .q .nt{font-size:12.5px;color:var(--mute);margin-top:6px;line-height:1.5;}
+  .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-bottom:6px;}
+  .gchip{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;text-align:left;font-family:inherit;color:var(--navy);}
+  .gchip b{font-size:15px;} .gchip .s{display:block;font-size:12px;color:var(--mute);margin-top:3px;line-height:1.45;}
+  .gchip.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-l);}
+  .who{font-size:13px;color:var(--navy2);margin:4px 0 10px;line-height:1.6;}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;font-size:13.5px;}
+  th{background:var(--soft);text-align:left;padding:8px 10px;font-size:12px;color:var(--mute);font-weight:700;}
+  td{padding:8px 10px;border-top:1px solid var(--line);vertical-align:top;line-height:1.5;}
+  td.n{color:var(--mute);width:34px;} td.w{font-weight:800;white-space:nowrap;}
+  td.p{font-family:'Lucida Sans Unicode','Segoe UI',Arial,sans-serif;font-size:12px;color:var(--mute);white-space:nowrap;}
+  td .exk{color:var(--mute);font-size:12.5px;}
+  .sec{font-size:12px;font-weight:800;letter-spacing:1px;color:var(--gold);margin:14px 0 6px;}
+  .none{font-size:13px;color:var(--mute);margin-top:14px;}
+  .linklist a{display:block;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;color:var(--navy);text-decoration:none;font-weight:700;}
+  .linklist a span{display:block;font-size:12.5px;color:var(--mute);font-weight:500;margin-top:3px;}
+  @media (max-width:640px){ .sheet{padding:20px 14px 28px;} td.p{display:none;} th.p{display:none;} }
+</style>
+</head>
+<body>
+<div class="wrap"><div class="sheet">
+  <div class="eyebrow">Brian 확인용 ✎</div>
+  <h1><u>주간 콘텐츠 확인</u></h1>
+  <div class="weeknav">
+    <button id="prev">◀ 이전 주</button>
+    <span class="wk" id="wk">…</span><span class="lbl" id="lbl"></span>
+    <button id="next">다음 주 ▶</button>
+  </div>
+  <div class="tabs">
+    <button data-t="quiz" class="on">Weekly Quiz</button>
+    <button data-t="words">My Words</button>
+    <button data-t="eod">Expression of the Day</button>
+  </div>
+  <div id="app"><div class="loading">불러오는 중… ✎</div></div>
+</div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const P=new URLSearchParams(location.search);
+let TAB=P.get("tab")||"quiz", WEEK=null, QUIZ=null, TRACKS=null, IPA={}, GSEL=null;
+
+/* 주차 계산 (한국 시간 기준) */
+function isoWeekOf(date){
+  const t=new Date(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate()));
+  const day=t.getUTCDay()||7; t.setUTCDate(t.getUTCDate()+4-day);
+  const y0=new Date(Date.UTC(t.getUTCFullYear(),0,1));
+  return t.getUTCFullYear()+"-W"+String(Math.ceil(((t-y0)/86400000+1)/7)).padStart(2,"0");
+}
+function shift(wk,d){
+  let [y,w]=wk.split("-W").map(Number); w+=d;
+  if(w<1){y--;w=52;} if(w>53){y++;w=1;}
+  return y+"-W"+String(w).padStart(2,"0");
+}
+const THIS_WEEK=isoWeekOf(new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"})));
+
+/* 그룹 이름: 대표 학생으로 구분 */
+const GROUPS=[["lee-k7x2","A그룹"],["zini-q7m2","B그룹"],["hojun-w5t8","C그룹"],["lucy-t4b8","D그룹"],["june-d4a9","E그룹"],["howon-t2k9","Howon 전용"]];
+
+async function getJSON(u){ const r=await fetch(u+(u.includes("?")?"&":"?")+"t="+Date.now()); if(!r.ok) throw r.status; return r.json(); }
+
+async function loadTracks(){
+  if(TRACKS) return TRACKS;
+  let list=null;
+  try{ const r=await fetch("https://api.github.com/repos/briankim-84/dea-m8q3/contents/words/tracks");
+       if(r.ok) list=(await r.json()).filter(x=>/\.json$/.test(x.name)).map(x=>x.name.replace(/\.json$/,"")); }catch(e){}
+  if(!list){ try{ list=(await getJSON("roster.json")).tracks; }catch(e){ list=[]; } }
+  try{ IPA=await getJSON("../words/ipa.json"); }catch(e){}
+  const out=await Promise.all(list.map(f=>getJSON("../words/tracks/"+f+".json").then(d=>({f,d})).catch(()=>null)));
+  TRACKS=out.filter(Boolean);
+  return TRACKS;
+}
+
+async function loadWeek(wk){
+  WEEK=wk; QUIZ=null;
+  $("wk").textContent=wk; $("lbl").textContent=""; $("next").disabled=(wk>=THIS_WEEK);
+  try{ QUIZ=await getJSON("../weekly/"+wk+".json"); $("lbl").textContent=QUIZ.label||""; }catch(e){}
+  history.replaceState(null,"","?w="+wk+"&tab="+TAB);
+  render();
+}
+
+function render(){
+  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===TAB));
+  if(TAB==="quiz") return renderQuiz();
+  if(TAB==="words") return renderWords();
+  renderEod();
+}
+
+const LV={warmup:["Warm-up",""],intermediate:["Intermediate","b"],challenge:["Challenge","c"]};
+function renderQuiz(){
+  if(!QUIZ){ $("app").innerHTML=`<div class="none">${esc(WEEK)} Weekly Quiz 파일이 없어요.</div>`; return; }
+  let h="";
+  for(const k of ["warmup","intermediate","challenge"]){
+    const lv=QUIZ.levels[k]; if(!lv) continue;
+    h+=`<h2><span class="lvtag ${LV[k][1]}">${LV[k][0].toUpperCase()}</span></h2><div class="sec">카드 5장</div><div class="cards">`;
+    h+=lv.cards.map(c=>{
+      const ipa=Array.isArray(c.ipa)?c.ipa.join(" · "):(c.ipa||"");
+      return `<div class="card"><div class="e">${esc(c.expr)}</div>${ipa?`<div class="i">${esc(ipa)}</div>`:""}<div class="k">${esc(c.ko)}</div><div class="x">${esc(c.ex)}</div></div>`;
+    }).join("");
+    h+=`</div><div class="sec">문제 5개</div>`;
+    h+=lv.quiz.map((q,i)=>{
+      let body="";
+      if(q.options) body=`<div class="opts">${q.options.map((o,j)=>`<span class="opt ${j===q.answer?"ans":""}">${j===q.answer?"✓ ":""}${esc(o)}</span>`).join("")}</div>`;
+      else body=`${q.hint?`<div class="hint">힌트: ${esc(q.hint)}</div>`:""}<div class="acc">정답: ${q.accept.map(esc).join(" / ")}</div>`;
+      return `<div class="q"><div class="qt">${i+1}. ${esc(q.q)}</div>${body}${q.note?`<div class="nt">${esc(q.note)}</div>`:""}</div>`;
+    }).join("");
+  }
+  $("app").innerHTML=h;
+}
+
+async function renderWords(){
+  $("app").innerHTML=`<div class="loading">학생별 단어 불러오는 중… ✎</div>`;
+  const tr=await loadTracks(); if(TAB!=="words") return;
+  /* 이번 주 단어가 똑같은 학생끼리 묶기 */
+  const sets={}; const none=[];
+  for(const {f,d} of tr){
+    const ws=(d.words||[]).filter(w=>w.wk===WEEK);
+    if(!ws.length){ none.push(d.student||f); continue; }
+    const key=ws.map(w=>w.w).join("|");
+    (sets[key]=sets[key]||{words:ws,members:[],band:d.band}).members.push({f,name:d.student||f,band:d.band});
+  }
+  const groups=Object.values(sets).map(g=>{
+    const hit=GROUPS.find(([f])=>g.members.some(m=>m.f===f));
+    g.name=hit?hit[1]:"기타"; g.order=hit?GROUPS.indexOf(hit):99; return g;
+  }).sort((a,b)=>a.order-b.order);
+  if(!groups.length){ $("app").innerHTML=`<div class="none">${esc(WEEK)}에 나간 My Words 단어가 없어요.</div>`; return; }
+  if(!GSEL || !groups.some(g=>g.name===GSEL)) GSEL=groups[0].name;
+  const g=groups.find(x=>x.name===GSEL);
+  const bands=[...new Set(g.members.map(m=>m.band))].join(" / ");
+  let h=`<div class="groups">${groups.map(x=>`<button class="gchip ${x.name===GSEL?"on":""}" data-g="${esc(x.name)}"><b>${esc(x.name)}</b> · ${x.words.length}개<span class="s">${esc(x.members.map(m=>m.name).join(", "))}</span></button>`).join("")}</div>`;
+  h+=`<h2>${esc(g.name)} <span class="sub">${esc(bands)} · ${g.members.length}명 · ${g.words.length}개</span></h2>`;
+  h+=`<div class="who">${esc(g.members.map(m=>m.name).join(", "))}</div>`;
+  h+=`<table><thead><tr><th>#</th><th>단어</th><th class="p">발음</th><th>뜻</th><th>예문</th></tr></thead><tbody>`;
+  h+=g.words.map((w,i)=>`<tr><td class="n">${i+1}</td><td class="w">${esc(w.w)}</td><td class="p">${esc(IPA[w.w]||"")}</td><td>${esc(w.ko)}</td><td>${esc(w.ex)}<div class="exk">${esc(w.exko||"")}</div></td></tr>`).join("");
+  h+=`</tbody></table>`;
+  if(none.length) h+=`<div class="none">이번 주 새 단어 없음: ${esc(none.join(", "))}</div>`;
+  $("app").innerHTML=h;
+  document.querySelectorAll(".gchip").forEach(b=>b.addEventListener("click",()=>{ GSEL=b.dataset.g; renderWords(); }));
+}
+
+function renderEod(){
+  $("app").innerHTML=`<div class="linklist">
+    <a href="../eod/?s=june-d4a9&view=brian" target="_blank">June · Expression of the Day<span>날짜별 체크 여부와 써 둔 문장 보기</span></a>
+  </div>`;
+}
+
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{ TAB=b.dataset.t; history.replaceState(null,"","?w="+WEEK+"&tab="+TAB); render(); }));
+$("prev").addEventListener("click",()=>loadWeek(shift(WEEK,-1)));
+$("next").addEventListener("click",()=>loadWeek(shift(WEEK,1)));
+loadWeek(/^\d{4}-W\d{2}$/.test(P.get("w")||"")?P.get("w"):THIS_WEEK);
+</script>
+</body>
+</html>

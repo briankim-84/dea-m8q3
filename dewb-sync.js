@@ -36,6 +36,23 @@
         for (z in b) if (!p[z] || (b[z] && (b[z].t||0) > (p[z].t||0))) p[z] = b[z];
         return p;
       }
+      if (/^dewb:eod:/.test(k)){              /* Expression of the Day: 날짜별로 '보냈어요' 체크한 쪽 우선 */
+        var e = {}, d;
+        for (d in a) e[d] = a[d];
+        for (d in b){
+          var x = e[d], y = b[d];
+          if (!x){ e[d] = y; continue; }
+          if (!y) continue;
+          var base = x, other = y;
+          if (y.done && (!x.done || (y.t||0) < (x.t||0))) { base = y; other = x; }
+          var m = {}, f;
+          for (f in other) m[f] = other[f];
+          for (f in base) m[f] = base[f];
+          if (!m.draft && other.draft) m.draft = other.draft;
+          e[d] = m;
+        }
+        return e;
+      }
       if (k === 'dewb:quizdone') return (String(a) >= String(b)) ? a : b;
       if (k === 'dewb:live'){
         if ((a.week||'') !== (b.week||'')) return (a.week||'') > (b.week||'') ? a : b;
