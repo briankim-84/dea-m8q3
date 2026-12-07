@@ -1502,6 +1502,506 @@
    "ans": 1,
    "note": "usurp = 불법으로 권력·자리를 빼앗다 (발음 '유저프').",
    "wk": "2026-W49"
+  },
+  {
+   "w": "disturb",
+   "ko": "방해하다",
+   "ex": "Sorry to disturb you.",
+   "exko": "방해해서 죄송해요.",
+   "use": [
+    [
+     "Do Not Disturb",
+     "방해 금지"
+    ],
+    [
+     "Disturbing news",
+     "충격적인 소식"
+    ]
+   ],
+   "mcq": [
+    "I didn't want to disturb you while you were working.",
+    "I didn't wanted to disturb you while you were working.",
+    "I didn't want disturb you while you were working.",
+    "I didn't want to disturb you during you were working."
+   ],
+   "ans": 0,
+   "note": "disturb = (쉬거나 일하는 걸) 방해하다. disturbing = 마음을 불편하게 하는.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "frankly",
+   "ko": "솔직히 말해서",
+   "ex": "Frankly, I don't care.",
+   "exko": "솔직히, 난 상관없어.",
+   "use": [
+    [
+     "Speak frankly",
+     "솔직하게 말하다"
+    ],
+    [
+     "Quite frankly",
+     "아주 솔직히 말하면"
+    ]
+   ],
+   "mcq": [
+    "Frankly, I think the plan is too risky.",
+    "Frank, I think the plan is too risky.",
+    "Frankly, I'm think the plan is too risky.",
+    "Frankly, I think the plan is too risk."
+   ],
+   "ans": 0,
+   "note": "frankly = 솔직히 (듣기 불편한 말을 꺼낼 때). to be frank도 같은 뜻.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "withdraw",
+   "ko": "인출하다, 철회하다",
+   "ex": "Withdraw cash",
+   "exko": "현금을 인출하다",
+   "use": [
+    [
+     "Withdraw an offer",
+     "제안을 철회하다"
+    ],
+    [
+     "Withdraw from the race",
+     "경주에서 기권하다"
+    ]
+   ],
+   "mcq": [
+    "I need to withdraw some cashes before the trip.",
+    "I need to withdrawing some cash before the trip.",
+    "I need withdraw some cash before the trip.",
+    "I need to withdraw some cash before the trip."
+   ],
+   "ans": 3,
+   "note": "withdraw - withdrew - withdrawn. 돈 인출 / 철회 / 물러나다. 명사 withdrawal.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "cope",
+   "ko": "대처하다, 견뎌내다",
+   "ex": "Cope with stress",
+   "exko": "스트레스에 대처하다",
+   "use": [
+    [
+     "I can't cope.",
+     "감당이 안 돼요."
+    ],
+    [
+     "How are you coping?",
+     "어떻게 버티고 있어요?"
+    ]
+   ],
+   "mcq": [
+    "How you cope with so much pressure?",
+    "How do you cope so much pressure with?",
+    "How do you cope with so much pressure?",
+    "How do you coping with so much pressure?"
+   ],
+   "ans": 2,
+   "note": "cope with N = (힘든 일에) 잘 대처하다. deal with보다 '버텨낸다'는 느낌.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "resign",
+   "ko": "사임하다",
+   "ex": "Resign from a job",
+   "exko": "직장을 그만두다",
+   "use": [
+    [
+     "Resign as CEO",
+     "CEO직에서 물러나다"
+    ],
+    [
+     "Hand in a resignation",
+     "사표를 내다"
+    ]
+   ],
+   "mcq": [
+    "He resigned from the company after ten years.",
+    "He resigned from the company after ten year.",
+    "He resign from the company after ten years last month.",
+    "He resigned the company from after ten years."
+   ],
+   "ans": 0,
+   "note": "resign (from N / as 직책) = 스스로 물러나다. 명사 resignation. quit보다 격식.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "strengthen",
+   "ko": "강화하다",
+   "ex": "Strengthen your core",
+   "exko": "코어를 강화하다",
+   "use": [
+    [
+     "Strengthen a relationship",
+     "관계를 돈독히 하다"
+    ],
+    [
+     "Strengthen security",
+     "보안을 강화하다"
+    ]
+   ],
+   "mcq": [
+    "These exercises will strengthens your back.",
+    "These exercise will strengthen your back.",
+    "These exercises will strengthen your back.",
+    "These exercises will strength your back."
+   ],
+   "ans": 2,
+   "note": "strengthen = 더 강하게 만들다. strong → strength(명사) → strengthen(동사). 반대 weaken.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "eager",
+   "ko": "간절히 바라는, 열심인",
+   "ex": "Eager to learn",
+   "exko": "배우고 싶어 하는",
+   "use": [
+    [
+     "Eager to help",
+     "돕고 싶어 하는"
+    ],
+    [
+     "An eager student",
+     "열의 있는 학생"
+    ]
+   ],
+   "mcq": [
+    "She's eager to start her new job.",
+    "She's eager for start her new job.",
+    "She's eager to starting her new job.",
+    "She eager to start her new job."
+   ],
+   "ans": 0,
+   "note": "eager to V = 몹시 ~하고 싶어 하는. 긍정적인 열의. 부사 eagerly.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "modest",
+   "ko": "겸손한, 소박한",
+   "ex": "He's very modest.",
+   "exko": "그는 아주 겸손해요.",
+   "use": [
+    [
+     "A modest house",
+     "소박한 집"
+    ],
+    [
+     "A modest increase",
+     "소폭 상승"
+    ]
+   ],
+   "mcq": [
+    "She's modest for her success about.",
+    "She's modest about her success.",
+    "She modest about her success.",
+    "She's modestly about her success."
+   ],
+   "ans": 1,
+   "note": "modest = 겸손한 / (크기·양이) 대단치 않은. humble과 비슷. 명사 modesty.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "seize",
+   "ko": "붙잡다, 장악하다",
+   "ex": "Seize the opportunity",
+   "exko": "기회를 잡다",
+   "use": [
+    [
+     "Seize the day",
+     "오늘을 즐겨라"
+    ],
+    [
+     "Seize control",
+     "통제권을 장악하다"
+    ]
+   ],
+   "mcq": [
+    "You should seize opportunity the while you can.",
+    "You should seize the opportunity while you can.",
+    "You should seize the opportunity during you can.",
+    "You should seizing the opportunity while you can."
+   ],
+   "ans": 1,
+   "note": "seize = 확 움켜잡다 (기회·권력). Seize the day = Carpe diem. 발음 '시즈'.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "reasonably",
+   "ko": "꽤, 합리적으로",
+   "ex": "Reasonably priced",
+   "exko": "가격이 적당한",
+   "use": [
+    [
+     "Reasonably well",
+     "꽤 잘"
+    ],
+    [
+     "Reasonably sure",
+     "어느 정도 확신하는"
+    ]
+   ],
+   "mcq": [
+    "The hotel was clean and reasonably price.",
+    "The hotel were clean and reasonably priced.",
+    "The hotel was clean and reasonably priced.",
+    "The hotel was clean and reasonable priced."
+   ],
+   "ans": 2,
+   "note": "reasonably = 꽤, 적당히. reasonably priced = 가격이 합리적인.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "bizarre",
+   "ko": "기이한, 별난",
+   "ex": "That's bizarre.",
+   "exko": "그거 진짜 이상하다.",
+   "use": [
+    [
+     "A bizarre dream",
+     "기이한 꿈"
+    ],
+    [
+     "A bizarre situation",
+     "황당한 상황"
+    ]
+   ],
+   "mcq": [
+    "I had most the bizarre dream last night.",
+    "I had the most bizarre dream last night.",
+    "I have the most bizarre dream last night.",
+    "I had the most bizarrely dream last night."
+   ],
+   "ans": 1,
+   "note": "bizarre = strange보다 훨씬 강한 '기괴할 정도로 이상한'.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "deliberately",
+   "ko": "일부러, 고의로",
+   "ex": "He did it deliberately.",
+   "exko": "그는 일부러 그랬어요.",
+   "use": [
+    [
+     "Deliberately ignore",
+     "일부러 무시하다"
+    ],
+    [
+     "Deliberately vague",
+     "일부러 모호하게"
+    ]
+   ],
+   "mcq": [
+    "I think she deliberately ignored to my message.",
+    "I think she deliberately ignored my message.",
+    "I think she deliberately ignore my message yesterday.",
+    "I think she deliberate ignored my message."
+   ],
+   "ans": 1,
+   "note": "deliberately = on purpose (일부러). 형용사 deliberate. 반대 accidentally.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "utterly",
+   "ko": "완전히, 전적으로",
+   "ex": "Utterly exhausted",
+   "exko": "완전히 지친",
+   "use": [
+    [
+     "Utterly ridiculous",
+     "너무나 터무니없는"
+    ],
+    [
+     "Utterly useless",
+     "전혀 쓸모없는"
+    ]
+   ],
+   "mcq": [
+    "I utterly exhausted after the hike was.",
+    "I was utterly exhausted after the hike.",
+    "I was utterly exhausting after the hike.",
+    "I was utter exhausted after the hike."
+   ],
+   "ans": 1,
+   "note": "utterly = completely (주로 부정적이거나 극단적인 말 앞에). 형용사 utter.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "delicate",
+   "ko": "섬세한, 민감한, 깨지기 쉬운",
+   "ex": "A delicate issue",
+   "exko": "민감한 문제",
+   "use": [
+    [
+     "Delicate skin",
+     "연약한 피부"
+    ],
+    [
+     "Handle with care — delicate",
+     "취급 주의 — 깨지기 쉬움"
+    ]
+   ],
+   "mcq": [
+    "This is a delicate situation, so choose your words carefully.",
+    "This is a delicately situation, so choose your words carefully.",
+    "This is delicate a situation, so choose your words carefully.",
+    "This is a delicate situation, so choose your words careful."
+   ],
+   "ans": 0,
+   "note": "delicate = 다루기 조심스러운 (물건·문제·사람). 발음 '델리킷'.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "voluntary",
+   "ko": "자발적인",
+   "ex": "Voluntary work",
+   "exko": "자원봉사",
+   "use": [
+    [
+     "On a voluntary basis",
+     "자발적으로"
+    ],
+    [
+     "Voluntary participation",
+     "자발적 참여"
+    ]
+   ],
+   "mcq": [
+    "Attendance at the workshop is voluntary.",
+    "Attendance at the workshop are voluntary.",
+    "Attendance at the workshop is voluntarily.",
+    "Attendance in the workshop at is voluntary."
+   ],
+   "ans": 0,
+   "note": "voluntary = 자발적인 (강제가 아닌). 반대 mandatory. volunteer = 자원봉사자.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "transparent",
+   "ko": "투명한",
+   "ex": "A transparent bag",
+   "exko": "투명한 가방",
+   "use": [
+    [
+     "Transparent pricing",
+     "투명한 가격 정책"
+    ],
+    [
+     "Be transparent about",
+     "~에 대해 숨김없이 밝히다"
+    ]
+   ],
+   "mcq": [
+    "The company should be more transparency about its fees.",
+    "The company should be more transparent for its fees about.",
+    "The company should be more transparent about its fees.",
+    "The company should more transparent about its fees."
+   ],
+   "ans": 2,
+   "note": "transparent = 투명한 / 숨기는 게 없는. 명사 transparency.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "behave",
+   "ko": "행동하다, 얌전히 굴다",
+   "ex": "Behave yourself!",
+   "exko": "얌전히 있어!",
+   "use": [
+    [
+     "Behave badly",
+     "못되게 굴다"
+    ],
+    [
+     "Well-behaved kids",
+     "예의 바른 아이들"
+    ]
+   ],
+   "mcq": [
+    "The kids behaved really well at the restaurant.",
+    "The kids behaved really good at the restaurant.",
+    "The kids behave really well at the restaurant last night.",
+    "The kids behaved really well in the restaurant at."
+   ],
+   "ans": 0,
+   "note": "behave = 행동하다 / 예의 바르게 굴다. 명사 behavior. behave well (good X).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "criticize",
+   "ko": "비판하다",
+   "ex": "Criticize the decision",
+   "exko": "결정을 비판하다",
+   "use": [
+    [
+     "Be criticized for",
+     "~로 비판받다"
+    ],
+    [
+     "Stop criticizing me.",
+     "나 좀 그만 지적해."
+    ]
+   ],
+   "mcq": [
+    "He criticized for arriving late to every meeting was.",
+    "He was criticize for arriving late to every meeting.",
+    "He was criticized for arrive late to every meeting.",
+    "He was criticized for arriving late to every meeting."
+   ],
+   "ans": 3,
+   "note": "criticize 사람 for N/V-ing. 명사 criticism, 형용사 critical. 영국 철자 criticise.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "firmly",
+   "ko": "단호하게, 굳게",
+   "ex": "Firmly believe",
+   "exko": "굳게 믿다",
+   "use": [
+    [
+     "Say no firmly",
+     "단호하게 거절하다"
+    ],
+    [
+     "Hold it firmly",
+     "꽉 잡다"
+    ]
+   ],
+   "mcq": [
+    "I firmly believe that honesty is the best policy.",
+    "I firm believe that honesty is the best policy.",
+    "I'm firmly believe that honesty is the best policy.",
+    "I firmly believe what honesty is the best policy."
+   ],
+   "ans": 0,
+   "note": "firmly = 단단히 / 단호하게. firmly believe = 굳게 믿다. 형용사 firm.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "considerably",
+   "ko": "상당히",
+   "ex": "Considerably more",
+   "exko": "훨씬 더 많이",
+   "use": [
+    [
+     "Considerably cheaper",
+     "상당히 더 싼"
+    ],
+    [
+     "Improve considerably",
+     "크게 나아지다"
+    ]
+   ],
+   "mcq": [
+    "Prices have risen considerable this year.",
+    "Prices has risen considerably this year.",
+    "Prices have risen considerably this year.",
+    "Prices have rise considerably this year."
+   ],
+   "ans": 2,
+   "note": "considerably = a lot의 격식어 (꽤 많이). 비교급 앞에 자주. 형용사 considerable.",
+   "wk": "2026-W50"
   }
  ]
 }

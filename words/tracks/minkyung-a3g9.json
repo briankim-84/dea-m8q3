@@ -5002,6 +5002,506 @@
    "ans": 2,
    "note": "envy = 부러움/부러워하다. jealousy는 질투(빼앗길까 봐). green with envy.",
    "wk": "2026-W49"
+  },
+  {
+   "w": "disappoint",
+   "ko": "실망시키다",
+   "ex": "I don't want to disappoint you.",
+   "exko": "실망시키고 싶지 않아요.",
+   "use": [
+    [
+     "I'm disappointed.",
+     "실망했어요."
+    ],
+    [
+     "A disappointing result",
+     "실망스러운 결과"
+    ]
+   ],
+   "mcq": [
+    "I was disappointed of the ending of the movie at.",
+    "I disappointed with the ending of the movie.",
+    "I was disappointed with the ending of the movie.",
+    "I was disappointing with the ending of the movie."
+   ],
+   "ans": 2,
+   "note": "disappointed = 실망한(사람이 느낌) / disappointing = 실망스러운(대상). disappointed with/in N.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "indicate",
+   "ko": "나타내다, 가리키다",
+   "ex": "The sign indicates the exit.",
+   "exko": "표지판이 출구를 가리켜요.",
+   "use": [
+    [
+     "Studies indicate that...",
+     "연구에 따르면 ~"
+    ],
+    [
+     "Indicate a problem",
+     "문제를 나타내다"
+    ]
+   ],
+   "mcq": [
+    "The results indicate what sales are improving.",
+    "The results indicates that sales are improving.",
+    "The results indicate that sales are improving.",
+    "The results indicate that sales is improving."
+   ],
+   "ans": 2,
+   "note": "indicate = (자료·신호가) 보여주다. show의 격식어. 명사 indication.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "install",
+   "ko": "설치하다",
+   "ex": "Install an app",
+   "exko": "앱을 설치하다",
+   "use": [
+    [
+     "Install a program",
+     "프로그램을 설치하다"
+    ],
+    [
+     "Install an air conditioner",
+     "에어컨을 설치하다"
+    ]
+   ],
+   "mcq": [
+    "I install a new app to track my spending yesterday.",
+    "I installed new a app to track my spending.",
+    "I installed a new app for track my spending.",
+    "I installed a new app to track my spending."
+   ],
+   "ans": 3,
+   "note": "install = 설치하다. 명사 installation. 지우는 건 uninstall.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "observe",
+   "ko": "관찰하다, 지키다",
+   "ex": "Observe carefully",
+   "exko": "주의 깊게 관찰하다",
+   "use": [
+    [
+     "Observe the rules",
+     "규칙을 지키다"
+    ],
+    [
+     "Observe a class",
+     "수업을 참관하다"
+    ]
+   ],
+   "mcq": [
+    "The teacher observed how the kids played together.",
+    "The teacher observe how the kids played together yesterday.",
+    "The teacher observed how the kids playing together.",
+    "The teacher observed how did the kids play together."
+   ],
+   "ans": 0,
+   "note": "observe = 주의 깊게 지켜보다 / (규칙을) 준수하다. 명사 observation.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "reflect",
+   "ko": "반영하다, 비추다, 되돌아보다",
+   "ex": "Reflect on the past",
+   "exko": "과거를 되돌아보다",
+   "use": [
+    [
+     "Reflect light",
+     "빛을 반사하다"
+    ],
+    [
+     "Reflect my opinion",
+     "내 의견을 반영하다"
+    ]
+   ],
+   "mcq": [
+    "The price reflects the quality of the product.",
+    "The price is reflects the quality of the product.",
+    "The price reflects to the quality of the product.",
+    "The price reflect the quality of the product."
+   ],
+   "ans": 0,
+   "note": "reflect N = 반영하다·비추다. reflect on N = 곰곰이 되돌아보다. 명사 reflection.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "reject",
+   "ko": "거절하다",
+   "ex": "Reject an offer",
+   "exko": "제안을 거절하다",
+   "use": [
+    [
+     "Get rejected",
+     "거절당하다"
+    ],
+    [
+     "Reject an idea",
+     "아이디어를 기각하다"
+    ]
+   ],
+   "mcq": [
+    "My application rejected twice.",
+    "My application was rejected twice.",
+    "My application was reject twice.",
+    "My application were rejected twice."
+   ],
+   "ans": 1,
+   "note": "reject = 단호하게 거절하다 (refuse, decline보다 강함). 명사 rejection.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "remind",
+   "ko": "상기시키다",
+   "ex": "Remind me to call her.",
+   "exko": "그녀에게 전화하라고 알려 줘.",
+   "use": [
+    [
+     "That reminds me...",
+     "그러고 보니..."
+    ],
+    [
+     "You remind me of my brother.",
+     "널 보면 우리 형이 생각나."
+    ]
+   ],
+   "mcq": [
+    "Can you remind me to buy milk?",
+    "Can you remind to me to buy milk?",
+    "Can you remember me to buy milk?",
+    "Can you remind me buying milk?"
+   ],
+   "ans": 0,
+   "note": "remind 사람 to V = ~하라고 알려 주다. remind 사람 of N = ~을 떠올리게 하다.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "sacrifice",
+   "ko": "희생하다, 희생",
+   "ex": "Make a sacrifice",
+   "exko": "희생하다",
+   "use": [
+    [
+     "Sacrifice sleep",
+     "잠을 희생하다"
+    ],
+    [
+     "Sacrifice for family",
+     "가족을 위해 희생하다"
+    ]
+   ],
+   "mcq": [
+    "She sacrificed her career to her family for.",
+    "She sacrificed her career for her family.",
+    "She sacrificed hers career for her family.",
+    "She sacrifice her career for her family last year."
+   ],
+   "ans": 1,
+   "note": "sacrifice A for B = B를 위해 A를 희생하다. make a sacrifice.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "satisfy",
+   "ko": "만족시키다",
+   "ex": "Satisfy customers",
+   "exko": "고객을 만족시키다",
+   "use": [
+    [
+     "I'm satisfied.",
+     "만족해요."
+    ],
+    [
+     "A satisfying meal",
+     "든든한 식사"
+    ]
+   ],
+   "mcq": [
+    "I not satisfied with the service.",
+    "I'm not satisfying with the service.",
+    "I'm not satisfied of the service.",
+    "I'm not satisfied with the service."
+   ],
+   "ans": 3,
+   "note": "satisfied with N = ~에 만족한. satisfying = 만족스러운. 명사 satisfaction.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "annoy",
+   "ko": "짜증나게 하다",
+   "ex": "Stop annoying me.",
+   "exko": "그만 귀찮게 해.",
+   "use": [
+    [
+     "I'm annoyed.",
+     "짜증나."
+    ],
+    [
+     "That's so annoying.",
+     "진짜 짜증난다."
+    ]
+   ],
+   "mcq": [
+    "It annoys me when people talk while movies.",
+    "It annoys me when people talk during movies.",
+    "It annoys me when people talks during movies.",
+    "It annoy me when people talk during movies."
+   ],
+   "ans": 1,
+   "note": "annoyed = 짜증난(사람) / annoying = 짜증나게 하는(대상). It annoys me when S V.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "compete",
+   "ko": "경쟁하다",
+   "ex": "Compete with others",
+   "exko": "다른 사람과 경쟁하다",
+   "use": [
+    [
+     "Compete for a prize",
+     "상을 놓고 경쟁하다"
+    ],
+    [
+     "Compete in the Olympics",
+     "올림픽에 출전하다"
+    ]
+   ],
+   "mcq": [
+    "Small shops can't compete big chains with.",
+    "Small shops can't compete to big chains.",
+    "Small shops can't compete with big chains.",
+    "Small shops can't competing with big chains."
+   ],
+   "ans": 2,
+   "note": "compete with/against 상대, compete for 목표. 명사 competition, 형용사 competitive.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "decline",
+   "ko": "거절하다, 감소하다",
+   "ex": "Decline an invitation",
+   "exko": "초대를 사양하다",
+   "use": [
+    [
+     "Sales declined.",
+     "매출이 줄었어요."
+    ],
+    [
+     "A sharp decline",
+     "급격한 감소"
+    ]
+   ],
+   "mcq": [
+    "I had to decline the invitation because work.",
+    "I had decline the invitation because of work.",
+    "I had to decline the invitation because of work.",
+    "I had to declining the invitation because of work."
+   ],
+   "ans": 2,
+   "note": "decline = 정중히 거절하다 / 감소하다. reject보다 부드러움. because of + 명사.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "employ",
+   "ko": "고용하다",
+   "ex": "Employ staff",
+   "exko": "직원을 고용하다",
+   "use": [
+    [
+     "Be employed by",
+     "~에 고용돼 있다"
+    ],
+    [
+     "Self-employed",
+     "자영업자인"
+    ]
+   ],
+   "mcq": [
+    "The company employs over 500 peoples.",
+    "The company employ over 500 people.",
+    "The company is employs over 500 people.",
+    "The company employs over 500 people."
+   ],
+   "ans": 3,
+   "note": "employ = 고용하다. employer(고용주), employee(직원), employment(고용).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "consist",
+   "ko": "~로 이루어지다",
+   "ex": "Consist of three parts",
+   "exko": "세 부분으로 이루어지다",
+   "use": [
+    [
+     "The team consists of...",
+     "팀은 ~로 구성돼 있다"
+    ],
+    [
+     "Consist mainly of",
+     "주로 ~로 이루어지다"
+    ]
+   ],
+   "mcq": [
+    "Our team consist of five people.",
+    "Our team consists of five people.",
+    "Our team is consisted of five people.",
+    "Our team consists five people of."
+   ],
+   "ans": 1,
+   "note": "consist of N = ~로 구성되다 (수동태 X: is consisted of 틀림).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "permit",
+   "ko": "허락하다, 허가증",
+   "ex": "Smoking is not permitted.",
+   "exko": "흡연은 금지입니다.",
+   "use": [
+    [
+     "A parking permit",
+     "주차 허가증"
+    ],
+    [
+     "If time permits",
+     "시간이 허락하면"
+    ]
+   ],
+   "mcq": [
+    "Pets are not permit in this building.",
+    "Pets are not permitted in this building.",
+    "Pets not permitted in this building are.",
+    "Pets is not permitted in this building."
+   ],
+   "ans": 1,
+   "note": "permit = 허가하다 (allow의 격식어) / 허가증(명사). 명사 permission.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "execute",
+   "ko": "실행하다",
+   "ex": "Execute a plan",
+   "exko": "계획을 실행하다",
+   "use": [
+    [
+     "Well executed",
+     "잘 실행된"
+    ],
+    [
+     "Execute a command",
+     "명령을 실행하다"
+    ]
+   ],
+   "mcq": [
+    "The idea was good, but it was poor executed.",
+    "The idea was good, but it poorly executed.",
+    "The idea was good, but it was poorly execute.",
+    "The idea was good, but it was poorly executed."
+   ],
+   "ans": 3,
+   "note": "execute = (계획·명령을) 실행하다. 명사 execution. executive = 임원.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "equip",
+   "ko": "장비를 갖추다",
+   "ex": "Fully equipped",
+   "exko": "설비가 다 갖춰진",
+   "use": [
+    [
+     "Equipped with",
+     "~을 갖춘"
+    ],
+    [
+     "Equip a kitchen",
+     "주방 설비를 갖추다"
+    ]
+   ],
+   "mcq": [
+    "The gym is equip with new machines.",
+    "The gym equipped with new machines is.",
+    "The gym is equipped with new machines.",
+    "The gym is equipped by new machines with."
+   ],
+   "ans": 2,
+   "note": "be equipped with N = ~을 갖추고 있다. 명사 equipment (셀 수 없음).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "classify",
+   "ko": "분류하다",
+   "ex": "Classify by size",
+   "exko": "크기별로 분류하다",
+   "use": [
+    [
+     "Classified information",
+     "기밀 정보"
+    ],
+    [
+     "Classify as",
+     "~로 분류하다"
+    ]
+   ],
+   "mcq": [
+    "The books is classified by subject.",
+    "The books are classified by subject.",
+    "The books are classify by subject.",
+    "The books are classified with subject by."
+   ],
+   "ans": 1,
+   "note": "classify A as B / by 기준. classified = 기밀의. 명사 classification.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "disable",
+   "ko": "끄다, 비활성화하다",
+   "ex": "Disable notifications",
+   "exko": "알림을 끄다",
+   "use": [
+    [
+     "Disable the alarm",
+     "알람을 끄다"
+    ],
+    [
+     "Disabled parking",
+     "장애인 주차 구역"
+    ]
+   ],
+   "mcq": [
+    "I disabled notifications so I can focus yesterday.",
+    "I disabled notifications so I could focusing.",
+    "I disabled notifications so I could focus.",
+    "I disable notifications so I could focus last night."
+   ],
+   "ans": 2,
+   "note": "disable = (기능을) 끄다. 반대 enable. disabled = 장애가 있는.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "delete",
+   "ko": "삭제하다",
+   "ex": "Delete a file",
+   "exko": "파일을 삭제하다",
+   "use": [
+    [
+     "Delete a message",
+     "메시지를 지우다"
+    ],
+    [
+     "Delete my account",
+     "계정을 삭제하다"
+    ]
+   ],
+   "mcq": [
+    "I accidentally delete all my photos yesterday.",
+    "I accident deleted all my photos.",
+    "I accidentally deleted all of photos my.",
+    "I accidentally deleted all my photos."
+   ],
+   "ans": 3,
+   "note": "delete = 삭제하다. accidentally = 실수로.",
+   "wk": "2026-W50"
   }
  ]
 }

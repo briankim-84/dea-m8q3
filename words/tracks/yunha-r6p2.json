@@ -502,6 +502,506 @@
    "ans": 0,
    "note": "package = 택배·소포 (미). parcel (영). be delivered = 배달되다.",
    "wk": "2026-W49"
+  },
+  {
+   "w": "apply",
+   "ko": "지원하다, 신청하다, 바르다",
+   "ex": "Apply for a job",
+   "exko": "일자리에 지원하다",
+   "use": [
+    [
+     "Apply online",
+     "온라인으로 신청하다"
+    ],
+    [
+     "Apply sunscreen",
+     "선크림을 바르다"
+    ]
+   ],
+   "mcq": [
+    "I applied to three jobs for last week.",
+    "I apply for three jobs last week.",
+    "I applyed for three jobs last week.",
+    "I applied for three jobs last week."
+   ],
+   "ans": 3,
+   "note": "apply for N = ~에 지원·신청하다. apply - applied. 명사 application.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "arrive",
+   "ko": "도착하다",
+   "ex": "What time do you arrive?",
+   "exko": "몇 시에 도착해요?",
+   "use": [
+    [
+     "Arrive at the airport",
+     "공항에 도착하다"
+    ],
+    [
+     "Arrive in Seoul",
+     "서울에 도착하다"
+    ]
+   ],
+   "mcq": [
+    "We arrived to the hotel around midnight.",
+    "We arrive at the hotel around midnight yesterday.",
+    "We arrived at the hotel around midnight.",
+    "We arrived the hotel around midnight."
+   ],
+   "ans": 2,
+   "note": "arrive at 장소(건물·지점) / arrive in 도시·나라. arrive to는 틀려요!",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "improve",
+   "ko": "나아지다, 향상시키다",
+   "ex": "My English is improving.",
+   "exko": "영어가 늘고 있어요.",
+   "use": [
+    [
+     "Improve your skills",
+     "실력을 키우다"
+    ],
+    [
+     "Room to improve",
+     "나아질 여지"
+    ]
+   ],
+   "mcq": [
+    "I want to improve my pronounce.",
+    "I want to improve my pronunciation.",
+    "I want to improving my pronunciation.",
+    "I want improve my pronunciation."
+   ],
+   "ans": 1,
+   "note": "improve = 더 좋아지다 / 더 좋게 만들다. 명사 improvement.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "manage",
+   "ko": "해내다, 관리하다",
+   "ex": "I managed to finish it.",
+   "exko": "겨우 끝냈어요.",
+   "use": [
+    [
+     "Manage a team",
+     "팀을 관리하다"
+    ],
+    [
+     "I can manage.",
+     "혼자 할 수 있어요."
+    ]
+   ],
+   "mcq": [
+    "I managed to caught the last train.",
+    "I managed catching the last train.",
+    "I manage to catch the last train yesterday.",
+    "I managed to catch the last train."
+   ],
+   "ans": 3,
+   "note": "manage to V = (어렵지만) 겨우 ~해내다. manage N = 관리하다.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "discover",
+   "ko": "발견하다, 알게 되다",
+   "ex": "Discover a new place",
+   "exko": "새로운 곳을 발견하다",
+   "use": [
+    [
+     "I discovered that...",
+     "~라는 걸 알게 됐어요"
+    ],
+    [
+     "Discover the truth",
+     "진실을 알게 되다"
+    ]
+   ],
+   "mcq": [
+    "I discovered a great bakery near my office.",
+    "I discover a great bakery near my office yesterday.",
+    "I discovered great a bakery near my office.",
+    "I discovered a great bakery near of my office."
+   ],
+   "ans": 0,
+   "note": "discover = (몰랐던 걸) 발견하다. find보다 '새롭게 알게 됨'의 느낌.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "prepare",
+   "ko": "준비하다",
+   "ex": "Prepare dinner",
+   "exko": "저녁을 준비하다",
+   "use": [
+    [
+     "Prepare for the test",
+     "시험을 준비하다"
+    ],
+    [
+     "Be prepared",
+     "준비돼 있다"
+    ]
+   ],
+   "mcq": [
+    "I need to preparing for tomorrow's meeting.",
+    "I need to prepare to tomorrow's meeting.",
+    "I need prepare for tomorrow's meeting.",
+    "I need to prepare for tomorrow's meeting."
+   ],
+   "ans": 3,
+   "note": "prepare N = ~을 준비하다(만들다). prepare for N = ~에 대비하다.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "suggest",
+   "ko": "제안하다",
+   "ex": "What do you suggest?",
+   "exko": "뭘 추천하세요?",
+   "use": [
+    [
+     "I suggest we leave early.",
+     "일찍 떠나는 게 좋겠어요."
+    ],
+    [
+     "Suggest an idea",
+     "아이디어를 제안하다"
+    ]
+   ],
+   "mcq": [
+    "She suggest going by taxi yesterday.",
+    "She suggested me going by taxi.",
+    "She suggested going by taxi.",
+    "She suggested to go by taxi."
+   ],
+   "ans": 2,
+   "note": "suggest V-ing / suggest (that) S V. suggest to V (X), suggest 사람 (X).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "reduce",
+   "ko": "줄이다",
+   "ex": "Reduce stress",
+   "exko": "스트레스를 줄이다",
+   "use": [
+    [
+     "Reduce the price",
+     "가격을 낮추다"
+    ],
+    [
+     "Reduce waste",
+     "쓰레기를 줄이다"
+    ]
+   ],
+   "mcq": [
+    "I'm trying to reduce the amount of sugar I eating.",
+    "I'm trying to reduce the amount for sugar I eat.",
+    "I'm trying to reduce the amount of sugar I eat.",
+    "I'm trying reduce the amount of sugar I eat."
+   ],
+   "ans": 2,
+   "note": "reduce = (양·크기·가격을) 줄이다. 명사 reduction. 반대 increase.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "introduce",
+   "ko": "소개하다, 도입하다",
+   "ex": "Let me introduce myself.",
+   "exko": "제 소개를 할게요.",
+   "use": [
+    [
+     "Introduce A to B",
+     "A를 B에게 소개하다"
+    ],
+    [
+     "Introduce a new rule",
+     "새 규칙을 도입하다"
+    ]
+   ],
+   "mcq": [
+    "Let me introduce you to my wife.",
+    "Let me introduce you my wife to.",
+    "Let me to introduce you to my wife.",
+    "Let me introducing you to my wife."
+   ],
+   "ans": 0,
+   "note": "introduce A to B = A를 B에게 소개하다. Let me introduce myself.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "promise",
+   "ko": "약속하다, 약속",
+   "ex": "I promise.",
+   "exko": "약속할게.",
+   "use": [
+    [
+     "Keep a promise",
+     "약속을 지키다"
+    ],
+    [
+     "Break a promise",
+     "약속을 어기다"
+    ]
+   ],
+   "mcq": [
+    "I promise I won't be late again.",
+    "I promise I won't late again.",
+    "I promising I won't be late again.",
+    "I promise to I won't be late again."
+   ],
+   "ans": 0,
+   "note": "promise (that) S V / promise to V. keep/break a promise.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "discuss",
+   "ko": "논의하다",
+   "ex": "Let's discuss it.",
+   "exko": "그 얘기 좀 해요.",
+   "use": [
+    [
+     "Discuss a problem",
+     "문제를 논의하다"
+    ],
+    [
+     "Discuss it with my boss",
+     "상사와 상의하다"
+    ]
+   ],
+   "mcq": [
+    "We need to discuss about the schedule.",
+    "We need to discuss the schedule.",
+    "We need discuss the schedule.",
+    "We need to discussing the schedule."
+   ],
+   "ans": 1,
+   "note": "discuss N (about 없이!). talk about N과 같은 뜻. 명사 discussion.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "perform",
+   "ko": "공연하다, 수행하다",
+   "ex": "Perform on stage",
+   "exko": "무대에서 공연하다",
+   "use": [
+    [
+     "Perform well",
+     "잘 해내다"
+    ],
+    [
+     "Perform a task",
+     "업무를 수행하다"
+    ]
+   ],
+   "mcq": [
+    "The band performed at front of 5,000 people.",
+    "The band performed in front 5,000 people of.",
+    "The band performed in front of 5,000 people.",
+    "The band perform in front of 5,000 people last night."
+   ],
+   "ans": 2,
+   "note": "perform = 공연하다 / (일을) 수행하다. 명사 performance.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "express",
+   "ko": "표현하다",
+   "ex": "Express my feelings",
+   "exko": "내 감정을 표현하다",
+   "use": [
+    [
+     "Express an opinion",
+     "의견을 말하다"
+    ],
+    [
+     "Express yourself",
+     "자신을 표현하다"
+    ]
+   ],
+   "mcq": [
+    "It's hard to express my feelings in English.",
+    "It's hardly to express my feelings in English.",
+    "It's hard to express my feelings by English.",
+    "It's hard express my feelings in English."
+   ],
+   "ans": 0,
+   "note": "express = (감정·생각을) 표현하다. 명사 expression. in English (in!).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "attend",
+   "ko": "참석하다, 다니다",
+   "ex": "Attend a meeting",
+   "exko": "회의에 참석하다",
+   "use": [
+    [
+     "Attend a wedding",
+     "결혼식에 참석하다"
+    ],
+    [
+     "Attend school",
+     "학교에 다니다"
+    ]
+   ],
+   "mcq": [
+    "I can't attending the meeting tomorrow.",
+    "I can't attend to the meeting tomorrow.",
+    "I can't attend the meeting at tomorrow.",
+    "I can't attend the meeting tomorrow."
+   ],
+   "ans": 3,
+   "note": "attend N (to 없이!) = ~에 참석하다. 명사 attendance.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "earn",
+   "ko": "벌다, 얻다",
+   "ex": "Earn money",
+   "exko": "돈을 벌다",
+   "use": [
+    [
+     "Earn a living",
+     "생계를 꾸리다"
+    ],
+    [
+     "Earn respect",
+     "존경을 얻다"
+    ]
+   ],
+   "mcq": [
+    "How many does a nurse earn in Korea?",
+    "How much a nurse earns in Korea does?",
+    "How much does a nurse earns in Korea?",
+    "How much does a nurse earn in Korea?"
+   ],
+   "ans": 3,
+   "note": "earn = (일해서) 벌다 / (노력으로) 얻다. earn a living = 먹고살다.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "replace",
+   "ko": "교체하다, 대신하다",
+   "ex": "Replace the battery",
+   "exko": "배터리를 교체하다",
+   "use": [
+    [
+     "Replace A with B",
+     "A를 B로 바꾸다"
+    ],
+    [
+     "No one can replace you.",
+     "아무도 널 대신할 수 없어."
+    ]
+   ],
+   "mcq": [
+    "I need replace my old phone with a new one.",
+    "I need to replace my old phone with a new one.",
+    "I need to replace my old phone to a new one.",
+    "I need to replace my old phone by a new ones."
+   ],
+   "ans": 1,
+   "note": "replace A with B = A를 B로 교체하다. 명사 replacement.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "depend",
+   "ko": "~에 달려 있다, 의지하다",
+   "ex": "It depends.",
+   "exko": "상황에 따라 달라요.",
+   "use": [
+    [
+     "It depends on the weather.",
+     "날씨에 달렸어요."
+    ],
+    [
+     "Depend on someone",
+     "~에게 의지하다"
+    ]
+   ],
+   "mcq": [
+    "It depends on how much time we have.",
+    "It depend on how much time we have.",
+    "It depends how much time we have on.",
+    "It's depends on how much time we have."
+   ],
+   "ans": 0,
+   "note": "depend on N = ~에 달려 있다 (on 꼭!). It depends. = 그때그때 달라요.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "recognize",
+   "ko": "알아보다, 인정하다",
+   "ex": "I didn't recognize you!",
+   "exko": "못 알아봤어요!",
+   "use": [
+    [
+     "Recognize a voice",
+     "목소리를 알아듣다"
+    ],
+    [
+     "Recognize the problem",
+     "문제를 인정하다"
+    ]
+   ],
+   "mcq": [
+    "I didn't recognize him with his new haircut.",
+    "I don't recognize him with his new haircut yesterday.",
+    "I didn't recognize him by his new haircut with.",
+    "I didn't recognized him with his new haircut."
+   ],
+   "ans": 0,
+   "note": "recognize = (전에 본 걸) 알아보다 / 인정하다. 영국 철자 recognise.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "achieve",
+   "ko": "이루다, 달성하다",
+   "ex": "Achieve a goal",
+   "exko": "목표를 이루다",
+   "use": [
+    [
+     "Achieve success",
+     "성공을 거두다"
+    ],
+    [
+     "Achieve a dream",
+     "꿈을 이루다"
+    ]
+   ],
+   "mcq": [
+    "She finally achieved her goal to running a marathon.",
+    "She finally achieved her goal of running a marathon.",
+    "She finally achieved hers goal of running a marathon.",
+    "She finally achieve her goal of running a marathon last year."
+   ],
+   "ans": 1,
+   "note": "achieve = (노력해서) 이루다. 명사 achievement. achieve a goal.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "organize",
+   "ko": "정리하다, 준비하다",
+   "ex": "Organize my desk",
+   "exko": "책상을 정리하다",
+   "use": [
+    [
+     "Organize a party",
+     "파티를 준비하다"
+    ],
+    [
+     "Get organized",
+     "정리 정돈하다"
+    ]
+   ],
+   "mcq": [
+    "I need organize my closet this weekend.",
+    "I need to organizing my closet this weekend.",
+    "I need to organize my closet this weekend.",
+    "I need to organize my closet at this weekend."
+   ],
+   "ans": 2,
+   "note": "organize = 정리하다 / (행사를) 준비·기획하다. organized = 정리 잘하는.",
+   "wk": "2026-W50"
   }
  ]
 }

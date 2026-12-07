@@ -1,0 +1,282 @@
+{
+  "week": "2026-W50",
+  "label": "12월 7일 주",
+  "levels": {
+    "warmup": {
+      "cards": [
+        {
+          "expr": "Give me a hand",
+          "ipa": "/ɡɪv mi ə hænd/",
+          "ko": "좀 도와줘",
+          "ex": "Can you give me a hand with these bags?"
+        },
+        {
+          "expr": "📘 단어: huge / popular",
+          "ipa": [
+            "/hjuːdʒ/",
+            "/ˈpɑːpjələr/"
+          ],
+          "ko": "엄청 큰 / 인기 있는",
+          "ex": "That's a huge pizza! → This cafe is popular with students. (a huge fan of N, popular with 사람)"
+        },
+        {
+          "expr": "So far so good",
+          "ipa": "/soʊ fɑːr soʊ ɡʊd/",
+          "ko": "지금까지는 괜찮아요",
+          "ex": "How's the new job? — So far so good!"
+        },
+        {
+          "expr": "📘 단어: improve / promise",
+          "ipa": [
+            "/ɪmˈpruːv/",
+            "/ˈprɑːmɪs/"
+          ],
+          "ko": "나아지다, 향상시키다 / 약속하다",
+          "ex": "My English is improving. → I promise I won't be late. (improve my skills, keep a promise)"
+        },
+        {
+          "expr": "I owe you one",
+          "ipa": "/aɪ oʊ ju wʌn/",
+          "ko": "신세 졌네, 다음에 내가 갚을게",
+          "ex": "Thanks for covering my shift. I owe you one!"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "This box is heavy. Can you give me a ___ ?",
+          "options": [
+            "help",
+            "hand",
+            "arm",
+            "finger"
+          ],
+          "answer": 1,
+          "note": "give me a hand = 도와주다. Can you give me a hand with N? = ~ 좀 도와줄래?"
+        },
+        {
+          "q": "I'm a ___ fan of this singer. I have all her albums.",
+          "options": [
+            "popular",
+            "promise",
+            "huge",
+            "improve"
+          ],
+          "answer": 2,
+          "note": "a huge fan of N = ~의 열렬한 팬. huge = 아주 큰."
+        },
+        {
+          "q": "How's your diet going? — So far so ___ .",
+          "options": [
+            "well",
+            "nice",
+            "fine",
+            "good"
+          ],
+          "answer": 3,
+          "note": "So far so good = 지금까지는 순조로워요. 그대로 외워 쓰는 표현."
+        },
+        {
+          "q": "If you practice every day, your English will ___ .",
+          "options": [
+            "promise",
+            "improve",
+            "popular",
+            "huge"
+          ],
+          "answer": 1,
+          "note": "improve = 나아지다, 실력이 늘다."
+        },
+        {
+          "q": "You drove me to the airport at 5 a.m. I ___ you one!",
+          "options": [
+            "own",
+            "have",
+            "owe",
+            "give"
+          ],
+          "answer": 2,
+          "note": "I owe you one = 신세 졌어, 다음에 내가 갚을게. owe = 빚지다 (own '소유하다'와 다름)."
+        }
+      ]
+    },
+    "intermediate": {
+      "cards": [
+        {
+          "expr": "Suit yourself",
+          "ipa": "/suːt jərˈsɛlf/",
+          "ko": "마음대로 해, 좋을 대로 해",
+          "ex": "I'm not coming to the party. — Suit yourself."
+        },
+        {
+          "expr": "📘 단어: remind / annoy",
+          "ipa": [
+            "/rɪˈmaɪnd/",
+            "/əˈnɔɪ/"
+          ],
+          "ko": "상기시키다 / 짜증나게 하다",
+          "ex": "Remind me to call Mom. → Loud chewing really annoys me. (remind 사람 to V, annoyed = 짜증난)"
+        },
+        {
+          "expr": "No kidding",
+          "ipa": "/noʊ ˈkɪdɪŋ/",
+          "ko": "진짜? / 그러게 말이야",
+          "ex": "It's so hot today. — No kidding. I'm melting."
+        },
+        {
+          "expr": "📘 단어: disappoint / reject",
+          "ipa": [
+            "/ˌdɪsəˈpɔɪnt/",
+            "/rɪˈdʒɛkt/"
+          ],
+          "ko": "실망시키다 / 거절하다",
+          "ex": "I don't want to disappoint my parents. → They rejected my idea. (disappointed with N, get rejected)"
+        },
+        {
+          "expr": "I'm not in the mood",
+          "ipa": "/aɪm nɑːt ɪn ðə muːd/",
+          "ko": "그럴 기분이 아니야",
+          "ex": "Want to go out tonight? — Sorry, I'm not in the mood."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "I'm going to skip dessert. — ___ yourself. More for me!",
+          "options": [
+            "Fit",
+            "Suit",
+            "Match",
+            "Dress"
+          ],
+          "answer": 1,
+          "note": "Suit yourself = 좋을 대로 해. 살짝 '난 상관 안 해'라는 느낌."
+        },
+        {
+          "q": "Can you ___ me to send that email tomorrow?",
+          "options": [
+            "remember",
+            "annoy",
+            "remind",
+            "reject"
+          ],
+          "answer": 2,
+          "note": "remind 사람 to V = ~하라고 알려 주다. remember는 '내가 기억하다'."
+        },
+        {
+          "q": "This line is so long. — No ___ . We've been here for an hour.",
+          "options": [
+            "joking it",
+            "kid",
+            "kidding",
+            "kidded"
+          ],
+          "answer": 2,
+          "note": "No kidding = (맞장구) 그러게 말이야 / (놀람) 진짜?"
+        },
+        {
+          "q": "She applied to ten companies, and nine of them ___ her.",
+          "options": [
+            "rejected",
+            "reminded",
+            "disappointed at",
+            "annoyed with"
+          ],
+          "answer": 0,
+          "note": "reject = 거절하다. get rejected = 거절당하다."
+        },
+        {
+          "q": "Do you want to watch a movie? — Not tonight. I'm not in the ___ .",
+          "options": [
+            "feeling",
+            "mind",
+            "mood",
+            "moody"
+          ],
+          "answer": 2,
+          "note": "be in the mood (for N) = ~할 기분이다. I'm not in the mood. = 그럴 기분 아니야."
+        }
+      ]
+    },
+    "challenge": {
+      "cards": [
+        {
+          "expr": "Face the music",
+          "ipa": "/feɪs ðə ˈmjuːzɪk/",
+          "ko": "(자기 잘못의) 결과를 받아들이다",
+          "ex": "You broke it, so now you have to face the music."
+        },
+        {
+          "expr": "📘 단어: generous / loyal",
+          "ipa": [
+            "/ˈdʒɛnərəs/",
+            "/ˈlɔɪəl/"
+          ],
+          "ko": "후한, 너그러운 / 의리 있는, 충성스러운",
+          "ex": "a generous tip → a loyal customer (generous = 아낌없이 베푸는, loyal = 한결같이 지지하는)"
+        },
+        {
+          "expr": "Steal the show",
+          "ipa": "/stiːl ðə ʃoʊ/",
+          "ko": "(조연이) 주목을 독차지하다",
+          "ex": "The little girl stole the show with her dance."
+        },
+        {
+          "expr": "📘 단어: eager / modest",
+          "ipa": [
+            "/ˈiːɡər/",
+            "/ˈmɑːdɪst/"
+          ],
+          "ko": "간절히 하고 싶어 하는 / 겸손한, 소박한",
+          "ex": "eager to learn → modest about her success (eager to V, modest = 자랑하지 않는)"
+        },
+        {
+          "expr": "A tough nut to crack",
+          "ipa": "/ə tʌf nʌt tə kræk/",
+          "ko": "풀기 어려운 문제, 상대하기 힘든 사람",
+          "ex": "This math problem is a tough nut to crack."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "He lied to his boss, and now he has to ___ .",
+          "hint": "음악을 마주하다 (결과를 받아들이다)",
+          "accept": [
+            "face the music"
+          ],
+          "note": "face the music = 자기 행동의 결과(혼나는 것)를 받아들이다."
+        },
+        {
+          "q": "She left a 30% tip. She's always so ___ .",
+          "hint": "후한, 너그러운 (g로 시작)",
+          "accept": [
+            "generous"
+          ],
+          "note": "generous = 인심 좋은. It's generous of you = 정말 후하시네요."
+        },
+        {
+          "q": "The dog ___ at the wedding. Everyone was watching him!",
+          "hint": "쇼를 훔쳤다 (과거형, 주목을 독차지하다)",
+          "accept": [
+            "stole the show"
+          ],
+          "note": "steal the show = 예상 밖으로 가장 큰 주목을 받다 (steal - stole)."
+        },
+        {
+          "q": "He won three awards, but he's very ___ about it.",
+          "hint": "겸손한 (m으로 시작)",
+          "accept": [
+            "modest"
+          ],
+          "note": "modest = 겸손한. be modest about N."
+        },
+        {
+          "q": "My new boss never smiles. She's a tough ___ .",
+          "hint": "깨기 힘든 견과 (상대하기 어려운 사람)",
+          "accept": [
+            "nut to crack"
+          ],
+          "note": "a tough nut to crack = 다루기 어려운 사람·문제. a hard nut to crack도 같아요."
+        }
+      ]
+    }
+  }
+}

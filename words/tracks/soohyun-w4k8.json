@@ -502,6 +502,506 @@
    "ans": 1,
    "note": "study - studied (y→ied). study for a test.",
    "wk": "2026-W49"
+  },
+  {
+   "w": "situation",
+   "ko": "상황",
+   "ex": "It's a difficult situation.",
+   "exko": "어려운 상황이에요.",
+   "use": [
+    [
+     "In this situation",
+     "이런 상황에서는"
+    ],
+    [
+     "The situation is getting better.",
+     "상황이 나아지고 있어요."
+    ]
+   ],
+   "mcq": [
+    "What would you did in my situation?",
+    "What you would do in my situation?",
+    "What would you do in my situation?",
+    "What would you do on my situation?"
+   ],
+   "ans": 2,
+   "note": "situation = 상황. in ~ situation (in!). What would you do? = 너라면 어떻게 할래?",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "choice",
+   "ko": "선택",
+   "ex": "It's your choice.",
+   "exko": "네가 선택할 일이야.",
+   "use": [
+    [
+     "I had no choice.",
+     "어쩔 수 없었어요."
+    ],
+    [
+     "Good choice!",
+     "잘 골랐네!"
+    ]
+   ],
+   "mcq": [
+    "I had no choice but to wait.",
+    "I have no choice but to wait yesterday.",
+    "I had not choice but to wait.",
+    "I had no choice but waiting."
+   ],
+   "ans": 0,
+   "note": "choice = 선택 (동사는 choose). have no choice but to V = ~할 수밖에 없다.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "difficult",
+   "ko": "어려운",
+   "ex": "It's too difficult.",
+   "exko": "너무 어려워요.",
+   "use": [
+    [
+     "A difficult question",
+     "어려운 질문"
+    ],
+    [
+     "Difficult to understand",
+     "이해하기 어려운"
+    ]
+   ],
+   "mcq": [
+    "This word difficult to pronounce.",
+    "This word is difficult to pronounce.",
+    "This word is difficult to pronouncing.",
+    "This word is difficulty to pronounce."
+   ],
+   "ans": 1,
+   "note": "difficult = 어려운 (hard보다 조금 격식). difficult to V.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "popular",
+   "ko": "인기 있는",
+   "ex": "This place is popular.",
+   "exko": "여기 인기 많아요.",
+   "use": [
+    [
+     "A popular song",
+     "인기곡"
+    ],
+    [
+     "Popular with kids",
+     "아이들에게 인기 있는"
+    ]
+   ],
+   "mcq": [
+    "This cafe is popular with young people.",
+    "This cafe popular with young people.",
+    "This cafe is popular to young people for.",
+    "This cafe is popularity with young people."
+   ],
+   "ans": 0,
+   "note": "popular = 인기 있는. popular with/among 사람.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "safe",
+   "ko": "안전한",
+   "ex": "Is it safe?",
+   "exko": "안전해요?",
+   "use": [
+    [
+     "Stay safe!",
+     "조심히 지내요!"
+    ],
+    [
+     "A safe place",
+     "안전한 곳"
+    ]
+   ],
+   "mcq": [
+    "Is it safely to walk here at night?",
+    "Is safe to walk here at night?",
+    "Is it safe to walk here at night?",
+    "Is it safe walk here at night?"
+   ],
+   "ans": 2,
+   "note": "safe = 안전한. safely = 안전하게, safety = 안전. Is it safe to V?",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "modern",
+   "ko": "현대의, 최신의",
+   "ex": "A modern building",
+   "exko": "현대식 건물",
+   "use": [
+    [
+     "Modern life",
+     "현대 생활"
+    ],
+    [
+     "Modern art",
+     "현대 미술"
+    ]
+   ],
+   "mcq": [
+    "The hotel has modern a design.",
+    "The hotel has a modernly design.",
+    "The hotel have a modern design.",
+    "The hotel has a modern design."
+   ],
+   "ans": 3,
+   "note": "modern = 현대적인. 반대는 traditional(전통적인), old-fashioned(구식의).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "daily",
+   "ko": "매일의, 매일",
+   "ex": "My daily routine",
+   "exko": "내 하루 일과",
+   "use": [
+    [
+     "Daily life",
+     "일상생활"
+    ],
+    [
+     "I exercise daily.",
+     "매일 운동해요."
+    ]
+   ],
+   "mcq": [
+    "Coffee is part my daily routine of.",
+    "Coffee is part of my daily routine.",
+    "Coffee are part of my daily routine.",
+    "Coffee is part of my daily's routine."
+   ],
+   "ans": 1,
+   "note": "daily = 매일의 (형용사) / 매일 (부사). every day와 같은 뜻.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "huge",
+   "ko": "엄청 큰",
+   "ex": "That's huge!",
+   "exko": "엄청 크다! / 대단한 일이야!",
+   "use": [
+    [
+     "A huge mistake",
+     "엄청난 실수"
+    ],
+    [
+     "A huge fan",
+     "열렬한 팬"
+    ]
+   ],
+   "mcq": [
+    "I'm a huge fan for this band.",
+    "I'm huge a fan of this band.",
+    "I'm a huge fan of this band.",
+    "I a huge fan of this band."
+   ],
+   "ans": 2,
+   "note": "huge = 아주 큰 (big보다 훨씬 강함). a huge fan of N = ~의 열렬한 팬.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "crazy",
+   "ko": "미친, 말도 안 되는",
+   "ex": "That's crazy!",
+   "exko": "말도 안 돼!",
+   "use": [
+    [
+     "Are you crazy?",
+     "미쳤어?"
+    ],
+    [
+     "Crazy busy",
+     "미친 듯이 바쁜"
+    ]
+   ],
+   "mcq": [
+    "It's being a crazy week at work.",
+    "It's been a crazy week at work.",
+    "It been a crazy week at work.",
+    "It's been crazy a week at work."
+   ],
+   "ans": 1,
+   "note": "crazy = 미친 / 정신없는. crazy about N = ~에 푹 빠진.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "funny",
+   "ko": "웃긴, 이상한",
+   "ex": "That's so funny!",
+   "exko": "진짜 웃기다!",
+   "use": [
+    [
+     "A funny story",
+     "웃긴 이야기"
+    ],
+    [
+     "It tastes funny.",
+     "맛이 이상해요."
+    ]
+   ],
+   "mcq": [
+    "He telled us a funny story at dinner.",
+    "He told to us a funny story at dinner.",
+    "He told us a fun story funny at dinner.",
+    "He told us a funny story at dinner."
+   ],
+   "ans": 3,
+   "note": "funny = 웃긴 / (맛·냄새가) 이상한. fun = 재미있는 (It was fun). 둘은 달라요!",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "recent",
+   "ko": "최근의",
+   "ex": "In recent years",
+   "exko": "최근 몇 년간",
+   "use": [
+    [
+     "A recent photo",
+     "최근 사진"
+    ],
+    [
+     "Recent news",
+     "최근 소식"
+    ]
+   ],
+   "mcq": [
+    "Is this a recently photo of you?",
+    "Is this a recent photo of you?",
+    "Does this a recent photo of you?",
+    "Is this recent a photo of you?"
+   ],
+   "ans": 1,
+   "note": "recent = 최근의 (형용사). recently = 최근에 (부사).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "normal",
+   "ko": "정상의, 평범한",
+   "ex": "It's normal.",
+   "exko": "정상이에요.",
+   "use": [
+    [
+     "Back to normal",
+     "다시 정상으로"
+    ],
+    [
+     "A normal day",
+     "평범한 하루"
+    ]
+   ],
+   "mcq": [
+    "Things are finally back to normally.",
+    "Things are finally back to normal.",
+    "Things is finally back to normal.",
+    "Things are finally back normal to."
+   ],
+   "ans": 1,
+   "note": "normal = 보통의/정상의. back to normal = 원래대로 돌아온.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "positive",
+   "ko": "긍정적인, 확신하는",
+   "ex": "Stay positive!",
+   "exko": "긍정적으로 생각해!",
+   "use": [
+    [
+     "Positive feedback",
+     "긍정적인 피드백"
+    ],
+    [
+     "Are you positive?",
+     "확실해요?"
+    ]
+   ],
+   "mcq": [
+    "Try stay positive even when things are hard.",
+    "Try to stay positively even when things are hard.",
+    "Try to stay positive even when things is hard.",
+    "Try to stay positive even when things are hard."
+   ],
+   "ans": 3,
+   "note": "positive = 긍정적인 / 확신하는(I'm positive). 반대 negative.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "heavy",
+   "ko": "무거운, 심한",
+   "ex": "This bag is heavy.",
+   "exko": "이 가방 무거워요.",
+   "use": [
+    [
+     "Heavy rain",
+     "폭우"
+    ],
+    [
+     "Heavy traffic",
+     "심한 교통 체증"
+    ]
+   ],
+   "mcq": [
+    "The traffic were really heavy this morning.",
+    "The traffic was really heavy in this morning.",
+    "The traffic was really heavy this morning.",
+    "The traffic was really heavily this morning."
+   ],
+   "ans": 2,
+   "note": "heavy = 무거운 / (비·교통이) 심한. heavy rain, heavy traffic.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "wide",
+   "ko": "넓은",
+   "ex": "A wide road",
+   "exko": "넓은 길",
+   "use": [
+    [
+     "Open wide!",
+     "입 크게 벌려요!"
+    ],
+    [
+     "A wide range of",
+     "다양한"
+    ]
+   ],
+   "mcq": [
+    "The store have a wide range of shoes.",
+    "The store has a wide range of shoes.",
+    "The store has wide a range of shoes.",
+    "The store has a wide range for shoes of."
+   ],
+   "ans": 1,
+   "note": "wide = (폭이) 넓은. a wide range of N = 다양한 ~. 반대 narrow.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "regular",
+   "ko": "정기적인, 보통의, 단골",
+   "ex": "A regular customer",
+   "exko": "단골손님",
+   "use": [
+    [
+     "Regular exercise",
+     "규칙적인 운동"
+    ],
+    [
+     "Regular or large?",
+     "보통이요, 큰 거요?"
+    ]
+   ],
+   "mcq": [
+    "I a regular at this coffee shop.",
+    "I'm a regular at this coffee shop.",
+    "I'm a regularly at this coffee shop.",
+    "I'm regular at this coffee shop a."
+   ],
+   "ans": 1,
+   "note": "regular = 규칙적인 / 보통 사이즈 / 단골(명사). I'm a regular here = 여기 단골이에요.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "successful",
+   "ko": "성공한",
+   "ex": "A successful business",
+   "exko": "성공한 사업",
+   "use": [
+    [
+     "Be successful",
+     "성공하다"
+    ],
+    [
+     "Successful people",
+     "성공한 사람들"
+    ]
+   ],
+   "mcq": [
+    "She become a successful writer last year.",
+    "She became a success writer.",
+    "She became successful a writer.",
+    "She became a successful writer."
+   ],
+   "ans": 3,
+   "note": "successful = 성공한(형용사). success(명사), succeed(동사).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "necessary",
+   "ko": "필요한",
+   "ex": "Is it necessary?",
+   "exko": "꼭 필요해요?",
+   "use": [
+    [
+     "If necessary",
+     "필요하다면"
+    ],
+    [
+     "Not necessary",
+     "필요 없어요"
+    ]
+   ],
+   "mcq": [
+    "Call me if necessarily.",
+    "Calling me if necessary.",
+    "Call to me if necessary.",
+    "Call me if necessary."
+   ],
+   "ans": 3,
+   "note": "necessary = 필요한 (철자: c 하나, s 둘). if necessary = 필요하면.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "basic",
+   "ko": "기본적인",
+   "ex": "Basic English",
+   "exko": "기초 영어",
+   "use": [
+    [
+     "The basic idea",
+     "기본 개념"
+    ],
+    [
+     "Back to basics",
+     "기본으로 돌아가서"
+    ]
+   ],
+   "mcq": [
+    "I can speak basic Spanish.",
+    "I can speaking basic Spanish.",
+    "I can speak a basic Spanish.",
+    "I can speak basically Spanish."
+   ],
+   "ans": 0,
+   "note": "basic = 기본적인. the basics = 기초(명사). basically = 기본적으로.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "wonderful",
+   "ko": "아주 멋진, 훌륭한",
+   "ex": "That's wonderful!",
+   "exko": "정말 잘됐다!",
+   "use": [
+    [
+     "A wonderful time",
+     "아주 즐거운 시간"
+    ],
+    [
+     "What a wonderful day!",
+     "정말 멋진 날이야!"
+    ]
+   ],
+   "mcq": [
+    "We had a wonderful time at Jeju in.",
+    "We had wonderful a time in Jeju.",
+    "We had a wonderful time in Jeju.",
+    "We have a wonderful time in Jeju last week."
+   ],
+   "ans": 2,
+   "note": "wonderful = 아주 멋진. have a wonderful time = 아주 즐거운 시간을 보내다.",
+   "wk": "2026-W50"
   }
  ]
 }

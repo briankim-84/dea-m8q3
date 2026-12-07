@@ -7502,6 +7502,506 @@
    "ans": 2,
    "note": "capricious = 예측할 수 없이 자주 바뀌는 (fickle과 비슷).",
    "wk": "2026-W49"
+  },
+  {
+   "w": "productive",
+   "ko": "생산적인",
+   "ex": "A productive day",
+   "exko": "알찬 하루",
+   "use": [
+    [
+     "Be more productive",
+     "더 생산적으로 일하다"
+    ],
+    [
+     "A productive meeting",
+     "성과 있는 회의"
+    ]
+   ],
+   "mcq": [
+    "I'm most productively early in the morning.",
+    "I'm the most productive early at the morning.",
+    "I most productive early in the morning.",
+    "I'm most productive early in the morning."
+   ],
+   "ans": 3,
+   "note": "productive = 성과가 많은, 알찬. 명사 productivity. I had a productive day.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "useless",
+   "ko": "쓸모없는",
+   "ex": "It's useless.",
+   "exko": "소용없어요.",
+   "use": [
+    [
+     "Useless information",
+     "쓸모없는 정보"
+    ],
+    [
+     "Feel useless",
+     "쓸모없는 사람처럼 느끼다"
+    ]
+   ],
+   "mcq": [
+    "This umbrella is uselessly in strong wind.",
+    "This umbrella useless in strong wind.",
+    "This umbrella is useless at strong wind in.",
+    "This umbrella is useless in strong wind."
+   ],
+   "ans": 3,
+   "note": "useless = 쓸모없는. 반대 useful. It's useless to V = ~해 봤자 소용없다.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "backup",
+   "ko": "백업, 예비",
+   "ex": "A backup plan",
+   "exko": "대비책",
+   "use": [
+    [
+     "Back up my files",
+     "파일을 백업하다"
+    ],
+    [
+     "Call for backup",
+     "지원을 요청하다"
+    ]
+   ],
+   "mcq": [
+    "Do you have a backup plan if it rain?",
+    "Do you have a backup plan if it rains?",
+    "Do you has a backup plan if it rains?",
+    "Do you have backup a plan if it rains?"
+   ],
+   "ans": 1,
+   "note": "backup(명사·형용사) = 예비, 대비책. back up(동사, 띄어쓰기) = 백업하다.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "identical",
+   "ko": "똑같은",
+   "ex": "Identical twins",
+   "exko": "일란성 쌍둥이",
+   "use": [
+    [
+     "Almost identical",
+     "거의 똑같은"
+    ],
+    [
+     "Identical to",
+     "~와 똑같은"
+    ]
+   ],
+   "mcq": [
+    "The two bags looks identical to me.",
+    "The two bags look identical with me to.",
+    "The two bags look identically to me.",
+    "The two bags look identical to me."
+   ],
+   "ans": 3,
+   "note": "identical = 완전히 똑같은 (same보다 강조). identical to N.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "nonsense",
+   "ko": "말도 안 되는 소리",
+   "ex": "That's nonsense.",
+   "exko": "말도 안 되는 소리야.",
+   "use": [
+    [
+     "Talk nonsense",
+     "헛소리하다"
+    ],
+    [
+     "Complete nonsense",
+     "완전 헛소리"
+    ]
+   ],
+   "mcq": [
+    "Don't believe him. He's talking nonsense.",
+    "Don't believe him. He's talking a nonsenses.",
+    "Don't believe him. He talking nonsense.",
+    "Don't believing him. He's talking nonsense."
+   ],
+   "ans": 0,
+   "note": "nonsense = 말이 안 되는 소리 (셀 수 없음). talk nonsense.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "repeatedly",
+   "ko": "반복해서, 여러 번",
+   "ex": "I told him repeatedly.",
+   "exko": "그에게 여러 번 말했어요.",
+   "use": [
+    [
+     "Repeatedly ask",
+     "거듭 묻다"
+    ],
+    [
+     "Fail repeatedly",
+     "계속 실패하다"
+    ]
+   ],
+   "mcq": [
+    "I've repeatedly asked him turn down the music.",
+    "I repeatedly asked him to turning down the music.",
+    "I've repeatedly asked him to turn down the music.",
+    "I've repeated asked him to turn down the music."
+   ],
+   "ans": 2,
+   "note": "repeatedly = 거듭, 여러 번 (again and again). ask 사람 to V.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "generous",
+   "ko": "후한, 너그러운",
+   "ex": "That's very generous of you.",
+   "exko": "정말 후하시네요.",
+   "use": [
+    [
+     "A generous tip",
+     "넉넉한 팁"
+    ],
+    [
+     "A generous person",
+     "인심 좋은 사람"
+    ]
+   ],
+   "mcq": [
+    "It was generous of him to pay for everyone.",
+    "It was generous of him pay for everyone.",
+    "It was generous for him to pay for everyone.",
+    "It was generously of him to pay for everyone."
+   ],
+   "ans": 0,
+   "note": "generous = 인심 좋은, 넉넉한. It's generous of 사람 to V. 명사 generosity.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "loyal",
+   "ko": "충성스러운, 의리 있는",
+   "ex": "A loyal friend",
+   "exko": "의리 있는 친구",
+   "use": [
+    [
+     "Loyal customers",
+     "단골 고객"
+    ],
+    [
+     "Stay loyal",
+     "의리를 지키다"
+    ]
+   ],
+   "mcq": [
+    "She's been a loyal customer since ten years.",
+    "She been a loyal customer for ten years.",
+    "She's been a loyal customer for ten years.",
+    "She's been a loyalty customer for ten years."
+   ],
+   "ans": 2,
+   "note": "loyal (to N) = 한결같이 지지하는. 명사 loyalty. for + 기간.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "practically",
+   "ko": "사실상, 거의",
+   "ex": "It's practically free.",
+   "exko": "거의 공짜야.",
+   "use": [
+    [
+     "Practically impossible",
+     "사실상 불가능한"
+    ],
+    [
+     "Practically every day",
+     "거의 매일"
+    ]
+   ],
+   "mcq": [
+    "We practically neighbors now.",
+    "We're practical neighbors now.",
+    "We're practically neighbors now.",
+    "We're practically neighbor now."
+   ],
+   "ans": 2,
+   "note": "practically = almost, virtually (거의, 사실상). 구어에서 아주 자주 써요.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "uncomfortable",
+   "ko": "불편한",
+   "ex": "I feel uncomfortable.",
+   "exko": "마음이 불편해요.",
+   "use": [
+    [
+     "An uncomfortable chair",
+     "불편한 의자"
+    ],
+    [
+     "An uncomfortable silence",
+     "어색한 침묵"
+    ]
+   ],
+   "mcq": [
+    "These shoes are really uncomfortable.",
+    "These shoes are really uncomfortably.",
+    "These shoe are really uncomfortable.",
+    "These shoes is really uncomfortable."
+   ],
+   "ans": 0,
+   "note": "uncomfortable = (몸·마음이) 불편한. 편리하지 않다는 뜻의 '불편'은 inconvenient.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "accessible",
+   "ko": "접근 가능한, 이용하기 쉬운",
+   "ex": "Wheelchair accessible",
+   "exko": "휠체어 이용 가능",
+   "use": [
+    [
+     "Easily accessible",
+     "쉽게 갈 수 있는"
+    ],
+    [
+     "Accessible to everyone",
+     "누구나 이용할 수 있는"
+    ]
+   ],
+   "mcq": [
+    "The museum is easily accessible by subway.",
+    "The museum is easily accessible with subway by.",
+    "The museum is easy accessible by subway.",
+    "The museum easily accessible by subway is."
+   ],
+   "ans": 0,
+   "note": "accessible = 가기·이용하기 쉬운. by subway. 명사 access.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "conscious",
+   "ko": "의식하는, 의식이 있는",
+   "ex": "Health-conscious",
+   "exko": "건강을 신경 쓰는",
+   "use": [
+    [
+     "Self-conscious",
+     "남의 시선을 의식하는"
+    ],
+    [
+     "Be conscious of",
+     "~을 의식하다"
+    ]
+   ],
+   "mcq": [
+    "I very conscious of how much I spend these days.",
+    "I'm very conscious for how much I spend these days.",
+    "I'm very conscious of how much I spend these days.",
+    "I'm very conscience of how much I spend these days."
+   ],
+   "ans": 2,
+   "note": "conscious of N = ~을 의식하는. self-conscious = 남 눈을 신경 쓰는. conscience(양심)와 철자 주의.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "unnecessary",
+   "ko": "불필요한",
+   "ex": "That's unnecessary.",
+   "exko": "그건 불필요해요.",
+   "use": [
+    [
+     "Unnecessary stress",
+     "쓸데없는 스트레스"
+    ],
+    [
+     "Unnecessary spending",
+     "불필요한 지출"
+    ]
+   ],
+   "mcq": [
+    "Let's skip the unnecessarily details.",
+    "Let's skipping the unnecessary details.",
+    "Let's skip unnecessary the details.",
+    "Let's skip the unnecessary details."
+   ],
+   "ans": 3,
+   "note": "unnecessary = 필요 없는, 쓸데없는. un + necessary.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "anonymous",
+   "ko": "익명의",
+   "ex": "An anonymous comment",
+   "exko": "익명 댓글",
+   "use": [
+    [
+     "Stay anonymous",
+     "익명으로 남다"
+    ],
+    [
+     "An anonymous donor",
+     "익명의 기부자"
+    ]
+   ],
+   "mcq": [
+    "The survey completely anonymous is.",
+    "The survey is completely anonymous.",
+    "The survey is complete anonymous.",
+    "The survey are completely anonymous."
+   ],
+   "ans": 1,
+   "note": "anonymous = 이름을 밝히지 않은. 부사 anonymously. 발음 '어나니머스'.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "convenient",
+   "ko": "편리한",
+   "ex": "A convenient location",
+   "exko": "편리한 위치",
+   "use": [
+    [
+     "Is that convenient for you?",
+     "그 시간 괜찮으세요?"
+    ],
+    [
+     "Convenience store",
+     "편의점"
+    ]
+   ],
+   "mcq": [
+    "What time are you convenient?",
+    "What time is convenient to you for?",
+    "What time is convenience for you?",
+    "What time is convenient for you?"
+   ],
+   "ans": 3,
+   "note": "convenient = 편리한 / (시간이) 괜찮은. 사람을 주어로 쓰지 않아요 (I'm convenient X).",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "mysterious",
+   "ko": "신비한, 알 수 없는",
+   "ex": "A mysterious noise",
+   "exko": "정체 모를 소리",
+   "use": [
+    [
+     "A mysterious man",
+     "수상한 남자"
+    ],
+    [
+     "Mysterious reasons",
+     "알 수 없는 이유"
+    ]
+   ],
+   "mcq": [
+    "He disappeared for mysteriously reasons.",
+    "He disappear for mysterious reasons last year.",
+    "He disappeared for mysterious reasons.",
+    "He disappeared by mysterious reasons for."
+   ],
+   "ans": 2,
+   "note": "mysterious = 설명하기 어렵고 신비로운. 명사 mystery.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "simultaneously",
+   "ko": "동시에",
+   "ex": "Do two things simultaneously",
+   "exko": "두 가지를 동시에 하다",
+   "use": [
+    [
+     "Happen simultaneously",
+     "동시에 일어나다"
+    ],
+    [
+     "Simultaneous translation",
+     "동시통역"
+    ]
+   ],
+   "mcq": [
+    "I can't listening and take notes simultaneously.",
+    "I can't listen and take notes simultaneously.",
+    "I can't listen and take notes at simultaneously.",
+    "I can't listen and take notes simultaneous."
+   ],
+   "ans": 1,
+   "note": "simultaneously = at the same time (동시에)의 격식어. 형용사 simultaneous.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "unfair",
+   "ko": "불공평한",
+   "ex": "That's unfair!",
+   "exko": "불공평해!",
+   "use": [
+    [
+     "Unfair treatment",
+     "부당한 대우"
+    ],
+    [
+     "An unfair advantage",
+     "부당한 이점"
+    ]
+   ],
+   "mcq": [
+    "It's unfairly to blame her for everything.",
+    "It's unfair to blame her for everything.",
+    "It's unfair blame her for everything.",
+    "It unfair to blame her for everything."
+   ],
+   "ans": 1,
+   "note": "unfair = 공정하지 않은. It's unfair to V. 반대 fair.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "realistic",
+   "ko": "현실적인",
+   "ex": "Be realistic.",
+   "exko": "현실적으로 생각해.",
+   "use": [
+    [
+     "A realistic goal",
+     "현실적인 목표"
+    ],
+    [
+     "Realistic expectations",
+     "현실적인 기대"
+    ]
+   ],
+   "mcq": [
+    "Let's setting a realistic deadline.",
+    "Let's set a realistically deadline.",
+    "Let's set realistic a deadline.",
+    "Let's set a realistic deadline."
+   ],
+   "ans": 3,
+   "note": "realistic = 현실적인, 실현 가능한. 반대 unrealistic.",
+   "wk": "2026-W50"
+  },
+  {
+   "w": "strictly",
+   "ko": "엄격히",
+   "ex": "Strictly prohibited",
+   "exko": "엄격히 금지된",
+   "use": [
+    [
+     "Strictly speaking",
+     "엄밀히 말하면"
+    ],
+    [
+     "Strictly business",
+     "순전히 일로"
+    ]
+   ],
+   "mcq": [
+    "Smoking strictly prohibited in this area is.",
+    "Smoking are strictly prohibited in this area.",
+    "Smoking is strictly prohibited in this area.",
+    "Smoking is strict prohibited in this area."
+   ],
+   "ans": 2,
+   "note": "strictly = 엄격하게. strictly speaking = 엄밀히 말하면. 형용사 strict.",
+   "wk": "2026-W50"
   }
  ]
 }
