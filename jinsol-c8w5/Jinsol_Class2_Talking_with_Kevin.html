@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jinsol · Talking with Kevin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1730;--card:#14254A;--card2:#1B3158;--line:#2C426B;--gold:#C9A432;--gold2:#E4C05C;--cream:#F4EFE3;--mute:#9AA6BF;--teal:#6FD3C4;--ink:#0B1730}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--cream);font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;padding:0 16px 120px;max-width:760px;margin:0 auto}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+header{padding:22px 0 8px}
+.brand{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:700}
+h1{font-family:Georgia,serif;font-size:30px;margin:4px 0 2px;line-height:1.15}
+.sub{color:var(--mute);font-size:14px;line-height:1.5}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.seg button{background:transparent;border:0;color:var(--mute);padding:7px 13px;font-size:13.5px;font-weight:700}
+.seg button.on{background:var(--gold);color:var(--ink)}
+.btn{background:var(--card);border:1px solid var(--line);color:var(--cream);border-radius:20px;padding:7px 13px;font-size:13.5px;font-weight:700}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-width:34px;height:32px;border-radius:16px;border:1px solid var(--line);background:transparent;color:var(--mute);font-weight:700;font-size:13px;padding:0 10px}
+.chip.done{border-color:var(--teal);color:var(--teal)}
+.hint{font-size:13px;color:var(--mute);margin:10px 0 0;line-height:1.5}
+section{margin-top:22px;scroll-margin-top:120px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
+.sh .n{font-family:Georgia,serif;color:var(--gold2);font-size:15px;font-weight:700;margin-right:6px}
+.sh h2{font-family:Georgia,serif;font-size:21px;margin:0;display:inline}
+.sh .ko{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.sh .tools{display:flex;gap:6px;flex:0 0 auto}
+.msg{display:flex;margin:8px 0}
+.msg.k{justify-content:flex-start}.msg.j{justify-content:flex-end}
+.bub{max-width:88%;border-radius:16px;padding:10px 13px}
+.k .bub{background:var(--card);border:1px solid var(--line);border-top-left-radius:4px}
+.j .bub{background:var(--card2);border:1px solid var(--gold);border-top-right-radius:4px}
+.who{font-size:10.5px;letter-spacing:2px;font-weight:700;margin-bottom:4px}
+.k .who{color:var(--teal)}.j .who{color:var(--gold)}
+.who small{letter-spacing:0;font-weight:500;color:var(--mute);margin-left:6px}
+.ln{display:flex;gap:8px;align-items:flex-start;padding:6px 0}
+.ln+.ln{border-top:1px dashed var(--line)}
+.ln .tx{flex:1;font-size:17px;line-height:1.45}
+.ln .tx .star{color:var(--gold2);font-weight:700;margin-right:3px}
+.ln .tx .note{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}
+.ln.playing .tx{color:var(--gold2)}
+.ic{flex:0 0 auto;display:flex;gap:4px}
+.ic button{width:34px;height:34px;border-radius:17px;border:1px solid var(--line);background:var(--bg);color:var(--cream);font-size:13px;padding:0}
+.ic button.rec{color:#FF8A80}.ic button.rec.on{background:#FF8A80;color:var(--ink);border-color:#FF8A80}
+.ic button.mine{color:var(--teal)}.ic button.mine[disabled]{opacity:.35}
+.or{font-size:11px;color:var(--mute);letter-spacing:1px;text-align:center;margin:2px 0}
+.practice .j .tx .inner{filter:blur(7px);user-select:none}
+.practice .j .ln.shown .tx .inner{filter:none}
+.reveal{display:none;font-size:12px;color:var(--gold2);background:transparent;border:1px solid var(--gold);border-radius:12px;padding:3px 10px;margin-top:6px}
+.practice .j .ln:not(.shown) .reveal{display:inline-block}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px;margin:10px 0}
+.card .lab{font-size:10.5px;letter-spacing:2px;color:var(--gold);font-weight:700;margin-bottom:6px}
+.card p{margin:4px 0;font-size:15px;line-height:1.5}
+.card p.ko{color:var(--mute);font-size:13.5px;margin-top:0}
+.zh{font-size:20px}
+.done-row{display:flex;justify-content:flex-end;margin-top:6px}
+.done-row button{background:transparent;border:1px solid var(--line);color:var(--mute);border-radius:16px;padding:6px 12px;font-size:13px;font-weight:700}
+.done-row button.on{border-color:var(--teal);color:var(--teal)}
+footer{margin-top:30px;color:var(--mute);font-size:12.5px;line-height:1.6}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--gold);color:var(--ink);font-weight:700;font-size:13.5px;padding:8px 14px;border-radius:18px;display:none;max-width:90%}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">JINSOL · CLASS 2 · DO ENGLISH WITH BRIAN</div>
+  <h1>Talking with Kevin</h1>
+  <div class="sub">중국 출장 전 대화 연습. 수업에서 같이 적은 문장을 Kevin과 주고받는 순서대로 모았어요. <span style="color:var(--gold2)">★</span>는 수업에서 고른 문장이에요.</div>
+</header>
+<div class="bar">
+  <div class="row">
+    <div class="seg" id="mode"><button data-v="view" class="on">보기</button><button data-v="practice">연습</button></div>
+    <div class="seg" id="speed"><button data-v="0.75">느리게</button><button data-v="1" class="on">보통</button></div>
+    <button class="btn gold" id="playAll">▶ 처음부터</button>
+    <button class="btn" id="stop">■ 정지</button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="hint" id="hint">문장 옆 ▶를 누르면 읽어 줘요. ●로 내 목소리를 녹음하고, ↺로 다시 들어 봐요.</div>
+</div>
+<main id="main"></main>
+<footer>
+  소리는 휴대폰에 들어 있는 기본 음성으로 읽어요. 인터넷이 없어도 돼요.<br>
+  장면마다 "연습했어요"를 누르면 이 휴대폰에 표시가 남아요.
+</footer>
+<div class="toast" id="toast"></div>
+<script>
+// 문장: 수업 중 Brian이 적은 그대로 (철자만 고침: Nanjing · baijiu · ChatGPT · AI). Kevin 말만 새로 씀.
+const S=[
+{t:"Welcome",ko:"처음 만났을 때",L:[
+ {w:"k",x:"Hi Jinsol, welcome to Nanjing! It's great to finally meet you in person."},
+ {w:"j",o:["Thanks for the invitation.","Thanks for the invite.","*Really appreciated of the invite."]}]},
+{t:"How You Found Us",ko:"연락하게 된 이야기",L:[
+ {w:"k",x:"So tell me, how did your company find EFORT in the first place?"},
+ {w:"j",q:["Funny story. My boss was trying to look up good robot company and your company name showed up.","He sent an e-mail first but you guys didn’t reply.","So I called the number on website directly and ask for the partnership."]},
+ {w:"k",x:"Ha, sorry about that email! I'm glad you called."}]},
+{t:"What We Want",ko:"이번 방문에서 하고 싶은 것",L:[
+ {w:"k",x:"So, what would you like to focus on during this visit?"},
+ {w:"j",o:["We would like to explore the business partnership with your company.","We would like to discuss with you about the distribution partnership for Korea.","We would like to have a tele-conference with you to talk about the contract."]},
+ {card:"frame"}]},
+{t:"About My English",ko:"영어 양해 구하기",L:[
+ {w:"k",x:"Your emails were always very clear. Your English is good!"},
+ {w:"j",o:["Honestly, I could not speak English well without ChatGPT. So I hope you could understand if my English is not clear sometimes. I study English now days. Could you wait a bit?","Honestly, my English is not good enough so I have been using ChatGPT. So I hope you could~~ I am studying English now days. Maybe you can just wait a bit."]},
+ {w:"k",x:"Your last message sounded a little different from usual."},
+ {w:"j",q:["Last minute, I used translate AI. Maybe that was the reason why it seemed awkward.","Please bear with me."]}]},
+{t:"The Factory",ko:"공장을 보고 나서",L:[
+ {w:"k",x:"So, what did you think of our factory?"},
+ {w:"j",o:["It was a privilege to visit your factory and see the technology of yours in person. I really learned a lot during this visit.","*It was great experience visiting your factory in person."]}]},
+{t:"Lunch Talk: Food",ko:"점심 스몰토크: 음식",L:[
+ {w:"j",x:"*So, what would be the best Chinese food in Nanjing that I should try?"},
+ {w:"k",x:"You have to try Nanjing salted duck. It's the most famous dish here."},
+ {w:"j",x:"What is your favorite Chinese food that I should also try? Any recommendation?"},
+ {w:"k",x:"Personally, I love hot pot. Spicy, but very good."},
+ {w:"j",x:"*When you were in Korea last time, any food that you still remember?"},
+ {w:"k",x:"Korean barbecue, for sure. And all the side dishes!"}]},
+{t:"Lunch Talk: Outside of Work",ko:"점심 스몰토크: 일 말고",L:[
+ {w:"j",x:"*Hey, you are always working 24/7. What do you do when you are not working? You’ve got any interest outside of work?"},
+ {w:"k",x:"Ha, true. On weekends, I play badminton with my son."},
+ {w:"j",x:"Since you are working all the time, is your family okay with that?"},
+ {w:"k",x:"My wife complains sometimes, but she understands."},
+ {w:"j",x:"How do you manage your stress? I sometimes just drink alone at home."},
+ {w:"k",x:"I take a long walk after work. What about you?"},
+ {w:"j",x:"If I am really stressed, I sometimes just smoke one cigarette."}]},
+{t:"Dinner",ko:"저녁 식사 끝나고",L:[
+ {w:"k",x:"I hope you enjoyed dinner tonight."},
+ {w:"j",o:["Really appreciated of the meal.","I enjoyed the food so much.","I loved the food a lot."]},
+ {card:"zh"},
+ {w:"k",x:"Don't worry about the bill. This one's on me."},
+ {w:"j",o:["Thanks for taking this. It will be on us when you come to Korea next time.","Thanks for taking this. Maybe we will buy a drink."]}]},
+{t:"Baijiu and Travel",ko:"바이주와 여행",L:[
+ {w:"j",o:["What is the best baijiu that I should drink?","What is your favorite baijiu?","What is the best food that I should eat with baijiu?"]},
+ {w:"k",x:"Try Yanghe. It's made in Jiangsu, so it's a local favorite."},
+ {w:"j",o:["What is your favorite city to travel in China?","This time, it is only 2 days but where should I go next time to travel in China?"]},
+ {w:"k",x:"Next time, go to Hangzhou. West Lake is beautiful."},
+ {w:"j",x:"What is the best place that I should visit in Nanjing?"},
+ {w:"k",x:"Go to the Confucius Temple area at night. It's very pretty."}]},
+{t:"Goodbye",ko:"헤어질 때",L:[
+ {w:"k",x:"Thank you for coming all the way to China."},
+ {w:"j",o:["We had an wonderful time during the visit.","*Appreciated for the invitation and we really learned a lot during this visit.","Really appreciated it.|Thank you보다 더 정중하게 (more respectful)"]},
+ {w:"k",x:"Have a safe trip back."},
+ {w:"j",o:["See you next time in Korea.","I hope to see you next time in Korea.","I wish to see you next time in Korea.","You better come to Korea next time. Dinner on us."]}]}
+];
+const CARDS={
+ frame:`<div class="card"><div class="lab">FRAME · 수업 메모</div>
+  <p><b>We would like to</b> = 저희는 ~~을 하고 싶습니다. 저희는 ~~에 관심이 있습니다.</p>
+  <p><b>We want to</b> = 우리는 원한다</p>
+  <p style="margin-top:10px">We would like to explore the business partnership with your company.</p><p class="ko">저희는 그쪽 회사와 파트너쉽에 대해 더 알아가 보는 것에 관심이 있습니다.</p>
+  <p>We want partnership with your company.</p><p class="ko">우리는 당신 회사와 파트너쉽을 원한다.</p>
+  <p style="margin-top:10px">We would like to discuss with you about the distribution partnership for Korea.</p>
+  <p>We would like to visit you in China.</p>
+  <p>We would like to have a tele-conference with you to talk about the contract.</p></div>`,
+ zh:`<div class="card"><div class="lab">중국어 한마디</div>
+  <div class="ln" data-zh="吃饱了"><div class="tx"><span class="zh">吃饱了</span> chī bǎo le <span class="note">츠 바오 러 (잘 먹었습니다, 배불러요)</span></div><div class="ic"><button class="say">▶</button></div></div>
+  <div class="ln" data-zh="很好"><div class="tx"><span class="zh">很好</span> hěn hǎo <span class="note">헌 하오 (very good)</span></div><div class="ic"><button class="say">▶</button></div></div></div>`
+};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const KEY="jinsol-kevin-v1";let ST={done:{},mode:"view",rate:1};
+try{const o=JSON.parse(localStorage.getItem(KEY)||"null");if(o)ST=Object.assign(ST,o);}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST));}catch(e){}};
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+let uid=0;
+function lineHTML(txt,who){const id="l"+(uid++);let star=false,note="";
+ if(txt.startsWith("*")){star=true;txt=txt.slice(1);}
+ if(txt.includes("|")){[txt,note]=txt.split("|");}
+ const speak=txt.replace(/~~/g,"").trim();
+ return `<div class="ln" id="${id}" data-who="${who}" data-say="${esc(speak)}"><div class="tx"><span class="inner">${star?'<span class="star">★</span>':''}${esc(txt)}${note?`<span class="note">${esc(note)}</span>`:''}</span>${who==="j"?'<br><button class="reveal">눌러서 보기</button>':''}</div>
+ <div class="ic"><button class="say" title="듣기">▶</button>${who==="j"?'<button class="rec" title="녹음">●</button><button class="mine" title="내 녹음" disabled>↺</button>':''}</div></div>`;}
+function render(){const m=$("#main");let h="";
+ S.forEach((sc,i)=>{h+=`<section id="s${i}"><div class="sh"><div><span class="n">${i+1}</span><h2>${esc(sc.t)}</h2><span class="ko">${sc.ko}</span></div><div class="tools"><button class="btn playScene" data-i="${i}">▶ 이어 듣기</button></div></div>`;
+  sc.L.forEach(l=>{
+   if(l.card){h+=CARDS[l.card];return;}
+   const lab=l.w==="k"?'KEVIN':'JINSOL';
+   let inner="";
+   if(l.o){inner=l.o.map(t=>lineHTML(t,l.w)).join('<div class="or">OR</div>');}
+   else if(l.q){inner=l.q.map(t=>lineHTML(t,l.w)).join('');}
+   else inner=lineHTML(l.x,l.w);
+   const tag=l.o?'<small>골라서 하나만 말해요</small>':l.q?'<small>이어서 말해요</small>':'';
+   h+=`<div class="msg ${l.w}"><div class="bub"><div class="who">${lab}${tag}</div>${inner}</div></div>`;});
+  h+=`<div class="done-row"><button class="doneBtn ${ST.done[i]?'on':''}" data-i="${i}">${ST.done[i]?'✓ 연습했어요':'연습했어요'}</button></div></section>`;});
+ m.innerHTML=h;
+ $("#chips").innerHTML=S.map((sc,i)=>`<button class="chip ${ST.done[i]?'done':''}" data-i="${i}">${i+1}</button>`).join("");
+ applyMode();}
+function applyMode(){document.body.classList.toggle("practice",ST.mode==="practice");
+ $$("#mode button").forEach(b=>b.classList.toggle("on",b.dataset.v===ST.mode));
+ $$("#speed button").forEach(b=>b.classList.toggle("on",+b.dataset.v===ST.rate));
+ $("#hint").textContent=ST.mode==="practice"?"Kevin 말을 듣고 먼저 말해 본 다음, \"눌러서 보기\"로 확인해요.":"문장 옆 ▶를 누르면 읽어 줘요. ●로 내 목소리를 녹음하고, ↺로 다시 들어 봐요.";
+ if(ST.mode==="practice")$$(".ln.shown").forEach(x=>x.classList.remove("shown"));}
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",2600);}
+// 목소리
+let V={k:null,j:null,zh:null};const synth=window.speechSynthesis;
+function pickVoices(){if(!synth)return;const vs=synth.getVoices();if(!vs.length)return;
+ const en=vs.filter(v=>/^en[-_]/i.test(v.lang));
+ const find=(names,pool)=>pool.find(v=>names.some(n=>v.name.toLowerCase().includes(n)));
+ const male=["daniel","alex","aaron","fred","arthur","rishi","oliver","tom","guy","male","david","mark","george"];
+ const female=["samantha","karen","moira","tessa","serena","victoria","allison","ava","susan","zira","jenny","female","aria","google us english"];
+ V.k=find(male,en)||en[0]||null;V.j=find(female,en.filter(v=>v!==V.k))||en.find(v=>v!==V.k)||V.k;
+ V.zh=vs.find(v=>/^zh[-_](CN|Hans)/i.test(v.lang))||vs.find(v=>/^zh/i.test(v.lang))||null;}
+if(synth){pickVoices();synth.onvoiceschanged=pickVoices;}
+let queue=[],playing=false;
+function speakEl(el){return new Promise(res=>{
+ if(!synth){toast("이 브라우저는 소리 읽기를 지원하지 않아요.");return res();}
+ const zh=el.dataset.zh;const u=new SpeechSynthesisUtterance(zh||el.dataset.say);
+ if(zh){if(V.zh){u.voice=V.zh;u.lang=V.zh.lang;}else{u.lang="zh-CN";}}
+ else{const w=el.dataset.who;u.voice=w==="k"?V.k:V.j;u.lang=(u.voice&&u.voice.lang)||"en-US";u.pitch=w==="k"?0.9:1.1;}
+ u.rate=ST.rate*(zh?0.8:1);
+ $$(".ln.playing").forEach(x=>x.classList.remove("playing"));el.classList.add("playing");
+ el.scrollIntoView({behavior:"smooth",block:"center"});
+ u.onend=u.onerror=()=>{el.classList.remove("playing");res();};synth.speak(u);});}
+async function playList(els){stopAll();playing=true;
+ for(const el of els){if(!playing)break;
+  if(ST.mode==="practice"&&el.dataset.who==="j"){await sleep(2500);if(!playing)break;el.classList.add("shown");}
+  await speakEl(el);await sleep(500);}
+ playing=false;}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function stopAll(){playing=false;if(synth)synth.cancel();$$(".ln.playing").forEach(x=>x.classList.remove("playing"));stopRec();}
+// 녹음 (마이크는 한 번만 허락받고 계속 씀)
+let mic=null,rec=null,recEl=null,chunks=[];
+function pickMime(){const c=["audio/webm;codecs=opus","audio/mp4","audio/webm","audio/ogg"];if(!window.MediaRecorder)return "";return c.find(m=>MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(m))||"";}
+async function startRec(el){if(!navigator.mediaDevices||!window.MediaRecorder){toast("이 브라우저에서는 녹음이 안 돼요.");return;}
+ stopAll();try{if(!mic)mic=await navigator.mediaDevices.getUserMedia({audio:true});}catch(e){toast("마이크 사용을 허락해 주세요.");return;}
+ const mt=pickMime();chunks=[];rec=mt?new MediaRecorder(mic,{mimeType:mt}):new MediaRecorder(mic);recEl=el;
+ rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
+ rec.onstop=()=>{const b=new Blob(chunks,{type:rec.mimeType||mt||"audio/webm"});if(el._url)URL.revokeObjectURL(el._url);el._url=URL.createObjectURL(b);
+  const mb=el.querySelector(".mine");mb.disabled=false;el.querySelector(".rec").classList.remove("on");el.querySelector(".rec").textContent="●";recEl=null;};
+ rec.start();const rb=el.querySelector(".rec");rb.classList.add("on");rb.textContent="■";toast("녹음 중이에요. ■를 누르면 멈춰요.");}
+function stopRec(){if(rec&&rec.state==="recording")rec.stop();}
+let myAudio=null;
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ const ln=b.closest(".ln");
+ if(b.classList.contains("say")&&ln){stopAll();speakEl(ln);return;}
+ if(b.classList.contains("rec")&&ln){if(recEl===ln){stopRec();}else startRec(ln);return;}
+ if(b.classList.contains("mine")&&ln&&ln._url){stopAll();if(myAudio)myAudio.pause();myAudio=new Audio(ln._url);myAudio.play();return;}
+ if(b.classList.contains("reveal")&&ln){ln.classList.add("shown");return;}
+ if(b.classList.contains("playScene")){playList($$(`#s${b.dataset.i} .ln`).filter(x=>!x.dataset.zh));return;}
+ if(b.classList.contains("doneBtn")){const i=b.dataset.i;ST.done[i]=!ST.done[i];save();b.classList.toggle("on",!!ST.done[i]);b.textContent=ST.done[i]?"✓ 연습했어요":"연습했어요";$$("#chips .chip")[i].classList.toggle("done",!!ST.done[i]);return;}
+ if(b.classList.contains("chip")){document.getElementById("s"+b.dataset.i).scrollIntoView({behavior:"smooth",block:"start"});return;}
+ if(b.parentElement&&b.parentElement.id==="mode"){ST.mode=b.dataset.v;save();stopAll();applyMode();return;}
+ if(b.parentElement&&b.parentElement.id==="speed"){ST.rate=+b.dataset.v;save();applyMode();return;}
+ if(b.id==="playAll"){playList($$("#main .ln").filter(x=>!x.dataset.zh));return;}
+ if(b.id==="stop"){stopAll();if(myAudio)myAudio.pause();return;}
+});
+render();
+</script>
+</body>
+</html>
