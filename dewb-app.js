@@ -83,7 +83,7 @@
     check();
   }
   /* ───── 30초 사용법 영상: 버튼 이름 옆 "▶ 30초" ───── */
-  var VIDS = [[/\/weekly\//,'weekly'],[/\/words\//,'words'],[/\/eod\//,'eod'],[/\/say\//,'say']];
+  var VIDS = [[/\/weekly\//,'weekly'],[/\/words\//,'words'],[/\/eod\//,'eod'],[/\/say\//,'say'],[/\/talk\/ai\.html/,'ai'],[/\/talk\//,'talk']];
   var PILL = 'display:inline-block;margin-left:6px;padding:2px 7px;border:1.5px solid #C9A227;border-radius:999px;font:700 10.5px/1.4 Pretendard,sans-serif;color:#8A6D12;background:#FDF6E3;vertical-align:middle;cursor:pointer;white-space:nowrap';
   function pill(name){
     var b = document.createElement('span');

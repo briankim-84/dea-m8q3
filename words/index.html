@@ -104,6 +104,11 @@
   .recall .k{font-size:20px;font-weight:800;color:var(--navy);}
   .recall .hint{font-family:'Nanum Pen Script';font-size:17px;color:#C3BBA6;margin-top:10px;}
   .recall .e{font-family:Georgia,serif;font-size:30px;font-weight:700;color:var(--gold);margin-top:8px;}
+  .recall .e.xe{font-family:inherit;font-size:22px;font-weight:800;line-height:1.3;}
+  .recall .e.xe .ipa{font-weight:400;font-size:14px;}
+  .recall .xex{font-size:13.5px;color:var(--navy);font-weight:600;line-height:1.55;margin-top:12px;}
+  .recall .xex span{display:block;font-size:12px;color:var(--mute);font-weight:400;margin-top:2px;}
+  .xpoint{font-size:13px;color:var(--navy);line-height:1.65;background:#FDF6E3;border-radius:10px;padding:11px 13px;margin-bottom:12px;}
 
   .done-badge{font-family:'Nanum Pen Script';font-size:21px;color:var(--ok);text-align:center;margin:8px 0;}
   .foot{margin-top:22px;font-family:'Nanum Pen Script';font-size:18px;color:#B0A78E;}
@@ -158,6 +163,7 @@ const NEW_BATCH=20;                    /* 한 번에 열리는 새 단어 수 */
 
 /* ═══════════ 상태 ═══════════ */
 let TRACK=null, ST={}, session=[], cur=null, phase=null, mcqPicked=false;
+let EOD=null, EST={}, XM={};          /* Expression of the Day: 표현 목록 / 적어 둔 날 / 샘플 화면용 임시 기록 */
 const $=id=>document.getElementById(id);
 const app=()=>$("app");
 const now=()=>Date.now();
@@ -206,6 +212,34 @@ function save(){ try{ localStorage.setItem(KEY, JSON.stringify(ST)); }catch(e){}
       localStorage.setItem("dewb:days", JSON.stringify(ds)); } }catch(e){} }
 function S(w){ return ST[w] || (ST[w]={st:0,box:0,due:0,known:false,pron:1}); }
 
+/* ═══════════ 지난 표현 (Expression of the Day에서 적어 둔 표현) ═══════════ */
+function loadEod(){
+  EST={}; if(!EOD) return;
+  if(EOD.demo){ EST={0:{done:true},1:{done:true},2:{done:true}}; return; }       /* 샘플 화면: 앞의 3일을 적은 것으로 */
+  try{ EST=JSON.parse(localStorage.getItem("dewb:eod:"+FOLDER)||"{}")||{}; }catch(e){ EST={}; }
+}
+const xKey=i=>"eod:"+i;
+function XS(i){                         /* 복습 기록. 없으면: 적은 날로부터 3일 뒤 첫 복습 */
+  if(EOD.demo) return XM[i]||(XM[i]={st:4,box:1,due:0});
+  return ST[xKey(i)] || {st:4,box:1,due:(+(EST[i]||{}).t||0)+days(BOX_DAYS[1])};
+}
+function xSave(i,s){ if(EOD.demo){ XM[i]=s; return; } ST[xKey(i)]=s; save(); }
+function xDue(){
+  if(!EOD||!EOD.days) return [];
+  const out=[];
+  EOD.days.forEach((d,i)=>{ const e=EST[i]; if(!e||!e.done) return;
+    const s=XS(i); if(s.box<4 && s.due<=now()) out.push({x:i,d}); });
+  return out;
+}
+function revJobs(q){                    /* 단어 복습 사이사이에 지난 표현을 섞음 */
+  const a=q.reviews.map(x=>({t:"rev",item:x})), b=q.xrev.map(x=>({t:"xrev",item:x}));
+  if(!b.length) return a;
+  const n=a.length+b.length, at={}, out=[];
+  b.forEach((_,j)=>{ at[Math.min(n-1,Math.floor((j+.5)*n/b.length))]=1; });
+  for(let i=0;i<n;i++) out.push(at[i]&&b.length ? b.shift() : (a.length?a.shift():b.shift()));
+  return out;
+}
+
 /* ═══════════ 큐 구성 ═══════════ */
 function buildQueues(){
   const words=TRACK.words;
@@ -221,12 +255,12 @@ function buildQueues(){
       if(news.length < NEW_BATCH) news.push(item);
     }
   }
-  return {reviews, news, locked};
+  return {reviews, news, locked, xrev:xDue()};
 }
 
 /* ═══════════ 홈 ═══════════ */
 function home(){
-  const q=buildQueues();
+  const q=buildQueues(), revN=q.reviews.length+q.xrev.length;
   const total=TRACK.words.length;
   const doneN=TRACK.words.filter(x=>S(x.w).st>=4||S(x.w).known).length;
   const masterN=TRACK.words.filter(x=>S(x.w).box>=4).length;
@@ -237,11 +271,11 @@ function home(){
     <div class="sub">${esc(TRACK.student)}님의 단어 트랙 · ${esc(TRACK.band)} 구간<br>
       매주 월요일 새 단어 20개가 열려요</div>
     <div class="stat">
-      <div class="stbox ${q.reviews.length?'hot':''}"><b>${q.reviews.length}</b><span>오늘 복습</span></div>
+      <div class="stbox ${revN?'hot':''}"><b>${revN}</b><span>오늘 복습</span></div>
       <div class="stbox"><b>${doneN}</b><span>익힌 단어 / ${total}</span></div>
       <div class="stbox"><b>${masterN}</b><span>완전히 내 것</span></div>
     </div>
-    <button class="btn gold" id="go">${q.reviews.length? "복습부터 시작" : "새 단어 배우기"}</button>
+    <button class="btn gold" id="go">${revN? "복습부터 시작" : "새 단어 배우기"}</button>
     <div class="small">원하는 만큼 이어서 할 수 있어요. 중간에 멈춰도 진행은 저장됩니다.</div>
     <button class="btn ghost" id="dict" style="margin-top:9px">📖 내 단어장</button>
     ${doneN>0?`<button class="btn ghost" id="fp" style="margin-top:9px">🔁 자유 연습 — 익힌 단어 훑어보기</button>`:""}
@@ -256,6 +290,7 @@ function home(){
       <p><b>복습</b> — 완료한 단어는 <b>3일 → 7일 → 14일</b> 뒤에 다시 나와요.
       한국어 뜻을 보고 영어를 소리 내어 떠올린 뒤 탭해서 확인하세요.
       4번 연속 기억하면 그 단어는 완전히 내 것! 🎓</p>
+      ${EOD?`<p><b>표현 복습</b> — Expression of the Day에서 적어 둔 표현도 3일 뒤부터 복습에 같이 나와요.</p>`:""}
       <p><b>수업과 연결</b> — 이번 주 단어들이 다음 수업에 자연스럽게 등장해요. 어디서 나오는지 찾아보세요 😉</p>
     </div>`;
   $("howT").addEventListener("click",()=>{
@@ -263,8 +298,7 @@ function home(){
     h.style.display=on?"block":"none";
     $("howT").textContent="어떻게 하는 건가요? "+(on?"▴":"▾");
   });
-  $("go").addEventListener("click",()=>{ session=[...q.reviews.map(x=>({t:"rev",item:x})),
-                                                   ...q.news.map(x=>({t:"new",item:x}))];
+  $("go").addEventListener("click",()=>{ session=[...revJobs(q), ...q.news.map(x=>({t:"new",item:x}))];
                                           next(); });
   $("dict").addEventListener("click",dictView);
   const fp=$("fp");
@@ -279,12 +313,13 @@ function home(){
 function next(){
   if(!session.length){
     const q=buildQueues();
-    if(q.reviews.length||q.news.length){
-      session=[...q.reviews.map(x=>({t:"rev",item:x})), ...q.news.map(x=>({t:"new",item:x}))];
+    if(q.reviews.length||q.xrev.length||q.news.length){
+      session=[...revJobs(q), ...q.news.map(x=>({t:"new",item:x}))];
     }
   }
   const job=session.shift();
   if(!job){ home(); return; }
+  if(job.t==="xrev"){ xReviewView(job.item); return; }
   cur=job.item;
   if(job.t==="rev") reviewView();
   else { const s=S(cur.w); phase=Math.max(1,s.st+1); stageView(); }
@@ -623,6 +658,57 @@ function reviewView(){
   });
 }
 
+/* ═══════════ 지난 표현 복습 ═══════════ */
+const xSay=t=>say(String(t).replace(/~ing/g," ").replace(/~/g," ").replace(/\s+/g," ").trim(),.9);   /* 빈칸 표시(~)는 읽지 않음 */
+function xReviewView(it){
+  const d=it.d, ex=(d.ex&&d.ex[0])||null;
+  let revealed=false;
+  app().innerHTML=shell(`
+    <div class="recall" id="rc">
+      <div class="k">${esc(d.ko)}</div>
+      <div class="hint" id="hint">영어로 뭐였죠? 소리 내어 말한 뒤 탭해서 확인 ↻</div>
+      <div class="e xe" id="en" style="display:none">${esc(d.expr)}${d.ipa?`<div class="ipa" style="margin-top:4px">${esc(d.ipa)}</div>`:""}</div>
+      ${ex?`<div class="xex" id="exx" style="display:none">${esc(ex[0])}<span>${esc(ex[1])}</span></div>`:""}
+    </div>
+    <div class="row2" id="grade" style="display:none">
+      <button class="btn ghost" id="miss">Not yet</button>
+      <button class="btn pri" id="hit">Got it!</button>
+    </div>`,"REVIEW · Expression of the Day");
+  bindBack();
+  $("rc").addEventListener("click",()=>{
+    if(revealed) return; revealed=true;
+    $("en").style.display="block"; $("hint").style.display="none"; if($("exx")) $("exx").style.display="block";
+    $("grade").style.display="flex";
+    xSay(d.expr);
+  });
+  $("hit").addEventListener("click",()=>{
+    const s=Object.assign({},XS(it.x));
+    s.box=Math.min(4,s.box+1);
+    s.due = s.box>=4 ? 8640000000000000 : now()+days(BOX_DAYS[s.box]);
+    xSave(it.x,s); next();
+  });
+  $("miss").addEventListener("click",()=>{
+    const s=Object.assign({},XS(it.x));
+    s.box=1; s.due=now()+days(1);
+    xSave(it.x,s); xAgainView(it);                  /* 바로 다시 보기 */
+  });
+}
+function xAgainView(it){
+  const d=it.d;
+  app().innerHTML=shell(`
+    <div class="word" style="font-size:25px;font-family:inherit;font-weight:800">${esc(d.expr)}</div>
+    ${d.ipa?`<div class="ipa">${esc(d.ipa)}</div>`:""}
+    <div class="komean">${esc(d.ko)}</div>
+    <div class="center" style="margin-bottom:12px"><button class="speak" id="xsp">🔊 듣기</button></div>
+    ${d.point?`<div class="xpoint">${esc(d.point)}</div>`:""}
+    ${(d.ex||[]).map(e=>`<div class="card"><div class="en">${esc(e[0])}${sspk(e[0])}</div><div class="ko">${esc(e[1])}</div></div>`).join("")}
+    <button class="btn pri" id="nx">계속하기 →</button>`,"REVIEW · Expression of the Day");
+  bindBack(); bindSay();
+  $("xsp").addEventListener("click",()=>xSay(d.expr));
+  $("nx").addEventListener("click",next);
+  window.scrollTo(0,0);
+}
+
 /* ═══════════ 공통 ═══════════ */
 function hl(sen){
   const re=new RegExp("("+cur.w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"[a-z]*)","i");
@@ -638,6 +724,7 @@ function bindTTS(){
 /* ═══════════ 시작 ═══════════ */
 (async()=>{
   if(!FOLDER){ app().innerHTML='<div class="loading">학생 정보가 없어요. 허브에서 들어와 주세요. ✎</div>'; return; }
+  const eodP=fetch(`../eod/${FOLDER}.json?t=`+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);   /* Expression of the Day를 하는 학생만 있음 */
   try{
     const r=await fetch(`tracks/${FOLDER}.json?t=`+Date.now());
     if(!r.ok) throw 0;
@@ -647,7 +734,8 @@ function bindTTS(){
     app().innerHTML='<div class="loading">단어 트랙이 아직 준비 중이에요. 곧 만나요! ✎</div>'; return;
   }
   try{ if(window.DEWBSync) await window.DEWBSync.ready; }catch(e){}
-  load(); home();
+  try{ const e=await eodP; if(e && Array.isArray(e.days)) EOD=e; }catch(e){}
+  load(); loadEod(); home();
 })();
 </script>
 </body>

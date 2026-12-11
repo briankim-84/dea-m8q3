@@ -294,6 +294,10 @@ function calc(st, rec, tracks, today, wdays){
     words={ total:wk.length, done:wk.filter(x=>ok(x.w)).length, left:wk.filter(x=>!ok(x.w)).map(x=>x.w),
       all:tk.words.filter(x=>ok(x.w)).length,
       due:tk.words.filter(x=>{ const s=S(x.w); return !s.known&&s.st>=4&&s.box<4&&s.due<=now&&(!x.wk||x.wk<=WEEK); }).length };
+    const ev=pj(rec,"dewb:eod:"+f)||{};                 /* 지난 표현(Expression of the Day) 복습도 같이 셈 */
+    for(const i in ev){ if(!ev[i]||!ev[i].done) continue;
+      const s=stw["eod:"+i]||{box:1,due:(+ev[i].t||0)+3*86400000};
+      if(s.box<4&&s.due<=now) words.due++; }
   }
   /* Weekly Quiz: 학생별 새 기록 우선, 없으면 예전 점수만 */
   const wq=(pj(rec,"dewb:wq:"+f)||{})[WEEK]||{}, old=mixed ? {} : (pj(rec,"dewb:quiz:"+WEEK)||{});
@@ -302,7 +306,7 @@ function calc(st, rec, tracks, today, wdays){
     if(wq[lv]) quiz[lv]=wq[lv];
     else if(old[lv]!=null) quiz[lv]={s:+old[lv], n:5, old:true};
   }
-  /* AI 실전 대화 + 상황 연습 */
+  /* AI 실전 대화 + Pick & Shadow */
   const scenes=CHARS.map(([c,n])=>[n, Object.keys(pj(rec,"dewb:talk:"+f+":"+c)||{}).length]);
   let lives=pj(rec,"dewb:livelog:"+f)||[], liveWk=lives.filter(x=>wdays.includes(kstDay(x.at))).length, liveOld=false;
   const lv0=mixed ? null : pj(rec,"dewb:live");
@@ -343,7 +347,7 @@ function wordsCell(x){
 }
 function talkCell(x){
   const l=x.lives[x.lives.length-1];
-  return `<b>${x.liveWk}회</b> <span class="small">이번 주 실전 대화</span><div class="small">상황 연습 ${x.sceneN}/80${l&&l.m?` · 최근 미션 ${l.d}/${l.m}`:""}</div>`;
+  return `<b>${x.liveWk}회</b> <span class="small">이번 주 실전 대화</span><div class="small">Pick &amp; Shadow ${x.sceneN}/80${l&&l.m?` · 최근 미션 ${l.d}/${l.m}`:""}</div>`;
 }
 function toolCell(x){
   const one=(n,a)=>`${n} <b>${a[0]}</b><span class="small"> · 30일 ${a[1]}</span>`;
@@ -391,8 +395,8 @@ function detail(x){
                             : `<div class="muted">이번 주 단어를 모두 끝냈어요.</div>`;
   }
   /* 실전 대화 */
-  h+=`<h3>AI 실전 대화 · 상황 연습</h3>`;
-  h+=`<div class="small" style="margin-bottom:4px">상황 연습 — 캐릭터별로 끝낸 장면</div><div class="chips" style="margin-bottom:8px">${x.scenes.map(([n,c])=>`<span>${n} <b>${c}/10</b></span>`).join("")}</div>`;
+  h+=`<h3>AI 실전 대화 · Pick &amp; Shadow</h3>`;
+  h+=`<div class="small" style="margin-bottom:4px">Pick &amp; Shadow — 캐릭터별로 끝낸 장면</div><div class="chips" style="margin-bottom:8px">${x.scenes.map(([n,c])=>`<span>${n} <b>${c}/10</b></span>`).join("")}</div>`;
   if(x.lives.length){
     h+=`<div class="small" style="margin-bottom:4px">${x.liveOld?"마지막 실전 대화 (예전 기록은 마지막 1건만 남아 있어요)":"최근 실전 대화"}</div>`;
     h+=x.lives.slice(-8).reverse().map(l=>`<div>${l.at?md(kstDay(l.at))+"("+dow(kstDay(l.at))+")":""} · <b>${esc(l.n||l.c||"")}</b> · ${esc(l.t||"")} · ${l.m?`미션 <b>${l.d}/${l.m}</b>`:""}</div>`).join("");
@@ -445,7 +449,7 @@ async function renderProgress(){
   </div>`).join("");
   h+=`<div class="pnote">· 학생 줄을 누르면 Challenge에 쓴 답, 틀린 문제, 실전 대화 진행, 날짜별 접속 횟수가 펼쳐져요.<br>
     · 하루 접속 횟수, 퀴즈에 쓴 답, L&amp;S Movie · Swipe &amp; Shadow 횟수(허브에서 그 버튼을 누른 횟수)는 이 기능을 올린 날부터 쌓여요. 그 전 날짜는 활동한 흔적(●)과 점수만 보여요.<br>
-    · 마지막 접속이 7일 넘은 학생과 기록이 없는 학생은 빨간색이에요. '기록 없음'은 11월 중순(기록 백업을 넣은 때)부터 퀴즈·단어·상황 연습을 한 기록이 없는 학생이에요. 그동안은 허브만 열어 본 건 남지 않았고, 이 기능을 올린 뒤부터는 허브만 열어도 접속으로 셉니다.<br>
+    · 마지막 접속이 7일 넘은 학생과 기록이 없는 학생은 빨간색이에요. '기록 없음'은 11월 중순(기록 백업을 넣은 때)부터 퀴즈·단어·Pick &amp; Shadow를 한 기록이 없는 학생이에요. 그동안은 허브만 열어 본 건 남지 않았고, 이 기능을 올린 뒤부터는 허브만 열어도 접속으로 셉니다.<br>
     · '다음 접속부터 기록'은 예전에 Brian 기기로 허브를 열어 봐서 기록이 섞인 학생이에요. 학생이 다음에 들어올 때부터 정확히 셉니다.</div>`;
   $("app").innerHTML=h;
   document.querySelectorAll(".phead").forEach(el=>el.addEventListener("click",()=>{

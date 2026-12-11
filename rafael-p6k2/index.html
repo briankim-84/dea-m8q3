@@ -211,6 +211,12 @@
         set("mw", doneW+"/"+base.length, wLeft===0);
         rN=tk.words.filter(x=>{const s=S(x.w);
           return !s.known && s.st>=4 && s.box<4 && s.due<=Date.now() && (!x.wk||x.wk<=WK);}).length;
+        try{                                        /* 지난 표현(Expression of the Day) 복습도 같이 셈 */
+          const ev=JSON.parse(localStorage.getItem("dewb:eod:"+FOLDER)||"{}")||{};
+          for(const i in ev){ if(!ev[i]||!ev[i].done) continue;
+            const s=st["eod:"+i]||{box:1,due:(+ev[i].t||0)+3*86400000};
+            if(s.box<4 && s.due<=Date.now()) rN++; }
+        }catch(e){}
         set("mr", rN===0?"✓ 0개":rN+"개", rN===0);
       }else{ $("mw").style.display="none"; $("mr").style.display="none"; }
     }catch(e){ $("mw").style.display="none"; $("mr").style.display="none"; }
