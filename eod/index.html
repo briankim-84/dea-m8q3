@@ -338,7 +338,9 @@ async function teacherView(){
   const t=todayIdx(), n=DATA.days.length;
   let done=0; for(let i=0;i<n;i++) if(srv[i]&&srv[i].done) done++;
   const fmt=ms=>new Intl.DateTimeFormat("ko-KR",{timeZone:"Asia/Seoul",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}).format(new Date(ms));
+  const tback=/\/teacher\//.test(document.referrer) ? document.referrer : "../teacher/?tab=eod";
   app().innerHTML=`
+    <a class="back" href="${esc(tback)}">← 진도 체크로</a>
     <div class="eyebrow">Brian 확인용 ✎</div>
     <h1><u>${esc(DATA.student)} · Expression of the Day</u></h1>
     <div class="sub">${dateOf(0)} 시작 · ${n}일 · 지금까지 ${done}일 적음. 학생이 칸에 적어 둔 문장이에요.</div>

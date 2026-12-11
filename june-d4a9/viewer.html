@@ -38,7 +38,8 @@
 <script>
 const P=new URLSearchParams(location.search);
 const FILE=P.get("f")||"";
-const FROM=P.get("from")==="notes" ? "notes.html" : "after.html";
+const FROM=P.get("from")==="notes" ? "notes.html" : P.get("from")==="hub" ? "./" : "after.html";
+if(FROM==="./") document.getElementById("back").textContent="← 오늘 할 일로";
 document.getElementById("ttl").textContent=decodeURIComponent(FILE);
 document.getElementById("back").addEventListener("click",()=>{ location.href=FROM; });
 

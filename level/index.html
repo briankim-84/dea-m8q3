@@ -25,6 +25,8 @@
   #app{width:100%;max-width:440px;height:100dvh;display:flex;flex-direction:column;
     padding:calc(14px + env(safe-area-inset-top)) 20px calc(18px + env(safe-area-inset-bottom));}
   .scroll{overflow-y:auto;-webkit-overflow-scrolling:touch;}
+  .hubback{flex:none;align-self:flex-start;display:none;font-size:13px;color:var(--dim);text-decoration:none;padding:0 0 10px;}
+  #app > section{flex:1 1 0;min-height:0;height:auto;}
 
   /* ── 공통 ── */
   .eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--gold);
@@ -131,6 +133,7 @@
 </head>
 <body>
 <div id="app">
+  <a class="hubback" id="hubback">← 오늘 할 일로</a>
 
   <!-- 인트로 -->
   <section id="intro">
@@ -1722,6 +1725,12 @@ document.addEventListener("click",e=>{
   sw.classList.add("on"); drawPara(sw.dataset.m);
 });
 reset(); show("intro");
+/* 허브에서 들어왔으면 돌아가는 링크를 보여 줌 */
+try{
+  const isHub=u=>{ try{ const x=new URL(u); return x.origin===location.origin && /\/[a-z]+-[a-z0-9]{4}\/(index\.html)?$/.test(x.pathname); }catch(e){ return false; } };
+  let hub=isHub(document.referrer) ? document.referrer : sessionStorage.getItem("dewb:hubref");
+  if(hub && isHub(hub)){ sessionStorage.setItem("dewb:hubref",hub); const a=$("hubback"); a.href=hub; a.style.display="block"; }
+}catch(e){}
 </script>
 </body>
 </html>

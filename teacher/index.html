@@ -16,6 +16,7 @@
   .sheet{background:var(--paper);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:26px 26px 34px;}
   .eyebrow{font-family:'Nanum Pen Script';font-size:20px;color:#B0A78E;}
   h1{font-family:'Nanum Pen Script';font-size:36px;line-height:1.1;}
+  .back{display:inline-block;font-size:13px;color:#8A8268;text-decoration:none;margin-bottom:8px;}
   h1 u{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px;}
   .weeknav{display:flex;align-items:center;gap:10px;margin:14px 0 16px;flex-wrap:wrap;}
   .weeknav button{border:1.5px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font-family:inherit;font-size:14px;cursor:pointer;color:var(--navy);}
@@ -112,6 +113,7 @@
 </head>
 <body>
 <div class="wrap"><div class="sheet">
+  <a class="back" href="../brian-demo/">← 샘플 허브로</a>
   <div class="eyebrow">Brian 확인용 ✎</div>
   <h1><u>학생 진도 · 주간 콘텐츠</u></h1>
   <div class="weeknav">
@@ -238,7 +240,7 @@ async function renderEod(){
   try{ const r=await getJSON("roster.json"); if(r.eod&&r.eod.length) list=r.eod; }catch(e){}
   if(TAB!=="eod") return;
   $("app").innerHTML=`<div class="linklist">`+list.map(s=>
-    `<a href="../eod/?s=${esc(s.f)}&view=brian" target="_blank">${esc(s.n)} · Expression of the Day<span>적은 문장 보기 · 녹음 듣기 · Feedback 보내기</span></a>`).join("")+`</div>`;
+    `<a href="../eod/?s=${esc(s.f)}&view=brian">${esc(s.n)} · Expression of the Day<span>적은 문장 보기 · 녹음 듣기 · Feedback 보내기</span></a>`).join("")+`</div>`;
 }
 
 
@@ -411,7 +413,7 @@ function detail(x){
     h+=`<h3>EXPRESSION OF THE DAY · ${n}일 적음</h3>`;
     h+=ks.slice(0,5).map(i=>`<div class="ans"><div class="qq">${i+1}일 차${E&&E.days&&E.days[i]?" · "+esc(E.days[i].expr):""}</div>
       <div class="typed">${x.eod[i].draft?esc(x.eod[i].draft):`<span class="muted">문장 없이 체크만 함</span>`}${x.eod[i].done?"":` <span class="small">(쓰는 중)</span>`}</div></div>`).join("");
-    h+=`<div><a href="../eod/?s=${esc(x.f)}&view=brian" target="_blank">전체 날짜 보기</a></div>`; }
+    h+=`<div><a href="../eod/?s=${esc(x.f)}&view=brian">전체 날짜 보기</a></div>`; }
   return h;
 }
 
