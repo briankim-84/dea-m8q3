@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>영어로 뭐라고 하지? · Do English with Brian</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1A2E4C; --gold:#C9A432; --gold-l:#E3C368;
+    --paper:#FFFEF8; --line:#DCE4EE; --margin:#F2B8B8;
+    --ok:#2E7D5B; --no:#B4453C; --mute:#9B937E;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  body{font-family:'Pretendard',sans-serif;background:#CFC9BA;display:flex;justify-content:center;
+       min-height:100vh;padding:18px 0 40px;}
+  .note{width:100%;max-width:420px;margin:0 12px;background:var(--paper);border-radius:4px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);position:relative;overflow:hidden;min-height:640px;
+    background-image:repeating-linear-gradient(transparent,transparent 31px,var(--line) 31px,var(--line) 32px);
+    padding:40px 22px 34px 52px;}
+  .note::before{content:'';position:absolute;left:38px;top:0;bottom:0;width:1px;background:var(--margin);}
+  .holes i{position:absolute;left:11px;width:12px;height:12px;border-radius:50%;
+    background:#CFC9BA;box-shadow:inset 0 1px 2px rgba(0,0,0,.3);}
+  .tab{position:absolute;top:0;right:20px;background:var(--gold);color:#fff;font-size:10px;
+    letter-spacing:2px;font-weight:700;padding:10px 9px 12px;border-radius:0 0 6px 6px;writing-mode:vertical-rl;}
+  .back{font-family:'Nanum Pen Script';font-size:18px;color:#B0A78E;background:none;border:none;
+    cursor:pointer;display:block;margin-bottom:4px;padding:0;text-decoration:none;}
+  .eyebrow{font-family:'Nanum Pen Script';font-size:19px;color:#B0A78E;}
+  h1{font-family:'Nanum Pen Script';font-size:32px;color:var(--navy);line-height:1.15;margin-bottom:2px;padding-right:30px;}
+  h1 u{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px;}
+  .sub{font-size:12px;color:var(--mute);margin-bottom:14px;line-height:1.5;}
+  .loading{font-family:'Nanum Pen Script';font-size:20px;color:var(--mute);padding:60px 0;text-align:center;}
+
+  .kw{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:20px 16px 16px;text-align:center;margin-bottom:12px;box-shadow:0 2px 0 #E9E3D2;}
+  .kw .lab{font-size:12px;color:var(--mute);font-weight:600;}
+  .kw .word{font-size:34px;font-weight:800;color:var(--navy);line-height:1.2;margin:6px 0 2px;word-break:keep-all;}
+  .kw .q{font-size:14px;color:#8A7B4B;font-weight:600;}
+  .tease{margin-top:14px;background:#FBEFEE;border:1px solid #F0CFCB;border-radius:10px;padding:9px 12px;font-size:13px;color:var(--navy);text-align:left;line-height:1.45;}
+  .tease b{color:var(--no);font-size:15px;margin-right:6px;}
+  .sits{margin:4px 0 14px;}
+  .sits div{font-size:14px;color:var(--navy);padding:5px 0;display:flex;gap:9px;align-items:center;}
+  .sits div.ok{color:var(--ok);} .sits div.ag{color:var(--no);}
+  .sits i{font-style:normal;width:20px;text-align:center;}
+  .sits em{font-style:normal;margin-left:auto;font-size:11.5px;font-weight:700;}
+
+  .btn{display:block;width:100%;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:10px;
+    padding:13px 10px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;margin-bottom:8px;}
+  .btn.pri{background:var(--navy);color:#fff;}
+  .btn.gold{border-color:var(--gold);color:#8A6D12;background:#FDF6E3;}
+  .row{display:flex;gap:10px;} .row .btn{flex:1;}
+  .btn.got{background:var(--ok);border-color:var(--ok);color:#fff;}
+
+  .bars{display:flex;gap:5px;margin:8px 0 18px;}
+  .bars i{flex:1;height:5px;border-radius:3px;background:#E9E3D2;}
+  .bars i.on{background:var(--gold);}
+  .qcard{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:26px 16px 24px;text-align:center;margin-bottom:12px;
+    box-shadow:0 2px 0 #E9E3D2;min-height:290px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;}
+  .qcard.open{cursor:default;}
+  .qcard .lab{font-size:12.5px;color:var(--gold);font-weight:800;letter-spacing:.3px;}
+  .qcard .emo{font-size:50px;line-height:1.2;margin:14px 0 8px;}
+  .qcard .ko{font-size:25px;font-weight:800;color:var(--navy);line-height:1.3;word-break:keep-all;}
+  .qcard.open .ko{font-size:17px;font-weight:700;color:#8A7B4B;}
+  .qcard .hint{font-size:12.5px;color:var(--mute);margin-top:16px;line-height:1.55;}
+  .qcard .en{font-size:25px;font-weight:800;color:var(--navy);line-height:1.3;margin-top:12px;}
+  .spks{display:flex;gap:8px;justify-content:center;margin-top:14px;}
+  .spk{border:1.5px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:5px 13px;font-family:inherit;font-size:13px;cursor:pointer;}
+  .count{text-align:center;font-size:12px;color:var(--mute);margin-top:2px;}
+
+  .endc{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:22px 16px 14px;margin-bottom:12px;box-shadow:0 2px 0 #E9E3D2;}
+  .endc .clap{font-size:40px;text-align:center;line-height:1.2;}
+  .endc .t{font-size:19px;font-weight:800;color:var(--navy);text-align:center;margin:6px 0 12px;word-break:keep-all;}
+  .endc .li{display:flex;gap:10px;align-items:baseline;border-bottom:1px dashed var(--line);padding:9px 2px;font-size:14.5px;color:var(--navy);line-height:1.4;}
+  .endc .li span{flex:1;} .endc .li em{font-style:normal;font-size:12px;font-weight:700;color:var(--ok);}
+  .endc .li em.ag{color:var(--no);}
+  .endc .nt{font-size:12px;color:var(--mute);margin-top:10px;}
+
+  .grid{display:flex;flex-wrap:wrap;gap:7px;margin:6px 0 14px;}
+  .chip{border:1.5px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:6px 12px;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer;}
+  .chip.done{background:#E9F5EF;border-color:#BFE0CF;color:var(--ok);}
+  .chip.today{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-l);}
+  .foot{font-family:'Nanum Pen Script';font-size:17px;color:#B0A78E;margin-top:22px;}
+  .foot b{color:var(--gold);}
+</style>
+<script src="../dewb-sync.js"></script>
+</head>
+<body>
+<div class="note">
+  <div class="holes"><i style="top:58px"></i><i style="top:210px"></i><i style="top:362px"></i><i style="top:514px"></i></div>
+  <div class="tab">SAY IT</div>
+  <div id="app"><div class="loading">불러오는 중… ✎</div></div>
+  <div class="foot">As always, <b>English with Brian</b> ✍</div>
+</div>
+
+<script>
+const P=new URLSearchParams(location.search);
+const FOLDER=(P.get("s")||"").replace(/[^a-z0-9-]/g,"");
+const KEY="dewb:say:"+FOLDER;
+const START="2026-12-12", OPEN_HOUR=8, AGAIN_DAYS=3;
+const $=id=>document.getElementById(id);
+const app=()=>$("app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let DATA=[], ST={}, EP=0, RUN=null;      /* RUN = {cards:[{ep,i}], at, open, res:[], review} */
+
+/* 날짜: 매일 오전 8시(한국 시간)에 다음 키워드 */
+function kstToday(){
+  const t=new Date(Date.now()-OPEN_HOUR*3600000);
+  return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(t);
+}
+const dnum=s=>{ const [y,m,d]=s.split("-").map(Number); return Math.round(Date.UTC(y,m-1,d)/86400000); };
+const todayEp=()=>{ const n=dnum(kstToday())-dnum(START); return ((n%DATA.length)+DATA.length)%DATA.length; };
+
+/* 기록: { "키워드번호:상황번호": {g:1|0, t} } — g=1 Got it, g=0 Not yet */
+function load(){ try{ ST=JSON.parse(localStorage.getItem(KEY)||"{}")||{}; }catch(e){ ST={}; } }
+function save(){ if(!FOLDER) return; try{ localStorage.setItem(KEY, JSON.stringify(ST)); }catch(e){} }
+const kk=(ep,i)=>DATA[ep].id+":"+i;
+const epDone=ep=>DATA[ep].items.every((_,i)=>ST[kk(ep,i)]);
+function dueList(){
+  const now=Date.now(), out=[];
+  DATA.forEach((d,ep)=>d.items.forEach((_,i)=>{ const r=ST[kk(ep,i)]; if(r&&r.g===0&&now-(r.t||0)>=AGAIN_DAYS*86400000) out.push({ep,i}); }));
+  return out;
+}
+
+/* 발음 듣기 */
+let VOICE=null;
+function pickVoice(){
+  try{
+    const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));
+    const pref=[/Samantha/i,/Google US English/i,/Aria/i,/Jenny/i,/Ava/i,/Allison/i,/Zira/i];
+    for(const r of pref){ const v=vs.find(x=>r.test(x.name)); if(v) return VOICE=v; }
+    VOICE=vs[0]||null;
+  }catch(e){}
+}
+try{ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; }catch(e){}
+function say(text, slow){
+  try{
+    const S=window.speechSynthesis; if(!S) return;
+    if(S.speaking||S.pending) S.cancel();
+    try{ S.resume(); }catch(e){}
+    const u=new SpeechSynthesisUtterance(String(text)); u.lang="en-US"; if(VOICE) u.voice=VOICE;
+    u.rate=slow?.6:.9; window.__utt=u;
+    S.speak(u);
+  }catch(e){}
+}
+
+/* ① 키워드 화면 */
+function home(){
+  RUN=null;
+  const d=DATA[EP], isToday=(EP===todayEp()), done=epDone(EP), due=dueList();
+  app().innerHTML=`
+    <a class="back" href="${FOLDER?"../"+FOLDER+"/":"../"}">← 오늘 할 일로</a>
+    <div class="eyebrow">Do English with Brian ✎</div>
+    <h1><u>영어로 뭐라고 하지?</u></h1>
+    <div class="sub">알 듯 말 듯한 그 말, 영어로. 매일 오전 8시에 새 말이 열려요.</div>
+    <div class="kw">
+      <div class="lab">${isToday?"오늘의 말":"골라 본 말"}</div>
+      <div class="word">${esc(d.k)}</div>
+      <div class="q">영어로 뭐라고 하지?</div>
+      ${d.w?`<div class="tease"><b>${esc(d.w)}</b>${esc(d.n||"")}</div>`:""}
+    </div>
+    <div class="sits">${d.items.map((it,i)=>{ const r=ST[kk(EP,i)];
+      return `<div class="${r?(r.g?"ok":"ag"):""}"><i>${esc(it.e||"·")}</i>${esc(it.l)}${r?`<em>${r.g?"✓":"Again"}</em>`:""}</div>`; }).join("")}</div>
+    <button class="btn pri" id="go">${done?"다시 해 보기":d.items.length+"가지 상황, 시작"}</button>
+    ${due.length?`<button class="btn gold" id="rev">Again ${due.length}개 다시 보기</button>`:""}
+    <button class="btn" id="more">다른 말 더 해 보기</button>`;
+  $("go").addEventListener("click",()=>start(DATA[EP].items.map((_,i)=>({ep:EP,i})), false));
+  if($("rev")) $("rev").addEventListener("click",()=>start(dueList(), true));
+  $("more").addEventListener("click",list);
+  window.scrollTo(0,0);
+}
+
+/* ②③ 상황 카드 */
+function start(cards, review){ if(!cards.length) return home(); RUN={cards, at:0, open:false, res:[], review}; card(); }
+function card(){
+  const c=RUN.cards[RUN.at], d=DATA[c.ep], it=d.items[c.i], n=RUN.cards.length;
+  app().innerHTML=`
+    <button class="back" id="bk">← ${RUN.review?"Again":esc(d.k)}</button>
+    <div class="bars">${RUN.cards.map((_,i)=>`<i class="${i<=RUN.at?"on":""}"></i>`).join("")}</div>
+    <div class="qcard ${RUN.open?"open":""}" id="qc">
+      <div class="lab">${esc(it.l)}</div>
+      <div class="emo">${esc(it.e||"")}</div>
+      <div class="ko">${esc(it.ko)}</div>
+      ${RUN.open
+        ? `<div class="en">${esc(it.en)}</div>
+           <div class="spks"><button class="spk" id="sp1">🔊 듣기</button><button class="spk" id="sp2">🐢 천천히</button></div>`
+        : `<div class="hint">영어로 먼저 말해 보고,<br>눌러서 확인 ↻</div>`}
+    </div>
+    ${RUN.open?`<div class="row"><button class="btn" id="no">Not yet</button><button class="btn got" id="ok">Got it!</button></div>`:""}
+    <div class="count">${RUN.at+1} / ${n}</div>`;
+  $("bk").addEventListener("click",home);
+  if(!RUN.open){
+    $("qc").addEventListener("click",()=>{ RUN.open=true; card(); say(it.en,false); });
+  }else{
+    $("sp1").addEventListener("click",()=>say(it.en,false));
+    $("sp2").addEventListener("click",()=>say(it.en,true));
+    const ans=g=>{ ST[kk(c.ep,c.i)]={g, t:Date.now()}; save(); RUN.res.push(g); RUN.at++; RUN.open=false;
+      if(RUN.at>=n){ try{ window.DEWBSync && window.DEWBSync.push(); }catch(e){} end(); } else card(); };
+    $("no").addEventListener("click",()=>ans(0));
+    $("ok").addEventListener("click",()=>ans(1));
+  }
+  window.scrollTo(0,0);
+}
+
+/* ④ 끝 */
+function end(){
+  const cards=RUN.cards, res=RUN.res, ag=res.filter(g=>!g).length, review=RUN.review;
+  const title=review ? `Again ${cards.length}개 끝!` : `“${esc(DATA[EP].k)}” ${cards.length}가지 끝!`;
+  app().innerHTML=`
+    <a class="back" href="${FOLDER?"../"+FOLDER+"/":"../"}">← 오늘 할 일로</a>
+    <div class="eyebrow">Do English with Brian ✎</div>
+    <h1><u>영어로 뭐라고 하지?</u></h1>
+    <div class="endc">
+      <div class="clap">👏</div>
+      <div class="t">${title}</div>
+      ${cards.map((c,i)=>`<div class="li"><span>${esc(DATA[c.ep].items[c.i].en)}</span><em class="${res[i]?"":"ag"}">${res[i]?"✓":"Again"}</em></div>`).join("")}
+      ${ag?`<div class="nt">Again ${ag}개는 ${AGAIN_DAYS}일 뒤에 다시 나와요.</div>`:""}
+    </div>
+    <button class="btn" id="more">다른 말 더 해 보기</button>`;
+  $("more").addEventListener("click",list);
+  RUN=null; window.scrollTo(0,0);
+}
+
+/* 다른 말 고르기 */
+function list(){
+  const t=todayEp(), n=DATA.filter((_,ep)=>epDone(ep)).length;
+  app().innerHTML=`
+    <button class="back" id="bk">← 돌아가기</button>
+    <div class="eyebrow">Do English with Brian ✎</div>
+    <h1><u>영어로 뭐라고 하지?</u></h1>
+    <div class="sub">${DATA.length}개 중 ${n}개 해 봤어요.</div>
+    <div class="grid">${DATA.map((d,ep)=>`<button class="chip ${epDone(ep)?"done":""} ${ep===t?"today":""}" data-ep="${ep}">${esc(d.k)}${epDone(ep)?" ✓":""}</button>`).join("")}</div>`;
+  $("bk").addEventListener("click",home);
+  app().querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{ EP=+b.dataset.ep; home(); }));
+  window.scrollTo(0,0);
+}
+
+(async function(){
+  try{
+    DATA=await (await fetch("data.json?v=1",{cache:"no-cache"})).json();
+    load(); EP=todayEp();
+    const k=P.get("k"); if(k){ const i=DATA.findIndex(d=>d.id===k); if(i>=0) EP=i; }
+    home();
+  }catch(e){ app().innerHTML='<div class="loading">불러오지 못했어요. 잠시 후 다시 열어 주세요.</div>'; }
+})();
+</script>
+</body>
+</html>

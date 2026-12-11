@@ -75,7 +75,7 @@
         for (y in b) q[y] = (q[y] == null) ? b[y] : Math.max(+q[y], +b[y]);
         return q;
       }
-      if (/^dewb:qprog:/.test(k)){            /* 퀴즈 이어 하기: 레벨별 최신 */
+      if (/^dewb:(qprog|say):/.test(k)){      /* 퀴즈 이어 하기·영어로 뭐라고 하지: 항목별 최신 */
         var p = {}, z;
         for (z in a) p[z] = a[z];
         for (z in b) if (!p[z] || (b[z] && (b[z].t||0) > (p[z].t||0))) p[z] = b[z];
@@ -246,7 +246,7 @@
     rawSet.call(LS, k, JSON.stringify(arr));
   }
   var TOOLS = [[/dea-shadow/i,'ls'],[/ss-x7q2m9/i,'ss'],[/\/weekly\//,'wq'],[/\/words\//,'mw'],[/\/talk\//,'talk'],
-               [/\/eod\//,'eod'],[/\/level\//,'level'],[/IAS_Script/i,'ias'],[/Map_Card/i,'map'],
+               [/\/eod\//,'eod'],[/\/say\//,'say'],[/\/level\//,'level'],[/IAS_Script/i,'ias'],[/Map_Card/i,'map'],
                [/interview\.html/i,'iv'],[/writing\.html/i,'fd'],[/almostright\.html/i,'ar'],
                [/notes\.html/i,'notes'],[/after\.html/i,'after'],[/foryou\.html/i,'jfy']];
   document.addEventListener('click', function(ev){   /* 허브의 '오늘 할 일' 버튼을 누른 횟수 */
