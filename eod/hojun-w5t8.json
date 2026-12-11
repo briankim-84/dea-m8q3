@@ -1,0 +1,217 @@
+{
+ "student": "Hojun",
+ "folder": "hojun-w5t8",
+ "start": "2026-12-12",
+ "days": [
+  {
+   "expr": "I might as well ~",
+   "ipa": "/aɪ maɪt əz wɛl/",
+   "ko": "어차피 ~하는 게 낫겠어요",
+   "point": "더 나은 선택이 없어서 '그럴 바엔 이게 낫다'고 할 때. 뒤에 동사원형.",
+   "ex": [
+    [
+     "The bus isn't coming. I might as well walk.",
+     "버스가 안 오네요. 그냥 걷는 게 낫겠어요."
+    ],
+    [
+     "We're already here. We might as well eat.",
+     "이미 왔으니 그냥 먹고 가죠."
+    ],
+    [
+     "I'm awake anyway, so I might as well start working.",
+     "어차피 깼으니 일이나 시작해야겠어요."
+    ]
+   ],
+   "try": "'어차피 이렇게 된 거' 하고 정한 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I can't help ~ing",
+   "ipa": "/aɪ kænt hɛlp/",
+   "ko": "자꾸 ~하게 돼요",
+   "point": "참으려 해도 저절로 하게 될 때. help 뒤에 ~ing.",
+   "ex": [
+    [
+     "I can't help checking my phone.",
+     "자꾸 휴대폰을 보게 돼요."
+    ],
+    [
+     "She couldn't help laughing.",
+     "그녀는 웃음을 참을 수 없었어요."
+    ],
+    [
+     "I can't help worrying about him.",
+     "그가 자꾸 걱정돼요."
+    ]
+   ],
+   "try": "안 하려 해도 자꾸 하게 되는 것을 말해 보세요."
+  },
+  {
+   "expr": "I'm having a hard time ~ing",
+   "ipa": "/aɪm ˈhævɪŋ ə hɑːrd taɪm/",
+   "ko": "~하느라 애먹고 있어요",
+   "point": "뭔가가 잘 안 돼서 힘들 때. time 뒤에 바로 ~ing.",
+   "ex": [
+    [
+     "I'm having a hard time falling asleep.",
+     "잠드는 게 힘들어요."
+    ],
+    [
+     "He's having a hard time finding a job.",
+     "그는 일자리 구하느라 애먹고 있어요."
+    ],
+    [
+     "I had a hard time understanding his accent.",
+     "그의 억양을 알아듣느라 애먹었어요."
+    ]
+   ],
+   "try": "요즘 잘 안 돼서 애먹는 일을 말해 보세요."
+  },
+  {
+   "expr": "It's not worth ~ing",
+   "ipa": "/ɪts nɑːt wɜːrθ/",
+   "ko": "~할 만한 가치가 없어요",
+   "point": "들이는 시간·돈·노력에 비해 얻는 게 없을 때. worth 뒤에 ~ing.",
+   "ex": [
+    [
+     "It's not worth waiting in line for an hour.",
+     "한 시간 줄 설 만한 가치는 없어요."
+    ],
+    [
+     "It's not worth fixing. Just buy a new one.",
+     "고칠 가치가 없어요. 그냥 새로 사세요."
+    ],
+    [
+     "Is it worth reading?",
+     "읽을 만해요?"
+    ]
+   ],
+   "try": "굳이 할 필요 없다고 생각하는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'd rather ~ than ~",
+   "ipa": "/aɪd ˈræðər ðæn/",
+   "ko": "~하느니 차라리 ~할래요",
+   "point": "둘 중 더 원하는 쪽을 말할 때. rather와 than 뒤에 모두 동사원형.",
+   "ex": [
+    [
+     "I'd rather cook than order again.",
+     "또 시키느니 차라리 요리할래요."
+    ],
+    [
+     "I'd rather stay home than go out in this rain.",
+     "이 비에 나가느니 집에 있을래요."
+    ],
+    [
+     "I'd rather not talk about it.",
+     "그 얘기는 안 하는 게 좋겠어요."
+    ]
+   ],
+   "try": "둘 중 내가 더 하고 싶은 쪽을 말해 보세요."
+  },
+  {
+   "expr": "There's no point in ~ing",
+   "ipa": "/ðɛrz noʊ pɔɪnt ɪn/",
+   "ko": "~해 봤자 소용없어요",
+   "point": "해도 달라질 게 없을 때. in 뒤에 ~ing.",
+   "ex": [
+    [
+     "There's no point in arguing with him.",
+     "그와 다퉈 봤자 소용없어요."
+    ],
+    [
+     "There's no point in waiting any longer.",
+     "더 기다려 봤자 소용없어요."
+    ],
+    [
+     "There's no point in worrying about it now.",
+     "지금 걱정해 봤자 소용없어요."
+    ]
+   ],
+   "try": "해 봤자 소용없다고 느낀 일을 말해 보세요."
+  },
+  {
+   "expr": "I keep ~ing",
+   "ipa": "/aɪ kiːp/",
+   "ko": "자꾸 ~하게 돼요, 계속 ~해요",
+   "point": "같은 일이 반복될 때. keep 뒤에 ~ing.",
+   "ex": [
+    [
+     "I keep forgetting her name.",
+     "그녀 이름을 자꾸 잊어버려요."
+    ],
+    [
+     "He keeps asking the same question.",
+     "그는 같은 질문을 계속 해요."
+    ],
+    [
+     "I keep losing my umbrella.",
+     "우산을 자꾸 잃어버려요."
+    ]
+   ],
+   "try": "요즘 자꾸 반복하는 실수나 습관을 말해 보세요."
+  },
+  {
+   "expr": "I have a feeling (that) ~",
+   "ipa": "/aɪ hæv ə ˈfiːlɪŋ/",
+   "ko": "~일 것 같은 느낌이 들어요",
+   "point": "근거는 없지만 그럴 것 같을 때. 뒤에 문장을 그대로 붙여요.",
+   "ex": [
+    [
+     "I have a feeling it's going to rain.",
+     "비가 올 것 같은 느낌이에요."
+    ],
+    [
+     "I have a feeling she already knows.",
+     "그녀가 이미 아는 것 같아요."
+    ],
+    [
+     "I had a feeling you'd say that.",
+     "그렇게 말할 줄 알았어요."
+    ]
+   ],
+   "try": "왠지 그럴 것 같다고 느끼는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm running out of ~",
+   "ipa": "/aɪm ˈrʌnɪŋ aʊt əv/",
+   "ko": "~이 다 떨어져 가요",
+   "point": "시간, 돈, 물건, 아이디어가 거의 바닥날 때. of 뒤에 명사.",
+   "ex": [
+    [
+     "I'm running out of ideas.",
+     "아이디어가 바닥나고 있어요."
+    ],
+    [
+     "We're running out of time.",
+     "시간이 얼마 안 남았어요."
+    ],
+    [
+     "We ran out of milk.",
+     "우유가 다 떨어졌어요."
+    ]
+   ],
+   "try": "지금 다 떨어져 가는 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm in the middle of ~ing",
+   "ipa": "/aɪm ɪn ðə ˈmɪdl əv/",
+   "ko": "한창 ~하는 중이에요",
+   "point": "뭔가를 하는 도중이라 끊기 어려울 때. of 뒤에 ~ing나 명사.",
+   "ex": [
+    [
+     "I'm in the middle of cooking dinner.",
+     "한창 저녁 하는 중이에요."
+    ],
+    [
+     "Can I call you back? I'm in the middle of a meeting.",
+     "다시 전화해도 될까요? 회의 중이에요."
+    ],
+    [
+     "She left in the middle of the movie.",
+     "그녀는 영화 중간에 나갔어요."
+    ]
+   ],
+   "try": "방해받았을 때 하고 있던 일을 넣어 말해 보세요."
+  }
+ ]
+}

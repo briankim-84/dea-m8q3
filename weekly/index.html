@@ -193,7 +193,7 @@ const PKEY=()=> "dewb:qprog:"+(DATA&&DATA.week?DATA.week:"x");
 let PROG={};
 function loadProg(){ try{ PROG=JSON.parse(localStorage.getItem(PKEY())||"{}")||{}; }catch(e){ PROG={}; } }
 function saveProg(i){ if(!S||!S.lv) return;
-  PROG[S.lv]={i:(i==null?S.i:i), phase:S.phase, score:S.score, wrong:S.wrong, t:Date.now()};
+  PROG[S.lv]={i:(i==null?S.i:i), phase:S.phase, score:S.score, wrong:S.wrong, ans:S.ans||[], t:Date.now()};
   try{ localStorage.setItem(PKEY(), JSON.stringify(PROG)); }catch(e){} }
 function clearProg(lv){ PROG[lv]=null; try{ localStorage.setItem(PKEY(), JSON.stringify(PROG)); }catch(e){} }
 function progAt(p){ return p ? (p.phase==="card" ? p.i+1 : 5+Math.min(p.i,5)) : 0; }
@@ -202,6 +202,17 @@ function saveDone(){ try{ localStorage.setItem(DKEY(), JSON.stringify(DONE)); }c
     let ds=JSON.parse(localStorage.getItem("dewb:days")||"[]");
     if(!ds.includes(t)){ ds.push(t); if(ds.length>90) ds=ds.slice(-90);
       localStorage.setItem("dewb:days", JSON.stringify(ds)); } }catch(e){} }
+/* 학생별 기록 (Brian 진도 확인용): 레벨별 최고 점수 + 처음 푼 답 + 마지막으로 푼 답 */
+function saveStudent(){
+  try{
+    const sid=(window.DEWBSync&&window.DEWBSync.sid)||""; if(!sid||!DATA||!DATA.week) return;
+    const k="dewb:wq:"+sid; let o={}; try{ o=JSON.parse(localStorage.getItem(k)||"{}")||{}; }catch(e){}
+    const w=o[DATA.week]||(o[DATA.week]={}), p=w[S.lv], now=Date.now(), ans=(S.ans||[]).slice(0,5);
+    w[S.lv] = p ? {s:Math.max(+p.s||0,S.score), n:5, tries:(+p.tries||1)+1, t:now, s1:p.s1, t1:p.t1, ans:p.ans||[], ans2:ans}
+                : {s:S.score, n:5, tries:1, t:now, s1:S.score, t1:now, ans:ans};
+    localStorage.setItem(k, JSON.stringify(o));
+  }catch(e){}
+}
 const app=()=>document.getElementById("app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
@@ -291,7 +302,7 @@ function startLevel(lv){
     document.getElementById("bk").addEventListener("click",homeView);
     document.getElementById("restart").addEventListener("click",()=>{ clearProg(lv); freshLevel(lv); });
     document.getElementById("resume").addEventListener("click",()=>{
-      S={lv, i:p.i, phase:p.phase, score:p.score||0, wrong:p.wrong||[], answered:false};
+      S={lv, i:p.i, phase:p.phase, score:p.score||0, wrong:p.wrong||[], ans:p.ans||[], answered:false};
       if(S.phase==="card") cardView();
       else if(S.i>=5) resultView();
       else quizView();
@@ -301,7 +312,7 @@ function startLevel(lv){
   freshLevel(lv);
 }
 function freshLevel(lv){
-  S={lv, i:0, phase:"card", score:0, wrong:[], answered:false};
+  S={lv, i:0, phase:"card", score:0, wrong:[], ans:[], answered:false};
   cardView();
 }
 
@@ -373,6 +384,7 @@ function norm(s){
 function pick(n){
   if(S.answered) return; S.answered=true;
   const q=DATA.levels[S.lv].quiz[S.i], ok=(n===q.answer);
+  (S.ans=S.ans||[])[S.i]=n;                       /* 고른 보기 번호 */
   app().querySelectorAll(".opt").forEach(b=>{
     b.disabled=true;
     const k=+b.dataset.n;
@@ -387,6 +399,7 @@ function check(val){
   S.answered=true;
   const q=DATA.levels[S.lv].quiz[S.i];
   const ok=q.accept.some(a=>norm(a)===norm(val));
+  (S.ans=S.ans||[])[S.i]={a:String(val).trim().slice(0,120), ok:ok};   /* 직접 쓴 답 */
   const ti=document.getElementById("ti");
   ti.disabled=true; ti.classList.add(ok?"ok":"no");
   document.getElementById("chk").remove();
@@ -413,7 +426,7 @@ function after(ok, answer, q){
 
 function resultView(){
   beep("fin");
-  DONE[S.lv]=S.score; saveDone(); clearProg(S.lv);
+  DONE[S.lv]=S.score; saveDone(); saveStudent(); clearProg(S.lv);
   try{ if(DATA && DATA.week) localStorage.setItem("dewb:quizdone", DATA.week); }catch(e){}
   const m = S.score===5 ? "완벽해요! 다음 레벨도 도전해볼까요?"
           : S.score>=4 ? "좋아요! 거의 다 맞혔어요."

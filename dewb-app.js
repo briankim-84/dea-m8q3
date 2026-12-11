@@ -1,0 +1,84 @@
+/*! DEWB 알림 켜기 — dewb-app.js (2026-12)
+ *  허브의 '오늘 할 일' 목록 위에 Notifications 줄을 넣는다. 켜면 이 기기로 새 자료 알림이 온다.
+ *  dewb-sync.js가 허브 화면에서만 불러온다.
+ */
+(function(){
+  'use strict';
+  var API = 'https://dewb-talk.khbk0901.workers.dev', ROOT = '/dea-m8q3/';
+  var VAPID = 'BBU0c9uHjkjI5o5JVMK2CjZzuS9EokgTdULnfRP7e6QA8AfwZX1HCeyfp-hBsOrpDB4H36TrH868eUTaIx-WUfw';
+  var SID = window.DEWBSync && window.DEWBSync.sid;
+  if (!SID) return;
+  function start(){
+    var first = document.querySelector('a.todo');
+    if (!first || document.getElementById('dewb-noti')) return;
+    var ua = navigator.userAgent || '';
+    var iOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    var can = ('serviceWorker' in navigator) && ('PushManager' in window) && ('Notification' in window);
+
+    var box = document.createElement('div');
+    box.id = 'dewb-noti';
+    box.style.cssText = 'display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid #E4DCC8;border-radius:12px;padding:11px 13px;margin:14px 0 4px;font-family:inherit';
+    box.innerHTML = '<span style="font-size:20px">🔔</span>'
+      + '<span style="flex:1;font-size:13px;line-height:1.45;color:#1B2A4A"><b style="font-size:14px">Notifications</b><br><span id="dewb-noti-d" style="color:#8A8168"></span></span>'
+      + '<button id="dewb-noti-b" type="button" style="border:none;border-radius:999px;padding:7px 13px;font-family:inherit;font-size:12.5px;font-weight:700;white-space:nowrap;cursor:pointer"></button>';
+    first.parentNode.insertBefore(box, first);
+    var D = document.getElementById('dewb-noti-d'), B = document.getElementById('dewb-noti-b');
+    function show(desc, btn, on){
+      D.textContent = desc;
+      if (!btn){ B.style.display = 'none'; }
+      else { B.style.display = ''; B.textContent = btn; B.style.background = on ? '#E9F5EF' : '#1B2A4A'; B.style.color = on ? '#2E7D5B' : '#fff'; }
+      box.style.borderColor = (btn && !on) ? '#C9A227' : '#E4DCC8';
+    }
+    function post(path, body){
+      return fetch(API + path, { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(body) }).then(function(r){ return r.json(); });
+    }
+    function u8(s){ s = s.replace(/-/g, '+').replace(/_/g, '/'); var raw = atob(s), a = new Uint8Array(raw.length); for (var i = 0; i < raw.length; i++) a[i] = raw.charCodeAt(i); return a; }
+
+    if (!can){
+      if (iOS && !standalone) show("아이폰은 공유 버튼 → '홈 화면에 추가' 후, 그 아이콘으로 열어서 켤 수 있어요", '');
+      else show('이 화면에서는 켤 수 없어요. Safari나 Chrome으로 열어 주세요', '');
+      return;
+    }
+    var OFF = '새 자료 알림 받기', ON = '새 자료가 올라오면 이 기기로 알려 드려요';
+    var state = 'off', busy = false;
+    function paint(){
+      if (Notification.permission === 'denied'){ show('알림이 막혀 있어요. 휴대폰 설정에서 이 사이트 알림을 허용해 주세요', ''); return; }
+      if (state === 'on') show(ON, '켜짐 ✓', true); else show(OFF, '켜기', false);
+    }
+    function reg(){ return navigator.serviceWorker.register(ROOT + 'sw.js', { scope: ROOT }).then(function(){ return navigator.serviceWorker.ready; }); }
+    function check(){
+      if (Notification.permission !== 'granted'){ paint(); return; }
+      navigator.serviceWorker.getRegistration(ROOT).then(function(r){ return r ? r.pushManager.getSubscription() : null; }).then(function(sub){
+        state = sub ? 'on' : 'off'; paint();
+        if (sub){                                 /* 서버 기록과 맞춰 둠 (하루 한 번) */
+          var k = 'dewb:seen:push:' + SID, day = new Date().toISOString().slice(0, 10);
+          try{ if (localStorage.getItem(k) !== day){ localStorage.setItem(k, day); post('/push/sub', { sid:SID, sub:sub.toJSON() }).catch(function(){}); } }catch(e){}
+        }
+      }).catch(paint);
+    }
+    function turnOn(){
+      return Notification.requestPermission().then(function(p){
+        if (p !== 'granted'){ paint(); return; }
+        return reg().then(function(r){ return r.pushManager.subscribe({ userVisibleOnly:true, applicationServerKey:u8(VAPID) }); })
+          .then(function(sub){ return post('/push/sub', { sid:SID, sub:sub.toJSON() }); })
+          .then(function(j){ if (j && j.ok){ state = 'on'; paint(); post('/push/test', { sid:SID }).catch(function(){}); } else throw 0; });
+      });
+    }
+    function turnOff(){
+      return navigator.serviceWorker.getRegistration(ROOT).then(function(r){ return r ? r.pushManager.getSubscription() : null; }).then(function(sub){
+        if (!sub){ state = 'off'; paint(); return; }
+        var j = sub.toJSON();
+        return sub.unsubscribe().then(function(){ return post('/push/sub', { sid:SID, sub:j, off:true }).catch(function(){}); }).then(function(){ state = 'off'; paint(); });
+      });
+    }
+    B.addEventListener('click', function(){
+      if (busy) return; busy = true; B.textContent = '…';
+      var failed = false;
+      (state === 'on' ? turnOff() : turnOn()).catch(function(){ failed = true; })
+        .then(function(){ busy = false; paint(); if (failed) D.textContent = '켜지 못했어요. 잠시 후 다시 눌러 주세요'; });
+    });
+    check();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();

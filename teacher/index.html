@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Brian 확인용 · 주간 콘텐츠</title>
+<title>Brian 확인용 · 진도와 주간 콘텐츠</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
 <style>
@@ -12,7 +12,7 @@
     --paper:#FFFEF8; --line:#DCE4EE; --ok:#2E7D5B; --no:#B4453C; --mute:#8C8571; --soft:#F6F2E6; }
   *{margin:0;padding:0;box-sizing:border-box;}
   body{font-family:'Pretendard',sans-serif;background:#CFC9BA;color:var(--navy);padding:18px 0 48px;}
-  .wrap{max-width:960px;margin:0 auto;padding:0 16px;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 16px;}
   .sheet{background:var(--paper);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:26px 26px 34px;}
   .eyebrow{font-family:'Nanum Pen Script';font-size:20px;color:#B0A78E;}
   h1{font-family:'Nanum Pen Script';font-size:36px;line-height:1.1;}
@@ -59,19 +59,68 @@
   .none{font-size:13px;color:var(--mute);margin-top:14px;}
   .linklist a{display:block;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;color:var(--navy);text-decoration:none;font-weight:700;}
   .linklist a span{display:block;font-size:12.5px;color:var(--mute);font-weight:500;margin-top:3px;}
+
+  /* ── 학생 진도 ── */
+  .pbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+  .pbar .sum{font-size:13.5px;color:var(--navy2);margin-right:auto;line-height:1.6;}
+  .pbar .sum b.red{color:var(--no);}
+  .pbar button{border:1.5px solid var(--line);background:#fff;border-radius:8px;padding:6px 11px;font-family:inherit;font-size:13px;cursor:pointer;color:var(--navy);}
+  .pbar button.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-l);font-weight:700;}
+  .prow{background:#fff;border:1.5px solid var(--line);border-radius:10px;margin-bottom:7px;overflow:hidden;}
+  .prow.red{border-color:#E3A9A3;background:#FFF6F5;}
+  .phead,.pcols{display:grid;grid-template-columns:92px 104px 178px 118px 138px 150px minmax(0,1fr);gap:10px;}
+  .phead{align-items:center;padding:10px 12px;cursor:pointer;font-size:13px;line-height:1.45;}
+  .pcols{padding:0 13px 6px;font-size:11.5px;font-weight:700;color:var(--mute);}
+  .phead .nm{font-size:15px;font-weight:800;}
+  .prow.red .nm{color:var(--no);}
+  .phead .lab{display:none;font-size:11px;font-weight:700;color:var(--mute);margin-right:6px;}
+  .badge{display:inline-block;font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;white-space:nowrap;}
+  .badge.red{background:var(--no);color:#fff;} .badge.ok{background:#E9F5EF;color:var(--ok);} .badge.dim{background:var(--soft);color:var(--navy2);}
+  .muted{color:var(--mute);} .small{font-size:11.5px;color:var(--mute);}
+  .wkc{display:flex;gap:3px;}
+  .wkc i{font-style:normal;width:22px;text-align:center;border-radius:5px;background:var(--soft);font-size:11.5px;padding:2px 0 1px;color:var(--mute);line-height:1.25;}
+  .wkc i u{display:block;text-decoration:none;font-size:9px;color:#B0A78E;}
+  .wkc i.on{background:#E9F5EF;color:var(--ok);font-weight:800;} .wkc i.hi{background:var(--ok);color:#fff;font-weight:800;}
+  .wkc i.hi u{color:#CFE8DC;}
+  .wkc i.fut{background:transparent;color:#D5CFC0;} .wkc i.td{box-shadow:inset 0 0 0 1.5px var(--gold);}
+  .lvs{display:flex;gap:4px;flex-wrap:wrap;}
+  .lvs span{font-size:12px;border-radius:5px;padding:2px 6px;background:var(--soft);color:var(--mute);white-space:nowrap;}
+  .lvs span.d{background:#E9F5EF;color:var(--ok);font-weight:700;}
+  .pdet{border-top:1px dashed var(--line);padding:12px 14px 14px;background:#FFFDF6;font-size:13px;line-height:1.6;}
+  .pdet h3{font-size:12px;letter-spacing:1px;color:var(--gold);margin:16px 0 6px;} .pdet h3:first-child{margin-top:0;}
+  .pdet .ans{background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:6px;}
+  .pdet .ans .qq{font-weight:700;}
+  .pdet .ans .typed{margin-top:3px;} .pdet .ans .typed b.x{color:var(--no);} .pdet .ans .typed b.o{color:var(--ok);}
+  .pdet .ans .cor{font-size:12.5px;color:var(--ok);}
+  .pdet a{color:var(--navy2);}
+  .daybars{display:flex;gap:4px;align-items:flex-end;flex-wrap:wrap;}
+  .daybars div{width:38px;text-align:center;font-size:10.5px;color:var(--mute);line-height:1.3;}
+  .daybars div b{display:block;border-radius:5px;background:var(--soft);color:var(--mute);font-size:13px;padding:5px 0;margin-bottom:3px;}
+  .daybars div b.on{background:var(--ok);color:#fff;} .daybars div b.act{background:#E9F5EF;color:var(--ok);}
+  .chips{display:flex;flex-wrap:wrap;gap:5px;}
+  .chips span{font-size:12.5px;border:1.5px solid var(--line);border-radius:999px;padding:2px 10px;background:#fff;}
+  .chips span b{color:var(--navy2);}
+  .pnote{font-size:12px;color:var(--mute);margin-top:12px;line-height:1.7;}
+  @media (max-width:1020px){
+    .pcols{display:none;}
+    .phead{grid-template-columns:1fr 1fr;gap:8px 12px;}
+    .phead > div:first-child{grid-column:1/-1;}
+    .phead .lab{display:inline;}
+  }
   @media (max-width:640px){ .sheet{padding:20px 14px 28px;} td.p{display:none;} th.p{display:none;} }
 </style>
 </head>
 <body>
 <div class="wrap"><div class="sheet">
   <div class="eyebrow">Brian 확인용 ✎</div>
-  <h1><u>주간 콘텐츠 확인</u></h1>
+  <h1><u>학생 진도 · 주간 콘텐츠</u></h1>
   <div class="weeknav">
     <button id="prev">◀ 이전 주</button>
     <span class="wk" id="wk">…</span><span class="lbl" id="lbl"></span>
     <button id="next">다음 주 ▶</button>
   </div>
   <div class="tabs">
+    <button data-t="progress">학생 진도</button>
     <button data-t="quiz" class="on">Weekly Quiz</button>
     <button data-t="words">My Words</button>
     <button data-t="eod">Expression of the Day</button>
@@ -112,7 +161,7 @@ async function loadTracks(){
   if(!list){ try{ list=(await getJSON("roster.json")).tracks; }catch(e){ list=[]; } }
   try{ IPA=await getJSON("../words/ipa.json"); }catch(e){}
   const out=await Promise.all(list.map(f=>getJSON("../words/tracks/"+f+".json").then(d=>({f,d})).catch(()=>null)));
-  TRACKS=out.filter(Boolean);
+  TRACKS=out.filter(x=>x && x.f!=="brian-demo");          /* 샘플 허브는 학생 목록에서 제외 */
   return TRACKS;
 }
 
@@ -126,6 +175,7 @@ async function loadWeek(wk){
 
 function render(){
   document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===TAB));
+  if(TAB==="progress") return renderProgress();
   if(TAB==="quiz") return renderQuiz();
   if(TAB==="words") return renderWords();
   renderEod();
@@ -183,10 +233,225 @@ async function renderWords(){
   document.querySelectorAll(".gchip").forEach(b=>b.addEventListener("click",()=>{ GSEL=b.dataset.g; renderWords(); }));
 }
 
-function renderEod(){
-  $("app").innerHTML=`<div class="linklist">
-    <a href="../eod/?s=june-d4a9&view=brian" target="_blank">June · Expression of the Day<span>날짜별 체크 여부와 써 둔 문장 보기</span></a>
-  </div>`;
+async function renderEod(){
+  let list=[{f:"june-d4a9",n:"June"}];
+  try{ const r=await getJSON("roster.json"); if(r.eod&&r.eod.length) list=r.eod; }catch(e){}
+  if(TAB!=="eod") return;
+  $("app").innerHTML=`<div class="linklist">`+list.map(s=>
+    `<a href="../eod/?s=${esc(s.f)}&view=brian" target="_blank">${esc(s.n)} · Expression of the Day<span>적은 문장 보기 · 녹음 듣기 · Feedback 보내기</span></a>`).join("")+`</div>`;
+}
+
+
+/* ═══════════ 학생 진도 ═══════════ */
+const API="https://dewb-talk.khbk0901.workers.dev";
+const CHARS=[["maya","Maya"],["james","James"],["priya","Priya"],["marcus","Marcus"],["grace","Grace"],["daniel","Daniel"],["sofia","Sofia"],["tom","Tom"]];
+const TOOLN={ls:"L&S Movie",ss:"Swipe & Shadow",wq:"Weekly Quiz",mw:"My Words",talk:"상황 연습",eod:"Expression of the Day",level:"단어 레벨",
+  notes:"Class Notes",after:"After Class",map:"영어 지도",iv:"Interview Practice",fd:"First Draft",ar:"Almost Right",ias:"IAS Script",jfy:"Just for you"};
+let ROSTER=null, REPORT=null, PSORT="name", POPEN=null, EODS={};
+const kstDay=ts=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(ts));
+const dnum=s=>{ const [y,m,d]=s.split("-").map(Number); return Math.round(Date.UTC(y,m-1,d)/86400000); };
+const md=s=>{ const [,m,d]=s.split("-").map(Number); return m+"/"+d; };
+const dow=s=>"일월화수목금토"[new Date(dnum(s)*86400000).getUTCDay()];
+function weekDates(wk){
+  const [y,w]=wk.split("-W").map(Number), j4=new Date(Date.UTC(y,0,4));
+  const mon=Date.UTC(y,0,4)-((j4.getUTCDay()+6)%7)*86400000+(w-1)*7*86400000;
+  return Array.from({length:7},(_,i)=>new Date(mon+i*86400000).toISOString().slice(0,10));
+}
+function pj(rec,k){ try{ const v=rec[k]; return v==null?null:JSON.parse(v); }catch(e){ return null; } }
+
+async function loadReport(){
+  if(!ROSTER) ROSTER=await getJSON("roster.json");
+  const r=await fetch(API+"/report",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({sids:ROSTER.students.map(s=>s.f)})});
+  if(!r.ok) throw "net";
+  REPORT=await r.json(); return REPORT;
+}
+
+/* 학생 한 명의 기록을 화면용 값으로 정리 */
+function calc(st, rec, tracks, today, wdays){
+  const f=st.f, now=Date.now();
+  const log=pj(rec,"dewb:log:"+f)||{}, D=log.d||{};
+  const cnt=(day,field)=>{ const x=D[day]||{}; let n=0; for(const dev in x) n+=(+x[dev][field]||0); return n; };
+  const range=(days,field)=>days.reduce((a,d)=>a+cnt(d,field),0);
+  /* Brian 기기로 여러 학생 허브를 열었던 시절의 기록이 섞인 학생: 학생 구분이 없는 예전 기록(활동한 날·퀴즈 점수·실전 대화)은 쓰지 않는다 */
+  const mixed=Object.keys(rec).some(k=>{ const m=k.match(/^dewb:(?:words|talk|eod|phrases|writing):([a-z]+-[a-z0-9]{4})/); return m && m[1]!==f; });
+  const actDays=mixed ? [] : (pj(rec,"dewb:days")||[]);
+  /* 마지막 접속: 접속 기록이 있으면 그 시각, 없으면 예전 '활동한 날' 기록 */
+  let lastDay=null, lastTs=+log.last||0;
+  if(lastTs) lastDay=kstDay(lastTs);
+  const oldMax=actDays.slice().sort().pop()||null;
+  if(oldMax && (!lastDay || oldMax>lastDay)){ lastDay=oldMax; lastTs=0; }
+  const gap = lastDay ? dnum(today)-dnum(lastDay) : null;
+  const d30=Array.from({length:30},(_,i)=>new Date((dnum(today)-i)*86400000).toISOString().slice(0,10));
+  /* My Words */
+  const tk=(tracks.find(t=>t.f===f)||{}).d;
+  let words=null;
+  if(tk){
+    const stw=pj(rec,"dewb:words:"+f)||{};
+    const S=w=>stw[w]||{st:0,box:0,due:0,known:false};
+    const ok=w=>{ const s=S(w); return s.st>=4||s.known; };
+    const wk=tk.words.filter(x=>x.wk===WEEK);
+    words={ total:wk.length, done:wk.filter(x=>ok(x.w)).length, left:wk.filter(x=>!ok(x.w)).map(x=>x.w),
+      all:tk.words.filter(x=>ok(x.w)).length,
+      due:tk.words.filter(x=>{ const s=S(x.w); return !s.known&&s.st>=4&&s.box<4&&s.due<=now&&(!x.wk||x.wk<=WEEK); }).length };
+  }
+  /* Weekly Quiz: 학생별 새 기록 우선, 없으면 예전 점수만 */
+  const wq=(pj(rec,"dewb:wq:"+f)||{})[WEEK]||{}, old=mixed ? {} : (pj(rec,"dewb:quiz:"+WEEK)||{});
+  const quiz={};
+  for(const lv of ["warmup","intermediate","challenge"]){
+    if(wq[lv]) quiz[lv]=wq[lv];
+    else if(old[lv]!=null) quiz[lv]={s:+old[lv], n:5, old:true};
+  }
+  /* AI 실전 대화 + 상황 연습 */
+  const scenes=CHARS.map(([c,n])=>[n, Object.keys(pj(rec,"dewb:talk:"+f+":"+c)||{}).length]);
+  let lives=pj(rec,"dewb:livelog:"+f)||[], liveWk=lives.filter(x=>wdays.includes(kstDay(x.at))).length, liveOld=false;
+  const lv0=mixed ? null : pj(rec,"dewb:live");
+  if(!lives.length && lv0 && lv0.last){ liveOld=true;
+    if(lv0.week===WEEK) liveWk=+lv0.n||0;
+    lives=[{c:lv0.last.char,n:lv0.last.name,t:lv0.last.title,d:lv0.last.done,m:lv0.last.total,at:lv0.last.at}]; }
+  const tools={}; for(const k in TOOLN){ const n=range(d30,k); if(n) tools[k]=n; }
+  return { f, name:st.n, mixed, lastDay, lastTs, gap, red:(gap===null ? !mixed : gap>=7),
+    week:wdays.map(d=>({d, n:cnt(d,"v"), act:actDays.includes(d)})),
+    d14:Array.from({length:14},(_,i)=>{ const d=new Date((dnum(today)-13+i)*86400000).toISOString().slice(0,10); return {d, n:cnt(d,"v"), act:actDays.includes(d)}; }),
+    words, quiz, scenes, sceneN:scenes.reduce((a,x)=>a+x[1],0), lives, liveWk, liveOld,
+    ls:[range(wdays,"ls"),range(d30,"ls")], ss:[range(wdays,"ss"),range(d30,"ss")], tools,
+    eod:pj(rec,"dewb:eod:"+f) };
+}
+
+function lastTxt(x){
+  if(x.gap===null) return x.mixed ? `<span class="badge dim">다음 접속부터 기록</span>` : `<span class="badge red">기록 없음</span>`;
+  const when = x.gap===0?"오늘":x.gap===1?"어제":x.gap+"일 전";
+  const tm = x.lastTs ? " "+new Intl.DateTimeFormat("ko-KR",{timeZone:"Asia/Seoul",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(x.lastTs)) : "";
+  return `${x.red?`<span class="badge red">${x.gap}일째 안 옴</span>`:`<b>${when}</b>`}<div class="small">${md(x.lastDay)}(${dow(x.lastDay)})${tm}</div>`;
+}
+function weekCells(x, today){
+  return `<div class="wkc">${x.week.map(c=>{
+    const fut=c.d>today, cls=fut?"fut":c.n>=3?"hi":(c.n>0||c.act)?"on":"";
+    return `<i class="${cls} ${c.d===today?"td":""}"><u>${dow(c.d)}</u>${fut?"·":c.n>0?c.n:c.act?"●":"0"}</i>`;
+  }).join("")}</div>`;
+}
+const LVN={warmup:"A",intermediate:"B",challenge:"C"};
+function quizCells(x){
+  return `<div class="lvs">${["warmup","intermediate","challenge"].map(lv=>{
+    const q=x.quiz[lv]; return q?`<span class="d">${LVN[lv]} ${q.s}/5</span>`:`<span>${LVN[lv]} –</span>`; }).join("")}</div>`;
+}
+function wordsCell(x){
+  if(!x.words) return `<span class="muted">트랙 없음</span>`;
+  const w=x.words;
+  if(!w.total) return `<span class="muted">이번 주 단어 없음</span><div class="small">누적 ${w.all}개</div>`;
+  return `<span class="badge ${w.done>=w.total?"ok":"dim"}">${w.done} / ${w.total}</span><div class="small">복습 대기 ${w.due} · 누적 ${w.all}</div>`;
+}
+function talkCell(x){
+  const l=x.lives[x.lives.length-1];
+  return `<b>${x.liveWk}회</b> <span class="small">이번 주 실전 대화</span><div class="small">상황 연습 ${x.sceneN}/80${l&&l.m?` · 최근 미션 ${l.d}/${l.m}`:""}</div>`;
+}
+function toolCell(x){
+  const one=(n,a)=>`${n} <b>${a[0]}</b><span class="small"> · 30일 ${a[1]}</span>`;
+  return `<div>${one("L&amp;S",x.ls)}</div><div>${one("S&amp;S",x.ss)}</div>`;
+}
+
+function detail(x){
+  let h="";
+  /* 접속 */
+  h+=`<h3>최근 14일 접속 횟수</h3><div class="daybars">${x.d14.map(c=>`<div><b class="${c.n>0?"on":c.act?"act":""}">${c.n>0?c.n:c.act?"●":"0"}</b>${md(c.d)}<br>${dow(c.d)}</div>`).join("")}</div>
+    <div class="small" style="margin-top:4px">숫자 = 그날 접속한 횟수 (30분 넘게 쉬었다 오면 새로 1회) · ● = 횟수를 세기 전, 활동한 흔적만 있는 날</div>`;
+  /* 퀴즈 */
+  h+=`<h3>WEEKLY QUIZ · ${esc(WEEK)}</h3>`;
+  const lvs=["warmup","intermediate","challenge"].filter(lv=>x.quiz[lv]);
+  if(!lvs.length) h+=`<div class="muted">아직 안 풀었어요.</div>`;
+  for(const lv of lvs){
+    const q=x.quiz[lv], Q=(QUIZ&&QUIZ.levels[lv]&&QUIZ.levels[lv].quiz)||[];
+    const when=q.t1?` · ${md(kstDay(q.t1))} 처음 풂`:"";
+    h+=`<div style="margin:8px 0 5px"><span class="lvtag ${LV[lv][1]}">${LV[lv][0].toUpperCase()}</span> <b>${q.s} / 5</b>
+      <span class="small">${q.old?"점수만 남아 있는 예전 기록":`처음 ${q.s1}/5 · ${q.tries||1}번 풂${when}`}</span></div>`;
+    if(q.old || !q.ans) continue;
+    const show=(ans,label)=>{
+      let o="";
+      Q.forEach((qq,i)=>{
+        const a=ans[i]; if(a==null) return;
+        if(qq.options){
+          if(a===qq.answer) return;                         /* 객관식은 틀린 것만 */
+          o+=`<div class="ans"><div class="qq">Q${i+1}. ${esc(qq.q)}</div>
+            <div class="typed">고른 답: <b class="x">${esc(qq.options[a]??"?")}</b></div><div class="cor">정답: ${esc(qq.options[qq.answer])}</div></div>`;
+        }else{
+          o+=`<div class="ans"><div class="qq">Q${i+1}. ${esc(qq.q)}</div>
+            <div class="typed">쓴 답: <b class="${a.ok?"o":"x"}">${esc(a.a||"")}</b> ${a.ok?"✓":"✗"}</div>${a.ok?"":`<div class="cor">정답: ${esc(qq.accept.join(" / "))}</div>`}</div>`;
+        }
+      });
+      if(!o && Q.length && Q[0].options) o=`<div class="small">틀린 문제 없음</div>`;
+      return (label?`<div class="small" style="margin:6px 0 4px">${label}</div>`:"")+o;
+    };
+    h+=show(q.ans, q.ans2?"처음 풀었을 때":"");
+    if(q.ans2) h+=show(q.ans2,"마지막으로 풀었을 때");
+  }
+  /* 단어 */
+  if(x.words && x.words.total){
+    h+=`<h3>MY WORDS · 이번 주 ${x.words.done}/${x.words.total}</h3>`;
+    h+= x.words.left.length ? `<div class="small" style="margin-bottom:4px">아직 안 끝낸 단어</div><div class="chips">${x.words.left.map(w=>`<span>${esc(w)}</span>`).join("")}</div>`
+                            : `<div class="muted">이번 주 단어를 모두 끝냈어요.</div>`;
+  }
+  /* 실전 대화 */
+  h+=`<h3>AI 실전 대화 · 상황 연습</h3>`;
+  h+=`<div class="small" style="margin-bottom:4px">상황 연습 — 캐릭터별로 끝낸 장면</div><div class="chips" style="margin-bottom:8px">${x.scenes.map(([n,c])=>`<span>${n} <b>${c}/10</b></span>`).join("")}</div>`;
+  if(x.lives.length){
+    h+=`<div class="small" style="margin-bottom:4px">${x.liveOld?"마지막 실전 대화 (예전 기록은 마지막 1건만 남아 있어요)":"최근 실전 대화"}</div>`;
+    h+=x.lives.slice(-8).reverse().map(l=>`<div>${l.at?md(kstDay(l.at))+"("+dow(kstDay(l.at))+")":""} · <b>${esc(l.n||l.c||"")}</b> · ${esc(l.t||"")} · ${l.m?`미션 <b>${l.d}/${l.m}</b>`:""}</div>`).join("");
+  }else h+=`<div class="muted">실전 대화 기록이 아직 없어요.</div>`;
+  /* 버튼 */
+  h+=`<h3>허브 버튼 누른 횟수 · 최근 30일</h3>`;
+  const tk=Object.keys(x.tools);
+  h+= tk.length ? `<div class="chips">${tk.map(k=>`<span>${esc(TOOLN[k])} <b>${x.tools[k]}</b></span>`).join("")}</div>` : `<div class="muted">아직 기록이 없어요.</div>`;
+  /* EOD */
+  if(x.eod){ const n=Object.keys(x.eod).filter(k=>x.eod[k]&&x.eod[k].done).length, E=EODS[x.f];
+    const ks=Object.keys(x.eod).map(Number).filter(i=>x.eod[i]&&(x.eod[i].done||x.eod[i].draft)).sort((a,b)=>b-a);
+    h+=`<h3>EXPRESSION OF THE DAY · ${n}일 적음</h3>`;
+    h+=ks.slice(0,5).map(i=>`<div class="ans"><div class="qq">${i+1}일 차${E&&E.days&&E.days[i]?" · "+esc(E.days[i].expr):""}</div>
+      <div class="typed">${x.eod[i].draft?esc(x.eod[i].draft):`<span class="muted">문장 없이 체크만 함</span>`}${x.eod[i].done?"":` <span class="small">(쓰는 중)</span>`}</div></div>`).join("");
+    h+=`<div><a href="../eod/?s=${esc(x.f)}&view=brian" target="_blank">전체 날짜 보기</a></div>`; }
+  return h;
+}
+
+async function renderProgress(){
+  if(!REPORT) $("app").innerHTML=`<div class="loading">학생 기록 불러오는 중… ✎</div>`;
+  let rep, tr;
+  try{ [rep,tr]=await Promise.all([REPORT||loadReport(), loadTracks()]); }
+  catch(e){ if(TAB!=="progress") return;
+    $("app").innerHTML=`<div class="none">기록을 불러오지 못했어요. 잠시 후 새로 고침 해 주세요.</div>`; return; }
+  if(TAB!=="progress") return;
+  if(POPEN && (rep.data[POPEN]||{})["dewb:eod:"+POPEN] && EODS[POPEN]===undefined){
+    try{ EODS[POPEN]=await getJSON("../eod/"+POPEN+".json"); }catch(e){ EODS[POPEN]=null; } }
+  const today=kstDay(Date.now()), wdays=weekDates(WEEK);
+  let rows=ROSTER.students.map(st=>calc(st, rep.data[st.f]||{}, tr, today, wdays));
+  if(PSORT==="gap") { const v=x=>x.gap===null ? (x.mixed?-1:1e6) : x.gap; rows.sort((a,b)=>v(b)-v(a)); }
+  else rows.sort((a,b)=>a.name.localeCompare(b.name));
+  const red=rows.filter(x=>x.red).length, wait=rows.filter(x=>x.mixed&&x.gap===null).length, wkIn=rows.filter(x=>x.week.some(c=>c.n>0||c.act)).length;
+  let h=`<div class="pbar">
+    <div class="sum">전체 <b>${rows.length}</b>명 · ${esc(WEEK)}에 들어온 학생 <b>${wkIn}</b>명 · 7일 넘게 안 온 학생 <b class="red">${red}</b>명${wait?` · 다음 접속부터 기록 ${wait}명`:""}</div>
+    <button data-s="name" class="${PSORT==="name"?"on":""}">이름순</button>
+    <button data-s="gap" class="${PSORT==="gap"?"on":""}">오래 안 온 순</button>
+    <button id="reload">새로 고침</button></div>
+    <div class="pcols"><div>학생</div><div>마지막 접속</div><div>하루 접속 횟수 (${md(wdays[0])}~${md(wdays[6])})</div><div>My Words</div><div>Weekly Quiz</div><div>AI 실전 대화</div><div>L&amp;S · S&amp;S</div></div>`;
+  h+=rows.map(x=>`<div class="prow ${x.red?"red":""}" data-f="${esc(x.f)}">
+    <div class="phead">
+      <div><span class="nm">${esc(x.name)}</span></div>
+      <div><span class="lab">마지막 접속</span>${lastTxt(x)}</div>
+      <div>${weekCells(x,today)}</div>
+      <div><span class="lab">My Words</span>${wordsCell(x)}</div>
+      <div>${quizCells(x)}</div>
+      <div>${talkCell(x)}</div>
+      <div>${toolCell(x)}</div>
+    </div>
+    ${POPEN===x.f?`<div class="pdet">${detail(x)}</div>`:""}
+  </div>`).join("");
+  h+=`<div class="pnote">· 학생 줄을 누르면 Challenge에 쓴 답, 틀린 문제, 실전 대화 진행, 날짜별 접속 횟수가 펼쳐져요.<br>
+    · 하루 접속 횟수, 퀴즈에 쓴 답, L&amp;S Movie · Swipe &amp; Shadow 횟수(허브에서 그 버튼을 누른 횟수)는 이 기능을 올린 날부터 쌓여요. 그 전 날짜는 활동한 흔적(●)과 점수만 보여요.<br>
+    · 마지막 접속이 7일 넘은 학생과 기록이 없는 학생은 빨간색이에요. '기록 없음'은 11월 중순(기록 백업을 넣은 때)부터 퀴즈·단어·상황 연습을 한 기록이 없는 학생이에요. 그동안은 허브만 열어 본 건 남지 않았고, 이 기능을 올린 뒤부터는 허브만 열어도 접속으로 셉니다.<br>
+    · '다음 접속부터 기록'은 예전에 Brian 기기로 허브를 열어 봐서 기록이 섞인 학생이에요. 학생이 다음에 들어올 때부터 정확히 셉니다.</div>`;
+  $("app").innerHTML=h;
+  document.querySelectorAll(".phead").forEach(el=>el.addEventListener("click",()=>{
+    const f=el.parentNode.dataset.f; POPEN=(POPEN===f?null:f); renderProgress(); }));
+  document.querySelectorAll(".pbar button[data-s]").forEach(b=>b.addEventListener("click",()=>{ PSORT=b.dataset.s; renderProgress(); }));
+  $("reload").addEventListener("click",()=>{ REPORT=null; renderProgress(); });
 }
 
 document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{ TAB=b.dataset.t; history.replaceState(null,"","?w="+WEEK+"&tab="+TAB); render(); }));

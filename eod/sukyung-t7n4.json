@@ -1,0 +1,217 @@
+{
+ "student": "Sukyung",
+ "folder": "sukyung-t7n4",
+ "start": "2026-12-12",
+ "days": [
+  {
+   "expr": "I'm into ~",
+   "ipa": "/aɪm ˈɪntuː/",
+   "ko": "요즘 ~에 빠져 있어요",
+   "point": "좋아하는 걸 넘어서 요즘 푹 빠져 있을 때. into 뒤에 명사나 ~ing를 넣어요.",
+   "ex": [
+    [
+     "I'm into baking these days.",
+     "요즘 베이킹에 빠져 있어요."
+    ],
+    [
+     "My brother is really into hiking.",
+     "제 남동생은 등산에 푹 빠져 있어요."
+    ],
+    [
+     "I'm not into horror movies.",
+     "공포 영화는 별로 안 좋아해요."
+    ]
+   ],
+   "try": "요즘 내가 빠져 있는 것 하나를 말해 보세요."
+  },
+  {
+   "expr": "I used to ~",
+   "ipa": "/aɪ ˈjuːst tə/",
+   "ko": "예전엔 ~했었어요",
+   "point": "지금은 안 하는, 과거의 습관이나 상태. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I used to live near the beach.",
+     "예전엔 바닷가 근처에 살았어요."
+    ],
+    [
+     "I used to drink coffee every morning.",
+     "예전엔 매일 아침 커피를 마셨어요."
+    ],
+    [
+     "We used to talk every day.",
+     "우리는 예전엔 매일 얘기했었어요."
+    ]
+   ],
+   "try": "예전엔 했는데 지금은 안 하는 것 하나를 말해 보세요."
+  },
+  {
+   "expr": "I'm about to ~",
+   "ipa": "/aɪm əˈbaʊt tə/",
+   "ko": "막 ~하려던 참이에요",
+   "point": "지금 바로 하려는 순간에 써요. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I'm about to leave the office.",
+     "막 퇴근하려던 참이에요."
+    ],
+    [
+     "The movie is about to start.",
+     "영화가 곧 시작해요."
+    ],
+    [
+     "I was about to call you.",
+     "막 전화하려던 참이었어요."
+    ]
+   ],
+   "try": "지금 막 하려던 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I can't wait to ~",
+   "ipa": "/aɪ kænt weɪt tə/",
+   "ko": "빨리 ~하고 싶어요",
+   "point": "기대돼서 못 기다리겠다는 뜻. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I can't wait to see the movie.",
+     "그 영화 빨리 보고 싶어요."
+    ],
+    [
+     "I can't wait to go home.",
+     "빨리 집에 가고 싶어요."
+    ],
+    [
+     "She can't wait to meet you.",
+     "그녀는 당신을 빨리 만나고 싶어 해요."
+    ]
+   ],
+   "try": "요즘 손꼽아 기다리는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I feel like ~ing",
+   "ipa": "/aɪ fiːl laɪk/",
+   "ko": "~하고 싶은 기분이에요",
+   "point": "지금 당기는 것, 하고 싶은 것. like 뒤에 ~ing나 명사.",
+   "ex": [
+    [
+     "I feel like eating something spicy.",
+     "매운 게 당겨요."
+    ],
+    [
+     "I don't feel like going out tonight.",
+     "오늘 밤엔 나가고 싶지 않아요."
+    ],
+    [
+     "I feel like a cup of tea.",
+     "차 한 잔 마시고 싶어요."
+    ]
+   ],
+   "try": "지금 당기는 것, 또는 하기 싫은 것을 말해 보세요."
+  },
+  {
+   "expr": "I'm thinking of ~ing",
+   "ipa": "/aɪm ˈθɪŋkɪŋ əv/",
+   "ko": "~할까 생각 중이에요",
+   "point": "아직 정하진 않았지만 마음이 가는 계획. of 뒤에 ~ing.",
+   "ex": [
+    [
+     "I'm thinking of changing my phone.",
+     "휴대폰을 바꿀까 생각 중이에요."
+    ],
+    [
+     "We're thinking of moving next year.",
+     "내년에 이사할까 생각 중이에요."
+    ],
+    [
+     "I'm thinking of taking a day off.",
+     "하루 쉴까 생각 중이에요."
+    ]
+   ],
+   "try": "요즘 할까 말까 생각 중인 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm supposed to ~",
+   "ipa": "/aɪm səˈpoʊzd tə/",
+   "ko": "~하기로 되어 있어요",
+   "point": "약속했거나 해야 하는 일. was supposed to는 '하기로 했는데 못 했다'는 뜻.",
+   "ex": [
+    [
+     "I'm supposed to meet her at six.",
+     "여섯 시에 그녀를 만나기로 했어요."
+    ],
+    [
+     "You're not supposed to park here.",
+     "여기 주차하면 안 돼요."
+    ],
+    [
+     "I was supposed to call him yesterday.",
+     "어제 그에게 전화하기로 했었어요."
+    ]
+   ],
+   "try": "오늘이나 이번 주에 하기로 되어 있는 일을 말해 보세요."
+  },
+  {
+   "expr": "I ended up ~ing",
+   "ipa": "/aɪ ˈɛndɪd ʌp/",
+   "ko": "결국 ~하게 됐어요",
+   "point": "계획과 달리 결과가 그렇게 됐을 때. up 뒤에 ~ing.",
+   "ex": [
+    [
+     "I ended up staying home all day.",
+     "결국 하루 종일 집에 있었어요."
+    ],
+    [
+     "We ended up ordering pizza.",
+     "결국 피자를 시켰어요."
+    ],
+    [
+     "I ended up buying both.",
+     "결국 둘 다 샀어요."
+    ]
+   ],
+   "try": "계획과 다르게 흘러간 최근 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm used to ~ing",
+   "ipa": "/aɪm ˈjuːst tə/",
+   "ko": "~하는 데 익숙해요",
+   "point": "2일 차 used to(예전엔 ~했다)와 달라요. be동사가 붙고, to 뒤에 ~ing나 명사.",
+   "ex": [
+    [
+     "I'm used to waking up early.",
+     "일찍 일어나는 데 익숙해요."
+    ],
+    [
+     "I'm not used to driving at night.",
+     "밤에 운전하는 건 익숙하지 않아요."
+    ],
+    [
+     "She's used to the cold weather.",
+     "그녀는 추운 날씨에 익숙해요."
+    ]
+   ],
+   "try": "이제는 익숙해진 것 하나를 말해 보세요."
+  },
+  {
+   "expr": "It turns out (that) ~",
+   "ipa": "/ɪt tɜːrnz aʊt/",
+   "ko": "알고 보니 ~더라고요",
+   "point": "나중에 알게 된 뜻밖의 사실. 뒤에 문장을 그대로 붙여요.",
+   "ex": [
+    [
+     "It turns out we went to the same school.",
+     "알고 보니 같은 학교를 나왔더라고요."
+    ],
+    [
+     "It turned out the store was closed.",
+     "알고 보니 가게가 문을 닫았더라고요."
+    ],
+    [
+     "It turns out he was right.",
+     "알고 보니 그가 옳았어요."
+    ]
+   ],
+   "try": "나중에 알고 놀랐던 일을 하나 말해 보세요."
+  }
+ ]
+}

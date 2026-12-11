@@ -1,0 +1,217 @@
+{
+ "student": "Olivia",
+ "folder": "olivia-h4t2",
+ "start": "2026-12-12",
+ "days": [
+  {
+   "expr": "I'm torn between A and B",
+   "ipa": "/aɪm tɔːrn bɪˈtwiːn/",
+   "ko": "A와 B 사이에서 고민이에요",
+   "point": "둘 중 하나를 못 고르고 마음이 갈릴 때. between 뒤에 명사나 ~ing를 넣어요.",
+   "ex": [
+    [
+     "I'm torn between the two job offers.",
+     "두 일자리 제안 사이에서 고민이에요."
+    ],
+    [
+     "She's torn between staying in Seoul and moving abroad.",
+     "그녀는 서울에 남을지 해외로 갈지 고민 중이에요."
+    ],
+    [
+     "I'm torn between saving money and taking a trip.",
+     "돈을 모을지 여행을 갈지 고민돼요."
+    ]
+   ],
+   "try": "요즘 고민되는 두 가지를 넣어서 말해 보세요."
+  },
+  {
+   "expr": "~ is not my cup of tea",
+   "ipa": "/nɑːt maɪ kʌp əv tiː/",
+   "ko": "~은 제 취향이 아니에요",
+   "point": "I don't like it보다 부드러운 표현. 주어 자리에 음식·영화·취미 등 무엇이든 넣어요.",
+   "ex": [
+    [
+     "Horror movies are not my cup of tea.",
+     "공포 영화는 제 취향이 아니에요."
+    ],
+    [
+     "Camping isn't really my cup of tea.",
+     "캠핑은 저랑 잘 안 맞아요."
+    ],
+    [
+     "Small talk at parties is not my cup of tea.",
+     "파티에서 하는 가벼운 수다는 제 취향이 아니에요."
+    ]
+   ],
+   "try": "내 취향이 아닌 것 하나를 골라 이유와 함께 말해 보세요."
+  },
+  {
+   "expr": "take a rain check on ~",
+   "ipa": "/teɪk ə reɪn tʃɛk ɑːn/",
+   "ko": "~은 다음으로 미루다",
+   "point": "초대를 거절하면서 '다음에 꼭'이라고 여지를 남길 때. on 뒤에 미루는 일을 넣어요.",
+   "ex": [
+    [
+     "Can I take a rain check on dinner tonight?",
+     "오늘 저녁은 다음으로 미뤄도 될까요?"
+    ],
+    [
+     "I'll have to take a rain check on the movie.",
+     "영화는 다음에 봐야 할 것 같아요."
+    ],
+    [
+     "He took a rain check on our hike because of work.",
+     "그는 일 때문에 등산을 다음으로 미뤘어요."
+    ]
+   ],
+   "try": "최근에 미뤘거나 미루고 싶은 약속으로 말해 보세요."
+  },
+  {
+   "expr": "~ grew on me",
+   "ipa": "/ɡruː ɑːn mi/",
+   "ko": "~이 점점 좋아졌어요",
+   "point": "처음엔 별로였는데 볼수록 정이 들 때. 주어 자리에 노래·동네·음식·사람을 넣어요.",
+   "ex": [
+    [
+     "The song grew on me after a few listens.",
+     "그 노래는 몇 번 듣다 보니 좋아졌어요."
+    ],
+    [
+     "This neighborhood is really growing on me.",
+     "이 동네가 점점 마음에 들어요."
+    ],
+    [
+     "I didn't like cilantro at first, but it grew on me.",
+     "처음엔 고수가 싫었는데 점점 좋아졌어요."
+    ]
+   ],
+   "try": "처음엔 별로였다가 좋아진 것 하나를 말해 보세요."
+  },
+  {
+   "expr": "go out of my way to ~",
+   "ipa": "/ɡoʊ aʊt əv maɪ weɪ tə/",
+   "ko": "일부러 애써서 ~하다",
+   "point": "안 해도 되는데 굳이 수고를 들여서 할 때. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "She went out of her way to help me move.",
+     "그녀는 일부러 시간을 내서 제 이사를 도와줬어요."
+    ],
+    [
+     "I go out of my way to buy coffee from that cafe.",
+     "저는 일부러 그 카페까지 가서 커피를 사요."
+    ],
+    [
+     "You don't have to go out of your way to pick me up.",
+     "굳이 저를 데리러 오지 않으셔도 돼요."
+    ]
+   ],
+   "try": "누군가 나를 위해 일부러 해 준 일, 또는 내가 일부러 하는 일을 말해 보세요."
+  },
+  {
+   "expr": "get around to ~ing",
+   "ipa": "/ɡɛt əˈraʊnd tə/",
+   "ko": "(미루던 걸) 드디어 ~하다, ~할 짬을 내다",
+   "point": "하려고 했지만 계속 미루던 일에 써요. to 뒤에 ~ing (동사원형 아님).",
+   "ex": [
+    [
+     "I finally got around to cleaning my closet.",
+     "드디어 옷장 정리를 했어요."
+    ],
+    [
+     "I haven't gotten around to replying to her email.",
+     "그녀 이메일에 아직 답장을 못 했어요."
+    ],
+    [
+     "When will you get around to fixing the door?",
+     "문은 언제 고칠 거예요?"
+    ]
+   ],
+   "try": "계속 미루다가 최근에 한 일, 또는 아직 못 한 일을 말해 보세요."
+  },
+  {
+   "expr": "sleep on it",
+   "ipa": "/sliːp ɑːn ɪt/",
+   "ko": "하룻밤 두고 생각해 보다",
+   "point": "바로 결정하지 않고 시간을 두고 생각할 때. 무엇을 왜 더 생각해야 하는지 함께 말하면 문장이 풍성해져요.",
+   "ex": [
+    [
+     "It's a big decision, so I want to sleep on it.",
+     "큰 결정이라 하룻밤 생각해 보고 싶어요."
+    ],
+    [
+     "I slept on it and decided not to take the job.",
+     "하룻밤 생각해 보고 그 일을 안 하기로 했어요."
+    ],
+    [
+     "Why don't you sleep on it before you sign the contract?",
+     "계약서에 서명하기 전에 하룻밤 생각해 보는 게 어때요?"
+    ]
+   ],
+   "try": "바로 결정하기 어려웠던 일(또는 지금 고민 중인 일)을 넣어서 말해 보세요."
+  },
+  {
+   "expr": "let alone ~",
+   "ipa": "/lɛt əˈloʊn/",
+   "ko": "~은커녕, ~은 말할 것도 없고",
+   "point": "부정문 뒤에 붙여서 '그것도 못 하는데 이건 더 못 한다'는 뜻. 앞뒤에 같은 형태(명사·동사)를 맞춰요.",
+   "ex": [
+    [
+     "I can't afford a used car, let alone a new one.",
+     "중고차도 못 사는데 새 차는 말할 것도 없죠."
+    ],
+    [
+     "He can barely boil an egg, let alone cook dinner.",
+     "그는 계란도 겨우 삶는데 저녁 요리는 더 못 하죠."
+    ],
+    [
+     "I don't have time to sleep, let alone exercise.",
+     "잘 시간도 없는데 운동은 말할 것도 없어요."
+    ]
+   ],
+   "try": "'A도 못 하는데 B는 더 못 한다'는 내 상황을 하나 말해 보세요."
+  },
+  {
+   "expr": "can't bring myself to ~",
+   "ipa": "/kænt brɪŋ maɪˈsɛlf tə/",
+   "ko": "차마 ~을 못 하겠어요",
+   "point": "해야 하는 걸 알지만 마음이 내키지 않아 못 할 때. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I can't bring myself to throw away these old photos.",
+     "이 옛날 사진들을 차마 못 버리겠어요."
+    ],
+    [
+     "She couldn't bring herself to tell him the truth.",
+     "그녀는 차마 그에게 사실을 말하지 못했어요."
+    ],
+    [
+     "I can't bring myself to delete his number.",
+     "그 사람 번호를 차마 못 지우겠어요."
+    ]
+   ],
+   "try": "해야 하는 줄 알지만 차마 못 하고 있는 일을 말해 보세요."
+  },
+  {
+   "expr": "take ~ for granted",
+   "ipa": "/teɪk fər ˈɡræntɪd/",
+   "ko": "~을 당연하게 여기다",
+   "point": "고마운 줄 모르고 당연시할 때. take와 for granted 사이에 사람이나 대상을 넣어요.",
+   "ex": [
+    [
+     "I took my health for granted until I got sick.",
+     "아프기 전까지는 건강을 당연하게 여겼어요."
+    ],
+    [
+     "Don't take your parents for granted.",
+     "부모님을 당연하게 여기지 마세요."
+    ],
+    [
+     "We often take clean water for granted.",
+     "우리는 깨끗한 물을 당연하게 여길 때가 많아요."
+    ]
+   ],
+   "try": "내가 당연하게 여겼던 것(또는 사람)을 하나 말해 보세요."
+  }
+ ]
+}

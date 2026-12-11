@@ -1,5 +1,6 @@
 {
  "tracks": [
+  "brian-demo",
   "cof-r4m8",
   "dahye-h2r9",
   "frank-p3m9",
@@ -27,5 +28,169 @@
   "sunny-e3b4",
   "yunha-r6p2",
   "zini-q7m2"
+ ],
+ "students": [
+  {
+   "f": "cof-r4m8",
+   "n": "Cof"
+  },
+  {
+   "f": "dahye-h2r9",
+   "n": "Dahye"
+  },
+  {
+   "f": "frank-p3m9",
+   "n": "Frank"
+  },
+  {
+   "f": "hojun-w5t8",
+   "n": "Hojun"
+  },
+  {
+   "f": "hong-4zzl",
+   "n": "Hong"
+  },
+  {
+   "f": "howon-t2k9",
+   "n": "Howon"
+  },
+  {
+   "f": "inyoung-s6h2",
+   "n": "Inyoung"
+  },
+  {
+   "f": "jaewon-n5k8",
+   "n": "Jaewon"
+  },
+  {
+   "f": "jandi-k8r3",
+   "n": "Jandi"
+  },
+  {
+   "f": "jane-r9k5",
+   "n": "Jane"
+  },
+  {
+   "f": "jenny-m6v3",
+   "n": "Jenny"
+  },
+  {
+   "f": "jinsol-c8w5",
+   "n": "Jinsol"
+  },
+  {
+   "f": "june-d4a9",
+   "n": "June"
+  },
+  {
+   "f": "lee-k7x2",
+   "n": "Lee"
+  },
+  {
+   "f": "leo-e1t4",
+   "n": "Leo"
+  },
+  {
+   "f": "lisa-g5p7",
+   "n": "Lisa"
+  },
+  {
+   "f": "lucy-t4b8",
+   "n": "Lucy"
+  },
+  {
+   "f": "mailey-v3n7",
+   "n": "Mailey"
+  },
+  {
+   "f": "minkyung-a3g9",
+   "n": "Minkyung"
+  },
+  {
+   "f": "nayeong-t5q3",
+   "n": "Nayeong"
+  },
+  {
+   "f": "olivia-h4t2",
+   "n": "Olivia"
+  },
+  {
+   "f": "rafael-p6k2",
+   "n": "Rafael"
+  },
+  {
+   "f": "sammy-b3k9",
+   "n": "Sammy"
+  },
+  {
+   "f": "sanghyun-k3m7",
+   "n": "Sanghyun"
+  },
+  {
+   "f": "sihyun-b7n4",
+   "n": "Sihyun"
+  },
+  {
+   "f": "soohyun-w4k8",
+   "n": "Soohyun"
+  },
+  {
+   "f": "subin-h7w3",
+   "n": "Subin"
+  },
+  {
+   "f": "sukyung-t7n4",
+   "n": "Sukyung"
+  },
+  {
+   "f": "sungjin-m2x9",
+   "n": "Sungjin"
+  },
+  {
+   "f": "sungmin-u4a1",
+   "n": "Sungmin"
+  },
+  {
+   "f": "sunny-e3b4",
+   "n": "Sunny"
+  },
+  {
+   "f": "yena-k5r8",
+   "n": "Yena"
+  },
+  {
+   "f": "yunha-r6p2",
+   "n": "Yunha"
+  },
+  {
+   "f": "zini-q7m2",
+   "n": "Zini"
+  }
+ ],
+ "eod": [
+  {
+   "f": "june-d4a9",
+   "n": "June"
+  },
+  {
+   "f": "olivia-h4t2",
+   "n": "Olivia"
+  },
+  {
+   "f": "inyoung-s6h2",
+   "n": "Inyoung"
+  },
+  {
+   "f": "lisa-g5p7",
+   "n": "Lisa"
+  },
+  {
+   "f": "hojun-w5t8",
+   "n": "Hojun"
+  },
+  {
+   "f": "sukyung-t7n4",
+   "n": "Sukyung"
+  }
  ]
 }

@@ -70,13 +70,29 @@
   .btn.pri{background:var(--navy);color:#fff;}
   .btn.done{background:var(--ok);border-color:var(--ok);color:#fff;}
   .tip{font-size:12px;color:var(--mute);line-height:1.6;margin-top:8px;}
+  .saved{font-size:12px;color:var(--ok);min-height:16px;margin-top:6px;text-align:center;}
+  .recbox{display:flex;gap:8px;margin-top:2px;}
+  .btn.rec.on{background:var(--no);border-color:var(--no);color:#fff;}
+  .fb{background:#F1F7F3;border:1.5px solid #BFDCCB;border-radius:10px;padding:11px 13px;margin-top:10px;font-size:14.5px;line-height:1.6;color:var(--navy);white-space:pre-wrap;}
+  .fbh{font-size:11px;font-weight:800;letter-spacing:1.5px;color:var(--ok);margin-bottom:4px;}
+  .dot.hasfb{position:relative;}
+  .dot.hasfb::after{content:"";position:absolute;right:-1px;top:-1px;width:9px;height:9px;border-radius:50%;background:var(--gold);border:1.5px solid #fff;}
+  .tfb{margin:0 0 12px;}
+  .tfb textarea{min-height:52px;font-size:14px;margin:0;}
+  .tfb .row2{display:flex;align-items:center;gap:8px;margin-top:5px;}
+  .tfb button,.tplay{border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;padding:6px 12px;font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;}
+  .tfb button.pri{background:var(--navy);color:#fff;}
+  .tfb .st{font-size:12px;color:var(--ok);}
+  .tplay{margin:0 0 8px;}
   .foot{margin-top:24px;font-family:'Nanum Pen Script';font-size:19px;color:#B0A78E;}
   .foot b{color:var(--gold);}
   .loading{font-family:'Nanum Pen Script';font-size:21px;color:#B0A78E;padding:20px 0;}
   .trow{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;color:var(--navy);padding:8px 0;border-bottom:1px dashed var(--line);}
   .trow span{color:var(--mute);font-size:12px;flex:none;}
   .trow .ok{color:var(--ok);font-weight:700;} .trow .no{color:var(--no);font-weight:700;}
-  .tdraft{font-size:12.5px;color:var(--navy2);background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 9px;margin:4px 0 6px;}
+  .tdraft{font-size:14.5px;line-height:1.55;color:var(--navy);font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:9px 11px;margin:4px 0 8px;white-space:pre-wrap;}
+  .tdraft.wip{font-weight:400;color:var(--mute);border-style:dashed;}
+  .tdraft i{display:block;font-style:normal;font-size:11.5px;color:var(--mute);font-weight:400;margin-top:3px;}
 </style>
 <script>/* Brian 확인용 화면에서는 백업 스크립트를 싣지 않는다 (학생 기록에 섞이지 않게) */
 if(!/[?&]view=brian/.test(location.search)) document.write('<script src="../dewb-sync.js"><\/script>');</script>
@@ -112,7 +128,8 @@ const todayIdx=()=>dnum(kstToday())-dnum(DATA.start);
 
 /* 저장 */
 function load(){ try{ ST=JSON.parse(localStorage.getItem(KEY)||"{}")||{}; }catch(e){ ST={}; } }
-function save(){ try{ localStorage.setItem(KEY, JSON.stringify(ST)); }catch(e){} }
+function save(){ if(DATA&&DATA.demo) return;      /* 샘플 허브: 기록을 남기지 않음 */
+  try{ localStorage.setItem(KEY, JSON.stringify(ST)); }catch(e){} }
 const rec=i=>ST[i]||(ST[i]={});
 
 /* 발음 듣기 */
@@ -151,28 +168,75 @@ function stats(){
   return {done, streak};
 }
 
+/* ───── 녹음: 버튼을 누르면 시작, 같은 버튼을 다시 누르면 멈추고 저장 (최대 60초) ───── */
+const API="https://dewb-talk.khbk0901.workers.dev", REC_MAX=60;
+let RECING=false, MR=null, RCH=[], RT0=0, RTM=null, RDAY=0;
+const fmtSec=s=>{ s=Math.max(0,Math.round(s||0)); return Math.floor(s/60)+":"+String(s%60).padStart(2,"0"); };
+async function startRec(){
+  if(DATA.demo){ $("recmsg").textContent="샘플 화면에서는 녹음이 저장되지 않아요."; }
+  try{
+    if(!navigator.mediaDevices||!window.MediaRecorder) throw "nosup";
+    const stream=await navigator.mediaDevices.getUserMedia({audio:true});
+    const type=["audio/webm;codecs=opus","audio/mp4","audio/webm"].find(t=>MediaRecorder.isTypeSupported(t))||"";
+    MR=new MediaRecorder(stream, Object.assign({audioBitsPerSecond:32000}, type?{mimeType:type}:{}));
+    RCH=[]; RDAY=SEL; RT0=Date.now();
+    MR.ondataavailable=e=>{ if(e.data&&e.data.size) RCH.push(e.data); };
+    MR.onstop=()=>{ stream.getTracks().forEach(t=>t.stop()); saveRec(); };
+    MR.start(); RECING=true; view();
+    RTM=setInterval(()=>{ const s=(Date.now()-RT0)/1000; const el=$("rect"); if(el) el.textContent=fmtSec(s); if(s>=REC_MAX) stopRec(); },250);
+  }catch(e){
+    $("recmsg").textContent = e==="nosup" ? "이 화면에서는 녹음할 수 없어요. Safari나 Chrome으로 열어 주세요." : "마이크를 쓸 수 없어요. 마이크 사용을 허용해 주세요.";
+  }
+}
+function stopRec(){ clearInterval(RTM); if(MR&&MR.state!=="inactive") MR.stop(); RECING=false; }
+async function saveRec(){
+  const secs=(Date.now()-RT0)/1000, blob=new Blob(RCH,{type:(MR&&MR.mimeType)||"audio/webm"});
+  view(); const msg=$("recmsg");
+  if(secs<1||!blob.size){ if(msg) msg.textContent="너무 짧아요. 다시 녹음해 주세요."; return; }
+  if(DATA.demo){ if(msg) msg.textContent="샘플 화면에서는 녹음이 저장되지 않아요."; return; }
+  if(msg) msg.textContent="저장하는 중…";
+  try{
+    const r=await fetch(API+"/audio/put?sid="+encodeURIComponent(FOLDER)+"&k=eod-"+RDAY,{method:"POST",headers:{"Content-Type":blob.type.split(";")[0]},body:blob});
+    const j=await r.json(); if(!j.ok) throw 0;
+    const x=rec(RDAY); x.au={t:Date.now(), s:Math.round(secs), m:blob.type.split(";")[0]}; save();
+    try{ window.DEWBSync && window.DEWBSync.push(); }catch(e){}
+    AUD={}; view(); if($("recmsg")) $("recmsg").textContent="녹음 저장됨 ✓";
+  }catch(e){ if($("recmsg")) $("recmsg").textContent="저장하지 못했어요. 다시 녹음해 주세요."; }
+}
+let AUD={}, PLAYER=null;
+async function playAudio(sid, k, btn){
+  try{
+    if(PLAYER){ PLAYER.pause(); PLAYER=null; }
+    if(!AUD[sid+k]){
+      const r=await fetch(API+"/audio/get",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({sid,k})});
+      if(!r.ok) throw 0; AUD[sid+k]=URL.createObjectURL(await r.blob());
+    }
+    PLAYER=new Audio(AUD[sid+k]); await PLAYER.play();
+  }catch(e){ if(btn) btn.textContent="재생하지 못했어요"; }
+}
+
 function view(){
   const n=DATA.days.length, t=todayIdx();
   if(t<0){
     app().innerHTML=`<a class="back" href="../${FOLDER}/">← 오늘 할 일로</a>
       <div class="eyebrow">Do English with Brian ✎</div><h1><u>Expression of the Day</u></h1>
-      <div class="sub">${dateOf(0)}(${dowOf(0)})오전 8시부터 시작해요. 하루에 표현 하나, ${n}일 동안 매일 오전 8시에 새 표현이 열려요.</div>`;
+      <div class="sub">${dateOf(0)}(${dowOf(0)}) 오전 8시부터 시작해요. 하루에 표현 하나, ${n}일 동안 매일 오전 8시에 새 표현이 열려요.</div>`;
     return;
   }
   if(SEL>Math.min(t,n-1)) SEL=Math.min(t,n-1);
   const d=DATA.days[SEL], r=ST[SEL]||{}, isToday=(SEL===t), s=stats();
   const dots=DATA.days.map((_,i)=>{
     const c = i>t ? "lock" : (ST[i]&&ST[i].done) ? "done" : (i<t ? "miss" : "");
-    return `<button class="dot ${c} ${i===t?"today":""} ${i===SEL?"sel":""}" data-i="${i}" ${i>t?"disabled":""}>${i+1}</button>`;
+    return `<button class="dot ${c} ${i===t?"today":""} ${i===SEL?"sel":""} ${ST[i]&&ST[i].fb?"hasfb":""}" data-i="${i}" ${i>t?"disabled":""}>${i+1}</button>`;
   }).join("");
   app().innerHTML=`
     <a class="back" href="../${FOLDER}/">← 오늘 할 일로</a>
     <div class="eyebrow">Do English with Brian ✎</div>
     <h1><u>Expression of the Day</u></h1>
-    <div class="sub">하루에 표현 하나, 매일 오전 8시에 새 표현이 열려요. 배운 표현으로 문장을 만들어 Brian에게 카톡(글 또는 음성메시지)으로 보내요.</div>
+    <div class="sub">하루에 표현 하나, 매일 오전 8시에 새 표현이 열려요. 배운 표현으로 문장을 만들어 아래 칸에 적어 두세요. 확인하고 Feedback 드릴게요.</div>
     <div class="streak">
       <div><b>${s.streak}</b><span>일 연속</span></div>
-      <div><b>${s.done} / ${n}</b><span>보낸 날</span></div>
+      <div><b>${s.done} / ${n}</b><span>적은 날</span></div>
     </div>
     <div class="dots">${dots}</div>
     <div class="card">
@@ -186,27 +250,34 @@ function view(){
     ${d.ex.map(e=>`<div class="ex"><div class="en">${esc(e[0])}<button class="sspk" data-say="${esc(e[0])}">🔊</button></div><div class="kr">${esc(e[1])}</div></div>`).join("")}
     <div class="h">TODAY'S MISSION</div>
     <div class="mission">${esc(d.try)}</div>
-    <textarea id="draft" placeholder="여기에 먼저 써 봐도 좋아요 (선택)" autocapitalize="sentences" spellcheck="false">${esc(r.draft||"")}</textarea>
+    <textarea id="draft" placeholder="오늘 표현을 넣어 내 문장을 적어 보세요" autocapitalize="sentences" spellcheck="false">${esc(r.draft||"")}</textarea>
     <div class="row">
-      <button class="btn" id="copy">문장 복사</button>
-      <button class="btn ${r.done?"done":"pri"}" id="sent">${r.done?"보냈어요 ✓":"카톡으로 보냈어요"}</button>
+      <button class="btn ${r.done?"done":"pri"}" id="sent">${r.done?"적어 뒀어요 ✓":"다 적었어요"}</button>
     </div>
-    <div class="tip">① 표현을 넣어 내 문장 만들기 → ② 카톡으로 Brian에게 글이나 음성메시지 보내기 → ③ 위 버튼 누르기.${(!isToday&&!r.done)?" 지난 날짜도 늦게라도 보내면 체크할 수 있어요.":""}${t>=n?" 10일 파일럿이 끝났어요. 수고했어요!":""}</div>`;
+    <div class="saved" id="saved"></div>
+    <div class="recbox">
+      <button class="btn rec ${RECING?"on":""}" id="rec">${RECING?"■ 멈추기 · <span id=\"rect\">0:00</span>":(r.au?"🎙 다시 녹음":"🎙 말해서 녹음하기")}</button>
+      ${r.au&&!RECING?`<button class="btn" id="play">▶ 들어 보기 · ${fmtSec(r.au.s)}</button>`:""}
+    </div>
+    <div class="saved" id="recmsg"></div>
+    ${r.fb?`<div class="fb"><div class="fbh">FEEDBACK FROM BRIAN</div>${esc(r.fb)}</div>`:""}
+    <div class="tip">① 표현을 넣어 내 문장 적기 → ② "다 적었어요" 누르기. 적은 뒤에도 고칠 수 있고, 고치면 바로 저장돼요.${(!isToday&&!r.done)?" 지난 날짜도 늦게라도 적으면 체크돼요.":""}${t>=n?" 준비된 표현을 모두 끝냈어요. 수고했어요!":""}</div>`;
   app().querySelectorAll(".dot:not(.lock)").forEach(b=>b.addEventListener("click",()=>{ SEL=+b.dataset.i; view(); window.scrollTo(0,0); }));
   $("sp1").addEventListener("click",()=>say(d.expr,false));
   $("sp2").addEventListener("click",()=>say(d.expr,true));
   app().querySelectorAll(".sspk").forEach(b=>b.addEventListener("click",()=>say(b.dataset.say,false)));
   const ta=$("draft");
-  ta.addEventListener("input",()=>{ rec(SEL).draft=ta.value; save(); });
-  $("copy").addEventListener("click",async()=>{
-    const v=ta.value.trim(); if(!v){ ta.focus(); return; }
-    try{ await navigator.clipboard.writeText(v); }catch(e){ ta.select(); try{ document.execCommand("copy"); }catch(e2){} }
-    $("copy").textContent="복사됐어요 ✓"; setTimeout(()=>{ const c=$("copy"); if(c) c.textContent="문장 복사"; },1500);
+  ta.addEventListener("input",()=>{
+    const x=rec(SEL); x.draft=ta.value; x.dt=Date.now(); save();
+    if(x.done){ $("saved").textContent="고친 내용 저장됨 ✓"; }
   });
+  $("rec").addEventListener("click",()=>{ RECING ? stopRec() : startRec(); });
+  if($("play")) $("play").addEventListener("click",()=>playAudio(FOLDER,"eod-"+SEL,$("play")));
   $("sent").addEventListener("click",()=>{
     const x=rec(SEL);
-    if(x.done){ x.done=false; delete x.t; delete x.late; }
-    else { x.done=true; x.t=Date.now(); x.late=(SEL!==todayIdx()); }
+    if(x.done){ ta.focus(); return; }                       /* 이미 적어 둔 날: 칸에서 바로 고치면 됨 */
+    if(!ta.value.trim()){ ta.focus(); $("saved").textContent="먼저 위 칸에 문장을 적어 주세요."; return; }
+    x.draft=ta.value; x.dt=Date.now(); x.done=true; x.t=Date.now(); x.late=(SEL!==todayIdx());
     save(); try{ window.DEWBSync && window.DEWBSync.push(); }catch(e){}
     view();
   });
@@ -226,12 +297,17 @@ async function teacherView(){
   app().innerHTML=`
     <div class="eyebrow">Brian 확인용 ✎</div>
     <h1><u>${esc(DATA.student)} · Expression of the Day</u></h1>
-    <div class="sub">${dateOf(0)} 시작 · ${n}일 · 지금까지 ${done}일 체크함. 학생이 "보냈어요"를 누른 기록이에요.</div>
+    <div class="sub">${dateOf(0)} 시작 · ${n}일 · 지금까지 ${done}일 적음. 학생이 칸에 적어 둔 문장이에요.</div>
     ${(()=>{
       const row=(d,i)=>{
         const r=srv[i]||{};
-        const stt = r.done ? `<span class="ok">✓ ${r.t?fmt(r.t):""}${r.late?" (늦게)":""}</span>` : (i===t?`<span>오늘 · 아직</span>`:`<span class="no">안 함</span>`);
-        return `<div class="trow"><div><b>${i+1}일 차</b> · ${dateOf(i)}(${dowOf(i)})${i===t?" · 오늘":""}<br>${esc(d.expr)}</div>${stt}</div>${r.draft?`<div class="tdraft">✎ ${esc(r.draft)}</div>`:""}`;
+        const stt = r.done ? `<span class="ok">✓ ${r.t?fmt(r.t):""}${r.late?" (늦게)":""}</span>` : (i===t?`<span>오늘 · 아직</span>`:`<span class="no">안 적음</span>`);
+        const body = r.draft ? `<div class="tdraft ${r.done?"":"wip"}">✎ ${esc(r.draft)}${r.done?"":`<i>쓰는 중 · 아직 "다 적었어요" 안 누름</i>`}</div>`
+                   : r.done ? `<div class="tdraft wip"><i>문장 없이 체크만 함 (카톡으로 보내던 때 기록)</i></div>` : "";
+        const play = r.au ? `<button class="tplay" data-k="eod-${i}">▶ 녹음 듣기 · ${fmtSec(r.au.s)}</button>` : "";
+        const fb = (r.draft||r.au||r.done) ? `<div class="tfb"><textarea data-i="${i}" placeholder="Feedback 적기">${esc(r.fb||"")}</textarea>
+            <div class="row2"><button class="pri" data-i="${i}">${r.fb?"고쳐서 보내기":"보내기"}</button><span class="st" id="fst${i}">${r.ft?"보냄 · "+fmt(r.ft):""}</span></div></div>` : "";
+        return `<div class="trow"><div><b>${i+1}일 차</b> · ${dateOf(i)}(${dowOf(i)})${i===t?" · 오늘":""}<br>${esc(d.expr)}</div>${stt}</div>${body}${play}${fb}`;
       };
       const last=Math.min(t,n-1); let h="";
       if(last<0) return `<div class="sub">아직 시작 전이에요.</div>`;
@@ -240,6 +316,19 @@ async function teacherView(){
       if(up) h+=`<details style="margin-top:14px"><summary style="font-size:12.5px;color:var(--mute);cursor:pointer">앞으로 나올 표현 보기</summary>${up}</details>`;
       return h;
     })()}`;
+  app().querySelectorAll(".tplay").forEach(b=>b.addEventListener("click",()=>playAudio(FOLDER,b.dataset.k,b)));
+  app().querySelectorAll(".tfb button").forEach(b=>b.addEventListener("click",async()=>{
+    const i=+b.dataset.i, ta=app().querySelector('.tfb textarea[data-i="'+i+'"]'), st=$("fst"+i), v=ta.value.trim();
+    if(!v){ ta.focus(); return; }
+    st.textContent="보내는 중…";
+    try{
+      const data={}; data[KEY]=JSON.stringify({[i]:{fb:v, ft:Date.now()}});
+      const r=await fetch(API+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({op:"put",sid:FOLDER,data})});
+      const j=await r.json(); if(!j.ok) throw 0;
+      fetch(API+"/push/fb",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({sid:FOLDER,day:i})}).catch(()=>{});
+      st.textContent="보냄 ✓ 학생 화면에 보여요"; b.textContent="고쳐서 보내기";
+    }catch(e){ st.textContent="보내지 못했어요. 다시 눌러 주세요."; }
+  }));
 }
 
 (async()=>{
@@ -247,10 +336,18 @@ async function teacherView(){
   try{
     const r=await fetch(FOLDER+".json?t="+Date.now()); if(!r.ok) throw 0; DATA=await r.json();
   }catch(e){ app().innerHTML='<div class="loading">아직 준비 중이에요. 곧 만나요! ✎</div>'; return; }
+  if(DATA.demo){
+    /* 샘플 허브: 언제 열어도 '4일 차 진행 중'으로 보이게 (시작일 = 3일 전, 앞의 3일은 보낸 것으로) */
+    const t=new Date((dnum(kstToday())-3)*86400000);
+    DATA.start=t.toISOString().slice(0,10);
+    ST={0:{done:true},1:{done:true},2:{done:true}};
+    SEL=3; view(); return;
+  }
   if(TEACHER){ teacherView(); return; }
   try{ if(window.DEWBSync) await window.DEWBSync.ready; }catch(e){}
   load();
   SEL=Math.max(0,Math.min(todayIdx(), DATA.days.length-1));
+  { const q=parseInt(new URLSearchParams(location.search).get("d"),10); if(!isNaN(q) && q>=0 && q<=SEL) SEL=q; }
   view();
 })();
 </script>
