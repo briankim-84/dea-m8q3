@@ -11,6 +11,7 @@
   function start(){
     var first = document.querySelector('a.todo');
     if (!first || document.getElementById('dewb-noti')) return;
+    try{ addPlays(); }catch(e){}
     var ua = navigator.userAgent || '';
     var iOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
@@ -23,6 +24,7 @@
       + '<span style="flex:1;font-size:13px;line-height:1.45;color:#1B2A4A"><b style="font-size:14px">Notifications</b><br><span id="dewb-noti-d" style="color:#8A8168"></span></span>'
       + '<button id="dewb-noti-b" type="button" style="border:none;border-radius:999px;padding:7px 13px;font-family:inherit;font-size:12.5px;font-weight:700;white-space:nowrap;cursor:pointer"></button>';
     first.parentNode.insertBefore(box, first);
+    try{ addPlays(); }catch(e){}
     var D = document.getElementById('dewb-noti-d'), B = document.getElementById('dewb-noti-b');
     function show(desc, btn, on){
       D.textContent = desc;
@@ -80,5 +82,40 @@
     });
     check();
   }
+  /* ───── 30초 사용법 영상: 버튼 이름 옆 "▶ 30초" ───── */
+  var VIDS = [[/\/weekly\//,'weekly'],[/\/words\//,'words'],[/\/eod\//,'eod'],[/\/say\//,'say']];
+  var PILL = 'display:inline-block;margin-left:6px;padding:2px 7px;border:1.5px solid #C9A227;border-radius:999px;font:700 10.5px/1.4 Pretendard,sans-serif;color:#8A6D12;background:#FDF6E3;vertical-align:middle;cursor:pointer;white-space:nowrap';
+  function pill(name){
+    var b = document.createElement('span');
+    b.className = 'dewb-play'; b.setAttribute('role','button'); b.textContent = '▶ 30초'; b.style.cssText = PILL;
+    b.addEventListener('click', function(ev){ ev.preventDefault(); ev.stopPropagation(); playIntro(name); });
+    return b;
+  }
+  function addPlays(){
+    var as = document.querySelectorAll('a.todo');
+    for (var i = 0; i < as.length; i++){
+      var a = as[i], h = a.getAttribute('href') || '', name = '';
+      for (var j = 0; j < VIDS.length; j++) if (VIDS[j][0].test(h)){ name = VIDS[j][1]; break; }
+      if (!name || a.querySelector('.dewb-play')) continue;
+      var g = a.querySelector('.go'); if (!g) continue;                 /* 오른쪽 '하러가기→' 아래에 */
+      g.style.display = 'flex'; g.style.flexDirection = 'column'; g.style.alignItems = 'flex-end'; g.style.gap = '4px';
+      var b = pill(name); b.style.marginLeft = '0'; g.appendChild(b);
+    }
+    var nb = document.querySelector('#dewb-noti b');
+    if (nb && !document.querySelector('#dewb-noti .dewb-play')) nb.parentNode.insertBefore(pill('notifications'), nb.nextSibling);
+  }
+  function playIntro(name){
+    var old = document.getElementById('dewb-intro'); if (old) old.remove();
+    var w = document.createElement('div'); w.id = 'dewb-intro';
+    w.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(15,25,45,.88);display:flex;align-items:center;justify-content:center;padding:16px';
+    w.innerHTML = '<div style="position:relative;height:100%;max-height:760px;aspect-ratio:9/16;max-width:100%">'
+      + '<video src="' + ROOT + 'intro/' + name + '.mp4" controls autoplay playsinline style="width:100%;height:100%;border-radius:14px;background:#1A2E4C;display:block"></video>'
+      + '<button type="button" aria-label="닫기" style="position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:none;background:rgba(0,0,0,.55);color:#fff;font-size:18px;cursor:pointer">✕</button></div>';
+    function close(){ try{ w.querySelector('video').pause(); }catch(e){} w.remove(); }
+    w.addEventListener('click', function(ev){ if (ev.target === w) close(); });
+    w.querySelector('button').addEventListener('click', close);
+    document.body.appendChild(w);
+  }
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

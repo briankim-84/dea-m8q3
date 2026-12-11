@@ -253,6 +253,7 @@
     try{
       var a = ev.target && ev.target.closest && ev.target.closest('a.todo');
       if (!a || !SID) return;
+      if (ev.target.closest('.dewb-play')) return;      /* 30초 영상 버튼은 세지 않음 */
       var h = a.getAttribute('href') || '';
       for (var i = 0; i < TOOLS.length; i++) if (TOOLS[i][0].test(h)){ bump(TOOLS[i][1]); pushLog(); break; }
     }catch(e){}
