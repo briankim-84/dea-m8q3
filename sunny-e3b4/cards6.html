@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Say It Without Saying It, Round 3</title>
+<style>
+:root{--n:#0E1D3A;--n2:#16294F;--go:#E2B84A;--cr:#F7F2E7;--fg:#F4EFE4;--mu:#9FB0C6;--ink:#1B2A47}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:var(--n);color:var(--fg);font-family:Georgia,serif;display:flex;flex-direction:column;min-height:100dvh;
+ padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+.k{font:700 11px/1 Calibri,Arial,sans-serif;letter-spacing:.28em;color:var(--go)}
+h1{font-size:26px;margin:10px 0 4px}
+p.s{color:var(--mu);margin:0 0 18px;font-size:15px;line-height:1.45}
+button{font:700 17px/1 Calibri,Arial,sans-serif;border:0;border-radius:12px;padding:17px 16px;width:100%;cursor:pointer}
+.b1{background:var(--go);color:var(--ink)}.b2{background:transparent;color:var(--fg);border:1.5px solid var(--go)}
+.b3{background:transparent;color:var(--mu);border:1px solid #2C426B;font-weight:400;font-size:14px;padding:12px}
+.stack{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--cr);color:var(--ink);border-radius:16px;padding:26px 20px;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:260px;margin:14px 0}
+.word{font-size:46px;font-weight:700;line-height:1.1;word-break:break-word}
+.rule{font:400 14px/1.4 Calibri,Arial,sans-serif;color:#6b7690;margin-top:14px}
+.way{margin-top:20px;padding-top:18px;border-top:1px solid #d9d0bb;width:100%}
+.way .l{font:700 10px/1 Calibri,Arial,sans-serif;letter-spacing:.25em;color:#9A7A14;margin-bottom:8px}
+.way .m{font-size:20px;line-height:1.35}.way .e{font-size:17px;line-height:1.35;color:#4a5670;margin-top:8px;font-style:italic}
+.top{display:flex;justify-content:space-between;align-items:baseline}
+.cnt{font:700 12px/1 Calibri,Arial,sans-serif;color:var(--mu);letter-spacing:.15em}
+[hidden]{display:none!important}
+</style></head><body>
+<div id="pick">
+ <div class="k">SUNNY · CLASS 6</div>
+ <h1>Say It Without Saying It, Round 3</h1>
+ <p class="s">Open this on your own phone. Keep your screen to yourself.</p>
+ <div class="stack"><button class="b1" data-who="sunny">I'm Sunny</button><button class="b2" data-who="brian">I'm Brian</button></div>
+</div>
+<div id="play" hidden style="display:flex;flex-direction:column;flex:1">
+ <div class="top"><div class="k" id="who"></div><div class="cnt" id="cnt"></div></div>
+ <div class="card" id="card">
+  <div id="idle" class="rule" style="font-size:17px">Tap “New card” when it's your turn.</div>
+  <div id="face" hidden>
+   <div class="word" id="word"></div>
+   <div class="rule" id="rule">Explain it. Don't say the word.</div>
+   <div class="way" id="way" hidden><div class="l">ONE WAY TO SAY IT</div><div class="m" id="m"></div><div class="e" id="e"></div></div>
+  </div>
+  <div id="end" hidden class="rule" style="font-size:17px">That's every card. Nice work.</div>
+ </div>
+ <div class="stack">
+  <button class="b1" id="next">New card</button>
+  <button class="b2" id="show" hidden>Show one way (after the guess)</button>
+  <button class="b3" id="reset">Start over</button>
+ </div>
+</div>
+<script>
+var D={"sunny": [["repel", "To push something away, so it stays away from you.", "This spray repels mosquitoes."], ["attract", "To pull something closer to you.", "Flowers attract bees."], ["tragedy", "A very, very sad thing that happens.", "The big fire was a tragedy for the town."], ["generous", "Happy to give or share a lot.", "My generous friend shared all her snacks."], ["recharge", "To fill something with power again.", "I recharge my tablet every night."], ["fame", "When lots and lots of people know who you are.", "Everyone knows her songs now. That's fame!"], ["talented", "Very good at something, like it's a gift.", "He's a talented drummer."], ["invent", "To make something new that nobody made before.", "Who invented the light bulb?"], ["wealthy", "Having lots and lots of money.", "The wealthy man lives in a huge house."], ["contain", "To have something inside.", "This box contains my toys."], ["stir", "To mix with a spoon, around and around.", "Stir the hot chocolate before you drink it."], ["alike", "Almost the same.", "The twins look alike."]], "brian": [["attractive", "Nice or pretty to look at.", "The new playground is very attractive."], ["official", "Real, and okayed by the people in charge.", "This is the official school rule."], ["scowl", "To make an angry face.", "Dad scowled when I spilled the milk."], ["fair", "The same for everyone.", "Everyone gets one cookie. That's fair."], ["support", "To help someone and be on their side.", "My family supports me at every game."], ["improve", "To get better.", "My reading improved this year."], ["stare", "To look at something for a long time.", "The cat stared at the fish tank."], ["gather", "To bring people or things together in one place.", "We gathered leaves into a big pile."], ["in need", "Needing help, food, or money.", "We gave coats to children in need."], ["homeless", "Having no home to live in.", "The shelter helps homeless people."], ["fresh", "New, just made, or just picked.", "I love fresh bread from the bakery."], ["intend to", "To plan to do something.", "I intend to read two books this week."]]};
+var who=null,done=[],cur=null,$=function(i){return document.getElementById(i)};
+function load(){try{return JSON.parse(localStorage.getItem('sunny-c6-'+who)||'[]')}catch(e){return[]}}
+function save(){try{localStorage.setItem('sunny-c6-'+who,JSON.stringify(done))}catch(e){}}
+function count(){$('cnt').textContent=done.length+' / '+D[who].length}
+function start(w){who=w;done=load();$('pick').hidden=true;$('play').hidden=false;$('who').textContent=(w==='sunny'?"SUNNY'S CARDS":"BRIAN'S CARDS");count();if(done.length>=D[who].length)finish()}
+function finish(){$('idle').hidden=true;$('face').hidden=true;$('end').hidden=false;$('show').hidden=true;$('next').hidden=true}
+function next(){if(cur!==null&&done.indexOf(cur)<0){done.push(cur);save()}
+ var left=[];D[who].forEach(function(_,i){if(done.indexOf(i)<0)left.push(i)});count();
+ if(!left.length){cur=null;finish();return}
+ cur=left[Math.floor(Math.random()*left.length)];var c=D[who][cur];
+ $('idle').hidden=true;$('end').hidden=true;$('face').hidden=false;$('word').textContent=c[0];$('m').textContent=c[1];$('e').textContent=c[2];
+ $('way').hidden=true;$('rule').hidden=false;$('show').hidden=false;$('next').textContent='Done · New card'}
+document.querySelectorAll('[data-who]').forEach(function(b){b.onclick=function(){start(b.dataset.who)}});
+$('next').onclick=next;
+$('show').onclick=function(){$('way').hidden=false;$('rule').hidden=true;$('show').hidden=true};
+$('reset').onclick=function(){done=[];cur=null;save();count();$('face').hidden=true;$('end').hidden=true;$('idle').hidden=false;$('show').hidden=true;$('next').hidden=false;$('next').textContent='New card'};
+</script></body></html>
