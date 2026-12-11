@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Talk with AI · Do English with Brian</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1A2E4C; --gold:#C9A432; --gold-l:#E3C368;
+    --paper:#FFFEF8; --line:#DCE4EE; --margin:#F2B8B8;
+    --ok:#2E7D5B; --no:#B4453C; --mute:#9B937E;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  body{font-family:'Pretendard',sans-serif;background:#CFC9BA;display:flex;justify-content:center;
+       min-height:100vh;padding:18px 0 40px;}
+  .note{width:100%;max-width:420px;margin:0 12px;background:var(--paper);border-radius:4px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);position:relative;overflow:hidden;min-height:640px;
+    background-image:repeating-linear-gradient(transparent,transparent 31px,var(--line) 31px,var(--line) 32px);
+    padding:40px 22px 34px 52px;}
+  .note::before{content:'';position:absolute;left:38px;top:0;bottom:0;width:1px;background:var(--margin);}
+  .holes i{position:absolute;left:11px;width:12px;height:12px;border-radius:50%;
+    background:#CFC9BA;box-shadow:inset 0 1px 2px rgba(0,0,0,.3);}
+  .tab{position:absolute;top:0;right:20px;background:var(--gold);color:#fff;font-size:10px;
+    letter-spacing:2px;font-weight:700;padding:10px 9px 12px;border-radius:0 0 6px 6px;writing-mode:vertical-rl;}
+  .back{font-family:'Nanum Pen Script';font-size:18px;color:#B0A78E;background:none;border:none;
+    cursor:pointer;display:block;margin-bottom:4px;padding:0;text-decoration:none;}
+  .eyebrow{font-family:'Nanum Pen Script';font-size:19px;color:#B0A78E;}
+  h1{font-family:'Nanum Pen Script';font-size:32px;color:var(--navy);line-height:1.15;margin-bottom:2px;padding-right:30px;}
+  h1 u{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px;}
+  .sub{font-size:12px;color:var(--mute);margin-bottom:14px;line-height:1.5;}
+  .loading{font-family:'Nanum Pen Script';font-size:20px;color:var(--mute);padding:60px 0;text-align:center;}
+  .free{display:block;background:var(--navy);color:#fff;border-radius:14px;padding:18px 16px;text-decoration:none;margin-bottom:8px;}
+  .free b{display:block;font-size:20px;font-weight:800;} .free span{display:block;font-size:13px;color:var(--gold-l);margin-top:4px;font-weight:600;}
+  .left{font-size:12px;color:var(--mute);margin-bottom:16px;}
+  .h{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:800;margin:18px 0 8px;}
+  .who{background:#fff;border:1.5px solid var(--line);border-radius:12px;margin-bottom:8px;overflow:hidden;}
+  .who summary{list-style:none;cursor:pointer;padding:12px 13px;font-size:15px;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:8px;}
+  .who summary::-webkit-details-marker{display:none;}
+  .who summary small{font-size:12px;color:var(--mute);font-weight:500;} .who summary i{margin-left:auto;font-style:normal;color:var(--mute);font-size:12px;}
+  .who[open] summary i{transform:rotate(180deg);}
+  .who a{display:block;padding:10px 13px;border-top:1px dashed var(--line);font-size:14px;color:var(--navy);text-decoration:none;line-height:1.4;}
+  .who a small{display:block;font-size:11.5px;color:var(--mute);}
+  .foot{font-family:'Nanum Pen Script';font-size:17px;color:#B0A78E;margin-top:22px;} .foot b{color:var(--gold);}
+</style>
+<script src="config.js"></script>
+<script src="../dewb-sync.js"></script>
+</head>
+<body>
+<div class="note">
+  <div class="holes"><i style="top:58px"></i><i style="top:210px"></i><i style="top:362px"></i><i style="top:514px"></i></div>
+  <div class="tab">TALK</div>
+  <div id="app"><div class="loading">불러오는 중… ✎</div></div>
+  <div class="foot">As always, <b>English with Brian</b> ✍</div>
+</div>
+<script>
+const SID=(new URLSearchParams(location.search).get("s")||"").replace(/[^a-z0-9-]/g,"");
+const API=(window.TALK_API||"").replace(/\/$/,"");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+(async function(){
+  const app=document.getElementById("app");
+  try{
+    const D=await (await fetch("ai-data.json?v=1",{cache:"no-cache"})).json();
+    app.innerHTML=`
+      <a class="back" href="${SID?"../"+SID+"/":"../"}">← 오늘 할 일로</a>
+      <div class="eyebrow">Do English with Brian ✎</div>
+      <h1><u>Talk with AI</u></h1>
+      <div class="sub">내가 하고 싶은 말, 영어로. 말로 해도 되고 써도 돼요.</div>
+      <a class="free" href="free.html?s=${SID}"><b>Free Talk</b><span>정해진 것 없이, 하고 싶은 이야기 하기</span></a>
+      <div class="left" id="left"></div>
+      <div class="h">PICK A SITUATION</div>
+      ${D.map(c=>`<details class="who"><summary>${esc(c.n)} <small>${esc([...new Set(c.roles)].slice(0,3).join(" · "))}</small><i>▼</i></summary>
+        ${c.eps.map((t,i)=>`<a href="${c.c}.html?s=${SID}&ai=${i}">${esc(t)}<small>${esc(c.roles[i]||"")} ${esc(c.n)}</small></a>`).join("")}</details>`).join("")}`;
+    if(API&&SID){ try{ const r=await (await fetch(API+"/status",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({sid:SID})})).json();
+      if(r.ok) document.getElementById("left").textContent="오늘 "+r.left+"번 남음 · 하루 3번까지"; }catch(e){} }
+  }catch(e){ app.innerHTML='<div class="loading">불러오지 못했어요. 잠시 후 다시 열어 주세요.</div>'; }
+})();
+</script>
+</body>
+</html>

@@ -245,7 +245,7 @@
     arr = mergeLiveLog(arr, [{ c:o.last.char, n:o.last.name, t:o.last.title, d:o.last.done, m:o.last.total, at:o.last.at }]);
     rawSet.call(LS, k, JSON.stringify(arr));
   }
-  var TOOLS = [[/dea-shadow/i,'ls'],[/ss-x7q2m9/i,'ss'],[/\/weekly\//,'wq'],[/\/words\//,'mw'],[/\/talk\//,'talk'],
+  var TOOLS = [[/dea-shadow/i,'ls'],[/ss-x7q2m9/i,'ss'],[/\/weekly\//,'wq'],[/\/words\//,'mw'],[/\/talk\/ai\.html/,'ai'],[/\/talk\//,'talk'],
                [/\/eod\//,'eod'],[/\/say\//,'say'],[/\/level\//,'level'],[/IAS_Script/i,'ias'],[/Map_Card/i,'map'],
                [/interview\.html/i,'iv'],[/writing\.html/i,'fd'],[/almostright\.html/i,'ar'],
                [/notes\.html/i,'notes'],[/after\.html/i,'after'],[/foryou\.html/i,'jfy']];

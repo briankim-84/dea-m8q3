@@ -439,5 +439,12 @@ $('fbSend').onclick=async()=>{const t=transcript();let ok=false;try{await naviga
  if(!ok){try{const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();ok=document.execCommand('copy');ta.remove()}catch(e){}}
  const s=$('fbSendNote');s.hidden=false;s.textContent=ok?'복사됐어요. 카톡 선생님 방에 붙여 넣어 주세요.':'복사가 안 됐어요. 화면을 길게 눌러 직접 복사해 주세요.'};
 renderHome();refreshLeft();
+/* Talk with AI에서 넘어온 경우(?ai=장면 번호): 그 장면의 실전 대화만 보여 주고, 끝나면 Talk with AI로 돌아감 */
+(function(){const a=new URLSearchParams(location.search).get('ai');if(a===null)return;
+ const i=Math.max(0,Math.min(P.length-1,parseInt(a,10)||0));
+ const st=document.createElement('style');st.textContent='.startrow #start,#noteOpen{display:none!important}.startrow #liveStart{flex:1 1 100%}';document.head.appendChild(st);
+ const show0=show;show=function(id){if(id==='home'){location.href='ai.html?s='+SID;return}show0(id)};
+ open(i);const it=$('introTx');if(it)it.textContent=it.textContent.replace(/상황 연습으로 대사를 익히고, 실전 대화로 자유롭게 말해 보세요\./,'실전 대화로 직접 말해 보세요.');
+})();
 })();
 </script></body></html>

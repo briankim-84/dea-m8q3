@@ -245,7 +245,7 @@ async function renderEod(){
 /* ═══════════ 학생 진도 ═══════════ */
 const API="https://dewb-talk.khbk0901.workers.dev";
 const CHARS=[["maya","Maya"],["james","James"],["priya","Priya"],["marcus","Marcus"],["grace","Grace"],["daniel","Daniel"],["sofia","Sofia"],["tom","Tom"]];
-const TOOLN={ls:"L&S Movie",ss:"Swipe & Shadow",wq:"Weekly Quiz",mw:"My Words",talk:"상황 연습",eod:"Expression of the Day",say:"영어로 뭐라고 하지?",level:"단어 레벨",
+const TOOLN={ls:"L&S Movie",ss:"Swipe & Shadow",wq:"Weekly Quiz",mw:"My Words",ai:"Talk with AI",talk:"Pick & Shadow",eod:"Expression of the Day",say:"영어로 뭐라고 하지?",level:"단어 레벨",
   notes:"Class Notes",after:"After Class",map:"영어 지도",iv:"Interview Practice",fd:"First Draft",ar:"Almost Right",ias:"IAS Script",jfy:"Just for you"};
 let ROSTER=null, REPORT=null, PSORT="name", POPEN=null, EODS={};
 const kstDay=ts=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(ts));

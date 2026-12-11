@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Free Talk · Do English with Brian</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1A2E4C; --gold:#C9A432; --gold-l:#E3C368;
+    --paper:#FFFEF8; --line:#DCE4EE; --margin:#F2B8B8;
+    --ok:#2E7D5B; --no:#B4453C; --mute:#9B937E;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  body{font-family:'Pretendard',sans-serif;background:#CFC9BA;display:flex;justify-content:center;
+       min-height:100vh;padding:18px 0 40px;}
+  .note{width:100%;max-width:420px;margin:0 12px;background:var(--paper);border-radius:4px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);position:relative;overflow:hidden;min-height:640px;
+    background-image:repeating-linear-gradient(transparent,transparent 31px,var(--line) 31px,var(--line) 32px);
+    padding:40px 22px 34px 52px;}
+  .note::before{content:'';position:absolute;left:38px;top:0;bottom:0;width:1px;background:var(--margin);}
+  .holes i{position:absolute;left:11px;width:12px;height:12px;border-radius:50%;
+    background:#CFC9BA;box-shadow:inset 0 1px 2px rgba(0,0,0,.3);}
+  .tab{position:absolute;top:0;right:20px;background:var(--gold);color:#fff;font-size:10px;
+    letter-spacing:2px;font-weight:700;padding:10px 9px 12px;border-radius:0 0 6px 6px;writing-mode:vertical-rl;}
+  .back{font-family:'Nanum Pen Script';font-size:18px;color:#B0A78E;background:none;border:none;
+    cursor:pointer;display:block;margin-bottom:4px;padding:0;text-decoration:none;}
+  .eyebrow{font-family:'Nanum Pen Script';font-size:19px;color:#B0A78E;}
+  h1{font-family:'Nanum Pen Script';font-size:32px;color:var(--navy);line-height:1.15;margin-bottom:2px;padding-right:30px;}
+  h1 u{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px;}
+  .sub{font-size:12px;color:var(--mute);margin-bottom:14px;line-height:1.5;}
+  .left{font-size:12px;color:var(--mute);margin-bottom:12px;}
+  .btn{display:block;width:100%;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:10px;padding:13px 10px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;margin-bottom:8px;}
+  .btn.pri{background:var(--navy);color:#fff;} .btn:disabled{opacity:.5;}
+  #log{margin:6px 0 10px;min-height:120px;}
+  .l{margin-bottom:12px;} .l .n{font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--gold);}
+  .l p{font-size:16px;font-weight:600;color:var(--navy);line-height:1.45;margin-top:2px;}
+  .l.m{text-align:right;} .l.m .n{color:#5B7FB5;} .l.m p{color:#24406B;}
+  .status{font-size:12.5px;color:var(--mute);min-height:18px;margin-bottom:8px;}
+  .dock{position:sticky;bottom:0;background:var(--paper);border-top:1.5px solid var(--line);padding:10px 0 4px;margin-top:8px;}
+  .rowi{display:flex;gap:8px;margin-bottom:8px;}
+  .rowi input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;font-family:inherit;font-size:15px;color:var(--navy);background:#fff;}
+  .rowi button{border:1.5px solid var(--navy);background:var(--navy);color:#fff;border-radius:10px;padding:0 14px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;}
+  .rowi button:disabled{opacity:.5;}
+  .mic{width:100%;border:none;border-radius:12px;background:var(--gold);color:#fff;font-family:inherit;font-size:16px;font-weight:800;padding:14px;cursor:pointer;margin-bottom:8px;}
+  .mic.rec{background:var(--no);} .mic:disabled{opacity:.5;}
+  .links{display:flex;justify-content:space-between;}
+  .links button{background:none;border:none;font-family:inherit;font-size:13px;color:#8A7B4B;font-weight:700;cursor:pointer;padding:6px 0;}
+  #hintBox{background:#FDF6E3;border-radius:10px;padding:10px;margin-bottom:8px;}
+  #hintEn{font-size:14.5px;font-weight:700;color:var(--navy);margin-top:6px;cursor:pointer;min-height:18px;}
+  .item{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;margin-bottom:8px;}
+  .item .said{font-size:13.5px;color:var(--mute);text-decoration:line-through;}
+  .item .better{font-size:15.5px;font-weight:700;color:var(--navy);margin-top:3px;line-height:1.4;}
+  .item .why{font-size:12.5px;color:#6B6452;margin-top:4px;line-height:1.5;}
+  .item button{margin-top:8px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-family:inherit;font-size:12.5px;font-weight:700;color:var(--navy);cursor:pointer;}
+  .foot{font-family:'Nanum Pen Script';font-size:17px;color:#B0A78E;margin-top:22px;} .foot b{color:var(--gold);}
+</style>
+<script src="config.js"></script>
+<script src="../dewb-sync.js"></script>
+</head>
+<body>
+<div class="note">
+  <div class="holes"><i style="top:58px"></i><i style="top:210px"></i><i style="top:362px"></i><i style="top:514px"></i></div>
+  <div class="tab">FREE TALK</div>
+  <div id="app"></div>
+  <div class="foot">As always, <b>English with Brian</b> ✍</div>
+</div>
+<script>
+const SID=(new URLSearchParams(location.search).get("s")||"").replace(/[^a-z0-9-]/g,"");
+const API=(window.TALK_API||"").replace(/\/$/,"");
+const CHAR="maya", NAME="Maya", MAX_TURNS=10;
+const OPENING="Hi! I'm Maya. What would you like to talk about today?";
+const PERSONA={name:NAME, role:"a friendly English conversation partner", title:"Free talk about anything the learner wants",
+  intro:"There is no script. Let the learner choose the topic, and ask simple follow-up questions about their day, work, hobbies or plans.", opening:OPENING};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let tok="", msgs=[], busy=false, ended=false, rec=null, chunks=[], player=new Audio();
+const back=()=>"ai.html?s="+SID;
+
+function home(left){
+  $("app").innerHTML=`
+    <a class="back" href="${back()}">← Talk with AI</a>
+    <div class="eyebrow">Do English with Brian ✎</div>
+    <h1><u>Free Talk</u></h1>
+    <div class="sub">정해진 것 없이, 하고 싶은 이야기를 영어로 해 보세요. 끝나면 더 자연스러운 표현을 알려 드려요.</div>
+    <div class="left" id="left">${left==null?"":"오늘 "+left+"번 남음 · 하루 3번까지"}</div>
+    <button class="btn pri" id="go" ${left===0?"disabled":""}>${left===0?"오늘은 여기까지":"시작하기"}</button>`;
+  $("go").addEventListener("click",startTalk);
+}
+async function post(path, body){
+  const r=await fetch(API+path,{method:"POST",headers:{"Content-Type":"application/json","X-Token":tok},body:JSON.stringify(body)});
+  if(path==="/tts"){ if(!r.ok) throw new Error("tts"); return r.arrayBuffer(); }
+  const d=await r.json(); if(r.status===401) throw new Error("session"); return d;
+}
+const status=s=>{ const el=$("status"); if(el) el.textContent=s||""; };
+function setBusy(v){ busy=v; ["mic","send","hintGo"].forEach(i=>{ if($(i)) $(i).disabled=v; }); }
+function bubble(role,text){ const d=document.createElement("div"); d.className="l "+(role==="me"?"m":"c"); d.innerHTML='<div class="n"></div><p></p>';
+  d.querySelector(".n").textContent=role==="me"?"YOU":NAME.toUpperCase(); d.querySelector("p").textContent=text; $("log").appendChild(d); d.scrollIntoView({block:"nearest",behavior:"smooth"}); }
+async function speak(text){ try{ const ab=await post("/tts",{text}); const u=URL.createObjectURL(new Blob([ab],{type:"audio/mpeg"})); player.src=u;
+  await new Promise(res=>{ player.onended=player.onerror=res; player.play().catch(res); }); URL.revokeObjectURL(u); }catch(e){} }
+
+async function startTalk(){
+  if(!API||!SID){ $("left").textContent="내 노트의 Talk with AI 버튼으로 들어와 주세요."; return; }
+  $("go").disabled=true; try{ player.src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA="; player.play().catch(()=>{}); }catch(e){}   /* 누른 순간 소리 재생을 열어 둠 */
+  let d; try{ d=await post("/start",{sid:SID,char:CHAR}); }catch(e){ $("left").textContent="연결이 안 돼요. 잠시 후 다시 해 주세요."; $("go").disabled=false; return; }
+  if(!d.ok){ $("left").textContent = d.reason==="limit" ? "오늘은 여기까지예요. 하루 3번까지 할 수 있어요." : "내 노트의 Talk with AI 버튼으로 들어와 주세요."; return; }
+  tok=d.token; msgs=[]; ended=false;
+  $("app").innerHTML=`
+    <button class="back" id="end">← 끝내고 첨삭 받기</button>
+    <div class="eyebrow">Free Talk · 오늘 ${d.left}번 남음</div>
+    <div id="log"></div>
+    <div class="dock">
+      <div class="status" id="status"></div>
+      <div id="hintBox" hidden><div class="rowi" style="margin:0"><input id="hintKo" placeholder="하고 싶은 말을 한국어로"><button id="hintGo">영어로</button></div><div id="hintEn"></div></div>
+      <button class="mic" id="mic">🎙 눌러서 말하기</button>
+      <div class="rowi"><input id="type" placeholder="써서 보내도 돼요" autocapitalize="sentences"><button id="send">보내기</button></div>
+      <div class="links"><button id="hintBtn">한국어로 힌트 받기</button><button id="end2">끝내기</button></div>
+    </div>`;
+  $("mic").addEventListener("click",mic); $("send").addEventListener("click",()=>send($("type").value));
+  $("type").addEventListener("keydown",e=>{ if(e.key==="Enter") send($("type").value); });
+  $("hintBtn").addEventListener("click",()=>{ $("hintBox").hidden=!$("hintBox").hidden; if(!$("hintBox").hidden) $("hintKo").focus(); });
+  $("hintGo").addEventListener("click",hint); $("hintEn").addEventListener("click",()=>{ const t=$("hintEn").textContent; if(t&&t!=="…"){ $("type").value=t; $("hintBox").hidden=true; $("hintKo").value=""; } });
+  $("end").addEventListener("click",finish); $("end2").addEventListener("click",finish);
+  setBusy(true); msgs.push({role:"char",text:OPENING}); bubble("char",OPENING); await speak(OPENING); setBusy(false); status("마이크로 말하거나, 써서 보내 보세요");
+}
+async function send(text){
+  text=(text||"").trim(); if(!text||busy||ended) return;
+  setBusy(true); $("type").value=""; msgs.push({role:"me",text}); bubble("me",text); status("생각하는 중…");
+  try{
+    const d=await post("/chat",{messages:msgs,persona:PERSONA});
+    msgs.push({role:"char",text:d.reply}); bubble("char",d.reply); status(""); await speak(d.reply);
+    if(d.end || msgs.filter(m=>m.role==="me").length>=MAX_TURNS){ await finish(); return; }
+    status("마이크로 말하거나, 써서 보내 보세요");
+  }catch(e){ msgs.pop(); const last=$("log").lastChild; if(last&&last.classList.contains("m")) last.remove();
+    status(String(e.message)==="session" ? "대화 시간이 끝났어요. 끝내기를 눌러 주세요." : "연결이 안 돼요. 잠시 후 다시 보내 주세요."); }
+  setBusy(false);
+}
+async function mic(){
+  if(rec&&rec.state==="recording"){ rec.stop(); return; } if(busy) return;
+  try{
+    const st=await navigator.mediaDevices.getUserMedia({audio:true}); chunks=[];
+    const mt=["audio/webm;codecs=opus","audio/mp4","audio/webm"].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m))||"";
+    rec=mt?new MediaRecorder(st,{mimeType:mt}):new MediaRecorder(st); rec.ondataavailable=e=>chunks.push(e.data);
+    rec.onstop=async()=>{ st.getTracks().forEach(x=>x.stop()); $("mic").classList.remove("rec"); $("mic").textContent="🎙 눌러서 말하기";
+      const blob=new Blob(chunks,{type:rec.mimeType||"audio/webm"}); if(blob.size<2000){ status("너무 짧아요. 조금 더 길게 말해 주세요."); return; }
+      setBusy(true); status("듣는 중…");
+      try{ const b64=await new Promise((res,rej)=>{ const fr=new FileReader(); fr.onload=()=>res(String(fr.result).split(",")[1]); fr.onerror=rej; fr.readAsDataURL(blob); });
+        const d=await post("/stt",{audio:b64}); setBusy(false); if(!d.text){ status("잘 안 들렸어요. 다시 말하거나 써서 보내 주세요."); return; } send(d.text);
+      }catch(e){ setBusy(false); status("연결이 안 돼요. 써서 보내 보세요."); } };
+    rec.start(); $("mic").classList.add("rec"); $("mic").textContent="■ 다 말했으면 다시 누르기"; status("말하는 중…"); setTimeout(()=>{ if(rec&&rec.state==="recording") rec.stop(); },30000);
+  }catch(e){ status("마이크를 쓸 수 없어요. 써서 보내 주세요."); }
+}
+async function hint(){ const ko=$("hintKo").value.trim(); if(!ko||busy) return; $("hintEn").textContent="…";
+  try{ const d=await post("/hint",{ko,messages:msgs}); $("hintEn").textContent=d.en||""; }catch(e){ $("hintEn").textContent="잠시 후 다시 해 주세요."; } }
+function phrases(){ try{ return JSON.parse(localStorage.getItem("dewb:phrases:"+SID)||"[]"); }catch(e){ return []; } }
+function recordWeek(n){ try{ const d=new Date(Date.UTC(new Date().getFullYear(),new Date().getMonth(),new Date().getDate())); const day=d.getUTCDay()||7; d.setUTCDate(d.getUTCDate()+4-day);
+  const y=new Date(Date.UTC(d.getUTCFullYear(),0,1)), w=d.getUTCFullYear()+"-W"+String(Math.ceil(((d-y)/864e5+1)/7)).padStart(2,"0");
+  let o=JSON.parse(localStorage.getItem("dewb:live")||"{}"); if(o.week!==w) o={week:w,n:0}; o.n=(o.n||0)+1;
+  o.last={char:"free",name:NAME,title:"Free Talk",done:n,total:n,at:Date.now()}; localStorage.setItem("dewb:live",JSON.stringify(o)); }catch(e){} }
+async function finish(){
+  if(ended||busy&&!msgs.length) return; const mine=msgs.filter(m=>m.role==="me").length;
+  if(!mine){ location.href=back(); return; }
+  ended=true; setBusy(true); status("첨삭 노트를 정리하고 있어요…"); try{ player.pause(); }catch(e){}
+  let items=[]; try{ items=(await post("/feedback",{messages:msgs})).items||[]; }catch(e){}
+  recordWeek(mine); const have=phrases();
+  $("app").innerHTML=`
+    <a class="back" href="${back()}">← Talk with AI</a>
+    <div class="eyebrow">Do English with Brian ✎</div>
+    <h1><u>Free Talk</u></h1>
+    <div class="sub">${mine}번 말했어요. ${items.length?"이렇게 말하면 더 자연스러워요.":"이번 대화는 첨삭 내용을 불러오지 못했어요."}</div>
+    <div id="fb"></div>
+    <a class="btn" href="${back()}" style="text-align:center;text-decoration:none">Talk with AI로 돌아가기</a>`;
+  items.forEach(x=>{ const d=document.createElement("div"); d.className="item"; d.innerHTML=(x.said?'<p class="said"></p>':'')+'<p class="better"></p><p class="why"></p><button>✎ My Phrases에 옮겨 적기</button>';
+    if(x.said) d.querySelector(".said").textContent=x.said; d.querySelector(".better").textContent=x.better; d.querySelector(".why").textContent=x.why;
+    const b=d.querySelector("button"); if(have.some(p=>p.en===x.better)){ b.disabled=true; b.textContent="✎ 옮겨 적음"; }
+    b.addEventListener("click",()=>{ const arr=phrases(); if(!arr.some(p=>p.en===x.better)){ arr.unshift({en:x.better,said:x.said,why:x.why,who:NAME,title:"Free Talk",at:Date.now()}); try{ localStorage.setItem("dewb:phrases:"+SID,JSON.stringify(arr.slice(0,300))); }catch(e){} } b.disabled=true; b.textContent="✎ 옮겨 적음"; });
+    $("fb").appendChild(d); });
+  window.scrollTo(0,0);
+}
+(async function(){ home(null); if(API&&SID){ try{ const r=await (await fetch(API+"/status",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({sid:SID})})).json(); if(r.ok) home(r.left); }catch(e){} } })();
+</script>
+</body>
+</html>
