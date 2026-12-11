@@ -1,0 +1,33 @@
+# 새 자료 알림: push하면 사이트 반영이 끝나기를 기다렸다가 저장소 파일 목록을 알림 서버(dewb-talk)로 보냅니다.
+# 서버가 새로 올라온 수업 자료·복습 자료를 찾아 그 학생에게 알림을 보냅니다.
+name: Hub notifications
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: hub-notify
+  cancel-in-progress: true
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Wait until the site is updated
+        run: |
+          sleep 30
+          for i in $(seq 1 80); do
+            s=$(gh api "repos/${{ github.repository }}/actions/runs?head_sha=${{ github.sha }}&per_page=30" --jq '[.workflow_runs[] | select(.name=="pages build and deployment")][0].status' || true)
+            echo "pages: $s"
+            if [ "$s" = "completed" ]; then break; fi
+            sleep 15
+          done
+          sleep 20
+      - name: Send the file list
+        run: |
+          gh api "repos/${{ github.repository }}/git/trees/${{ github.sha }}?recursive=1" --jq '{paths: [.tree[] | select(.type=="blob") | .path]}' > list.json
+          curl -sS --fail-with-body -X POST -H 'Content-Type: application/json' --data-binary @list.json https://dewb-talk.khbk0901.workers.dev/push/scan
