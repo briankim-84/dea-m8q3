@@ -1502,6 +1502,506 @@
    "ans": 2,
    "note": "wonderful = 아주 멋진. have a wonderful time = 아주 즐거운 시간을 보내다.",
    "wk": "2026-W50"
+  },
+  {
+   "w": "voice",
+   "ko": "목소리",
+   "ex": "She has a nice voice.",
+   "exko": "그녀는 목소리가 좋아요.",
+   "use": [
+    [
+     "In a low voice",
+     "낮은 목소리로"
+    ],
+    [
+     "Lose my voice",
+     "목이 쉬다"
+    ]
+   ],
+   "mcq": [
+    "I lost voice my after the concert.",
+    "I losed my voice after the concert.",
+    "I lost my voice after concert the.",
+    "I lost my voice after the concert."
+   ],
+   "ans": 3,
+   "note": "voice = 목소리. lose my voice = 목이 쉬다 (lose - lost). in a loud/low voice = 큰/낮은 목소리로.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "truth",
+   "ko": "진실, 사실",
+   "ex": "Tell me the truth.",
+   "exko": "사실대로 말해 줘요.",
+   "use": [
+    [
+     "To tell the truth",
+     "솔직히 말하면"
+    ],
+    [
+     "The whole truth",
+     "있는 그대로의 사실"
+    ]
+   ],
+   "mcq": [
+    "To tell truth the, I forgot your birthday.",
+    "To tell the true, I forgot your birthday.",
+    "To tell the truth, I forgot your birthday.",
+    "To say the truth, I forgot your birthday."
+   ],
+   "ans": 2,
+   "note": "truth = 진실 (형용사는 true). tell the truth = 사실대로 말하다 (say X). To tell the truth = 솔직히 말하면.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "success",
+   "ko": "성공",
+   "ex": "It was a big success.",
+   "exko": "큰 성공이었어요.",
+   "use": [
+    [
+     "The key to success",
+     "성공의 비결"
+    ],
+    [
+     "A huge success",
+     "대성공"
+    ]
+   ],
+   "mcq": [
+    "The party was a great succeed.",
+    "The party were a great success.",
+    "The party was a great success.",
+    "The party was great a success."
+   ],
+   "ans": 2,
+   "note": "success = 성공 (명사). 동사는 succeed, 형용사는 successful. a big/great success = 대성공.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "risk",
+   "ko": "위험",
+   "ex": "I don't want to take a risk.",
+   "exko": "위험을 감수하고 싶지 않아요.",
+   "use": [
+    [
+     "Take a risk",
+     "위험을 감수하다"
+    ],
+    [
+     "At your own risk",
+     "본인 책임하에"
+    ]
+   ],
+   "mcq": [
+    "Sometimes you have to do a risk.",
+    "Sometimes you have to take risk a.",
+    "Sometimes you have to take a risk.",
+    "Sometimes you have take a risk."
+   ],
+   "ans": 2,
+   "note": "risk = 위험. take a risk = 위험을 감수하다 (do X). It's too risky = 너무 위험해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "practice",
+   "ko": "연습, 연습하다",
+   "ex": "I need more practice.",
+   "exko": "연습이 더 필요해요.",
+   "use": [
+    [
+     "Practice makes perfect.",
+     "연습하면 완벽해져요."
+    ],
+    [
+     "Practice speaking",
+     "말하기를 연습하다"
+    ]
+   ],
+   "mcq": [
+    "I practice speak English every day.",
+    "I practice to speak English every day.",
+    "I practicing speaking English every day.",
+    "I practice speaking English every day."
+   ],
+   "ans": 3,
+   "note": "practice = 연습(하다). practice + ~ing (to V X). Practice makes perfect = 연습이 완벽을 만든다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "rule",
+   "ko": "규칙",
+   "ex": "That's the rule.",
+   "exko": "그게 규칙이에요.",
+   "use": [
+    [
+     "Follow the rules",
+     "규칙을 따르다"
+    ],
+    [
+     "Break the rules",
+     "규칙을 어기다"
+    ]
+   ],
+   "mcq": [
+    "You have follow the rules here.",
+    "You have to following the rules here.",
+    "You have to follow the rules here.",
+    "You has to follow the rules here."
+   ],
+   "ans": 2,
+   "note": "rule = 규칙. follow the rules = 규칙을 따르다. break the rules = 규칙을 어기다. against the rules = 규칙 위반.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "weight",
+   "ko": "몸무게, 무게",
+   "ex": "I gained weight.",
+   "exko": "살이 쪘어요.",
+   "use": [
+    [
+     "Lose weight",
+     "살을 빼다"
+    ],
+    [
+     "Gain weight",
+     "살이 찌다"
+    ]
+   ],
+   "mcq": [
+    "I want to lose weigh before summer.",
+    "I want lose weight before summer.",
+    "I want to lose weight before summer.",
+    "I want to lost weight before summer."
+   ],
+   "ans": 2,
+   "note": "weight = 몸무게, 무게 (동사는 weigh). lose weight = 살을 빼다. gain weight = 살이 찌다. a/the 없이 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "difference",
+   "ko": "차이",
+   "ex": "What's the difference?",
+   "exko": "뭐가 달라요?",
+   "use": [
+    [
+     "Make a difference",
+     "변화를 만들다"
+    ],
+    [
+     "Tell the difference",
+     "차이를 구별하다"
+    ]
+   ],
+   "mcq": [
+    "I can't tell the different between the two.",
+    "I can't say the difference between the two.",
+    "I can't tell the difference among the two.",
+    "I can't tell the difference between the two."
+   ],
+   "ans": 3,
+   "note": "difference = 차이 (형용사는 different). tell the difference between A and B = A와 B를 구별하다. make a difference = 달라지게 하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pressure",
+   "ko": "압박, 부담",
+   "ex": "I'm under a lot of pressure.",
+   "exko": "부담이 정말 커요.",
+   "use": [
+    [
+     "Under pressure",
+     "압박을 받는"
+    ],
+    [
+     "Put pressure on",
+     "~에게 압박을 주다"
+    ]
+   ],
+   "mcq": [
+    "I work more better under pressure.",
+    "I work better under the pressures.",
+    "I work better in pressure.",
+    "I work better under pressure."
+   ],
+   "ans": 3,
+   "note": "pressure = 압박, 부담. under pressure = 압박을 받는 (in X). No pressure! = 부담 갖지 마.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "message",
+   "ko": "메시지",
+   "ex": "I sent you a message.",
+   "exko": "메시지 보냈어요.",
+   "use": [
+    [
+     "Leave a message",
+     "메시지를 남기다"
+    ],
+    [
+     "Text message",
+     "문자 메시지"
+    ]
+   ],
+   "mcq": [
+    "Can I leave a message to her for?",
+    "Can I leaving a message for her?",
+    "Can I left a message for her?",
+    "Can I leave a message for her?"
+   ],
+   "ans": 3,
+   "note": "message = 메시지. leave a message = 메시지를 남기다. send a message = 메시지를 보내다. get the message = 뜻을 알아듣다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "speed",
+   "ko": "속도",
+   "ex": "Watch your speed.",
+   "exko": "속도 조심하세요.",
+   "use": [
+    [
+     "At full speed",
+     "전속력으로"
+    ],
+    [
+     "Speed up",
+     "속도를 올리다"
+    ]
+   ],
+   "mcq": [
+    "He was drive at full speed.",
+    "He was driving in full speed.",
+    "He was driving at full speed.",
+    "He was driving at fully speed."
+   ],
+   "ans": 2,
+   "note": "speed = 속도. at full speed = 전속력으로 (at!). speed up = 빨라지다 ↔ slow down = 느려지다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "nature",
+   "ko": "자연, 본성",
+   "ex": "I love being in nature.",
+   "exko": "자연 속에 있는 게 좋아요.",
+   "use": [
+    [
+     "In nature",
+     "자연에서"
+    ],
+    [
+     "By nature",
+     "천성적으로"
+    ]
+   ],
+   "mcq": [
+    "She's shy with nature.",
+    "She's shy by nature.",
+    "She's shyly by nature.",
+    "She's shy by the nature."
+   ],
+   "ans": 1,
+   "note": "nature = 자연, 타고난 성격 (형용사는 natural). in nature = 자연에서 (the 없이). by nature = 천성적으로.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "safety",
+   "ko": "안전",
+   "ex": "Safety first.",
+   "exko": "안전이 제일이에요.",
+   "use": [
+    [
+     "For your safety",
+     "안전을 위해"
+    ],
+    [
+     "Safety rules",
+     "안전 수칙"
+    ]
+   ],
+   "mcq": [
+    "Please wear a helmet for your safety.",
+    "Please wear a helmet for your safe.",
+    "Please wear a helmet to your safety.",
+    "Please wearing a helmet for your safety."
+   ],
+   "ans": 0,
+   "note": "safety = 안전 (명사), safe = 안전한 (형용사). for your safety = 당신의 안전을 위해.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "knowledge",
+   "ko": "지식",
+   "ex": "He has a lot of knowledge.",
+   "exko": "그는 아는 게 많아요.",
+   "use": [
+    [
+     "Basic knowledge",
+     "기본 지식"
+    ],
+    [
+     "Knowledge of",
+     "~에 대한 지식"
+    ]
+   ],
+   "mcq": [
+    "She has good a knowledge of Korean history.",
+    "She has a good knowledges of Korean history.",
+    "She has a good knowledge of Korean history.",
+    "She have a good knowledge of Korean history."
+   ],
+   "ans": 2,
+   "note": "knowledge = 지식 (동사는 know). 셀 수 없는 명사라 -s를 안 붙여요. knowledge of N = ~에 대한 지식.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "opinion",
+   "ko": "의견",
+   "ex": "What's your opinion?",
+   "exko": "어떻게 생각하세요?",
+   "use": [
+    [
+     "In my opinion",
+     "제 생각에는"
+    ],
+    [
+     "Give an opinion",
+     "의견을 말하다"
+    ]
+   ],
+   "mcq": [
+    "By my opinion, this one is better.",
+    "On my opinion, this one is better.",
+    "In my opinion, this one is better.",
+    "In my opinion, this one is more better."
+   ],
+   "ans": 2,
+   "note": "opinion = 의견. in my opinion = 제 생각에는 (in!). What's your opinion on N? = ~에 대해 어떻게 생각해요?",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "secret",
+   "ko": "비밀",
+   "ex": "It's a secret.",
+   "exko": "비밀이에요.",
+   "use": [
+    [
+     "Keep a secret",
+     "비밀을 지키다"
+    ],
+    [
+     "In secret",
+     "몰래"
+    ]
+   ],
+   "mcq": [
+    "Can you kept a secret?",
+    "Can you keeping a secret?",
+    "Can you keep secret a?",
+    "Can you keep a secret?"
+   ],
+   "ans": 3,
+   "note": "secret = 비밀. keep a secret = 비밀을 지키다. in secret = 몰래. What's your secret? = 비결이 뭐예요?",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "effort",
+   "ko": "노력",
+   "ex": "Thanks for your effort.",
+   "exko": "애써 줘서 고마워요.",
+   "use": [
+    [
+     "Make an effort",
+     "노력하다"
+    ],
+    [
+     "Put in effort",
+     "노력을 들이다"
+    ]
+   ],
+   "mcq": [
+    "He made an effort arrive on time.",
+    "He made an effort to arrive on time.",
+    "He did an effort to arrive on time.",
+    "He made effort an to arrive on time."
+   ],
+   "ans": 1,
+   "note": "effort = 노력. make an effort to V = ~하려고 노력하다 (do X). It takes effort = 노력이 필요해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "luck",
+   "ko": "운",
+   "ex": "Good luck!",
+   "exko": "행운을 빌어요!",
+   "use": [
+    [
+     "Good luck with",
+     "~ 잘되길 빌어요"
+    ],
+    [
+     "Bad luck",
+     "불운"
+    ]
+   ],
+   "mcq": [
+    "Good luck with your interview yesterday!",
+    "Good lucky with your interview tomorrow!",
+    "Good luck to your interview tomorrow!",
+    "Good luck with your interview tomorrow!"
+   ],
+   "ans": 3,
+   "note": "luck = 운 (형용사는 lucky). Good luck with N = ~ 잘되길 바라요 (with!). Just my luck = 내 운이 그렇지 뭐.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "dream",
+   "ko": "꿈, 꿈꾸다",
+   "ex": "I had a strange dream.",
+   "exko": "이상한 꿈을 꿨어요.",
+   "use": [
+    [
+     "Have a dream",
+     "꿈을 꾸다"
+    ],
+    [
+     "Dream come true",
+     "꿈이 이루어짐"
+    ]
+   ],
+   "mcq": [
+    "I had a dream about you tomorrow night.",
+    "I saw a dream about you last night.",
+    "I have a dream about you last night.",
+    "I had a dream about you last night."
+   ],
+   "ans": 3,
+   "note": "dream = 꿈. have a dream = 꿈을 꾸다 (see X). a dream come true = 꿈이 이루어진 것. dream of ~ing = ~하기를 꿈꾸다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "advice",
+   "ko": "조언",
+   "ex": "I need your advice.",
+   "exko": "조언이 필요해요.",
+   "use": [
+    [
+     "Ask for advice",
+     "조언을 구하다"
+    ],
+    [
+     "Take my advice",
+     "내 조언을 따르다"
+    ]
+   ],
+   "mcq": [
+    "Can you give me some advice?",
+    "Can you give me an advice?",
+    "Can you give some advice me?",
+    "Can you give me some advices?"
+   ],
+   "ans": 0,
+   "note": "advice = 조언. 셀 수 없는 명사: an advice X, advices X → some advice, a piece of advice. 동사는 advise.",
+   "wk": "2026-W51"
   }
  ]
 }

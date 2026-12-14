@@ -8502,6 +8502,506 @@
    "ans": 2,
    "note": "considerably = a lot의 격식어 (꽤 많이). 비교급 앞에 자주. 형용사 considerable.",
    "wk": "2026-W50"
+  },
+  {
+   "w": "evident",
+   "ko": "분명한, 눈에 보이는",
+   "ex": "It was evident from the start.",
+   "exko": "처음부터 분명했어요.",
+   "use": [
+    [
+     "It's evident that",
+     "~인 게 분명하다"
+    ],
+    [
+     "Evident from",
+     "~을 보면 분명한"
+    ]
+   ],
+   "mcq": [
+    "It was evidently that he hadn't prepared at all.",
+    "It was evident that he hadn't prepared at all.",
+    "It was evident that he hasn't prepared at all yesterday.",
+    "It was evident what he hadn't prepared at all."
+   ],
+   "ans": 1,
+   "note": "evident = 눈에 보일 만큼 분명한 (명사는 evidence). It's evident that 문장. obvious보다 격식 있어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "inappropriate",
+   "ko": "부적절한",
+   "ex": "That joke was inappropriate.",
+   "exko": "그 농담은 부적절했어요.",
+   "use": [
+    [
+     "Inappropriate for",
+     "~에 맞지 않는"
+    ],
+    [
+     "Inappropriate behavior",
+     "부적절한 행동"
+    ]
+   ],
+   "mcq": [
+    "That outfit is inappropriately for a job interview.",
+    "That outfit are inappropriate for a job interview.",
+    "That outfit is inappropriate to a job interview for.",
+    "That outfit is inappropriate for a job interview."
+   ],
+   "ans": 3,
+   "note": "inappropriate = 상황에 맞지 않는 ↔ appropriate. inappropriate for N. 회사에서 문제 되는 말·행동에 자주 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "uncertain",
+   "ko": "불확실한, 확신이 없는",
+   "ex": "The future is uncertain.",
+   "exko": "앞날은 알 수 없어요.",
+   "use": [
+    [
+     "Uncertain about",
+     "~에 확신이 없는"
+    ],
+    [
+     "An uncertain future",
+     "불확실한 미래"
+    ]
+   ],
+   "mcq": [
+    "I'm still uncertain about taking the job.",
+    "I'm still uncertainty about taking the job.",
+    "I still uncertain about taking the job.",
+    "I'm still uncertain about take the job."
+   ],
+   "ans": 0,
+   "note": "uncertain = 확실하지 않은 (명사는 uncertainty). be uncertain about N/~ing = ~을 아직 못 정하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "steep",
+   "ko": "가파른, 너무 비싼",
+   "ex": "The hill is really steep.",
+   "exko": "언덕이 정말 가팔라요.",
+   "use": [
+    [
+     "A steep hill",
+     "가파른 언덕"
+    ],
+    [
+     "A steep price",
+     "터무니없이 비싼 값"
+    ]
+   ],
+   "mcq": [
+    "Fifty dollars for parking is a bit steep.",
+    "Fifty dollars to parking is a bit steep for.",
+    "Fifty dollars for parking are a bit steep.",
+    "Fifty dollars for parking is a bit steeply."
+   ],
+   "ans": 0,
+   "note": "steep = 가파른. 값이 steep하면 '지나치게 비싼'. a steep learning curve = 배우기 만만치 않음. 금액은 단수 취급.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "absent",
+   "ko": "결석한, 자리에 없는",
+   "ex": "He was absent today.",
+   "exko": "그는 오늘 결석했어요.",
+   "use": [
+    [
+     "Absent from",
+     "~에 빠진"
+    ],
+    [
+     "Absent-minded",
+     "정신이 딴 데 팔린"
+    ]
+   ],
+   "mcq": [
+    "She was absence from work for three days.",
+    "She absent was from work for three days.",
+    "She was absent to work for three days.",
+    "She was absent from work for three days."
+   ],
+   "ans": 3,
+   "note": "absent = 자리에 없는 (명사는 absence). be absent from N = ~에 빠지다 (from!). absent-minded = 깜빡깜빡하는.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "desperately",
+   "ko": "간절히, 필사적으로",
+   "ex": "I desperately need a vacation.",
+   "exko": "휴가가 간절히 필요해요.",
+   "use": [
+    [
+     "Desperately need",
+     "절실히 필요하다"
+    ],
+    [
+     "Try desperately",
+     "필사적으로 애쓰다"
+    ]
+   ],
+   "mcq": [
+    "She was desperately try to find her passport.",
+    "She desperately was trying find her passport.",
+    "She was desperate trying to find her passport.",
+    "She was desperately trying to find her passport."
+   ],
+   "ans": 3,
+   "note": "desperately = 절박하게, 몹시 (형용사는 desperate). desperately need/want = 간절히 필요하다/원하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "furious",
+   "ko": "몹시 화난",
+   "ex": "My boss was furious.",
+   "exko": "상사가 노발대발했어요.",
+   "use": [
+    [
+     "Furious with",
+     "~에게 몹시 화난"
+    ],
+    [
+     "Furious about",
+     "~에 몹시 화난"
+    ]
+   ],
+   "mcq": [
+    "She was furious with me for being late.",
+    "She was furious to me for being late.",
+    "She was fury with me for being late.",
+    "She was furious with me for be late."
+   ],
+   "ans": 0,
+   "note": "furious = 불같이 화난 (명사는 fury). furious with 사람 / furious about 일. angry보다 훨씬 세요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "irrelevant",
+   "ko": "관련 없는, 상관없는",
+   "ex": "That's irrelevant.",
+   "exko": "그건 상관없는 얘기예요.",
+   "use": [
+    [
+     "Irrelevant to",
+     "~와 관련 없는"
+    ],
+    [
+     "Irrelevant details",
+     "상관없는 세부 사항"
+    ]
+   ],
+   "mcq": [
+    "His age is irrelevantly to this discussion.",
+    "His age is irrelevant to this discussion.",
+    "His age are irrelevant to this discussion.",
+    "His age is irrelevant with this discussion."
+   ],
+   "ans": 1,
+   "note": "irrelevant = 지금 문제와 상관없는 ↔ relevant. irrelevant to N (to!). That's irrelevant = 그건 논점이 아니에요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "sensible",
+   "ko": "분별 있는, 현명한",
+   "ex": "That's a sensible idea.",
+   "exko": "현명한 생각이에요.",
+   "use": [
+    [
+     "A sensible decision",
+     "현명한 결정"
+    ],
+    [
+     "Sensible shoes",
+     "편하고 실용적인 신발"
+    ]
+   ],
+   "mcq": [
+    "It's sensible to save some money every month.",
+    "It's sensitive to save some money every month.",
+    "It's sensible save some money every month.",
+    "It's sensibly to save some money every month."
+   ],
+   "ans": 0,
+   "note": "sensible = 분별 있는, 실용적인. sensitive(예민한)와 헷갈리기 쉬워요. It's sensible to V.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "fortunate",
+   "ko": "운이 좋은",
+   "ex": "I was fortunate.",
+   "exko": "운이 좋았어요.",
+   "use": [
+    [
+     "Fortunate to have",
+     "~가 있어서 다행인"
+    ],
+    [
+     "Less fortunate",
+     "형편이 어려운"
+    ]
+   ],
+   "mcq": [
+    "I'm fortunate to having such good friends.",
+    "I'm fortunate to have such good friends.",
+    "I'm fortune to have such good friends.",
+    "I'm fortunate have such good friends."
+   ],
+   "ans": 1,
+   "note": "fortunate = 운이 좋은 (lucky보다 격식, 감사하는 느낌). be fortunate to V. the less fortunate = 형편이 어려운 사람들.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "harmful",
+   "ko": "해로운",
+   "ex": "Smoking is harmful.",
+   "exko": "흡연은 해로워요.",
+   "use": [
+    [
+     "Harmful to",
+     "~에 해로운"
+    ],
+    [
+     "Harmful effects",
+     "해로운 영향"
+    ]
+   ],
+   "mcq": [
+    "Too much sun can be harmful to your skin.",
+    "Too much sun can be harmful for your skin to.",
+    "Too much sun can be harm to your skin.",
+    "Too much sun can harmful to your skin."
+   ],
+   "ans": 0,
+   "note": "harmful = 해로운 ↔ harmless (명사·동사는 harm). harmful to N = ~에 해로운 (to!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "memorable",
+   "ko": "기억에 남는",
+   "ex": "It was a memorable trip.",
+   "exko": "기억에 남는 여행이었어요.",
+   "use": [
+    [
+     "A memorable moment",
+     "잊지 못할 순간"
+    ],
+    [
+     "Most memorable",
+     "가장 기억에 남는"
+    ]
+   ],
+   "mcq": [
+    "What's your more memorable birthday?",
+    "What's your most memorable birthday?",
+    "What your most memorable birthday is?",
+    "What's your most memorial birthday?"
+   ],
+   "ans": 1,
+   "note": "memorable = 오래 기억에 남는 (명사는 memory). memorial(추모의)과 달라요. the most memorable N.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "handy",
+   "ko": "편리한, 손 닿는 곳에 있는",
+   "ex": "This app is really handy.",
+   "exko": "이 앱 정말 편해요.",
+   "use": [
+    [
+     "Come in handy",
+     "요긴하게 쓰이다"
+    ],
+    [
+     "Keep it handy",
+     "가까이 두다"
+    ]
+   ],
+   "mcq": [
+    "Take an umbrella. It might come to handy.",
+    "Take an umbrella. It might come in handy.",
+    "Take an umbrella. It might comes in handy.",
+    "Take an umbrella. It might come in handily."
+   ],
+   "ans": 1,
+   "note": "handy = 쓰기 편한, 가까이 있는. come in handy = 나중에 요긴하게 쓰이다 (in!). keep N handy = 가까이 두다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "compatible",
+   "ko": "호환되는, 잘 맞는",
+   "ex": "Is it compatible with my phone?",
+   "exko": "제 폰이랑 호환되나요?",
+   "use": [
+    [
+     "Compatible with",
+     "~와 호환되는"
+    ],
+    [
+     "Not compatible",
+     "안 맞는"
+    ]
+   ],
+   "mcq": [
+    "This charger isn't compatible to older models.",
+    "This charger isn't compatibly with older models.",
+    "This charger aren't compatible with older models.",
+    "This charger isn't compatible with older models."
+   ],
+   "ans": 3,
+   "note": "compatible = 호환되는, (사람끼리) 잘 맞는. compatible with N (with!). We're just not compatible = 우린 안 맞아.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "explicit",
+   "ko": "분명한, 노골적인",
+   "ex": "The instructions were explicit.",
+   "exko": "지시가 아주 분명했어요.",
+   "use": [
+    [
+     "Explicit instructions",
+     "명확한 지시"
+    ],
+    [
+     "Explicit content",
+     "수위 높은 내용"
+    ]
+   ],
+   "mcq": [
+    "She gave me explicitly instructions not to open it.",
+    "She gave me explicit instructions not to open it.",
+    "She gave explicit me instructions not to open it.",
+    "She gave me explicit instructions to not opening it."
+   ],
+   "ans": 1,
+   "note": "explicit = 오해 없게 분명히 밝힌 ↔ implicit. explicit content = 선정적·폭력적인 내용. not to V.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "tricky",
+   "ko": "까다로운, 다루기 어려운",
+   "ex": "That's a tricky question.",
+   "exko": "까다로운 질문이네요.",
+   "use": [
+    [
+     "A tricky situation",
+     "난처한 상황"
+    ],
+    [
+     "Tricky to explain",
+     "설명하기 까다로운"
+    ]
+   ],
+   "mcq": [
+    "It's tricky to explaining, but I'll try.",
+    "It's tricky explain, but I'll try.",
+    "It's tricky to explain, but I'll try.",
+    "It's trick to explain, but I'll try."
+   ],
+   "ans": 2,
+   "note": "tricky = 생각보다 까다로운 (명사는 trick). difficult보다 '요령이 필요한' 느낌. It's tricky to V.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "absurd",
+   "ko": "터무니없는",
+   "ex": "That's absurd!",
+   "exko": "말도 안 되는 소리예요!",
+   "use": [
+    [
+     "An absurd idea",
+     "터무니없는 생각"
+    ],
+    [
+     "Absurd prices",
+     "말도 안 되는 가격"
+    ]
+   ],
+   "mcq": [
+    "It's absurdly to pay that much for a T-shirt.",
+    "It's absurd to paying that much for a T-shirt.",
+    "It's absurd pay that much for a T-shirt.",
+    "It's absurd to pay that much for a T-shirt."
+   ],
+   "ans": 3,
+   "note": "absurd = 이치에 안 맞아 우스울 정도인 (부사는 absurdly). ridiculous와 비슷해요. It's absurd to V.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "ambitious",
+   "ko": "야심 찬, 의욕적인",
+   "ex": "That's an ambitious plan.",
+   "exko": "야심 찬 계획이네요.",
+   "use": [
+    [
+     "An ambitious goal",
+     "야심 찬 목표"
+    ],
+    [
+     "Too ambitious",
+     "욕심이 과한"
+    ]
+   ],
+   "mcq": [
+    "She young, smart, and very ambitious.",
+    "She's young, smart, and very ambitiously.",
+    "She's young, smart, and very ambition.",
+    "She's young, smart, and very ambitious."
+   ],
+   "ans": 3,
+   "note": "ambitious = 큰 목표를 가진 (명사는 ambition). 계획에 쓰면 '쉽지 않은, 욕심 낸'. an ambitious plan/schedule.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "elegant",
+   "ko": "우아한, 세련된",
+   "ex": "She looked elegant.",
+   "exko": "그녀는 우아해 보였어요.",
+   "use": [
+    [
+     "An elegant dress",
+     "우아한 드레스"
+    ],
+    [
+     "An elegant solution",
+     "깔끔한 해결책"
+    ]
+   ],
+   "mcq": [
+    "The restaurant was small but elegantly.",
+    "The restaurant was small but elegance.",
+    "The restaurant were small but elegant.",
+    "The restaurant was small but elegant."
+   ],
+   "ans": 3,
+   "note": "elegant = 우아한, 군더더기 없이 세련된 (명사는 elegance). an elegant solution = 간결하고 훌륭한 해결책.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "tense",
+   "ko": "긴장된, 팽팽한",
+   "ex": "The meeting was tense.",
+   "exko": "회의 분위기가 팽팽했어요.",
+   "use": [
+    [
+     "A tense moment",
+     "긴장된 순간"
+    ],
+    [
+     "Feel tense",
+     "긴장되다"
+    ]
+   ],
+   "mcq": [
+    "Everyone was tense before the results come out yesterday.",
+    "Everyone was tensely before the results came out.",
+    "Everyone were tense before the results came out.",
+    "Everyone was tense before the results came out."
+   ],
+   "ans": 3,
+   "note": "tense = 긴장한, 분위기가 팽팽한 (명사는 tension). my shoulders are tense = 어깨가 뭉쳤어요.",
+   "wk": "2026-W51"
   }
  ]
 }

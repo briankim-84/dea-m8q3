@@ -5502,6 +5502,506 @@
    "ans": 3,
    "note": "delete = 삭제하다. accidentally = 실수로.",
    "wk": "2026-W50"
+  },
+  {
+   "w": "casual",
+   "ko": "격식 없는, 편한",
+   "ex": "It's a casual dinner.",
+   "exko": "편하게 먹는 저녁 자리예요.",
+   "use": [
+    [
+     "Casual clothes",
+     "편한 옷"
+    ],
+    [
+     "A casual conversation",
+     "가벼운 대화"
+    ]
+   ],
+   "mcq": [
+    "You can wear casual clothes to the office on Fridays.",
+    "You can wear casual clothes at the office to Fridays.",
+    "You can wear casually clothes to the office on Fridays.",
+    "You can wearing casual clothes to the office on Fridays."
+   ],
+   "ans": 0,
+   "note": "casual = 격식 차리지 않는 (부사는 casually). casual clothes = 편한 옷. keep it casual = 가볍게 하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "dramatic",
+   "ko": "극적인, 급격한",
+   "ex": "That's a dramatic change.",
+   "exko": "엄청난 변화네요.",
+   "use": [
+    [
+     "A dramatic increase",
+     "급격한 증가"
+    ],
+    [
+     "Don't be so dramatic.",
+     "호들갑 떨지 마."
+    ]
+   ],
+   "mcq": [
+    "There was a dramatically drop in sales last month.",
+    "There was a dramatic drop of sales in last month.",
+    "There were a dramatic drop in sales last month.",
+    "There was a dramatic drop in sales last month."
+   ],
+   "ans": 3,
+   "note": "dramatic = 극적인, 급격한 (부사는 dramatically). a dramatic increase/drop in N = ~의 급증/급감. 사람에게 쓰면 '호들갑스러운'.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "enormous",
+   "ko": "엄청나게 큰",
+   "ex": "The portion was enormous.",
+   "exko": "양이 어마어마했어요.",
+   "use": [
+    [
+     "An enormous amount",
+     "엄청난 양"
+    ],
+    [
+     "Enormous pressure",
+     "엄청난 압박"
+    ]
+   ],
+   "mcq": [
+    "We spent a enormous amount of time on this project.",
+    "We spend an enormous amount of time on this project last year.",
+    "We spent an enormous amount of times on this project.",
+    "We spent an enormous amount of time on this project."
+   ],
+   "ans": 3,
+   "note": "enormous = 아주아주 큰 (huge보다 격식). an enormous amount of N = 엄청난 양의 ~. 모음으로 시작해서 an.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "fundamental",
+   "ko": "근본적인, 기본이 되는",
+   "ex": "That's a fundamental problem.",
+   "exko": "그건 근본적인 문제예요.",
+   "use": [
+    [
+     "A fundamental difference",
+     "근본적인 차이"
+    ],
+    [
+     "The fundamentals",
+     "기본기"
+    ]
+   ],
+   "mcq": [
+    "There's a fundamental difference between the two plans.",
+    "There's a fundamentally difference between the two plans.",
+    "There's a fundamental different between the two plans.",
+    "There's a fundamental difference among the two plans."
+   ],
+   "ans": 0,
+   "note": "fundamental = 근본적인. a fundamental difference/problem/right. the fundamentals = 기본, 기본기.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "suitable",
+   "ko": "적합한, 알맞은",
+   "ex": "This isn't suitable for kids.",
+   "exko": "아이들에게는 안 맞아요.",
+   "use": [
+    [
+     "Suitable for",
+     "~에 적합한"
+    ],
+    [
+     "A suitable place",
+     "알맞은 장소"
+    ]
+   ],
+   "mcq": [
+    "This movie not suitable is for young children.",
+    "This movie is not suit for young children.",
+    "This movie is not suitable for young children.",
+    "This movie is not suitable to young children for."
+   ],
+   "ans": 2,
+   "note": "suitable = 알맞은 (동사는 suit). suitable for N = ~에 적합한. 구인 공고의 a suitable candidate = 적임자.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "ideal",
+   "ko": "이상적인, 딱 좋은",
+   "ex": "It's ideal for beginners.",
+   "exko": "초보자에게 딱 좋아요.",
+   "use": [
+    [
+     "An ideal place",
+     "딱 맞는 장소"
+    ],
+    [
+     "Ideal for",
+     "~에 이상적인"
+    ]
+   ],
+   "mcq": [
+    "This park is ideal for a picnic.",
+    "This park is ideally for a picnic.",
+    "This park is ideal to a picnic for.",
+    "This park ideal is for a picnic."
+   ],
+   "ans": 0,
+   "note": "ideal = 이상적인, 가장 알맞은. ideal for N = ~에 딱 좋은. In an ideal world = 이상적으로는.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "ordinary",
+   "ko": "평범한",
+   "ex": "It was an ordinary day.",
+   "exko": "평범한 하루였어요.",
+   "use": [
+    [
+     "Ordinary people",
+     "보통 사람들"
+    ],
+    [
+     "Out of the ordinary",
+     "평소와 다른"
+    ]
+   ],
+   "mcq": [
+    "Nothing out of ordinary happened today.",
+    "Nothing out of the ordinary happened today.",
+    "Nothing out from the ordinary happened today.",
+    "Nothing out of the ordinary happen today."
+   ],
+   "ans": 1,
+   "note": "ordinary = 평범한 ↔ extraordinary. out of the ordinary = 평소와 다른, 특이한 (the 필요).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "organic",
+   "ko": "유기농의",
+   "ex": "I buy organic vegetables.",
+   "exko": "유기농 채소를 사요.",
+   "use": [
+    [
+     "Organic food",
+     "유기농 식품"
+    ],
+    [
+     "Go organic",
+     "유기농으로 바꾸다"
+    ]
+   ],
+   "mcq": [
+    "Organic food usually is more expensive than.",
+    "Organic food is usually more expensive.",
+    "Organic food are usually more expensive.",
+    "Organic food is usually more expensiver."
+   ],
+   "ans": 1,
+   "note": "organic = 유기농의. organic vegetables/milk. go organic = 유기농으로 먹기 시작하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "spiritual",
+   "ko": "정신적인, 영적인",
+   "ex": "It was a spiritual experience.",
+   "exko": "마음이 채워지는 경험이었어요.",
+   "use": [
+    [
+     "A spiritual person",
+     "영적인 것을 중시하는 사람"
+    ],
+    [
+     "Spiritual growth",
+     "정신적 성장"
+    ]
+   ],
+   "mcq": [
+    "I'm not religious, but I'm a spiritual person.",
+    "I'm not religious, but I'm spiritual a person.",
+    "I'm not religious, but I'm a spirit person.",
+    "I'm not religion, but I'm a spiritual person."
+   ],
+   "ans": 0,
+   "note": "spiritual = 정신적인, 영적인 (명사는 spirit). religious(종교적인)와 구별: I'm spiritual, not religious.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "automatic",
+   "ko": "자동의",
+   "ex": "The doors are automatic.",
+   "exko": "문이 자동이에요.",
+   "use": [
+    [
+     "An automatic door",
+     "자동문"
+    ],
+    [
+     "Automatic payment",
+     "자동 결제"
+    ]
+   ],
+   "mcq": [
+    "I setted up automatic payments for my rent.",
+    "I set up automatic payments to my rent for.",
+    "I set up automatically payments for my rent.",
+    "I set up automatic payments for my rent."
+   ],
+   "ans": 3,
+   "note": "automatic = 자동의 (부사는 automatically). automatic payment = 자동 이체. set up = 설정하다 (set - set).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "gorgeous",
+   "ko": "아주 멋진, 아주 아름다운",
+   "ex": "You look gorgeous!",
+   "exko": "정말 예뻐요!",
+   "use": [
+    [
+     "Gorgeous weather",
+     "끝내주는 날씨"
+    ],
+    [
+     "A gorgeous view",
+     "아주 멋진 경치"
+    ]
+   ],
+   "mcq": [
+    "The weather were gorgeous all weekend.",
+    "The weather was gorgeous all weekend.",
+    "The weather was gorgeous all of weekend the.",
+    "The weather was gorgeously all weekend."
+   ],
+   "ans": 1,
+   "note": "gorgeous = 눈부시게 멋진. 사람, 날씨, 풍경, 옷에 다 써요. beautiful보다 감탄이 강해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "delicious",
+   "ko": "아주 맛있는",
+   "ex": "This is delicious!",
+   "exko": "이거 진짜 맛있어요!",
+   "use": [
+    [
+     "Smell delicious",
+     "맛있는 냄새가 나다"
+    ],
+    [
+     "A delicious meal",
+     "맛있는 식사"
+    ]
+   ],
+   "mcq": [
+    "Something smells deliciously in the kitchen.",
+    "Something smells delicious in the kitchen.",
+    "Something is smells delicious in the kitchen.",
+    "Something smell delicious in the kitchen."
+   ],
+   "ans": 1,
+   "note": "delicious = 아주 맛있는. 이미 '아주'라는 뜻이라 very delicious보다 really/absolutely delicious. smell + 형용사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "precious",
+   "ko": "소중한",
+   "ex": "Time is precious.",
+   "exko": "시간은 소중해요.",
+   "use": [
+    [
+     "Precious memories",
+     "소중한 추억"
+    ],
+    [
+     "Precious time",
+     "귀한 시간"
+    ]
+   ],
+   "mcq": [
+    "Don't waste your precious time for him on.",
+    "Don't waste your precious time on him.",
+    "Don't waste your preciously time on him.",
+    "Don't wasting your precious time on him."
+   ],
+   "ans": 1,
+   "note": "precious = 소중한, 귀한. precious time/memories. waste time on N = ~에 시간을 낭비하다 (on!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "prominent",
+   "ko": "유명한, 눈에 띄는",
+   "ex": "He's a prominent lawyer.",
+   "exko": "그는 유명한 변호사예요.",
+   "use": [
+    [
+     "A prominent figure",
+     "유명 인사"
+    ],
+    [
+     "A prominent role",
+     "중요한 역할"
+    ]
+   ],
+   "mcq": [
+    "She played a prominent role in the project.",
+    "She play a prominent role in the project last year.",
+    "She played a prominently role in the project.",
+    "She played a prominent role on the project in."
+   ],
+   "ans": 0,
+   "note": "prominent = 유명한, 두드러진. a prominent figure = 저명 인사. play a prominent role in N = ~에서 중요한 역할을 하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "substantial",
+   "ko": "상당한",
+   "ex": "That's a substantial amount.",
+   "exko": "상당한 금액이네요.",
+   "use": [
+    [
+     "A substantial increase",
+     "상당한 증가"
+    ],
+    [
+     "A substantial meal",
+     "든든한 식사"
+    ]
+   ],
+   "mcq": [
+    "We made a substantial profit this year.",
+    "We did a substantial profit this year.",
+    "We made a substantially profit this year.",
+    "We made substantial a profit this year."
+   ],
+   "ans": 0,
+   "note": "substantial = 양이나 크기가 상당한 (부사는 substantially). a substantial amount/increase/profit. make a profit (do X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "virtual",
+   "ko": "가상의, 온라인의",
+   "ex": "We had a virtual meeting.",
+   "exko": "화상 회의를 했어요.",
+   "use": [
+    [
+     "A virtual meeting",
+     "온라인 회의"
+    ],
+    [
+     "Virtual reality",
+     "가상 현실"
+    ]
+   ],
+   "mcq": [
+    "Most of our meeting are virtual these days.",
+    "Most of our meetings are virtually these days.",
+    "Most of our meetings are virtual these days.",
+    "Most our meetings are virtual these days of."
+   ],
+   "ans": 2,
+   "note": "virtual = 가상의, 온라인으로 하는. a virtual meeting/tour. virtually는 '사실상, 거의'라는 다른 뜻이 있어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "awkward",
+   "ko": "어색한, 곤란한",
+   "ex": "That was awkward.",
+   "exko": "그거 좀 어색했네요.",
+   "use": [
+    [
+     "An awkward silence",
+     "어색한 침묵"
+    ],
+    [
+     "Feel awkward",
+     "어색하다"
+    ]
+   ],
+   "mcq": [
+    "There was a awkward silence after his joke.",
+    "There was an awkwardly silence after his joke.",
+    "There was an awkward silence after his joke.",
+    "There were an awkward silence after his joke."
+   ],
+   "ans": 2,
+   "note": "awkward = 어색한, 민망한. an awkward silence/moment. feel awkward = 어색하다. 모음으로 시작해서 an.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "eligible",
+   "ko": "자격이 있는",
+   "ex": "Am I eligible?",
+   "exko": "제가 자격이 되나요?",
+   "use": [
+    [
+     "Eligible for",
+     "~을 받을 자격이 있는"
+    ],
+    [
+     "Eligible to vote",
+     "투표할 자격이 있는"
+    ]
+   ],
+   "mcq": [
+    "You're eligible for a refund within 30 days.",
+    "You're eligibly for a refund within 30 days.",
+    "You eligible for a refund within 30 days.",
+    "You're eligible to a refund within 30 days for."
+   ],
+   "ans": 0,
+   "note": "eligible = 자격이 되는. eligible for N / eligible to V = ~할 자격이 있는. 환불, 할인, 비자 안내에 자주 나와요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "talented",
+   "ko": "재능 있는",
+   "ex": "She's really talented.",
+   "exko": "그녀는 정말 재능이 있어요.",
+   "use": [
+    [
+     "A talented singer",
+     "재능 있는 가수"
+    ],
+    [
+     "Talented at",
+     "~에 재능 있는"
+    ]
+   ],
+   "mcq": [
+    "He's one of the most talent actors I know.",
+    "He's one of most the talented actors I know.",
+    "He's one of the most talented actors I know.",
+    "He's one of the most talented actor I know."
+   ],
+   "ans": 2,
+   "note": "talented = 재능 있는 (명사는 talent). one of the most 형용사 + 복수명사 = 가장 ~한 사람들 중 하나.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "intelligent",
+   "ko": "똑똑한, 지적인",
+   "ex": "She's very intelligent.",
+   "exko": "그녀는 아주 똑똑해요.",
+   "use": [
+    [
+     "An intelligent question",
+     "똑똑한 질문"
+    ],
+    [
+     "Highly intelligent",
+     "매우 지적인"
+    ]
+   ],
+   "mcq": [
+    "That's an intelligent way to solve the problem.",
+    "That's a intelligent way to solve the problem.",
+    "That's an intelligent way solve the problem.",
+    "That's an intelligence way to solve the problem."
+   ],
+   "ans": 0,
+   "note": "intelligent = 지적인, 머리가 좋은 (명사는 intelligence). smart보다 격식 있는 말. 모음으로 시작해서 an.",
+   "wk": "2026-W51"
   }
  ]
 }

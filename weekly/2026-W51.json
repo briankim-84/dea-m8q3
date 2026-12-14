@@ -1,0 +1,283 @@
+{
+  "week": "2026-W51",
+  "label": "12월 14일 주",
+  "levels": {
+    "warmup": {
+      "cards": [
+        {
+          "expr": "Guess what?",
+          "ipa": "/ɡɛs wʌt/",
+          "ko": "있잖아, 그거 알아?",
+          "ex": "Guess what? I got the job!"
+        },
+        {
+          "expr": "📘 단어: advice / opinion",
+          "ipa": [
+            "/ədˈvaɪs/",
+            "/əˈpɪnjən/"
+          ],
+          "ko": "조언 / 의견",
+          "ex": "Can you give me some advice? → In my opinion, it's too expensive. (some advice — an advice는 안 돼요, in my opinion)"
+        },
+        {
+          "expr": "I'm beat",
+          "ipa": "/aɪm biːt/",
+          "ko": "완전 녹초야",
+          "ex": "I worked twelve hours today. I'm beat."
+        },
+        {
+          "expr": "📘 단어: healthy / useful",
+          "ipa": [
+            "/ˈhɛlθi/",
+            "/ˈjuːsfəl/"
+          ],
+          "ko": "건강한, 건강에 좋은 / 유용한",
+          "ex": "I try to eat healthy. → This app is really useful. (stay healthy, useful for ~ing)"
+        },
+        {
+          "expr": "You bet",
+          "ipa": "/ju bɛt/",
+          "ko": "물론이지, 당연하지",
+          "ex": "Can you save me a seat? — You bet!"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "___ what? I passed my driving test!",
+          "options": [
+            "Think",
+            "Guess",
+            "Say",
+            "Know"
+          ],
+          "answer": 1,
+          "note": "Guess what? = 있잖아, 맞혀 봐. 좋은 소식이나 놀라운 얘기를 꺼낼 때 써요."
+        },
+        {
+          "q": "I don't know what to do. Can you give me some ___ ?",
+          "options": [
+            "advice",
+            "advices",
+            "healthy",
+            "useful"
+          ],
+          "answer": 0,
+          "note": "advice = 조언. 셀 수 없는 명사라 some advice (advices X, an advice X)."
+        },
+        {
+          "q": "I ran ten kilometers this morning. I'm ___ .",
+          "options": [
+            "bit",
+            "hit",
+            "beat",
+            "bet"
+          ],
+          "answer": 2,
+          "note": "I'm beat = 완전히 지쳤어요. I'm tired보다 편하게 쓰는 말."
+        },
+        {
+          "q": "This website is really ___ for finding cheap flights.",
+          "options": [
+            "healthy",
+            "opinion",
+            "advice",
+            "useful"
+          ],
+          "answer": 3,
+          "note": "useful = 유용한. useful for ~ing = ~하는 데 쓸모 있는."
+        },
+        {
+          "q": "Can you watch my bag for a minute? — You ___ !",
+          "options": [
+            "bet",
+            "bit",
+            "but",
+            "beat"
+          ],
+          "answer": 0,
+          "note": "You bet = 물론이지. 부탁을 흔쾌히 들어줄 때, 고맙다는 말에 답할 때도 써요."
+        }
+      ]
+    },
+    "intermediate": {
+      "cards": [
+        {
+          "expr": "Out of the blue",
+          "ipa": "/aʊt əv ðə bluː/",
+          "ko": "갑자기, 난데없이",
+          "ex": "She called me out of the blue after five years."
+        },
+        {
+          "expr": "📘 단어: awkward / casual",
+          "ipa": [
+            "/ˈɔːkwərd/",
+            "/ˈkæʒuəl/"
+          ],
+          "ko": "어색한 / 격식 없는, 편한",
+          "ex": "There was an awkward silence. → It's a casual dinner, so wear jeans. (feel awkward, casual clothes)"
+        },
+        {
+          "expr": "Lose track of time",
+          "ipa": "/luːz træk əv taɪm/",
+          "ko": "시간 가는 줄 모르다",
+          "ex": "Sorry I'm late. I lost track of time."
+        },
+        {
+          "expr": "📘 단어: enormous / ordinary",
+          "ipa": [
+            "/ɪˈnɔːrməs/",
+            "/ˈɔːrdənɛri/"
+          ],
+          "ko": "엄청나게 큰 / 평범한",
+          "ex": "The portions here are enormous. → It was just an ordinary day. (an enormous amount of N, out of the ordinary)"
+        },
+        {
+          "expr": "Make up your mind",
+          "ipa": "/meɪk ʌp jər maɪnd/",
+          "ko": "마음을 정하다",
+          "ex": "Pizza or pasta? Make up your mind!"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "I hadn't heard from him in years. Then he texted me out of the ___ .",
+          "options": [
+            "sky",
+            "blue",
+            "air",
+            "cloud"
+          ],
+          "answer": 1,
+          "note": "out of the blue = 아무 예고 없이 갑자기. 맑은 하늘에서 뭔가 뚝 떨어지는 그림이에요."
+        },
+        {
+          "q": "I didn't know anyone at the party, so I felt a little ___ .",
+          "options": [
+            "casual",
+            "ordinary",
+            "awkward",
+            "enormous"
+          ],
+          "answer": 2,
+          "note": "feel awkward = 어색하다. an awkward silence = 어색한 침묵."
+        },
+        {
+          "q": "We were talking and totally lost ___ of time.",
+          "options": [
+            "track",
+            "road",
+            "count",
+            "way"
+          ],
+          "answer": 0,
+          "note": "lose track of time = 시간 가는 줄 모르다 (lose - lost)."
+        },
+        {
+          "q": "The pizza was ___ . Four of us couldn't finish it.",
+          "options": [
+            "ordinary",
+            "awkward",
+            "casual",
+            "enormous"
+          ],
+          "answer": 3,
+          "note": "enormous = 엄청나게 큰. huge보다 더 큰 느낌이에요."
+        },
+        {
+          "q": "Do you want the blue one or the red one? Make ___ your mind!",
+          "options": [
+            "out",
+            "up",
+            "on",
+            "of"
+          ],
+          "answer": 1,
+          "note": "make up your mind = 마음을 정하다. I can't make up my mind = 못 정하겠어요."
+        }
+      ]
+    },
+    "challenge": {
+      "cards": [
+        {
+          "expr": "The last straw",
+          "ipa": "/ðə læst strɔː/",
+          "ko": "더는 못 참게 만든 마지막 한 가지",
+          "ex": "He was late again. That was the last straw."
+        },
+        {
+          "expr": "📘 단어: mandatory / suspicious",
+          "ipa": [
+            "/ˈmændətɔːri/",
+            "/səˈspɪʃəs/"
+          ],
+          "ko": "의무적인, 필수의 / 수상한, 의심하는",
+          "ex": "The meeting is mandatory. → That email looks suspicious. (mandatory for 사람, be suspicious of N)"
+        },
+        {
+          "expr": "Get out of hand",
+          "ipa": "/ɡɛt aʊt əv hænd/",
+          "ko": "걷잡을 수 없게 되다",
+          "ex": "The party got out of hand, and the neighbors called the police."
+        },
+        {
+          "expr": "📘 단어: tricky / irrelevant",
+          "ipa": [
+            "/ˈtrɪki/",
+            "/ɪˈrɛləvənt/"
+          ],
+          "ko": "까다로운 / 상관없는",
+          "ex": "It's a tricky question. → That's irrelevant to this discussion. (tricky to V, irrelevant to N)"
+        },
+        {
+          "expr": "A no-brainer",
+          "ipa": "/ə ˈnoʊ ˌbreɪnər/",
+          "ko": "고민할 필요도 없는 것",
+          "ex": "Free shipping and a better price? It's a no-brainer."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "She forgot my birthday again. That was the ___ .",
+          "hint": "마지막 지푸라기 (더는 못 참게 만든 일)",
+          "accept": [
+            "last straw"
+          ],
+          "note": "the last straw = 참다 참다 터지게 만든 마지막 한 가지. the final straw도 같아요."
+        },
+        {
+          "q": "You can't skip this training. It's ___ for everyone.",
+          "hint": "의무적인, 필수의 (m으로 시작)",
+          "accept": [
+            "mandatory"
+          ],
+          "note": "mandatory = 규정상 꼭 해야 하는. mandatory for 사람."
+        },
+        {
+          "q": "The argument ___ , and people started shouting.",
+          "hint": "손을 벗어났다 (과거형, 걷잡을 수 없게 되다)",
+          "accept": [
+            "got out of hand"
+          ],
+          "note": "get out of hand = 감당할 수 없게 되다 (get - got)."
+        },
+        {
+          "q": "This part is a bit ___ , so read the instructions carefully.",
+          "hint": "까다로운 (t로 시작)",
+          "accept": [
+            "tricky"
+          ],
+          "note": "tricky = 생각보다 까다로운. It's tricky to V."
+        },
+        {
+          "q": "Same job, double the pay? That's a ___ .",
+          "hint": "머리 쓸 필요가 없는 것 (고민할 필요 없는 결정)",
+          "accept": [
+            "no-brainer",
+            "no brainer"
+          ],
+          "note": "a no-brainer = 생각할 것도 없이 뻔한 선택."
+        }
+      ]
+    }
+  }
+}

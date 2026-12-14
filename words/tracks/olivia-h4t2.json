@@ -3002,6 +3002,506 @@
    "ans": 2,
    "note": "strictly = 엄격하게. strictly speaking = 엄밀히 말하면. 형용사 strict.",
    "wk": "2026-W50"
+  },
+  {
+   "w": "mandatory",
+   "ko": "의무적인, 필수의",
+   "ex": "Attendance is mandatory.",
+   "exko": "참석은 필수예요.",
+   "use": [
+    [
+     "A mandatory meeting",
+     "필참 회의"
+    ],
+    [
+     "Mandatory for",
+     "~에게 의무인"
+    ]
+   ],
+   "mcq": [
+    "The training is mandatory to all new employees for.",
+    "The training is mandatory for all new employees.",
+    "The training is mandatorily for all new employees.",
+    "The training are mandatory for all new employees."
+   ],
+   "ans": 1,
+   "note": "mandatory = 규정상 꼭 해야 하는 ↔ optional. mandatory for 사람. It's not mandatory = 꼭 안 해도 돼요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "fascinating",
+   "ko": "아주 흥미로운",
+   "ex": "That's fascinating!",
+   "exko": "정말 흥미롭네요!",
+   "use": [
+    [
+     "A fascinating story",
+     "아주 흥미로운 이야기"
+    ],
+    [
+     "Find it fascinating",
+     "아주 흥미롭게 여기다"
+    ]
+   ],
+   "mcq": [
+    "I find the history of this city fascinate.",
+    "I find the history of this city fascinating.",
+    "I find the history of this city fascinated.",
+    "I find fascinating the history of this city is."
+   ],
+   "ans": 1,
+   "note": "fascinating = 마음을 사로잡을 만큼 흥미로운. 사물이 fascinating, 사람이 fascinated (by N). find N fascinating.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "occasional",
+   "ko": "가끔의",
+   "ex": "I have an occasional drink.",
+   "exko": "술은 가끔 마셔요.",
+   "use": [
+    [
+     "An occasional visit",
+     "가끔 들르는 것"
+    ],
+    [
+     "The occasional mistake",
+     "어쩌다 하는 실수"
+    ]
+   ],
+   "mcq": [
+    "I enjoy the occasional glass of wines.",
+    "I enjoy the occasional glass of wine.",
+    "I enjoying the occasional glass of wine.",
+    "I enjoy the occasionally glass of wine."
+   ],
+   "ans": 1,
+   "note": "occasional = 가끔 있는 (부사는 occasionally = 가끔). the occasional N = 어쩌다 한 번씩 하는 ~.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "unfortunate",
+   "ko": "유감스러운, 운이 나쁜",
+   "ex": "That's unfortunate.",
+   "exko": "안타깝네요.",
+   "use": [
+    [
+     "An unfortunate accident",
+     "안타까운 사고"
+    ],
+    [
+     "It's unfortunate that",
+     "~라니 유감이에요"
+    ]
+   ],
+   "mcq": [
+    "It unfortunate that you can't join us tonight.",
+    "It's unfortunately that you can't join us tonight.",
+    "It's unfortunate that you can't join us tonight.",
+    "It's unfortunate what you can't join us tonight."
+   ],
+   "ans": 2,
+   "note": "unfortunate = 운이 없는, 유감스러운 (부사는 unfortunately). It's unfortunate that 문장. That's unfortunate = 그거 안됐네요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "excessive",
+   "ko": "지나친, 과도한",
+   "ex": "That seems excessive.",
+   "exko": "그건 좀 지나친 것 같아요.",
+   "use": [
+    [
+     "Excessive drinking",
+     "과음"
+    ],
+    [
+     "Excessive force",
+     "과도한 힘"
+    ]
+   ],
+   "mcq": [
+    "Excessively screen time is bad for your eyes.",
+    "Excessive screen time are bad for your eyes.",
+    "Excessive screen time is bad for your eyes.",
+    "Excessive screen time is bad to your eyes for."
+   ],
+   "ans": 2,
+   "note": "excessive = 정도가 지나친 (명사는 excess, 부사는 excessively). excessive drinking/spending.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "selfish",
+   "ko": "이기적인",
+   "ex": "Don't be so selfish.",
+   "exko": "그렇게 이기적으로 굴지 마.",
+   "use": [
+    [
+     "A selfish decision",
+     "이기적인 결정"
+    ],
+    [
+     "Selfish of you",
+     "네가 이기적인"
+    ]
+   ],
+   "mcq": [
+    "It was selfish of me to leave without tell you.",
+    "It was selfish of me to leave without telling you.",
+    "It was selfish for me to leave without telling you of.",
+    "It was selfishly of me to leave without telling you."
+   ],
+   "ans": 1,
+   "note": "selfish = 자기만 생각하는 ↔ selfless. It was selfish of 사람 to V (of!). without + ~ing.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pathetic",
+   "ko": "한심한, 불쌍한",
+   "ex": "That's pathetic.",
+   "exko": "한심하다.",
+   "use": [
+    [
+     "A pathetic excuse",
+     "한심한 변명"
+    ],
+    [
+     "Look pathetic",
+     "처량해 보이다"
+    ]
+   ],
+   "mcq": [
+    "That's the most pathetic excuse I've ever heard.",
+    "That's the more pathetic excuse I've ever heard.",
+    "That's most the pathetic excuse I've ever heard.",
+    "That's the most pathetic excuse I've ever hear."
+   ],
+   "ans": 0,
+   "note": "pathetic = 한심한, 애처로운. 꽤 센 말이라 사람에게 직접 쓰면 무례해요. a pathetic excuse/attempt.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "genuinely",
+   "ko": "진심으로, 정말로",
+   "ex": "I'm genuinely sorry.",
+   "exko": "진심으로 미안해요.",
+   "use": [
+    [
+     "Genuinely happy",
+     "진심으로 기쁜"
+    ],
+    [
+     "Genuinely care",
+     "진심으로 아끼다"
+    ]
+   ],
+   "mcq": [
+    "I thought genuinely you joking were.",
+    "I genuine thought you were joking.",
+    "I genuinely think you were joking yesterday.",
+    "I genuinely thought you were joking."
+   ],
+   "ans": 3,
+   "note": "genuinely = 진심으로, 꾸밈없이 (형용사는 genuine). really보다 '거짓 없이'라는 느낌이 강해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "technically",
+   "ko": "엄밀히 말하면",
+   "ex": "Technically, you're right.",
+   "exko": "엄밀히 따지면 네 말이 맞아.",
+   "use": [
+    [
+     "Technically possible",
+     "이론상 가능한"
+    ],
+    [
+     "Technically speaking",
+     "엄밀히 말해서"
+    ]
+   ],
+   "mcq": [
+    "Technically, it's still summer, but it feels like fall.",
+    "Technically, it still summer, but it feels like fall.",
+    "Technical, it's still summer, but it feels like fall.",
+    "Technically, it's still summer, but it feels like fall is."
+   ],
+   "ans": 0,
+   "note": "technically = 규칙·사실만 따지면. '실제 느낌은 다르지만'이라는 속뜻이 붙어요. Technically, yes. = 따지고 보면 맞긴 해.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "thoroughly",
+   "ko": "철저히, 아주",
+   "ex": "I thoroughly enjoyed it.",
+   "exko": "정말 즐거웠어요.",
+   "use": [
+    [
+     "Thoroughly clean",
+     "구석구석 깨끗한"
+    ],
+    [
+     "Check thoroughly",
+     "꼼꼼히 확인하다"
+    ]
+   ],
+   "mcq": [
+    "Please read the contract thorough before you sign it.",
+    "Please reading the contract thoroughly before you sign it.",
+    "Please read thoroughly the contract before you signing it.",
+    "Please read the contract thoroughly before you sign it."
+   ],
+   "ans": 3,
+   "note": "thoroughly = 빠짐없이, 철저히 (형용사는 thorough). thoroughly enjoy = 아주 즐기다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "suspicious",
+   "ko": "의심스러운, 의심하는",
+   "ex": "That sounds suspicious.",
+   "exko": "수상한데요.",
+   "use": [
+    [
+     "A suspicious email",
+     "수상한 이메일"
+    ],
+    [
+     "Suspicious of",
+     "~을 의심하는"
+    ]
+   ],
+   "mcq": [
+    "I'm always suspect of deals that sound too good.",
+    "I'm always suspicious of deals that sounds too good.",
+    "I'm always suspicious to deals that sound too good.",
+    "I'm always suspicious of deals that sound too good."
+   ],
+   "ans": 3,
+   "note": "suspicious = 수상한 / 의심하는 (동사는 suspect). be suspicious of N = ~을 의심하다. a suspicious email = 수상한 메일.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "passionate",
+   "ko": "열정적인",
+   "ex": "She's passionate about her work.",
+   "exko": "그녀는 자기 일에 열정적이에요.",
+   "use": [
+    [
+     "Passionate about",
+     "~에 열정적인"
+    ],
+    [
+     "A passionate speech",
+     "열정적인 연설"
+    ]
+   ],
+   "mcq": [
+    "He's passionate for teaching kids about.",
+    "He's passionate about teaching kids.",
+    "He's passionate about teach kids.",
+    "He's passion about teaching kids."
+   ],
+   "ans": 1,
+   "note": "passionate = 열정적인 (명사는 passion). be passionate about N/~ing = ~에 푹 빠져 열심인 (about!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "unbelievable",
+   "ko": "믿기 힘든",
+   "ex": "That's unbelievable!",
+   "exko": "말도 안 돼!",
+   "use": [
+    [
+     "An unbelievable price",
+     "말도 안 되는 가격"
+    ],
+    [
+     "Unbelievable luck",
+     "믿기 힘든 운"
+    ]
+   ],
+   "mcq": [
+    "The traffic this morning was unbelievable.",
+    "The traffic this morning was unbelievably.",
+    "The traffic this morning were unbelievable.",
+    "The traffics this morning was unbelievable."
+   ],
+   "ans": 0,
+   "note": "unbelievable = 믿기 힘든. 좋은 일, 나쁜 일 둘 다에 써요. traffic은 셀 수 없는 명사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "miserable",
+   "ko": "비참한, 몹시 불행한",
+   "ex": "I felt miserable.",
+   "exko": "정말 괴로웠어요.",
+   "use": [
+    [
+     "Miserable weather",
+     "우중충한 날씨"
+    ],
+    [
+     "Make someone miserable",
+     "~를 괴롭게 하다"
+    ]
+   ],
+   "mcq": [
+    "I miserable was for weeks after the breakup.",
+    "I was miserably for weeks after the breakup.",
+    "I was miserable for weeks after the breakup.",
+    "I was miserable during weeks after the breakup."
+   ],
+   "ans": 2,
+   "note": "miserable = 몹시 괴롭고 우울한 (명사는 misery). miserable weather = 궂은 날씨. for + 기간.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "temporarily",
+   "ko": "일시적으로",
+   "ex": "We're temporarily closed.",
+   "exko": "임시 휴업 중이에요.",
+   "use": [
+    [
+     "Temporarily closed",
+     "임시 휴업"
+    ],
+    [
+     "Temporarily unavailable",
+     "일시적으로 이용 불가"
+    ]
+   ],
+   "mcq": [
+    "The elevator is temporary out of order.",
+    "The elevator are temporarily out of order.",
+    "The elevator is temporarily out of the order.",
+    "The elevator is temporarily out of order."
+   ],
+   "ans": 3,
+   "note": "temporarily = 잠시 동안만 (형용사는 temporary) ↔ permanently. out of order = 고장 난.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "adorable",
+   "ko": "사랑스러운, 귀여운",
+   "ex": "Your puppy is adorable!",
+   "exko": "강아지 너무 귀여워요!",
+   "use": [
+    [
+     "An adorable baby",
+     "사랑스러운 아기"
+    ],
+    [
+     "Absolutely adorable",
+     "정말 사랑스러운"
+    ]
+   ],
+   "mcq": [
+    "Your daughter looks adorable on that dress.",
+    "Your daughter look adorable in that dress.",
+    "Your daughter looks adorable in that dress.",
+    "Your daughter looks adorably in that dress."
+   ],
+   "ans": 2,
+   "note": "adorable = 깨물어 주고 싶게 귀여운 (동사는 adore). 아기, 동물, 작은 물건에 써요. look + 형용사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "allegedly",
+   "ko": "~라고들 한다, 혐의에 따르면",
+   "ex": "He allegedly stole the money.",
+   "exko": "그가 돈을 훔쳤다고들 해요.",
+   "use": [
+    [
+     "Allegedly involved",
+     "연루된 것으로 알려진"
+    ],
+    [
+     "Allegedly said",
+     "말했다고 전해지는"
+    ]
+   ],
+   "mcq": [
+    "The actor allegedly lied about his age.",
+    "The actor lied allegedly about his age is.",
+    "The actor alleged lied about his age.",
+    "The actor allegedly lie about his age."
+   ],
+   "ans": 0,
+   "note": "allegedly = 사실로 확인되진 않았지만 그렇다고들 하는. 뉴스에서 혐의를 말할 때 쓰고, 농담으로 '그렇다더라'로도 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "spectacular",
+   "ko": "장관인, 눈부신",
+   "ex": "The view was spectacular.",
+   "exko": "경치가 장관이었어요.",
+   "use": [
+    [
+     "A spectacular view",
+     "끝내주는 경치"
+    ],
+    [
+     "Spectacular fireworks",
+     "화려한 불꽃놀이"
+    ]
+   ],
+   "mcq": [
+    "The sunset from the top was spectacularly.",
+    "The sunset from the top was spectacular.",
+    "The sunset on the top from was spectacular.",
+    "The sunset from the top were spectacular."
+   ],
+   "ans": 1,
+   "note": "spectacular = 입이 벌어질 만큼 멋진. a spectacular view/show/success. nothing spectacular = 그저 그랬어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "exceptional",
+   "ko": "아주 뛰어난, 예외적인",
+   "ex": "The service was exceptional.",
+   "exko": "서비스가 아주 훌륭했어요.",
+   "use": [
+    [
+     "Exceptional talent",
+     "뛰어난 재능"
+    ],
+    [
+     "In exceptional cases",
+     "예외적인 경우에"
+    ]
+   ],
+   "mcq": [
+    "She did a exceptional job on the presentation.",
+    "She did an exceptionally job on the presentation.",
+    "She made an exceptional job on the presentation.",
+    "She did an exceptional job on the presentation."
+   ],
+   "ans": 3,
+   "note": "exceptional = 보기 드물게 뛰어난 (명사는 exception). do an exceptional job = 일을 아주 잘해내다 (do!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "supportive",
+   "ko": "힘이 되어 주는, 지지하는",
+   "ex": "My family is very supportive.",
+   "exko": "가족이 큰 힘이 돼 줘요.",
+   "use": [
+    [
+     "A supportive friend",
+     "힘이 되는 친구"
+    ],
+    [
+     "Supportive of",
+     "~을 지지하는"
+    ]
+   ],
+   "mcq": [
+    "My parents were support of my decision.",
+    "My parents were supportive to my decision of.",
+    "My parents were supportive of my decision.",
+    "My parents was supportive of my decision."
+   ],
+   "ans": 2,
+   "note": "supportive = 응원하고 힘이 되어 주는 (동사는 support). be supportive of N = ~을 지지하다 (of!).",
+   "wk": "2026-W51"
   }
  ]
 }

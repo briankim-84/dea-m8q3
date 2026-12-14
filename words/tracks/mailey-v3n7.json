@@ -5502,6 +5502,506 @@
    "ans": 2,
    "note": "organize = 정리하다 / (행사를) 준비·기획하다. organized = 정리 잘하는.",
    "wk": "2026-W50"
+  },
+  {
+   "w": "dangerous",
+   "ko": "위험한",
+   "ex": "It's too dangerous.",
+   "exko": "너무 위험해요.",
+   "use": [
+    [
+     "A dangerous road",
+     "위험한 길"
+    ],
+    [
+     "Dangerous to drive",
+     "운전하기 위험한"
+    ]
+   ],
+   "mcq": [
+    "It's dangerous to swim here at night.",
+    "It's dangerous to swimming here at night.",
+    "It's danger to swim here at night.",
+    "It's dangerous swim here at night."
+   ],
+   "ans": 0,
+   "note": "dangerous = 위험한 (명사는 danger). It's dangerous to V = ~하는 건 위험해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "healthy",
+   "ko": "건강한, 건강에 좋은",
+   "ex": "I try to eat healthy.",
+   "exko": "건강하게 먹으려고 해요.",
+   "use": [
+    [
+     "Stay healthy",
+     "건강을 유지하다"
+    ],
+    [
+     "Healthy food",
+     "건강에 좋은 음식"
+    ]
+   ],
+   "mcq": [
+    "Walking every day keeps you healthy.",
+    "Walking every day keep you healthy.",
+    "Walking every day keeps healthy you.",
+    "Walking every day keeps you health."
+   ],
+   "ans": 0,
+   "note": "healthy = 건강한, 건강에 좋은 (명사는 health). stay healthy = 건강하게 지내다. keep 사람 healthy = ~를 건강하게 해 주다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "negative",
+   "ko": "부정적인",
+   "ex": "Don't be so negative.",
+   "exko": "너무 부정적으로 굴지 마.",
+   "use": [
+    [
+     "A negative effect",
+     "부정적인 영향"
+    ],
+    [
+     "Test negative",
+     "음성 판정을 받다"
+    ]
+   ],
+   "mcq": [
+    "Too much sugar has a negative effect on your health.",
+    "Too much sugar has negative an effect on your health.",
+    "Too much sugar has a negative effect to your health.",
+    "Too much sugar have a negative effect on your health."
+   ],
+   "ans": 0,
+   "note": "negative = 부정적인 ↔ positive. have a negative effect on N = ~에 나쁜 영향을 주다 (on!). test negative = 음성이 나오다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "impossible",
+   "ko": "불가능한",
+   "ex": "That's impossible!",
+   "exko": "말도 안 돼요!",
+   "use": [
+    [
+     "Almost impossible",
+     "거의 불가능한"
+    ],
+    [
+     "Impossible to find",
+     "찾기 불가능한"
+    ]
+   ],
+   "mcq": [
+    "It's impossibly to finish this by tomorrow.",
+    "It's impossible finish this by tomorrow.",
+    "It's impossible to finishing this by tomorrow.",
+    "It's impossible to finish this by tomorrow."
+   ],
+   "ans": 3,
+   "note": "impossible = 불가능한 ↔ possible. It's impossible to V = ~하는 건 불가능해요. Nothing is impossible = 불가능은 없다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "rare",
+   "ko": "드문, 희귀한",
+   "ex": "That's very rare.",
+   "exko": "그건 아주 드문 일이에요.",
+   "use": [
+    [
+     "A rare chance",
+     "흔치 않은 기회"
+    ],
+    [
+     "Rare steak",
+     "살짝만 익힌 스테이크"
+    ]
+   ],
+   "mcq": [
+    "It's rare for him be late.",
+    "It's rarely for him to be late.",
+    "It's rare for he to be late.",
+    "It's rare for him to be late."
+   ],
+   "ans": 3,
+   "note": "rare = 드문 (부사는 rarely = 거의 ~않다). It's rare for 사람 to V = ~가 ~하는 건 드물어요. 스테이크 굽기에도 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "alive",
+   "ko": "살아 있는",
+   "ex": "He's still alive.",
+   "exko": "그는 아직 살아 있어요.",
+   "use": [
+    [
+     "Stay alive",
+     "살아남다"
+    ],
+    [
+     "Alive and well",
+     "무사히 잘 지내는"
+    ]
+   ],
+   "mcq": [
+    "I'm lucky to be live.",
+    "I'm lucky be alive.",
+    "I'm luck to be alive.",
+    "I'm lucky to be alive."
+   ],
+   "ans": 3,
+   "note": "alive = 살아 있는 ↔ dead. 명사 앞에는 못 써요: an alive fish X → a live fish. feel alive = 살아 있는 기분이다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "unique",
+   "ko": "독특한, 하나뿐인",
+   "ex": "Your style is unique.",
+   "exko": "스타일이 독특하네요.",
+   "use": [
+    [
+     "A unique chance",
+     "유일한 기회"
+    ],
+    [
+     "Unique to Korea",
+     "한국에만 있는"
+    ]
+   ],
+   "mcq": [
+    "Every person's voice are unique.",
+    "Every person voice is unique.",
+    "Every person's voice is uniquely.",
+    "Every person's voice is unique."
+   ],
+   "ans": 3,
+   "note": "unique = 하나뿐인, 독특한. 발음이 '유'로 시작해서 a unique (an X). unique to N = ~에만 있는.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "proper",
+   "ko": "제대로 된, 알맞은",
+   "ex": "I need a proper meal.",
+   "exko": "제대로 된 식사가 필요해요.",
+   "use": [
+    [
+     "A proper job",
+     "제대로 된 직장"
+    ],
+    [
+     "The proper way",
+     "올바른 방법"
+    ]
+   ],
+   "mcq": [
+    "I haven't had a properly meal all day.",
+    "I haven't had a proper meal all day.",
+    "I haven't have a proper meal all day.",
+    "I haven't had proper a meal all day."
+   ],
+   "ans": 1,
+   "note": "proper = 제대로 된 (부사는 properly = 제대로). a proper meal/job = 제대로 된 식사/직장.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "useful",
+   "ko": "유용한, 쓸모 있는",
+   "ex": "That's really useful.",
+   "exko": "정말 유용하네요.",
+   "use": [
+    [
+     "Useful information",
+     "유용한 정보"
+    ],
+    [
+     "Useful for",
+     "~에 쓸모 있는"
+    ]
+   ],
+   "mcq": [
+    "This app is useful for learning words.",
+    "This app is useful for learn words.",
+    "This app useful is for learning words.",
+    "This app is use for learning words."
+   ],
+   "ans": 0,
+   "note": "useful = 유용한 ↔ useless. useful for ~ing/N = ~하는 데 쓸모 있는. come in useful = 쓸모가 있다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "willing",
+   "ko": "기꺼이 하는",
+   "ex": "I'm willing to help.",
+   "exko": "기꺼이 도울게요.",
+   "use": [
+    [
+     "Willing to try",
+     "해 볼 마음이 있는"
+    ],
+    [
+     "Willing to pay",
+     "돈을 낼 의향이 있는"
+    ]
+   ],
+   "mcq": [
+    "I'm willing work on weekends.",
+    "I'm willing to working on weekends.",
+    "I'm will to work on weekends.",
+    "I'm willing to work on weekends."
+   ],
+   "ans": 3,
+   "note": "willing = 기꺼이 하려는. be willing to V = ~할 의향이 있다 (to + 동사원형). 싫지만 필요하면 하겠다는 느낌도 있어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "terrible",
+   "ko": "끔찍한, 형편없는",
+   "ex": "I feel terrible.",
+   "exko": "몸이(기분이) 너무 안 좋아요.",
+   "use": [
+    [
+     "A terrible mistake",
+     "큰 실수"
+    ],
+    [
+     "Terrible at",
+     "~을 정말 못하는"
+    ]
+   ],
+   "mcq": [
+    "I'm terrible at remembering names.",
+    "I'm terribly at remembering names.",
+    "I'm terrible in remembering names.",
+    "I'm terrible at remember names."
+   ],
+   "ans": 0,
+   "note": "terrible = 끔찍한, 아주 나쁜. be terrible at ~ing = ~을 정말 못하다 (at!). feel terrible = 몸이 안 좋다, 미안하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "ancient",
+   "ko": "고대의, 아주 오래된",
+   "ex": "It's an ancient city.",
+   "exko": "아주 오래된 도시예요.",
+   "use": [
+    [
+     "Ancient history",
+     "고대사, 다 지난 옛일"
+    ],
+    [
+     "Ancient Rome",
+     "고대 로마"
+    ]
+   ],
+   "mcq": [
+    "We visited an ancient temple on Gyeongju.",
+    "We visited a ancient temple in Gyeongju.",
+    "We visited an ancient temple in Gyeongju.",
+    "We visit an ancient temple in Gyeongju last year."
+   ],
+   "ans": 2,
+   "note": "ancient = 고대의, 아주 오래된. 모음으로 시작해서 an ancient. That's ancient history = 다 지난 옛날 얘기야.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "emotional",
+   "ko": "감정적인, 감정이 북받친",
+   "ex": "I got emotional.",
+   "exko": "울컥했어요.",
+   "use": [
+    [
+     "Get emotional",
+     "감정이 북받치다"
+    ],
+    [
+     "Emotional support",
+     "정서적 지지"
+    ]
+   ],
+   "mcq": [
+    "She got emotional while the speech.",
+    "She got emotional during the speech.",
+    "She get emotional during the speech yesterday.",
+    "She got emotion during the speech."
+   ],
+   "ans": 1,
+   "note": "emotional = 감정적인 (명사는 emotion). get emotional = 울컥하다. during + 명사 (while + 문장).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "weak",
+   "ko": "약한",
+   "ex": "I feel weak today.",
+   "exko": "오늘 기운이 없어요.",
+   "use": [
+    [
+     "A weak point",
+     "약점"
+    ],
+    [
+     "Weak coffee",
+     "연한 커피"
+    ]
+   ],
+   "mcq": [
+    "My phone signal is weak in the basement.",
+    "My phone signal is weakly in the basement.",
+    "My phone signal are weak in the basement.",
+    "My phone signal is weak on the basement."
+   ],
+   "ans": 0,
+   "note": "weak = 약한 ↔ strong (명사는 weakness). weak coffee = 연한 커피. have a weakness for N = ~에 사족을 못 쓰다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "friendly",
+   "ko": "친절한, 상냥한",
+   "ex": "Everyone is so friendly.",
+   "exko": "다들 정말 친절해요.",
+   "use": [
+    [
+     "A friendly smile",
+     "상냥한 미소"
+    ],
+    [
+     "Friendly to",
+     "~에게 친절한"
+    ]
+   ],
+   "mcq": [
+    "The staff were friend to everyone.",
+    "The staff was friendlily to everyone.",
+    "The staff were friendly to everyone.",
+    "The staff were friendly for everyone."
+   ],
+   "ans": 2,
+   "note": "friendly = 상냥한, 붙임성 있는. -ly로 끝나지만 형용사예요. be friendly to/with 사람 = ~에게 친절하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "obvious",
+   "ko": "뻔한, 분명한",
+   "ex": "It's obvious.",
+   "exko": "뻔하잖아요.",
+   "use": [
+    [
+     "An obvious mistake",
+     "뻔한 실수"
+    ],
+    [
+     "For obvious reasons",
+     "당연한 이유로"
+    ]
+   ],
+   "mcq": [
+    "It's obvious that she likes him.",
+    "It's obvious what she likes him.",
+    "It's obviously that she likes him.",
+    "It obvious that she likes him."
+   ],
+   "ans": 0,
+   "note": "obvious = 누가 봐도 분명한 (부사는 obviously = 당연히). It's obvious that 문장 = ~인 게 뻔해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "incredible",
+   "ko": "믿기 힘든, 굉장한",
+   "ex": "The view is incredible.",
+   "exko": "경치가 굉장해요.",
+   "use": [
+    [
+     "An incredible story",
+     "믿기 힘든 이야기"
+    ],
+    [
+     "Incredible food",
+     "엄청 맛있는 음식"
+    ]
+   ],
+   "mcq": [
+    "The food at that place was incredible.",
+    "The food at that place was incredible good.",
+    "The food at that place were incredible.",
+    "The food at that place was incredibly."
+   ],
+   "ans": 0,
+   "note": "incredible = 믿기 힘들 만큼 대단한 (부사는 incredibly = 엄청나게). 칭찬할 때 amazing처럼 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "bright",
+   "ko": "밝은, 똑똑한",
+   "ex": "It's too bright in here.",
+   "exko": "여기 너무 밝아요.",
+   "use": [
+    [
+     "A bright color",
+     "밝은 색"
+    ],
+    [
+     "A bright kid",
+     "똑똑한 아이"
+    ]
+   ],
+   "mcq": [
+    "The sun is so bright than I need sunglasses.",
+    "The sun is so brightly that I need sunglasses.",
+    "The sun is so bright that I need sunglasses.",
+    "The sun is too bright that I need sunglasses."
+   ],
+   "ans": 2,
+   "note": "bright = 밝은, 머리가 좋은. so 형용사 that 문장 = 너무 ~해서 ~하다. look on the bright side = 좋은 쪽으로 생각하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "essential",
+   "ko": "꼭 필요한",
+   "ex": "Water is essential.",
+   "exko": "물은 꼭 필요해요.",
+   "use": [
+    [
+     "Essential for",
+     "~에 꼭 필요한"
+    ],
+    [
+     "The essentials",
+     "꼭 필요한 것들"
+    ]
+   ],
+   "mcq": [
+    "Sleep is essential for your health.",
+    "Sleep essential is for your health.",
+    "Sleep is essential to your healthy.",
+    "Sleep is essentially for your health."
+   ],
+   "ans": 0,
+   "note": "essential = 없어서는 안 되는. essential for N = ~에 꼭 필요한. the essentials = 필수품. important보다 훨씬 강해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "reasonable",
+   "ko": "합리적인, 적당한",
+   "ex": "The price is reasonable.",
+   "exko": "가격이 적당해요.",
+   "use": [
+    [
+     "A reasonable price",
+     "합리적인 가격"
+    ],
+    [
+     "Be reasonable",
+     "말이 통하게 굴다"
+    ]
+   ],
+   "mcq": [
+    "The hotel was nice, and the price was reason.",
+    "The hotel was nice, and the price was reasonable.",
+    "The hotel was nice, and the price were reasonable.",
+    "The hotel was nice, and the price was reasonably."
+   ],
+   "ans": 1,
+   "note": "reasonable = 합리적인, 가격이 적당한 (명사는 reason). Be reasonable! = 억지 부리지 마.",
+   "wk": "2026-W51"
   }
  ]
 }

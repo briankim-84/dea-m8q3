@@ -58502,6 +58502,5006 @@
    "ans": 2,
    "note": "brush up on N = 예전에 배운 걸 다시 연습해 실력을 되살리다.",
    "wk": "2026-W50"
+  },
+  {
+   "w": "dangerous",
+   "ko": "위험한",
+   "ex": "It's too dangerous.",
+   "exko": "너무 위험해요.",
+   "use": [
+    [
+     "A dangerous road",
+     "위험한 길"
+    ],
+    [
+     "Dangerous to drive",
+     "운전하기 위험한"
+    ]
+   ],
+   "mcq": [
+    "It's dangerous to swim here at night.",
+    "It's dangerous to swimming here at night.",
+    "It's danger to swim here at night.",
+    "It's dangerous swim here at night."
+   ],
+   "ans": 0,
+   "note": "dangerous = 위험한 (명사는 danger). It's dangerous to V = ~하는 건 위험해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "healthy",
+   "ko": "건강한, 건강에 좋은",
+   "ex": "I try to eat healthy.",
+   "exko": "건강하게 먹으려고 해요.",
+   "use": [
+    [
+     "Stay healthy",
+     "건강을 유지하다"
+    ],
+    [
+     "Healthy food",
+     "건강에 좋은 음식"
+    ]
+   ],
+   "mcq": [
+    "Walking every day keeps you healthy.",
+    "Walking every day keep you healthy.",
+    "Walking every day keeps healthy you.",
+    "Walking every day keeps you health."
+   ],
+   "ans": 0,
+   "note": "healthy = 건강한, 건강에 좋은 (명사는 health). stay healthy = 건강하게 지내다. keep 사람 healthy = ~를 건강하게 해 주다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "negative",
+   "ko": "부정적인",
+   "ex": "Don't be so negative.",
+   "exko": "너무 부정적으로 굴지 마.",
+   "use": [
+    [
+     "A negative effect",
+     "부정적인 영향"
+    ],
+    [
+     "Test negative",
+     "음성 판정을 받다"
+    ]
+   ],
+   "mcq": [
+    "Too much sugar has a negative effect on your health.",
+    "Too much sugar has negative an effect on your health.",
+    "Too much sugar has a negative effect to your health.",
+    "Too much sugar have a negative effect on your health."
+   ],
+   "ans": 0,
+   "note": "negative = 부정적인 ↔ positive. have a negative effect on N = ~에 나쁜 영향을 주다 (on!). test negative = 음성이 나오다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "impossible",
+   "ko": "불가능한",
+   "ex": "That's impossible!",
+   "exko": "말도 안 돼요!",
+   "use": [
+    [
+     "Almost impossible",
+     "거의 불가능한"
+    ],
+    [
+     "Impossible to find",
+     "찾기 불가능한"
+    ]
+   ],
+   "mcq": [
+    "It's impossibly to finish this by tomorrow.",
+    "It's impossible finish this by tomorrow.",
+    "It's impossible to finishing this by tomorrow.",
+    "It's impossible to finish this by tomorrow."
+   ],
+   "ans": 3,
+   "note": "impossible = 불가능한 ↔ possible. It's impossible to V = ~하는 건 불가능해요. Nothing is impossible = 불가능은 없다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "rare",
+   "ko": "드문, 희귀한",
+   "ex": "That's very rare.",
+   "exko": "그건 아주 드문 일이에요.",
+   "use": [
+    [
+     "A rare chance",
+     "흔치 않은 기회"
+    ],
+    [
+     "Rare steak",
+     "살짝만 익힌 스테이크"
+    ]
+   ],
+   "mcq": [
+    "It's rare for him be late.",
+    "It's rarely for him to be late.",
+    "It's rare for he to be late.",
+    "It's rare for him to be late."
+   ],
+   "ans": 3,
+   "note": "rare = 드문 (부사는 rarely = 거의 ~않다). It's rare for 사람 to V = ~가 ~하는 건 드물어요. 스테이크 굽기에도 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "alive",
+   "ko": "살아 있는",
+   "ex": "He's still alive.",
+   "exko": "그는 아직 살아 있어요.",
+   "use": [
+    [
+     "Stay alive",
+     "살아남다"
+    ],
+    [
+     "Alive and well",
+     "무사히 잘 지내는"
+    ]
+   ],
+   "mcq": [
+    "I'm lucky to be live.",
+    "I'm lucky be alive.",
+    "I'm luck to be alive.",
+    "I'm lucky to be alive."
+   ],
+   "ans": 3,
+   "note": "alive = 살아 있는 ↔ dead. 명사 앞에는 못 써요: an alive fish X → a live fish. feel alive = 살아 있는 기분이다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "unique",
+   "ko": "독특한, 하나뿐인",
+   "ex": "Your style is unique.",
+   "exko": "스타일이 독특하네요.",
+   "use": [
+    [
+     "A unique chance",
+     "유일한 기회"
+    ],
+    [
+     "Unique to Korea",
+     "한국에만 있는"
+    ]
+   ],
+   "mcq": [
+    "Every person's voice are unique.",
+    "Every person voice is unique.",
+    "Every person's voice is uniquely.",
+    "Every person's voice is unique."
+   ],
+   "ans": 3,
+   "note": "unique = 하나뿐인, 독특한. 발음이 '유'로 시작해서 a unique (an X). unique to N = ~에만 있는.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "proper",
+   "ko": "제대로 된, 알맞은",
+   "ex": "I need a proper meal.",
+   "exko": "제대로 된 식사가 필요해요.",
+   "use": [
+    [
+     "A proper job",
+     "제대로 된 직장"
+    ],
+    [
+     "The proper way",
+     "올바른 방법"
+    ]
+   ],
+   "mcq": [
+    "I haven't had a properly meal all day.",
+    "I haven't had a proper meal all day.",
+    "I haven't have a proper meal all day.",
+    "I haven't had proper a meal all day."
+   ],
+   "ans": 1,
+   "note": "proper = 제대로 된 (부사는 properly = 제대로). a proper meal/job = 제대로 된 식사/직장.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "useful",
+   "ko": "유용한, 쓸모 있는",
+   "ex": "That's really useful.",
+   "exko": "정말 유용하네요.",
+   "use": [
+    [
+     "Useful information",
+     "유용한 정보"
+    ],
+    [
+     "Useful for",
+     "~에 쓸모 있는"
+    ]
+   ],
+   "mcq": [
+    "This app is useful for learning words.",
+    "This app is useful for learn words.",
+    "This app useful is for learning words.",
+    "This app is use for learning words."
+   ],
+   "ans": 0,
+   "note": "useful = 유용한 ↔ useless. useful for ~ing/N = ~하는 데 쓸모 있는. come in useful = 쓸모가 있다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "willing",
+   "ko": "기꺼이 하는",
+   "ex": "I'm willing to help.",
+   "exko": "기꺼이 도울게요.",
+   "use": [
+    [
+     "Willing to try",
+     "해 볼 마음이 있는"
+    ],
+    [
+     "Willing to pay",
+     "돈을 낼 의향이 있는"
+    ]
+   ],
+   "mcq": [
+    "I'm willing work on weekends.",
+    "I'm willing to working on weekends.",
+    "I'm will to work on weekends.",
+    "I'm willing to work on weekends."
+   ],
+   "ans": 3,
+   "note": "willing = 기꺼이 하려는. be willing to V = ~할 의향이 있다 (to + 동사원형). 싫지만 필요하면 하겠다는 느낌도 있어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "terrible",
+   "ko": "끔찍한, 형편없는",
+   "ex": "I feel terrible.",
+   "exko": "몸이(기분이) 너무 안 좋아요.",
+   "use": [
+    [
+     "A terrible mistake",
+     "큰 실수"
+    ],
+    [
+     "Terrible at",
+     "~을 정말 못하는"
+    ]
+   ],
+   "mcq": [
+    "I'm terrible at remembering names.",
+    "I'm terribly at remembering names.",
+    "I'm terrible in remembering names.",
+    "I'm terrible at remember names."
+   ],
+   "ans": 0,
+   "note": "terrible = 끔찍한, 아주 나쁜. be terrible at ~ing = ~을 정말 못하다 (at!). feel terrible = 몸이 안 좋다, 미안하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "ancient",
+   "ko": "고대의, 아주 오래된",
+   "ex": "It's an ancient city.",
+   "exko": "아주 오래된 도시예요.",
+   "use": [
+    [
+     "Ancient history",
+     "고대사, 다 지난 옛일"
+    ],
+    [
+     "Ancient Rome",
+     "고대 로마"
+    ]
+   ],
+   "mcq": [
+    "We visited an ancient temple on Gyeongju.",
+    "We visited a ancient temple in Gyeongju.",
+    "We visited an ancient temple in Gyeongju.",
+    "We visit an ancient temple in Gyeongju last year."
+   ],
+   "ans": 2,
+   "note": "ancient = 고대의, 아주 오래된. 모음으로 시작해서 an ancient. That's ancient history = 다 지난 옛날 얘기야.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "emotional",
+   "ko": "감정적인, 감정이 북받친",
+   "ex": "I got emotional.",
+   "exko": "울컥했어요.",
+   "use": [
+    [
+     "Get emotional",
+     "감정이 북받치다"
+    ],
+    [
+     "Emotional support",
+     "정서적 지지"
+    ]
+   ],
+   "mcq": [
+    "She got emotional while the speech.",
+    "She got emotional during the speech.",
+    "She get emotional during the speech yesterday.",
+    "She got emotion during the speech."
+   ],
+   "ans": 1,
+   "note": "emotional = 감정적인 (명사는 emotion). get emotional = 울컥하다. during + 명사 (while + 문장).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "weak",
+   "ko": "약한",
+   "ex": "I feel weak today.",
+   "exko": "오늘 기운이 없어요.",
+   "use": [
+    [
+     "A weak point",
+     "약점"
+    ],
+    [
+     "Weak coffee",
+     "연한 커피"
+    ]
+   ],
+   "mcq": [
+    "My phone signal is weak in the basement.",
+    "My phone signal is weakly in the basement.",
+    "My phone signal are weak in the basement.",
+    "My phone signal is weak on the basement."
+   ],
+   "ans": 0,
+   "note": "weak = 약한 ↔ strong (명사는 weakness). weak coffee = 연한 커피. have a weakness for N = ~에 사족을 못 쓰다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "friendly",
+   "ko": "친절한, 상냥한",
+   "ex": "Everyone is so friendly.",
+   "exko": "다들 정말 친절해요.",
+   "use": [
+    [
+     "A friendly smile",
+     "상냥한 미소"
+    ],
+    [
+     "Friendly to",
+     "~에게 친절한"
+    ]
+   ],
+   "mcq": [
+    "The staff were friend to everyone.",
+    "The staff was friendlily to everyone.",
+    "The staff were friendly to everyone.",
+    "The staff were friendly for everyone."
+   ],
+   "ans": 2,
+   "note": "friendly = 상냥한, 붙임성 있는. -ly로 끝나지만 형용사예요. be friendly to/with 사람 = ~에게 친절하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "obvious",
+   "ko": "뻔한, 분명한",
+   "ex": "It's obvious.",
+   "exko": "뻔하잖아요.",
+   "use": [
+    [
+     "An obvious mistake",
+     "뻔한 실수"
+    ],
+    [
+     "For obvious reasons",
+     "당연한 이유로"
+    ]
+   ],
+   "mcq": [
+    "It's obvious that she likes him.",
+    "It's obvious what she likes him.",
+    "It's obviously that she likes him.",
+    "It obvious that she likes him."
+   ],
+   "ans": 0,
+   "note": "obvious = 누가 봐도 분명한 (부사는 obviously = 당연히). It's obvious that 문장 = ~인 게 뻔해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "incredible",
+   "ko": "믿기 힘든, 굉장한",
+   "ex": "The view is incredible.",
+   "exko": "경치가 굉장해요.",
+   "use": [
+    [
+     "An incredible story",
+     "믿기 힘든 이야기"
+    ],
+    [
+     "Incredible food",
+     "엄청 맛있는 음식"
+    ]
+   ],
+   "mcq": [
+    "The food at that place was incredible.",
+    "The food at that place was incredible good.",
+    "The food at that place were incredible.",
+    "The food at that place was incredibly."
+   ],
+   "ans": 0,
+   "note": "incredible = 믿기 힘들 만큼 대단한 (부사는 incredibly = 엄청나게). 칭찬할 때 amazing처럼 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "bright",
+   "ko": "밝은, 똑똑한",
+   "ex": "It's too bright in here.",
+   "exko": "여기 너무 밝아요.",
+   "use": [
+    [
+     "A bright color",
+     "밝은 색"
+    ],
+    [
+     "A bright kid",
+     "똑똑한 아이"
+    ]
+   ],
+   "mcq": [
+    "The sun is so bright than I need sunglasses.",
+    "The sun is so brightly that I need sunglasses.",
+    "The sun is so bright that I need sunglasses.",
+    "The sun is too bright that I need sunglasses."
+   ],
+   "ans": 2,
+   "note": "bright = 밝은, 머리가 좋은. so 형용사 that 문장 = 너무 ~해서 ~하다. look on the bright side = 좋은 쪽으로 생각하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "essential",
+   "ko": "꼭 필요한",
+   "ex": "Water is essential.",
+   "exko": "물은 꼭 필요해요.",
+   "use": [
+    [
+     "Essential for",
+     "~에 꼭 필요한"
+    ],
+    [
+     "The essentials",
+     "꼭 필요한 것들"
+    ]
+   ],
+   "mcq": [
+    "Sleep is essential for your health.",
+    "Sleep essential is for your health.",
+    "Sleep is essential to your healthy.",
+    "Sleep is essentially for your health."
+   ],
+   "ans": 0,
+   "note": "essential = 없어서는 안 되는. essential for N = ~에 꼭 필요한. the essentials = 필수품. important보다 훨씬 강해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "reasonable",
+   "ko": "합리적인, 적당한",
+   "ex": "The price is reasonable.",
+   "exko": "가격이 적당해요.",
+   "use": [
+    [
+     "A reasonable price",
+     "합리적인 가격"
+    ],
+    [
+     "Be reasonable",
+     "말이 통하게 굴다"
+    ]
+   ],
+   "mcq": [
+    "The hotel was nice, and the price was reason.",
+    "The hotel was nice, and the price was reasonable.",
+    "The hotel was nice, and the price were reasonable.",
+    "The hotel was nice, and the price was reasonably."
+   ],
+   "ans": 1,
+   "note": "reasonable = 합리적인, 가격이 적당한 (명사는 reason). Be reasonable! = 억지 부리지 마.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "casual",
+   "ko": "격식 없는, 편한",
+   "ex": "It's a casual dinner.",
+   "exko": "편하게 먹는 저녁 자리예요.",
+   "use": [
+    [
+     "Casual clothes",
+     "편한 옷"
+    ],
+    [
+     "A casual conversation",
+     "가벼운 대화"
+    ]
+   ],
+   "mcq": [
+    "You can wear casual clothes to the office on Fridays.",
+    "You can wear casual clothes at the office to Fridays.",
+    "You can wear casually clothes to the office on Fridays.",
+    "You can wearing casual clothes to the office on Fridays."
+   ],
+   "ans": 0,
+   "note": "casual = 격식 차리지 않는 (부사는 casually). casual clothes = 편한 옷. keep it casual = 가볍게 하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "dramatic",
+   "ko": "극적인, 급격한",
+   "ex": "That's a dramatic change.",
+   "exko": "엄청난 변화네요.",
+   "use": [
+    [
+     "A dramatic increase",
+     "급격한 증가"
+    ],
+    [
+     "Don't be so dramatic.",
+     "호들갑 떨지 마."
+    ]
+   ],
+   "mcq": [
+    "There was a dramatically drop in sales last month.",
+    "There was a dramatic drop of sales in last month.",
+    "There were a dramatic drop in sales last month.",
+    "There was a dramatic drop in sales last month."
+   ],
+   "ans": 3,
+   "note": "dramatic = 극적인, 급격한 (부사는 dramatically). a dramatic increase/drop in N = ~의 급증/급감. 사람에게 쓰면 '호들갑스러운'.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "enormous",
+   "ko": "엄청나게 큰",
+   "ex": "The portion was enormous.",
+   "exko": "양이 어마어마했어요.",
+   "use": [
+    [
+     "An enormous amount",
+     "엄청난 양"
+    ],
+    [
+     "Enormous pressure",
+     "엄청난 압박"
+    ]
+   ],
+   "mcq": [
+    "We spent a enormous amount of time on this project.",
+    "We spend an enormous amount of time on this project last year.",
+    "We spent an enormous amount of times on this project.",
+    "We spent an enormous amount of time on this project."
+   ],
+   "ans": 3,
+   "note": "enormous = 아주아주 큰 (huge보다 격식). an enormous amount of N = 엄청난 양의 ~. 모음으로 시작해서 an.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "fundamental",
+   "ko": "근본적인, 기본이 되는",
+   "ex": "That's a fundamental problem.",
+   "exko": "그건 근본적인 문제예요.",
+   "use": [
+    [
+     "A fundamental difference",
+     "근본적인 차이"
+    ],
+    [
+     "The fundamentals",
+     "기본기"
+    ]
+   ],
+   "mcq": [
+    "There's a fundamental difference between the two plans.",
+    "There's a fundamentally difference between the two plans.",
+    "There's a fundamental different between the two plans.",
+    "There's a fundamental difference among the two plans."
+   ],
+   "ans": 0,
+   "note": "fundamental = 근본적인. a fundamental difference/problem/right. the fundamentals = 기본, 기본기.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "suitable",
+   "ko": "적합한, 알맞은",
+   "ex": "This isn't suitable for kids.",
+   "exko": "아이들에게는 안 맞아요.",
+   "use": [
+    [
+     "Suitable for",
+     "~에 적합한"
+    ],
+    [
+     "A suitable place",
+     "알맞은 장소"
+    ]
+   ],
+   "mcq": [
+    "This movie not suitable is for young children.",
+    "This movie is not suit for young children.",
+    "This movie is not suitable for young children.",
+    "This movie is not suitable to young children for."
+   ],
+   "ans": 2,
+   "note": "suitable = 알맞은 (동사는 suit). suitable for N = ~에 적합한. 구인 공고의 a suitable candidate = 적임자.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "ideal",
+   "ko": "이상적인, 딱 좋은",
+   "ex": "It's ideal for beginners.",
+   "exko": "초보자에게 딱 좋아요.",
+   "use": [
+    [
+     "An ideal place",
+     "딱 맞는 장소"
+    ],
+    [
+     "Ideal for",
+     "~에 이상적인"
+    ]
+   ],
+   "mcq": [
+    "This park is ideal for a picnic.",
+    "This park is ideally for a picnic.",
+    "This park is ideal to a picnic for.",
+    "This park ideal is for a picnic."
+   ],
+   "ans": 0,
+   "note": "ideal = 이상적인, 가장 알맞은. ideal for N = ~에 딱 좋은. In an ideal world = 이상적으로는.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "ordinary",
+   "ko": "평범한",
+   "ex": "It was an ordinary day.",
+   "exko": "평범한 하루였어요.",
+   "use": [
+    [
+     "Ordinary people",
+     "보통 사람들"
+    ],
+    [
+     "Out of the ordinary",
+     "평소와 다른"
+    ]
+   ],
+   "mcq": [
+    "Nothing out of ordinary happened today.",
+    "Nothing out of the ordinary happened today.",
+    "Nothing out from the ordinary happened today.",
+    "Nothing out of the ordinary happen today."
+   ],
+   "ans": 1,
+   "note": "ordinary = 평범한 ↔ extraordinary. out of the ordinary = 평소와 다른, 특이한 (the 필요).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "organic",
+   "ko": "유기농의",
+   "ex": "I buy organic vegetables.",
+   "exko": "유기농 채소를 사요.",
+   "use": [
+    [
+     "Organic food",
+     "유기농 식품"
+    ],
+    [
+     "Go organic",
+     "유기농으로 바꾸다"
+    ]
+   ],
+   "mcq": [
+    "Organic food usually is more expensive than.",
+    "Organic food is usually more expensive.",
+    "Organic food are usually more expensive.",
+    "Organic food is usually more expensiver."
+   ],
+   "ans": 1,
+   "note": "organic = 유기농의. organic vegetables/milk. go organic = 유기농으로 먹기 시작하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "spiritual",
+   "ko": "정신적인, 영적인",
+   "ex": "It was a spiritual experience.",
+   "exko": "마음이 채워지는 경험이었어요.",
+   "use": [
+    [
+     "A spiritual person",
+     "영적인 것을 중시하는 사람"
+    ],
+    [
+     "Spiritual growth",
+     "정신적 성장"
+    ]
+   ],
+   "mcq": [
+    "I'm not religious, but I'm a spiritual person.",
+    "I'm not religious, but I'm spiritual a person.",
+    "I'm not religious, but I'm a spirit person.",
+    "I'm not religion, but I'm a spiritual person."
+   ],
+   "ans": 0,
+   "note": "spiritual = 정신적인, 영적인 (명사는 spirit). religious(종교적인)와 구별: I'm spiritual, not religious.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "automatic",
+   "ko": "자동의",
+   "ex": "The doors are automatic.",
+   "exko": "문이 자동이에요.",
+   "use": [
+    [
+     "An automatic door",
+     "자동문"
+    ],
+    [
+     "Automatic payment",
+     "자동 결제"
+    ]
+   ],
+   "mcq": [
+    "I setted up automatic payments for my rent.",
+    "I set up automatic payments to my rent for.",
+    "I set up automatically payments for my rent.",
+    "I set up automatic payments for my rent."
+   ],
+   "ans": 3,
+   "note": "automatic = 자동의 (부사는 automatically). automatic payment = 자동 이체. set up = 설정하다 (set - set).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "gorgeous",
+   "ko": "아주 멋진, 아주 아름다운",
+   "ex": "You look gorgeous!",
+   "exko": "정말 예뻐요!",
+   "use": [
+    [
+     "Gorgeous weather",
+     "끝내주는 날씨"
+    ],
+    [
+     "A gorgeous view",
+     "아주 멋진 경치"
+    ]
+   ],
+   "mcq": [
+    "The weather were gorgeous all weekend.",
+    "The weather was gorgeous all weekend.",
+    "The weather was gorgeous all of weekend the.",
+    "The weather was gorgeously all weekend."
+   ],
+   "ans": 1,
+   "note": "gorgeous = 눈부시게 멋진. 사람, 날씨, 풍경, 옷에 다 써요. beautiful보다 감탄이 강해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "delicious",
+   "ko": "아주 맛있는",
+   "ex": "This is delicious!",
+   "exko": "이거 진짜 맛있어요!",
+   "use": [
+    [
+     "Smell delicious",
+     "맛있는 냄새가 나다"
+    ],
+    [
+     "A delicious meal",
+     "맛있는 식사"
+    ]
+   ],
+   "mcq": [
+    "Something smells deliciously in the kitchen.",
+    "Something smells delicious in the kitchen.",
+    "Something is smells delicious in the kitchen.",
+    "Something smell delicious in the kitchen."
+   ],
+   "ans": 1,
+   "note": "delicious = 아주 맛있는. 이미 '아주'라는 뜻이라 very delicious보다 really/absolutely delicious. smell + 형용사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "precious",
+   "ko": "소중한",
+   "ex": "Time is precious.",
+   "exko": "시간은 소중해요.",
+   "use": [
+    [
+     "Precious memories",
+     "소중한 추억"
+    ],
+    [
+     "Precious time",
+     "귀한 시간"
+    ]
+   ],
+   "mcq": [
+    "Don't waste your precious time for him on.",
+    "Don't waste your precious time on him.",
+    "Don't waste your preciously time on him.",
+    "Don't wasting your precious time on him."
+   ],
+   "ans": 1,
+   "note": "precious = 소중한, 귀한. precious time/memories. waste time on N = ~에 시간을 낭비하다 (on!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "prominent",
+   "ko": "유명한, 눈에 띄는",
+   "ex": "He's a prominent lawyer.",
+   "exko": "그는 유명한 변호사예요.",
+   "use": [
+    [
+     "A prominent figure",
+     "유명 인사"
+    ],
+    [
+     "A prominent role",
+     "중요한 역할"
+    ]
+   ],
+   "mcq": [
+    "She played a prominent role in the project.",
+    "She play a prominent role in the project last year.",
+    "She played a prominently role in the project.",
+    "She played a prominent role on the project in."
+   ],
+   "ans": 0,
+   "note": "prominent = 유명한, 두드러진. a prominent figure = 저명 인사. play a prominent role in N = ~에서 중요한 역할을 하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "substantial",
+   "ko": "상당한",
+   "ex": "That's a substantial amount.",
+   "exko": "상당한 금액이네요.",
+   "use": [
+    [
+     "A substantial increase",
+     "상당한 증가"
+    ],
+    [
+     "A substantial meal",
+     "든든한 식사"
+    ]
+   ],
+   "mcq": [
+    "We made a substantial profit this year.",
+    "We did a substantial profit this year.",
+    "We made a substantially profit this year.",
+    "We made substantial a profit this year."
+   ],
+   "ans": 0,
+   "note": "substantial = 양이나 크기가 상당한 (부사는 substantially). a substantial amount/increase/profit. make a profit (do X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "virtual",
+   "ko": "가상의, 온라인의",
+   "ex": "We had a virtual meeting.",
+   "exko": "화상 회의를 했어요.",
+   "use": [
+    [
+     "A virtual meeting",
+     "온라인 회의"
+    ],
+    [
+     "Virtual reality",
+     "가상 현실"
+    ]
+   ],
+   "mcq": [
+    "Most of our meeting are virtual these days.",
+    "Most of our meetings are virtually these days.",
+    "Most of our meetings are virtual these days.",
+    "Most our meetings are virtual these days of."
+   ],
+   "ans": 2,
+   "note": "virtual = 가상의, 온라인으로 하는. a virtual meeting/tour. virtually는 '사실상, 거의'라는 다른 뜻이 있어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "awkward",
+   "ko": "어색한, 곤란한",
+   "ex": "That was awkward.",
+   "exko": "그거 좀 어색했네요.",
+   "use": [
+    [
+     "An awkward silence",
+     "어색한 침묵"
+    ],
+    [
+     "Feel awkward",
+     "어색하다"
+    ]
+   ],
+   "mcq": [
+    "There was a awkward silence after his joke.",
+    "There was an awkwardly silence after his joke.",
+    "There was an awkward silence after his joke.",
+    "There were an awkward silence after his joke."
+   ],
+   "ans": 2,
+   "note": "awkward = 어색한, 민망한. an awkward silence/moment. feel awkward = 어색하다. 모음으로 시작해서 an.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "eligible",
+   "ko": "자격이 있는",
+   "ex": "Am I eligible?",
+   "exko": "제가 자격이 되나요?",
+   "use": [
+    [
+     "Eligible for",
+     "~을 받을 자격이 있는"
+    ],
+    [
+     "Eligible to vote",
+     "투표할 자격이 있는"
+    ]
+   ],
+   "mcq": [
+    "You're eligible for a refund within 30 days.",
+    "You're eligibly for a refund within 30 days.",
+    "You eligible for a refund within 30 days.",
+    "You're eligible to a refund within 30 days for."
+   ],
+   "ans": 0,
+   "note": "eligible = 자격이 되는. eligible for N / eligible to V = ~할 자격이 있는. 환불, 할인, 비자 안내에 자주 나와요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "talented",
+   "ko": "재능 있는",
+   "ex": "She's really talented.",
+   "exko": "그녀는 정말 재능이 있어요.",
+   "use": [
+    [
+     "A talented singer",
+     "재능 있는 가수"
+    ],
+    [
+     "Talented at",
+     "~에 재능 있는"
+    ]
+   ],
+   "mcq": [
+    "He's one of the most talent actors I know.",
+    "He's one of most the talented actors I know.",
+    "He's one of the most talented actors I know.",
+    "He's one of the most talented actor I know."
+   ],
+   "ans": 2,
+   "note": "talented = 재능 있는 (명사는 talent). one of the most 형용사 + 복수명사 = 가장 ~한 사람들 중 하나.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "intelligent",
+   "ko": "똑똑한, 지적인",
+   "ex": "She's very intelligent.",
+   "exko": "그녀는 아주 똑똑해요.",
+   "use": [
+    [
+     "An intelligent question",
+     "똑똑한 질문"
+    ],
+    [
+     "Highly intelligent",
+     "매우 지적인"
+    ]
+   ],
+   "mcq": [
+    "That's an intelligent way to solve the problem.",
+    "That's a intelligent way to solve the problem.",
+    "That's an intelligent way solve the problem.",
+    "That's an intelligence way to solve the problem."
+   ],
+   "ans": 0,
+   "note": "intelligent = 지적인, 머리가 좋은 (명사는 intelligence). smart보다 격식 있는 말. 모음으로 시작해서 an.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "mandatory",
+   "ko": "의무적인, 필수의",
+   "ex": "Attendance is mandatory.",
+   "exko": "참석은 필수예요.",
+   "use": [
+    [
+     "A mandatory meeting",
+     "필참 회의"
+    ],
+    [
+     "Mandatory for",
+     "~에게 의무인"
+    ]
+   ],
+   "mcq": [
+    "The training is mandatory to all new employees for.",
+    "The training is mandatory for all new employees.",
+    "The training is mandatorily for all new employees.",
+    "The training are mandatory for all new employees."
+   ],
+   "ans": 1,
+   "note": "mandatory = 규정상 꼭 해야 하는 ↔ optional. mandatory for 사람. It's not mandatory = 꼭 안 해도 돼요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "fascinating",
+   "ko": "아주 흥미로운",
+   "ex": "That's fascinating!",
+   "exko": "정말 흥미롭네요!",
+   "use": [
+    [
+     "A fascinating story",
+     "아주 흥미로운 이야기"
+    ],
+    [
+     "Find it fascinating",
+     "아주 흥미롭게 여기다"
+    ]
+   ],
+   "mcq": [
+    "I find the history of this city fascinate.",
+    "I find the history of this city fascinating.",
+    "I find the history of this city fascinated.",
+    "I find fascinating the history of this city is."
+   ],
+   "ans": 1,
+   "note": "fascinating = 마음을 사로잡을 만큼 흥미로운. 사물이 fascinating, 사람이 fascinated (by N). find N fascinating.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "occasional",
+   "ko": "가끔의",
+   "ex": "I have an occasional drink.",
+   "exko": "술은 가끔 마셔요.",
+   "use": [
+    [
+     "An occasional visit",
+     "가끔 들르는 것"
+    ],
+    [
+     "The occasional mistake",
+     "어쩌다 하는 실수"
+    ]
+   ],
+   "mcq": [
+    "I enjoy the occasional glass of wines.",
+    "I enjoy the occasional glass of wine.",
+    "I enjoying the occasional glass of wine.",
+    "I enjoy the occasionally glass of wine."
+   ],
+   "ans": 1,
+   "note": "occasional = 가끔 있는 (부사는 occasionally = 가끔). the occasional N = 어쩌다 한 번씩 하는 ~.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "unfortunate",
+   "ko": "유감스러운, 운이 나쁜",
+   "ex": "That's unfortunate.",
+   "exko": "안타깝네요.",
+   "use": [
+    [
+     "An unfortunate accident",
+     "안타까운 사고"
+    ],
+    [
+     "It's unfortunate that",
+     "~라니 유감이에요"
+    ]
+   ],
+   "mcq": [
+    "It unfortunate that you can't join us tonight.",
+    "It's unfortunately that you can't join us tonight.",
+    "It's unfortunate that you can't join us tonight.",
+    "It's unfortunate what you can't join us tonight."
+   ],
+   "ans": 2,
+   "note": "unfortunate = 운이 없는, 유감스러운 (부사는 unfortunately). It's unfortunate that 문장. That's unfortunate = 그거 안됐네요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "excessive",
+   "ko": "지나친, 과도한",
+   "ex": "That seems excessive.",
+   "exko": "그건 좀 지나친 것 같아요.",
+   "use": [
+    [
+     "Excessive drinking",
+     "과음"
+    ],
+    [
+     "Excessive force",
+     "과도한 힘"
+    ]
+   ],
+   "mcq": [
+    "Excessively screen time is bad for your eyes.",
+    "Excessive screen time are bad for your eyes.",
+    "Excessive screen time is bad for your eyes.",
+    "Excessive screen time is bad to your eyes for."
+   ],
+   "ans": 2,
+   "note": "excessive = 정도가 지나친 (명사는 excess, 부사는 excessively). excessive drinking/spending.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "selfish",
+   "ko": "이기적인",
+   "ex": "Don't be so selfish.",
+   "exko": "그렇게 이기적으로 굴지 마.",
+   "use": [
+    [
+     "A selfish decision",
+     "이기적인 결정"
+    ],
+    [
+     "Selfish of you",
+     "네가 이기적인"
+    ]
+   ],
+   "mcq": [
+    "It was selfish of me to leave without tell you.",
+    "It was selfish of me to leave without telling you.",
+    "It was selfish for me to leave without telling you of.",
+    "It was selfishly of me to leave without telling you."
+   ],
+   "ans": 1,
+   "note": "selfish = 자기만 생각하는 ↔ selfless. It was selfish of 사람 to V (of!). without + ~ing.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pathetic",
+   "ko": "한심한, 불쌍한",
+   "ex": "That's pathetic.",
+   "exko": "한심하다.",
+   "use": [
+    [
+     "A pathetic excuse",
+     "한심한 변명"
+    ],
+    [
+     "Look pathetic",
+     "처량해 보이다"
+    ]
+   ],
+   "mcq": [
+    "That's the most pathetic excuse I've ever heard.",
+    "That's the more pathetic excuse I've ever heard.",
+    "That's most the pathetic excuse I've ever heard.",
+    "That's the most pathetic excuse I've ever hear."
+   ],
+   "ans": 0,
+   "note": "pathetic = 한심한, 애처로운. 꽤 센 말이라 사람에게 직접 쓰면 무례해요. a pathetic excuse/attempt.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "genuinely",
+   "ko": "진심으로, 정말로",
+   "ex": "I'm genuinely sorry.",
+   "exko": "진심으로 미안해요.",
+   "use": [
+    [
+     "Genuinely happy",
+     "진심으로 기쁜"
+    ],
+    [
+     "Genuinely care",
+     "진심으로 아끼다"
+    ]
+   ],
+   "mcq": [
+    "I thought genuinely you joking were.",
+    "I genuine thought you were joking.",
+    "I genuinely think you were joking yesterday.",
+    "I genuinely thought you were joking."
+   ],
+   "ans": 3,
+   "note": "genuinely = 진심으로, 꾸밈없이 (형용사는 genuine). really보다 '거짓 없이'라는 느낌이 강해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "technically",
+   "ko": "엄밀히 말하면",
+   "ex": "Technically, you're right.",
+   "exko": "엄밀히 따지면 네 말이 맞아.",
+   "use": [
+    [
+     "Technically possible",
+     "이론상 가능한"
+    ],
+    [
+     "Technically speaking",
+     "엄밀히 말해서"
+    ]
+   ],
+   "mcq": [
+    "Technically, it's still summer, but it feels like fall.",
+    "Technically, it still summer, but it feels like fall.",
+    "Technical, it's still summer, but it feels like fall.",
+    "Technically, it's still summer, but it feels like fall is."
+   ],
+   "ans": 0,
+   "note": "technically = 규칙·사실만 따지면. '실제 느낌은 다르지만'이라는 속뜻이 붙어요. Technically, yes. = 따지고 보면 맞긴 해.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "thoroughly",
+   "ko": "철저히, 아주",
+   "ex": "I thoroughly enjoyed it.",
+   "exko": "정말 즐거웠어요.",
+   "use": [
+    [
+     "Thoroughly clean",
+     "구석구석 깨끗한"
+    ],
+    [
+     "Check thoroughly",
+     "꼼꼼히 확인하다"
+    ]
+   ],
+   "mcq": [
+    "Please read the contract thorough before you sign it.",
+    "Please reading the contract thoroughly before you sign it.",
+    "Please read thoroughly the contract before you signing it.",
+    "Please read the contract thoroughly before you sign it."
+   ],
+   "ans": 3,
+   "note": "thoroughly = 빠짐없이, 철저히 (형용사는 thorough). thoroughly enjoy = 아주 즐기다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "suspicious",
+   "ko": "의심스러운, 의심하는",
+   "ex": "That sounds suspicious.",
+   "exko": "수상한데요.",
+   "use": [
+    [
+     "A suspicious email",
+     "수상한 이메일"
+    ],
+    [
+     "Suspicious of",
+     "~을 의심하는"
+    ]
+   ],
+   "mcq": [
+    "I'm always suspect of deals that sound too good.",
+    "I'm always suspicious of deals that sounds too good.",
+    "I'm always suspicious to deals that sound too good.",
+    "I'm always suspicious of deals that sound too good."
+   ],
+   "ans": 3,
+   "note": "suspicious = 수상한 / 의심하는 (동사는 suspect). be suspicious of N = ~을 의심하다. a suspicious email = 수상한 메일.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "passionate",
+   "ko": "열정적인",
+   "ex": "She's passionate about her work.",
+   "exko": "그녀는 자기 일에 열정적이에요.",
+   "use": [
+    [
+     "Passionate about",
+     "~에 열정적인"
+    ],
+    [
+     "A passionate speech",
+     "열정적인 연설"
+    ]
+   ],
+   "mcq": [
+    "He's passionate for teaching kids about.",
+    "He's passionate about teaching kids.",
+    "He's passionate about teach kids.",
+    "He's passion about teaching kids."
+   ],
+   "ans": 1,
+   "note": "passionate = 열정적인 (명사는 passion). be passionate about N/~ing = ~에 푹 빠져 열심인 (about!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "unbelievable",
+   "ko": "믿기 힘든",
+   "ex": "That's unbelievable!",
+   "exko": "말도 안 돼!",
+   "use": [
+    [
+     "An unbelievable price",
+     "말도 안 되는 가격"
+    ],
+    [
+     "Unbelievable luck",
+     "믿기 힘든 운"
+    ]
+   ],
+   "mcq": [
+    "The traffic this morning was unbelievable.",
+    "The traffic this morning was unbelievably.",
+    "The traffic this morning were unbelievable.",
+    "The traffics this morning was unbelievable."
+   ],
+   "ans": 0,
+   "note": "unbelievable = 믿기 힘든. 좋은 일, 나쁜 일 둘 다에 써요. traffic은 셀 수 없는 명사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "miserable",
+   "ko": "비참한, 몹시 불행한",
+   "ex": "I felt miserable.",
+   "exko": "정말 괴로웠어요.",
+   "use": [
+    [
+     "Miserable weather",
+     "우중충한 날씨"
+    ],
+    [
+     "Make someone miserable",
+     "~를 괴롭게 하다"
+    ]
+   ],
+   "mcq": [
+    "I miserable was for weeks after the breakup.",
+    "I was miserably for weeks after the breakup.",
+    "I was miserable for weeks after the breakup.",
+    "I was miserable during weeks after the breakup."
+   ],
+   "ans": 2,
+   "note": "miserable = 몹시 괴롭고 우울한 (명사는 misery). miserable weather = 궂은 날씨. for + 기간.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "temporarily",
+   "ko": "일시적으로",
+   "ex": "We're temporarily closed.",
+   "exko": "임시 휴업 중이에요.",
+   "use": [
+    [
+     "Temporarily closed",
+     "임시 휴업"
+    ],
+    [
+     "Temporarily unavailable",
+     "일시적으로 이용 불가"
+    ]
+   ],
+   "mcq": [
+    "The elevator is temporary out of order.",
+    "The elevator are temporarily out of order.",
+    "The elevator is temporarily out of the order.",
+    "The elevator is temporarily out of order."
+   ],
+   "ans": 3,
+   "note": "temporarily = 잠시 동안만 (형용사는 temporary) ↔ permanently. out of order = 고장 난.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "adorable",
+   "ko": "사랑스러운, 귀여운",
+   "ex": "Your puppy is adorable!",
+   "exko": "강아지 너무 귀여워요!",
+   "use": [
+    [
+     "An adorable baby",
+     "사랑스러운 아기"
+    ],
+    [
+     "Absolutely adorable",
+     "정말 사랑스러운"
+    ]
+   ],
+   "mcq": [
+    "Your daughter looks adorable on that dress.",
+    "Your daughter look adorable in that dress.",
+    "Your daughter looks adorable in that dress.",
+    "Your daughter looks adorably in that dress."
+   ],
+   "ans": 2,
+   "note": "adorable = 깨물어 주고 싶게 귀여운 (동사는 adore). 아기, 동물, 작은 물건에 써요. look + 형용사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "allegedly",
+   "ko": "~라고들 한다, 혐의에 따르면",
+   "ex": "He allegedly stole the money.",
+   "exko": "그가 돈을 훔쳤다고들 해요.",
+   "use": [
+    [
+     "Allegedly involved",
+     "연루된 것으로 알려진"
+    ],
+    [
+     "Allegedly said",
+     "말했다고 전해지는"
+    ]
+   ],
+   "mcq": [
+    "The actor allegedly lied about his age.",
+    "The actor lied allegedly about his age is.",
+    "The actor alleged lied about his age.",
+    "The actor allegedly lie about his age."
+   ],
+   "ans": 0,
+   "note": "allegedly = 사실로 확인되진 않았지만 그렇다고들 하는. 뉴스에서 혐의를 말할 때 쓰고, 농담으로 '그렇다더라'로도 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "spectacular",
+   "ko": "장관인, 눈부신",
+   "ex": "The view was spectacular.",
+   "exko": "경치가 장관이었어요.",
+   "use": [
+    [
+     "A spectacular view",
+     "끝내주는 경치"
+    ],
+    [
+     "Spectacular fireworks",
+     "화려한 불꽃놀이"
+    ]
+   ],
+   "mcq": [
+    "The sunset from the top was spectacularly.",
+    "The sunset from the top was spectacular.",
+    "The sunset on the top from was spectacular.",
+    "The sunset from the top were spectacular."
+   ],
+   "ans": 1,
+   "note": "spectacular = 입이 벌어질 만큼 멋진. a spectacular view/show/success. nothing spectacular = 그저 그랬어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "exceptional",
+   "ko": "아주 뛰어난, 예외적인",
+   "ex": "The service was exceptional.",
+   "exko": "서비스가 아주 훌륭했어요.",
+   "use": [
+    [
+     "Exceptional talent",
+     "뛰어난 재능"
+    ],
+    [
+     "In exceptional cases",
+     "예외적인 경우에"
+    ]
+   ],
+   "mcq": [
+    "She did a exceptional job on the presentation.",
+    "She did an exceptionally job on the presentation.",
+    "She made an exceptional job on the presentation.",
+    "She did an exceptional job on the presentation."
+   ],
+   "ans": 3,
+   "note": "exceptional = 보기 드물게 뛰어난 (명사는 exception). do an exceptional job = 일을 아주 잘해내다 (do!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "supportive",
+   "ko": "힘이 되어 주는, 지지하는",
+   "ex": "My family is very supportive.",
+   "exko": "가족이 큰 힘이 돼 줘요.",
+   "use": [
+    [
+     "A supportive friend",
+     "힘이 되는 친구"
+    ],
+    [
+     "Supportive of",
+     "~을 지지하는"
+    ]
+   ],
+   "mcq": [
+    "My parents were support of my decision.",
+    "My parents were supportive to my decision of.",
+    "My parents were supportive of my decision.",
+    "My parents was supportive of my decision."
+   ],
+   "ans": 2,
+   "note": "supportive = 응원하고 힘이 되어 주는 (동사는 support). be supportive of N = ~을 지지하다 (of!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "studio apartment",
+   "ko": "원룸",
+   "ex": "I live in a studio apartment.",
+   "exko": "원룸에 살아요.",
+   "use": [
+    [
+     "A small studio",
+     "작은 원룸"
+    ],
+    [
+     "Rent a studio",
+     "원룸을 빌리다"
+    ]
+   ],
+   "mcq": [
+    "I'm looking for a studio apartment near Hollywood.",
+    "I'm looking a studio apartment near Hollywood.",
+    "I'm looking for a studio apartment nearly Hollywood.",
+    "I looking for a studio apartment near Hollywood."
+   ],
+   "ans": 0,
+   "note": "studio (apartment) = 방과 거실이 나뉘지 않은 원룸. one-bedroom = 침실이 따로 있는 집. look for = 찾다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "rent is due",
+   "ko": "월세 낼 날이다",
+   "ex": "Rent is due on the first.",
+   "exko": "월세는 1일에 내요.",
+   "use": [
+    [
+     "Due on the first",
+     "1일이 납부일"
+    ],
+    [
+     "Rent is due tomorrow.",
+     "내일이 월세 내는 날이에요."
+    ]
+   ],
+   "mcq": [
+    "Rent is dued on the first of every month.",
+    "Rent are due on the first of every month.",
+    "Rent is due at the first of every month.",
+    "Rent is due on the first of every month."
+   ],
+   "ans": 3,
+   "note": "due = 내야 할 기한이 된. Rent is due on + 날짜 (on!). past due = 연체된. When is it due? = 언제까지 내요?",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "walk-up",
+   "ko": "엘리베이터 없는 건물(의 집)",
+   "ex": "It's a third-floor walk-up.",
+   "exko": "엘리베이터 없는 3층 집이에요.",
+   "use": [
+    [
+     "A fourth-floor walk-up",
+     "엘리베이터 없는 4층"
+    ],
+    [
+     "Live in a walk-up",
+     "엘리베이터 없는 집에 살다"
+    ]
+   ],
+   "mcq": [
+    "My place a third-floor walk-up is, so moving was hard.",
+    "My place is a third-floor walk-up, so moving were hard.",
+    "My place is a third-floor walk-up, so moving was hard.",
+    "My place is a three-floor walk-up, so moving was hardly."
+   ],
+   "ans": 2,
+   "note": "walk-up = 계단으로만 올라가는 건물, 그 건물의 집. 집 구할 때 광고에 자주 나와요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "laundry room",
+   "ko": "세탁실",
+   "ex": "There's a laundry room downstairs.",
+   "exko": "아래층에 세탁실이 있어요.",
+   "use": [
+    [
+     "Shared laundry room",
+     "공용 세탁실"
+    ],
+    [
+     "In-unit laundry",
+     "집 안에 있는 세탁기·건조기"
+    ]
+   ],
+   "mcq": [
+    "Is there laundry a room in the building?",
+    "Is there a laundry room in the building?",
+    "Are there a laundry room in the building?",
+    "Is there a laundry room on the building in?"
+   ],
+   "ans": 1,
+   "note": "laundry room = 건물 공용 세탁실. in-unit laundry = 집 안에 세탁기가 있는 것. do laundry = 빨래하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "noise complaint",
+   "ko": "소음 민원",
+   "ex": "I got a noise complaint.",
+   "exko": "소음 민원이 들어왔어요.",
+   "use": [
+    [
+     "File a noise complaint",
+     "소음 민원을 넣다"
+    ],
+    [
+     "Get a noise complaint",
+     "소음 민원을 받다"
+    ]
+   ],
+   "mcq": [
+    "My neighbor filed a noise complain against me.",
+    "My neighbor filed a noise complaint against me.",
+    "My neighbor filed a noise complaint to against me.",
+    "My neighbor filled a noise complaint against me."
+   ],
+   "ans": 1,
+   "note": "noise complaint = 소음 신고·민원. file a complaint = 민원을 넣다 (file - filed, fill과 다름). complain은 동사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "maintenance request",
+   "ko": "수리 요청",
+   "ex": "I put in a maintenance request.",
+   "exko": "수리 요청을 넣었어요.",
+   "use": [
+    [
+     "Submit a request",
+     "요청을 넣다"
+    ],
+    [
+     "Call maintenance",
+     "관리실(수리 담당)을 부르다"
+    ]
+   ],
+   "mcq": [
+    "I put in a maintenance request to the broken heater for.",
+    "I put in a maintenance request for the broken heater.",
+    "I putted in a maintenance request for the broken heater.",
+    "I put in a maintenance request for the breaking heater."
+   ],
+   "ans": 1,
+   "note": "maintenance = 건물 수리·관리 담당. put in / submit a maintenance request = 수리 요청을 넣다 (put - put).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "renters insurance",
+   "ko": "세입자 보험",
+   "ex": "Do I need renters insurance?",
+   "exko": "세입자 보험이 필요한가요?",
+   "use": [
+    [
+     "Get renters insurance",
+     "세입자 보험에 들다"
+    ],
+    [
+     "Proof of insurance",
+     "보험 가입 증명"
+    ]
+   ],
+   "mcq": [
+    "The building requires renters insure.",
+    "The building is requires renters insurance.",
+    "The building requires renters insurance.",
+    "The building require renters insurance."
+   ],
+   "ans": 2,
+   "note": "renters insurance = 세입자가 드는 보험 (도난·화재 등). 미국 아파트는 계약 조건으로 요구하는 곳이 많아요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "credit check",
+   "ko": "신용 조회",
+   "ex": "They'll run a credit check.",
+   "exko": "신용 조회를 할 거예요.",
+   "use": [
+    [
+     "Run a credit check",
+     "신용 조회를 하다"
+    ],
+    [
+     "Pass the credit check",
+     "신용 조회를 통과하다"
+    ]
+   ],
+   "mcq": [
+    "The landlord ran a credit check before I sign yesterday.",
+    "The landlord ran credit a check before I signed.",
+    "The landlord ran a credit check before I signed.",
+    "The landlord runned a credit check before I signed."
+   ],
+   "ans": 2,
+   "note": "credit check = 신용 조회. run a credit check = 조회를 돌리다 (run - ran). credit score = 신용 점수.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "co-sign",
+   "ko": "연대 보증을 서다",
+   "ex": "My dad co-signed the lease.",
+   "exko": "아빠가 계약서에 보증을 서 주셨어요.",
+   "use": [
+    [
+     "Co-sign a lease",
+     "임대 계약에 보증 서다"
+    ],
+    [
+     "A co-signer",
+     "보증인"
+    ]
+   ],
+   "mcq": [
+    "I need someone to co-sign the lease for me.",
+    "I need someone to co-signing the lease for me.",
+    "I need someone to co-sign the lease to me for.",
+    "I need someone co-sign the lease for me."
+   ],
+   "ans": 0,
+   "note": "co-sign = 같이 서명해 보증을 서다. co-signer = 보증인. 신용 기록이 없으면 co-signer를 요구받을 수 있어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "month-to-month",
+   "ko": "월 단위 계약의",
+   "ex": "I'm on a month-to-month lease.",
+   "exko": "월 단위 계약이에요.",
+   "use": [
+    [
+     "A month-to-month lease",
+     "월 단위 임대 계약"
+    ],
+    [
+     "Go month-to-month",
+     "월 단위로 전환하다"
+    ]
+   ],
+   "mcq": [
+    "After the first year, the lease go month-to-month.",
+    "After first the year, the lease goes month-to-month.",
+    "After the first year, the lease goes month-to-month.",
+    "After the first year, the lease goes month-by-month to."
+   ],
+   "ans": 2,
+   "note": "month-to-month = 한 달씩 연장되는 계약. 1년 계약이 끝나면 이렇게 바뀌는 경우가 많아요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "break the lease",
+   "ko": "계약 기간 중에 나가다",
+   "ex": "I had to break the lease.",
+   "exko": "계약 도중에 나와야 했어요.",
+   "use": [
+    [
+     "Break my lease",
+     "임대 계약을 중도 해지하다"
+    ],
+    [
+     "Lease-break fee",
+     "중도 해지 위약금"
+    ]
+   ],
+   "mcq": [
+    "If you break the lease early, you'll have to pay a fee.",
+    "If you break the lease early, you'll have pay a fee.",
+    "If you will break the lease early, you'll have to pay a fee.",
+    "If you break the lease early, you'll have to paid a fee."
+   ],
+   "ans": 0,
+   "note": "break the lease = 계약 기간이 끝나기 전에 나가다. if 절에는 will을 안 써요. have to + 동사원형.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "move-out date",
+   "ko": "이사 나가는 날",
+   "ex": "My move-out date is the 30th.",
+   "exko": "이사 나가는 날은 30일이에요.",
+   "use": [
+    [
+     "Move-in date",
+     "입주일"
+    ],
+    [
+     "Give notice",
+     "나간다고 미리 알리다"
+    ]
+   ],
+   "mcq": [
+    "You need to give 30 days' notice before your move-out date is.",
+    "You need give 30 days' notice before your move-out date.",
+    "You need to give 30 days' notice before your move-out date.",
+    "You need to give 30 day's notices before your move-out date."
+   ],
+   "ans": 2,
+   "note": "move-out date = 퇴거일. give 30 days' notice = 30일 전에 통보하다. move out ↔ move in.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "property manager",
+   "ko": "건물 관리인, 관리 담당자",
+   "ex": "Call the property manager.",
+   "exko": "관리 담당자에게 전화하세요.",
+   "use": [
+    [
+     "Email the property manager",
+     "관리 담당자에게 메일을 보내다"
+    ],
+    [
+     "Property management",
+     "건물 관리 회사"
+    ]
+   ],
+   "mcq": [
+    "I emailed the property manager about the leaking is.",
+    "I email the property manager about the leak yesterday.",
+    "I emailed to the property manager about the leak.",
+    "I emailed the property manager about the leak."
+   ],
+   "ans": 3,
+   "note": "property manager = 집주인 대신 건물을 관리하는 사람. email 사람 (to 없이). leak = 물이 새는 것.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "parking spot",
+   "ko": "주차 자리",
+   "ex": "Does it come with a parking spot?",
+   "exko": "주차 자리가 딸려 있나요?",
+   "use": [
+    [
+     "An assigned spot",
+     "지정 주차 자리"
+    ],
+    [
+     "Find a spot",
+     "주차 자리를 찾다"
+    ]
+   ],
+   "mcq": [
+    "The apartment comes to one parking spot with.",
+    "The apartment comes with one parking spot.",
+    "The apartment comes with one parking spots.",
+    "The apartment come with one parking spot."
+   ],
+   "ans": 1,
+   "note": "parking spot = 주차 한 칸. come with N = ~가 포함되어 있다. assigned parking = 지정 주차.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "key fob",
+   "ko": "출입용 전자 키",
+   "ex": "I lost my key fob.",
+   "exko": "출입 키를 잃어버렸어요.",
+   "use": [
+    [
+     "Tap your key fob",
+     "출입 키를 찍다"
+    ],
+    [
+     "A replacement fob",
+     "새로 발급받는 키"
+    ]
+   ],
+   "mcq": [
+    "You need a key fob to get into the garage.",
+    "You needs a key fob to get into the garage.",
+    "You need a key fob to getting into the garage.",
+    "You need a key fob get into the garage."
+   ],
+   "ans": 0,
+   "note": "key fob = 건물·주차장 출입용 작은 전자 키. tap = (센서에) 갖다 대다. get into = 들어가다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "street parking",
+   "ko": "길가 주차",
+   "ex": "There's only street parking.",
+   "exko": "길가 주차만 돼요.",
+   "use": [
+    [
+     "Street parking only",
+     "길가 주차만 가능"
+    ],
+    [
+     "Free street parking",
+     "무료 길가 주차"
+    ]
+   ],
+   "mcq": [
+    "Street parking is hardly to find after 6 p.m.",
+    "Street parking is hard to find after 6 p.m.",
+    "Street parking is hard to finding after 6 p.m.",
+    "Street parking are hard to find after 6 p.m."
+   ],
+   "ans": 1,
+   "note": "street parking = 길가에 세우는 주차. LA는 요일·시간 표지판을 꼭 봐야 해요. hard to V = ~하기 어려운.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "first and last",
+   "ko": "첫 달과 마지막 달 월세",
+   "ex": "They want first and last.",
+   "exko": "첫 달과 마지막 달 월세를 달래요.",
+   "use": [
+    [
+     "First and last month's rent",
+     "첫 달·마지막 달 월세"
+    ],
+    [
+     "Plus a deposit",
+     "거기에 보증금까지"
+    ]
+   ],
+   "mcq": [
+    "They want first and last, plus security a deposit.",
+    "They want first and last, plus a security deposit.",
+    "They wants first and last, plus a security deposit.",
+    "They want first and last, plus a security deposits."
+   ],
+   "ans": 1,
+   "note": "first and last = 입주 때 미리 내는 첫 달과 마지막 달 월세. 집 구할 때 줄여서 이렇게 말해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pet deposit",
+   "ko": "반려동물 보증금",
+   "ex": "There's a pet deposit.",
+   "exko": "반려동물 보증금이 있어요.",
+   "use": [
+    [
+     "A refundable pet deposit",
+     "돌려받는 반려동물 보증금"
+    ],
+    [
+     "Pet-friendly",
+     "반려동물 가능"
+    ]
+   ],
+   "mcq": [
+    "The pet deposit is five hundreds dollars.",
+    "The pet deposit is five hundred dollars.",
+    "The pet deposit is five hundred dollar.",
+    "The pet deposit are five hundred dollars."
+   ],
+   "ans": 1,
+   "note": "pet deposit = 반려동물 키울 때 추가로 내는 보증금. pet rent = 매달 내는 반려동물 비용. five hundred dollars (hundred에 -s 없음).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "application fee",
+   "ko": "신청 수수료",
+   "ex": "There's a $50 application fee.",
+   "exko": "신청 수수료가 50달러예요.",
+   "use": [
+    [
+     "Pay the application fee",
+     "신청 수수료를 내다"
+    ],
+    [
+     "A non-refundable fee",
+     "환불 안 되는 수수료"
+    ]
+   ],
+   "mcq": [
+    "The application fee is non-refund.",
+    "The application fee is non-refundable.",
+    "The application fee are non-refundable.",
+    "The application fee non-refundable is."
+   ],
+   "ans": 1,
+   "note": "application fee = 집 신청할 때 내는 심사 수수료. non-refundable = 환불 불가. apply for an apartment = 집을 신청하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "utility bill",
+   "ko": "공과금 고지서",
+   "ex": "My utility bill was high.",
+   "exko": "공과금이 많이 나왔어요.",
+   "use": [
+    [
+     "Split the utility bill",
+     "공과금을 나눠 내다"
+    ],
+    [
+     "Utilities included",
+     "공과금 포함"
+    ]
+   ],
+   "mcq": [
+    "We splitted the utility bill three ways.",
+    "We split the utility bill three ways.",
+    "We split the utility bill three way.",
+    "We split the utility bill to three ways for."
+   ],
+   "ans": 1,
+   "note": "utility bill = 전기·가스·수도 요금 고지서. split N three ways = 셋이 나눠 내다 (split - split).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "warm-up set",
+   "ko": "본 세트 전 가볍게 하는 세트",
+   "ex": "Do a warm-up set first.",
+   "exko": "가볍게 한 세트 먼저 하세요.",
+   "use": [
+    [
+     "A light warm-up set",
+     "가벼운 준비 세트"
+    ],
+    [
+     "Two warm-up sets",
+     "준비 세트 두 번"
+    ]
+   ],
+   "mcq": [
+    "I always make two warm-up sets before lifting heavy.",
+    "I always do two warm-up sets before lift heavy.",
+    "I always do two warm-up sets before lifting heavy.",
+    "I always do two warm-up set before lifting heavy."
+   ],
+   "ans": 2,
+   "note": "warm-up set = 무거운 무게 전에 가볍게 하는 세트. do a set = 한 세트 하다 (do!). before + ~ing.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "cool down",
+   "ko": "마무리 운동을 하다, 마무리 운동",
+   "ex": "Don't skip the cool-down.",
+   "exko": "마무리 운동을 빼먹지 마세요.",
+   "use": [
+    [
+     "Cool down after a run",
+     "달린 뒤 마무리 운동을 하다"
+    ],
+    [
+     "A five-minute cool-down",
+     "5분 마무리 운동"
+    ]
+   ],
+   "mcq": [
+    "I walk for five minutes to cool down after a run.",
+    "I walk for five minutes to cooling down after a run.",
+    "I walk during five minutes to cool down after a run.",
+    "I walks for five minutes to cool down after a run."
+   ],
+   "ans": 0,
+   "note": "cool down = 운동 뒤 서서히 몸을 식히다 ↔ warm up. for + 시간 길이 (during X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "rep",
+   "ko": "반복 횟수",
+   "ex": "Ten reps, three sets.",
+   "exko": "10회씩 3세트.",
+   "use": [
+    [
+     "Ten reps",
+     "10회 반복"
+    ],
+    [
+     "One more rep",
+     "한 번만 더"
+    ]
+   ],
+   "mcq": [
+    "I did three sets of ten reps.",
+    "I did three sets of ten rep.",
+    "I did three set of ten reps.",
+    "I made three sets of ten reps."
+   ],
+   "ans": 0,
+   "note": "rep = repetition, 동작 1회. three sets of ten reps = 10회씩 3세트. One more rep! = 하나만 더!",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "rest day",
+   "ko": "운동 쉬는 날",
+   "ex": "Today is my rest day.",
+   "exko": "오늘은 운동 쉬는 날이에요.",
+   "use": [
+    [
+     "Take a rest day",
+     "하루 쉬다"
+    ],
+    [
+     "An active rest day",
+     "가볍게 움직이며 쉬는 날"
+    ]
+   ],
+   "mcq": [
+    "I take rest a day after leg day.",
+    "I take a rest day after leg day.",
+    "I take a rest day after leg day is.",
+    "I taking a rest day after leg day."
+   ],
+   "ans": 1,
+   "note": "rest day = 운동을 쉬는 날. take a rest day = 하루 쉬다. day off는 일을 쉬는 날에 더 자주 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "sore muscles",
+   "ko": "근육통",
+   "ex": "I have sore muscles.",
+   "exko": "근육통이 있어요.",
+   "use": [
+    [
+     "Sore from the gym",
+     "운동해서 뻐근한"
+    ],
+    [
+     "My legs are sore.",
+     "다리가 뻐근해요."
+    ]
+   ],
+   "mcq": [
+    "My legs are so sore from yesterday's workout.",
+    "My legs is so sore from yesterday's workout.",
+    "My legs are so soring from yesterday's workout.",
+    "My legs are so sore by yesterday's workout."
+   ],
+   "ans": 0,
+   "note": "sore = 뻐근한, 쑤시는. be sore from N = ~ 때문에 뻐근하다 (from!). a sore throat = 목이 아픈 것.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "stretch out",
+   "ko": "쭉 펴서 풀어 주다",
+   "ex": "Stretch out your legs.",
+   "exko": "다리를 쭉 펴서 풀어 주세요.",
+   "use": [
+    [
+     "Stretch out before running",
+     "달리기 전에 스트레칭하다"
+    ],
+    [
+     "Stretch it out",
+     "쭉 풀어 주다"
+    ]
+   ],
+   "mcq": [
+    "Make sure you stretch out before you run.",
+    "Make sure you stretch out before you will run.",
+    "Make sure you stretching out before you run.",
+    "Make sure you stretch out before you running."
+   ],
+   "ans": 0,
+   "note": "stretch out = 몸을 쭉 펴서 풀다. Make sure 문장 = 꼭 ~하세요. before 절에는 will을 안 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "spot me",
+   "ko": "(운동할 때) 옆에서 봐 주다",
+   "ex": "Can you spot me?",
+   "exko": "옆에서 좀 봐 줄래요?",
+   "use": [
+    [
+     "Spot me on the bench",
+     "벤치프레스 할 때 봐 주다"
+    ],
+    [
+     "A spotter",
+     "보조해 주는 사람"
+    ]
+   ],
+   "mcq": [
+    "Can you spotting me on this last set?",
+    "Can you spot me in this last set on?",
+    "Can you spot to me on this last set?",
+    "Can you spot me on this last set?"
+   ],
+   "ans": 3,
+   "note": "spot 사람 = 무거운 걸 들 때 옆에서 받쳐 줄 준비를 하다. Can you spot me? 는 헬스장에서 자주 하는 부탁.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "free weights",
+   "ko": "덤벨·바벨 같은 기구",
+   "ex": "I prefer free weights.",
+   "exko": "덤벨이나 바벨이 더 좋아요.",
+   "use": [
+    [
+     "Free weights or machines",
+     "프리 웨이트냐 머신이냐"
+    ],
+    [
+     "The free-weight area",
+     "프리 웨이트 구역"
+    ]
+   ],
+   "mcq": [
+    "I use free weights more then machines.",
+    "I use free weights more than machines.",
+    "I use free weights more that machines.",
+    "I using free weights more than machines."
+   ],
+   "ans": 1,
+   "note": "free weights = 덤벨, 바벨처럼 고정되지 않은 기구 ↔ machines. more than = ~보다 더.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "gym membership",
+   "ko": "헬스장 회원권",
+   "ex": "I got a gym membership.",
+   "exko": "헬스장 등록했어요.",
+   "use": [
+    [
+     "Cancel my membership",
+     "회원권을 해지하다"
+    ],
+    [
+     "A monthly membership",
+     "월 회원권"
+    ]
+   ],
+   "mcq": [
+    "I pay forty dollars the month for my gym membership.",
+    "I pay forty dollars a month to my gym membership for.",
+    "I pay forty dollars a month for my gym membership.",
+    "I pays forty dollars a month for my gym membership."
+   ],
+   "ans": 2,
+   "note": "gym membership = 헬스장 회원권. forty dollars a month = 한 달에 40달러 (a = ~당). cancel = 해지하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "leg day",
+   "ko": "하체 운동 하는 날",
+   "ex": "Never skip leg day.",
+   "exko": "하체 하는 날은 빼먹지 마.",
+   "use": [
+    [
+     "Today is leg day.",
+     "오늘은 하체 하는 날."
+    ],
+    [
+     "Skip leg day",
+     "하체 운동을 빼먹다"
+    ]
+   ],
+   "mcq": [
+    "I can barely walk because yesterday is leg day.",
+    "I can barely walk because yesterday was leg day.",
+    "I can't barely walk because yesterday was leg day.",
+    "I can barely to walk because yesterday was leg day."
+   ],
+   "ans": 1,
+   "note": "leg day = 하체 운동 하는 날 (arm day, chest day도 같은 식). can barely V = 겨우 ~하다 (can't barely X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "bulk up",
+   "ko": "근육을 키워 몸집을 불리다",
+   "ex": "I'm trying to bulk up.",
+   "exko": "벌크업 하는 중이에요.",
+   "use": [
+    [
+     "Bulk up for a role",
+     "배역 때문에 몸을 키우다"
+    ],
+    [
+     "Bulk up fast",
+     "빨리 몸을 키우다"
+    ]
+   ],
+   "mcq": [
+    "He had to bulk up for the role.",
+    "He had bulk up for the role.",
+    "He has to bulk up for the role last year.",
+    "He had to bulking up for the role."
+   ],
+   "ans": 0,
+   "note": "bulk up = 근육량을 늘려 몸을 키우다. for a role = 배역을 위해. have to - had to.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "slim down",
+   "ko": "살을 빼 날씬해지다",
+   "ex": "I need to slim down.",
+   "exko": "살 좀 빼야 해요.",
+   "use": [
+    [
+     "Slim down for summer",
+     "여름 전에 살을 빼다"
+    ],
+    [
+     "Slim down a bit",
+     "살을 조금 빼다"
+    ]
+   ],
+   "mcq": [
+    "I want to slimming down a little before the shoot.",
+    "I want to slim down a little before the shoot.",
+    "I want to slim down a little before shoot the.",
+    "I want slim down a little before the shoot."
+   ],
+   "ans": 1,
+   "note": "slim down = 살을 빼서 날씬해지다 (lose weight보다 가벼운 말). the shoot = 촬영.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "tone up",
+   "ko": "탄탄하게 만들다",
+   "ex": "I want to tone up my arms.",
+   "exko": "팔을 탄탄하게 만들고 싶어요.",
+   "use": [
+    [
+     "Tone up my body",
+     "몸을 탄탄하게 하다"
+    ],
+    [
+     "Toned arms",
+     "탄탄한 팔"
+    ]
+   ],
+   "mcq": [
+    "I'm not trying get big. I just want to tone up.",
+    "I'm not trying to get big. I just want to tone up.",
+    "I'm not try to get big. I just want to tone up.",
+    "I'm not trying to get big. I just want to toning up."
+   ],
+   "ans": 1,
+   "note": "tone up = 근육을 키우기보다 탄탄하게 다듬다. toned = 탄탄한. get big = 몸이 커지다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "push through",
+   "ko": "힘들어도 끝까지 해내다",
+   "ex": "Just push through it.",
+   "exko": "힘들어도 그냥 밀고 나가.",
+   "use": [
+    [
+     "Push through the pain",
+     "아파도 버티고 하다"
+    ],
+    [
+     "Push through the last set",
+     "마지막 세트를 끝까지 해내다"
+    ]
+   ],
+   "mcq": [
+    "I was tired, but I push through the last mile.",
+    "I was tire, but I pushed through the last mile.",
+    "I was tired, but I pushing through the last mile.",
+    "I was tired, but I pushed through the last mile."
+   ],
+   "ans": 3,
+   "note": "push through = 힘든 걸 참고 끝까지 하다. push through N. the last mile = 마지막 1마일.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "out of shape",
+   "ko": "몸 상태가 엉망인, 체력이 떨어진",
+   "ex": "I'm so out of shape.",
+   "exko": "체력이 완전히 바닥이에요.",
+   "use": [
+    [
+     "Get out of shape",
+     "몸이 망가지다"
+    ],
+    [
+     "Totally out of shape",
+     "완전히 체력이 떨어진"
+    ]
+   ],
+   "mcq": [
+    "I got out from shape after two months off.",
+    "I got out of shape after two months off.",
+    "I got out of shapes after two months off.",
+    "I get out of shape after two months off last year."
+   ],
+   "ans": 1,
+   "note": "out of shape = 운동을 안 해서 체력이 떨어진 ↔ in shape. two months off = 두 달 쉼.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "in shape",
+   "ko": "몸 상태가 좋은",
+   "ex": "She's in great shape.",
+   "exko": "그녀는 몸 상태가 아주 좋아요.",
+   "use": [
+    [
+     "Get in shape",
+     "몸을 만들다"
+    ],
+    [
+     "Stay in shape",
+     "몸 상태를 유지하다"
+    ]
+   ],
+   "mcq": [
+    "I need to get on shape before the audition.",
+    "I need to getting in shape before the audition.",
+    "I need to get in shape before the audition.",
+    "I need get in shape before the audition."
+   ],
+   "ans": 2,
+   "note": "in shape = 체력·몸 상태가 좋은. get in shape = 몸을 만들다. stay in shape = 유지하다 (in!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pull a muscle",
+   "ko": "근육이 놀라다, 근육을 다치다",
+   "ex": "I pulled a muscle.",
+   "exko": "근육이 놀랐어요.",
+   "use": [
+    [
+     "Pull a muscle in my back",
+     "등 근육을 다치다"
+    ],
+    [
+     "Pull a hamstring",
+     "허벅지 뒤 근육을 다치다"
+    ]
+   ],
+   "mcq": [
+    "I pull a muscle in my back lifting a box yesterday.",
+    "I pulled a muscles in my back lifting a box.",
+    "I pulled a muscle on my back lifting a box in.",
+    "I pulled a muscle in my back lifting a box."
+   ],
+   "ans": 3,
+   "note": "pull a muscle = 근육을 삐끗하다. pull a muscle in my back/leg (in!). 운동 전에 warm up을 안 하면 생겨요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "locker room",
+   "ko": "탈의실",
+   "ex": "Where's the locker room?",
+   "exko": "탈의실이 어디예요?",
+   "use": [
+    [
+     "The men's locker room",
+     "남자 탈의실"
+    ],
+    [
+     "Leave it in the locker",
+     "사물함에 두다"
+    ]
+   ],
+   "mcq": [
+    "I leaved my phone in the locker room.",
+    "I left my phone on the locker room in.",
+    "I left my phone in the locker room.",
+    "I left my phone in locker the room."
+   ],
+   "ans": 2,
+   "note": "locker room = 사물함이 있는 탈의실. locker = 사물함. leave - left = 두고 오다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "day pass",
+   "ko": "일일 이용권",
+   "ex": "Can I get a day pass?",
+   "exko": "일일권 살 수 있나요?",
+   "use": [
+    [
+     "Buy a day pass",
+     "일일 이용권을 사다"
+    ],
+    [
+     "A guest pass",
+     "동반 손님 이용권"
+    ]
+   ],
+   "mcq": [
+    "A day pass is costs fifteen dollars.",
+    "A day pass costs fifteen dollar.",
+    "A day pass cost fifteen dollars.",
+    "A day pass costs fifteen dollars."
+   ],
+   "ans": 3,
+   "note": "day pass = 하루 이용권. guest pass = 회원이 데려온 손님용 이용권. cost(s) + 금액.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "form check",
+   "ko": "자세 점검",
+   "ex": "Can you give me a form check?",
+   "exko": "자세 좀 봐 줄래요?",
+   "use": [
+    [
+     "Check my form",
+     "내 자세를 봐 주다"
+    ],
+    [
+     "Good form",
+     "좋은 자세"
+    ]
+   ],
+   "mcq": [
+    "Can you check my forms on squat?",
+    "Can you checking my form on squats?",
+    "Can you check my form on squats?",
+    "Can you check my form in squats on?"
+   ],
+   "ans": 2,
+   "note": "form = 운동 자세. check my form = 자세를 봐 주다. good/bad form = 좋은/나쁜 자세. on squats = 스쿼트 할 때.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "for here",
+   "ko": "매장에서 먹는",
+   "ex": "For here, please.",
+   "exko": "먹고 갈게요.",
+   "use": [
+    [
+     "For here or to go?",
+     "드시고 가세요, 가져가세요?"
+    ],
+    [
+     "Is that for here?",
+     "매장에서 드시나요?"
+    ]
+   ],
+   "mcq": [
+    "Are that for here or to go?",
+    "Is that for here or to go?",
+    "Is that to here or to go?",
+    "Is that for here or for to go?"
+   ],
+   "ans": 1,
+   "note": "For here or to go? = 드시고 가세요, 가져가세요? 대답은 For here, please. / To go, please.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "to-go cup",
+   "ko": "테이크아웃 컵",
+   "ex": "Can I get a to-go cup?",
+   "exko": "테이크아웃 컵에 주실래요?",
+   "use": [
+    [
+     "In a to-go cup",
+     "테이크아웃 컵에"
+    ],
+    [
+     "A to-go box",
+     "남은 음식 포장 용기"
+    ]
+   ],
+   "mcq": [
+    "Can I get this on a to-go cup?",
+    "Can I get this in a to-go cup?",
+    "Can I get this in to-go a cup?",
+    "Can I getting this in a to-go cup?"
+   ],
+   "ans": 1,
+   "note": "to-go cup = 들고 나가는 컵. to-go box = 남은 음식 담는 포장 용기. Can I get N? = ~ 주실래요?",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "oat milk",
+   "ko": "귀리 우유",
+   "ex": "Can I get oat milk instead?",
+   "exko": "귀리 우유로 바꿔 주실래요?",
+   "use": [
+    [
+     "With oat milk",
+     "귀리 우유로"
+    ],
+    [
+     "An oat milk latte",
+     "귀리 우유 라테"
+    ]
+   ],
+   "mcq": [
+    "Can I get a latte with oat milks?",
+    "Can I get a latte with oat milk?",
+    "Can I get latte a with oat milk?",
+    "Can I get a latte by oat milk?"
+   ],
+   "ans": 1,
+   "note": "oat milk = 귀리로 만든 식물성 우유. with oat milk = 귀리 우유로. almond milk, soy milk도 같은 식으로 주문해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "extra shot",
+   "ko": "샷 추가",
+   "ex": "Can I add an extra shot?",
+   "exko": "샷 추가할 수 있나요?",
+   "use": [
+    [
+     "Add an extra shot",
+     "샷을 추가하다"
+    ],
+    [
+     "A double shot",
+     "더블 샷"
+    ]
+   ],
+   "mcq": [
+    "I'll have an iced latte with a extra shot.",
+    "I'll have an iced latte with an extra shot.",
+    "I'll having an iced latte with an extra shot.",
+    "I'll have an ice latte with an extra shot."
+   ],
+   "ans": 1,
+   "note": "extra shot = 에스프레소 샷 추가. iced latte (ice latte X). I'll have N = ~로 할게요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "decaf",
+   "ko": "디카페인 (커피)",
+   "ex": "Do you have decaf?",
+   "exko": "디카페인 있어요?",
+   "use": [
+    [
+     "A decaf latte",
+     "디카페인 라테"
+    ],
+    [
+     "Switch to decaf",
+     "디카페인으로 바꾸다"
+    ]
+   ],
+   "mcq": [
+    "I switching to decaf after 3 p.m.",
+    "I switch to decaf after 3 p.m.",
+    "I switch for decaf after 3 p.m.",
+    "I switch to decaf after 3 p.m. at."
+   ],
+   "ans": 1,
+   "note": "decaf = 카페인을 뺀 커피. Make it decaf = 디카페인으로 해 주세요. switch to N = ~로 바꾸다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "refill",
+   "ko": "리필",
+   "ex": "Can I get a refill?",
+   "exko": "리필 되나요?",
+   "use": [
+    [
+     "Free refills",
+     "무료 리필"
+    ],
+    [
+     "A refill on my coffee",
+     "커피 리필"
+    ]
+   ],
+   "mcq": [
+    "Do you offer free refills on coffee?",
+    "Do you offer free refills in coffee on?",
+    "Do you offer free refill on coffee?",
+    "Do you offering free refills on coffee?"
+   ],
+   "ans": 0,
+   "note": "refill = 다시 채워 주는 것. free refills = 무료 리필. a refill on N = ~ 리필 (on!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "close out",
+   "ko": "(바에서) 계산을 마감하다",
+   "ex": "Can I close out?",
+   "exko": "계산 마감할게요.",
+   "use": [
+    [
+     "Close out my tab",
+     "달아 둔 계산을 마감하다"
+    ],
+    [
+     "Close out or keep it open?",
+     "계산하시겠어요, 달아 둘까요?"
+    ]
+   ],
+   "mcq": [
+    "Can I closing out my tab, please?",
+    "Can I close my tab out of, please?",
+    "Can I close out my tab off, please?",
+    "Can I close out my tab, please?"
+   ],
+   "ans": 3,
+   "note": "close out (my tab) = 바에서 카드로 달아 둔 계산을 마감하다. 바텐더가 Keep it open or close it out? 이라고 물어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "on the rocks",
+   "ko": "얼음을 넣은",
+   "ex": "Whiskey on the rocks, please.",
+   "exko": "위스키 온더록스로 주세요.",
+   "use": [
+    [
+     "On the rocks or neat?",
+     "얼음 넣어요, 그냥 드려요?"
+    ],
+    [
+     "Neat",
+     "얼음 없이 그대로"
+    ]
+   ],
+   "mcq": [
+    "I'll have a whiskey in the rocks.",
+    "I'll have a whiskey on the rock.",
+    "I'll have a whiskey on the rocks.",
+    "I'll has a whiskey on the rocks."
+   ],
+   "ans": 2,
+   "note": "on the rocks = 얼음 위에 부은 ↔ neat = 얼음·물 없이. 관계가 on the rocks면 '위태로운'이라는 뜻.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "cover charge",
+   "ko": "입장료",
+   "ex": "Is there a cover charge?",
+   "exko": "입장료가 있나요?",
+   "use": [
+    [
+     "A ten-dollar cover",
+     "입장료 10달러"
+    ],
+    [
+     "No cover",
+     "입장료 없음"
+    ]
+   ],
+   "mcq": [
+    "There's a ten-dollar cover charge on weekends.",
+    "There's a ten-dollars cover charge on weekends.",
+    "There are a ten-dollar cover charge on weekends.",
+    "There's a ten-dollar cover charge in weekends on."
+   ],
+   "ans": 0,
+   "note": "cover (charge) = 바·클럽 입장료. No cover tonight = 오늘은 입장료 없음. ten-dollar (하이픈 뒤 -s 없음).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "bar tab",
+   "ko": "바에서 달아 둔 계산",
+   "ex": "Put it on my tab.",
+   "exko": "제 앞으로 달아 주세요.",
+   "use": [
+    [
+     "Open a tab",
+     "계산을 달아 두기 시작하다"
+    ],
+    [
+     "Pay the tab",
+     "달아 둔 걸 계산하다"
+    ]
+   ],
+   "mcq": [
+    "I left my card at the bar to keep the tab open.",
+    "I left my card at the bar to keeping the tab open.",
+    "I leaved my card at the bar to keep the tab open.",
+    "I left my card at the bar keep the tab open."
+   ],
+   "ans": 0,
+   "note": "tab = 바에서 나중에 한꺼번에 내려고 달아 두는 계산. open a tab / put it on my tab / close out my tab.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "round of drinks",
+   "ko": "한 차례 돌리는 술",
+   "ex": "This round is on me.",
+   "exko": "이번 건 내가 살게.",
+   "use": [
+    [
+     "Buy a round",
+     "한 차례 쏘다"
+    ],
+    [
+     "Another round",
+     "한 잔씩 더"
+    ]
+   ],
+   "mcq": [
+    "I'll getting the next round of drinks.",
+    "I'll get next the round of drinks.",
+    "I'll get the next round of drinks.",
+    "I'll get the next round of drink."
+   ],
+   "ans": 2,
+   "note": "round = 일행 모두에게 한 잔씩 돌리는 것. buy/get a round = 한 차례 사다. Another round? = 한 잔씩 더 할까요?",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "designated driver",
+   "ko": "술 안 마시고 운전 맡은 사람",
+   "ex": "I'm the designated driver.",
+   "exko": "오늘 운전은 제가 맡았어요.",
+   "use": [
+    [
+     "The designated driver tonight",
+     "오늘 밤 운전 담당"
+    ],
+    [
+     "Be the DD",
+     "운전 담당이 되다"
+    ]
+   ],
+   "mcq": [
+    "I'm not drink tonight because I'm the designated driver.",
+    "I'm not drinking tonight because I the designated driver.",
+    "I'm not drinking tonight because of I'm the designated driver.",
+    "I'm not drinking tonight because I'm the designated driver."
+   ],
+   "ans": 3,
+   "note": "designated driver = 일행 중 술을 안 마시고 운전하기로 한 사람. 줄여서 DD. because + 문장 (because of + 명사).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "punch card",
+   "ko": "도장 쿠폰",
+   "ex": "Do you have a punch card?",
+   "exko": "도장 쿠폰 있으세요?",
+   "use": [
+    [
+     "A full punch card",
+     "다 채운 쿠폰"
+    ],
+    [
+     "Get a stamp",
+     "도장을 받다"
+    ]
+   ],
+   "mcq": [
+    "My punch card is fully, so this coffee is free.",
+    "My punch card are full, so this coffee is free.",
+    "My punch card is full, so this coffee is free.",
+    "My punch card is full, so this coffee free is."
+   ],
+   "ans": 2,
+   "note": "punch card = 구멍이나 도장을 찍어 모으는 쿠폰. 다 채우면 한 잔 무료. loyalty card라고도 해요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pickup order",
+   "ko": "포장 주문",
+   "ex": "I have a pickup order.",
+   "exko": "포장 주문한 거 찾으러 왔어요.",
+   "use": [
+    [
+     "A pickup order for Howon",
+     "Howon 이름으로 한 포장 주문"
+    ],
+    [
+     "Order for pickup",
+     "포장으로 주문하다"
+    ]
+   ],
+   "mcq": [
+    "Hi, I'm here for a pickup order below Howon.",
+    "Hi, I'm here to a pickup order under Howon for.",
+    "Hi, I'm here for a pickup order under Howon.",
+    "Hi, I here for a pickup order under Howon."
+   ],
+   "ans": 2,
+   "note": "pickup order = 미리 주문하고 찾아가는 것. under + 이름 = ~ 이름으로 (주문·예약). I'm here for N = ~ 때문에 왔어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "mobile order",
+   "ko": "앱으로 한 주문",
+   "ex": "I placed a mobile order.",
+   "exko": "앱으로 주문했어요.",
+   "use": [
+    [
+     "Place a mobile order",
+     "앱으로 주문하다"
+    ],
+    [
+     "Mobile order pickup",
+     "앱 주문 찾는 곳"
+    ]
+   ],
+   "mcq": [
+    "I place a mobile order ten minutes ago.",
+    "I placed a mobile order ten minutes ago.",
+    "I placed mobile a order ten minutes ago.",
+    "I placed a mobile order before ten minutes."
+   ],
+   "ans": 1,
+   "note": "mobile order = 앱으로 미리 한 주문. place an order = 주문하다. ten minutes ago = 10분 전에 (before X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "room for cream",
+   "ko": "크림 넣을 자리",
+   "ex": "Room for cream?",
+   "exko": "크림 넣을 자리 남길까요?",
+   "use": [
+    [
+     "Leave room for cream",
+     "크림 넣을 자리를 남기다"
+    ],
+    [
+     "No room",
+     "가득 채워서"
+    ]
+   ],
+   "mcq": [
+    "A medium coffee with rooms for cream, please.",
+    "A medium coffee with room for cream, please.",
+    "A medium coffee by room for cream, please.",
+    "A medium coffee with room to cream, please."
+   ],
+   "ans": 1,
+   "note": "room for cream = 컵 위쪽에 크림·우유 넣을 공간. 바리스타가 Room for cream? 하고 물어요. 여기서 room = 공간.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "top off",
+   "ko": "조금 더 채워 주다",
+   "ex": "Can you top it off?",
+   "exko": "조금만 더 채워 주실래요?",
+   "use": [
+    [
+     "Top off my coffee",
+     "커피를 더 채워 주다"
+    ],
+    [
+     "Top off the tank",
+     "기름을 가득 채우다"
+    ]
+   ],
+   "mcq": [
+    "Could you topping off my coffee, please?",
+    "Could you top off to my coffee, please?",
+    "Could you top off my coffee, please?",
+    "Could you top of my coffee, please?"
+   ],
+   "ans": 2,
+   "note": "top off = 줄어든 만큼 다시 가득 채우다. 커피, 물, 기름에 써요. off 철자 주의 (of X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pour-over",
+   "ko": "핸드드립 커피",
+   "ex": "I'll have a pour-over.",
+   "exko": "핸드드립으로 할게요.",
+   "use": [
+    [
+     "A pour-over coffee",
+     "핸드드립 커피"
+    ],
+    [
+     "Takes a few minutes",
+     "몇 분 걸려요"
+    ]
+   ],
+   "mcq": [
+    "The pour-over takes about five minutes.",
+    "The pour-over takes about five minute.",
+    "The pour-over is takes about five minutes.",
+    "The pour-over take about five minutes."
+   ],
+   "ans": 0,
+   "note": "pour-over = 물을 부어 내리는 핸드드립 커피. 한국에서 말하는 '핸드드립'을 미국 카페에서는 이렇게 불러요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "cold brew",
+   "ko": "콜드브루",
+   "ex": "Can I get a cold brew?",
+   "exko": "콜드브루 한 잔 주세요.",
+   "use": [
+    [
+     "A large cold brew",
+     "콜드브루 큰 사이즈"
+    ],
+    [
+     "Cold brew or iced coffee",
+     "콜드브루냐 아이스커피냐"
+    ]
+   ],
+   "mcq": [
+    "Cold brew is stronger that regular iced coffee.",
+    "Cold brew is stronger than regular iced coffee.",
+    "Cold brew is more strong than regular iced coffee.",
+    "Cold brew are stronger than regular iced coffee."
+   ],
+   "ans": 1,
+   "note": "cold brew = 찬물에 오래 우려낸 커피. iced coffee(뜨겁게 내려 식힌 것)와 달라요. stronger than = ~보다 진한.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "the usual",
+   "ko": "늘 먹던 것",
+   "ex": "I'll have the usual.",
+   "exko": "늘 먹던 걸로 주세요.",
+   "use": [
+    [
+     "The usual?",
+     "늘 드시던 걸로요?"
+    ],
+    [
+     "My usual order",
+     "내가 늘 시키는 것"
+    ]
+   ],
+   "mcq": [
+    "The barista asked, \"The usual?\" and I nod yesterday.",
+    "The barista ask, \"The usual?\" and I nodded.",
+    "The barista asked, \"The usual?\" and I nodded.",
+    "The barista asked, \"The usually?\" and I nodded."
+   ],
+   "ans": 2,
+   "note": "the usual = 단골이 늘 시키는 메뉴. I'll have the usual = 늘 먹던 걸로요. usual은 형용사·명사, usually는 부사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "call time",
+   "ko": "촬영장 집합 시간",
+   "ex": "What's my call time?",
+   "exko": "제 집합 시간이 몇 시예요?",
+   "use": [
+    [
+     "A 6 a.m. call time",
+     "오전 6시 집합"
+    ],
+    [
+     "An early call",
+     "이른 집합"
+    ]
+   ],
+   "mcq": [
+    "My call time are 5:30 tomorrow morning.",
+    "My call time is 5:30 tomorrow morning.",
+    "My call time is in 5:30 tomorrow morning.",
+    "My call time is 5:30 tomorrow morning at."
+   ],
+   "ans": 1,
+   "note": "call time = 촬영장에 도착해 있어야 하는 시간. call sheet에 적혀 있어요. an early call = 이른 집합.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "wrap time",
+   "ko": "촬영 종료 시간",
+   "ex": "What's the wrap time?",
+   "exko": "몇 시에 끝나요?",
+   "use": [
+    [
+     "Estimated wrap time",
+     "예상 종료 시간"
+    ],
+    [
+     "Wrap early",
+     "일찍 끝나다"
+    ]
+   ],
+   "mcq": [
+    "The estimate wrap time is 8 p.m.",
+    "The estimated wrap time are 8 p.m.",
+    "The estimated wrap time is 8 p.m.",
+    "The estimated wrap time is on 8 p.m."
+   ],
+   "ans": 2,
+   "note": "wrap = 촬영을 끝내다, 끝남. wrap time = 그날 촬영이 끝나는 시간. We wrapped early = 일찍 끝났어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "hit your mark",
+   "ko": "표시된 자리에 정확히 서다",
+   "ex": "Make sure you hit your mark.",
+   "exko": "표시한 자리에 정확히 서세요.",
+   "use": [
+    [
+     "Hit my mark",
+     "내 자리에 정확히 서다"
+    ],
+    [
+     "Miss your mark",
+     "자리를 벗어나다"
+    ]
+   ],
+   "mcq": [
+    "I missed my mark, so we have to do another take yesterday.",
+    "I missed my mark, so we had to do another take.",
+    "I miss my mark, so we had to do another take.",
+    "I missed my mark, so we had to doing another take."
+   ],
+   "ans": 1,
+   "note": "mark = 바닥에 테이프로 표시한 배우의 자리. hit your mark = 그 자리에 정확히 서다 ↔ miss your mark.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "first team",
+   "ko": "주연 배우들",
+   "ex": "First team, please!",
+   "exko": "주연 배우들 들어와 주세요!",
+   "use": [
+    [
+     "First team is on set.",
+     "주연 배우들이 세트에 있어요."
+    ],
+    [
+     "Call first team",
+     "주연 배우들을 부르다"
+    ]
+   ],
+   "mcq": [
+    "First team is ready, so let's rehearsing.",
+    "First team ready is, so let's rehearse.",
+    "First team is ready, so let's rehearse.",
+    "First team is ready, so let's to rehearse."
+   ],
+   "ans": 2,
+   "note": "first team = 그 장면의 실제 배우들. 조명을 맞추는 동안은 second team(대역)이 서 있어요. let's + 동사원형.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pickup shot",
+   "ko": "보충 촬영 컷",
+   "ex": "We need a pickup shot.",
+   "exko": "보충 컷이 하나 필요해요.",
+   "use": [
+    [
+     "Shoot a pickup",
+     "보충 컷을 찍다"
+    ],
+    [
+     "Do pickups",
+     "보충 촬영을 하다"
+    ]
+   ],
+   "mcq": [
+    "We came back the next day shoot a few pickup shots.",
+    "We came back the next day to shoot a few pickup shots.",
+    "We came back the next day to shoot a few pickup shot.",
+    "We come back the next day to shoot a few pickup shots yesterday."
+   ],
+   "ans": 1,
+   "note": "pickup (shot) = 본 촬영 뒤에 빠진 부분만 다시 찍는 컷. do pickups = 보충 촬영을 하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "reset",
+   "ko": "처음 위치로 돌아가다",
+   "ex": "Let's reset.",
+   "exko": "처음 위치로 돌아갑시다.",
+   "use": [
+    [
+     "Reset for another take",
+     "다시 찍으려고 원위치하다"
+    ],
+    [
+     "Resetting!",
+     "원위치합니다!"
+    ]
+   ],
+   "mcq": [
+    "Everyone reset. We're going again to.",
+    "Everyone resets. We're go again.",
+    "Everyone reset. We're going again.",
+    "Everyone reset. We going again."
+   ],
+   "ans": 2,
+   "note": "reset = 다시 찍기 위해 배우·소품·카메라를 처음 상태로 되돌리다. We're going again = 한 번 더 갑니다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "rolling",
+   "ko": "카메라가 돌아가는 중",
+   "ex": "We're rolling!",
+   "exko": "카메라 돕니다!",
+   "use": [
+    [
+     "Still rolling",
+     "아직 촬영 중"
+    ],
+    [
+     "Rolling on sound",
+     "녹음 시작합니다"
+    ]
+   ],
+   "mcq": [
+    "Quiet, please. We're rolling.",
+    "Quiet, please. We're roll.",
+    "Quietly, please. We're rolling are.",
+    "Quiet, please. We rolling."
+   ],
+   "ans": 0,
+   "note": "rolling = 카메라(또는 녹음)가 돌아가는 중. We're rolling 다음에 Action! 이 나와요. roll camera = 카메라를 돌리다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "quiet on set",
+   "ko": "촬영장 정숙",
+   "ex": "Quiet on set!",
+   "exko": "촬영장 조용히 해 주세요!",
+   "use": [
+    [
+     "Quiet on set, please.",
+     "세트 정숙 부탁드립니다."
+    ],
+    [
+     "Lock it up",
+     "(촬영 직전) 현장을 통제하다"
+    ]
+   ],
+   "mcq": [
+    "The AD yelled, \"Quite on set!\"",
+    "The AD yell, \"Quiet on set!\" yesterday.",
+    "The AD yelled, \"Quiet on set!\"",
+    "The AD yelled, \"Quiet in set!\""
+   ],
+   "ans": 2,
+   "note": "Quiet on set! = 촬영 직전에 외치는 '정숙'. AD = assistant director(조감독). quiet(조용한)과 quite(꽤) 철자 주의.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "holding area",
+   "ko": "대기 장소",
+   "ex": "Wait in the holding area.",
+   "exko": "대기 장소에서 기다리세요.",
+   "use": [
+    [
+     "Go back to holding",
+     "대기 장소로 돌아가다"
+    ],
+    [
+     "Background holding",
+     "보조 출연자 대기실"
+    ]
+   ],
+   "mcq": [
+    "They sent us back to the holding area by the next scene.",
+    "They sent us back the holding area to until the next scene.",
+    "They sent us back to the holding area until the next scene.",
+    "They sended us back to the holding area until the next scene."
+   ],
+   "ans": 2,
+   "note": "holding (area) = 배우·보조 출연자가 촬영 사이에 기다리는 곳. until = ~까지 계속 (by와 다름). send - sent.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "wardrobe fitting",
+   "ko": "의상 피팅",
+   "ex": "I have a wardrobe fitting.",
+   "exko": "의상 피팅이 있어요.",
+   "use": [
+    [
+     "Go in for a fitting",
+     "피팅하러 가다"
+    ],
+    [
+     "The wardrobe department",
+     "의상팀"
+    ]
+   ],
+   "mcq": [
+    "I have a wardrobe fit at two tomorrow on.",
+    "I has a wardrobe fitting at two tomorrow.",
+    "I have a wardrobe fitting in two tomorrow.",
+    "I have a wardrobe fitting at two tomorrow."
+   ],
+   "ans": 3,
+   "note": "wardrobe = 의상, 의상팀. fitting = 옷을 입어 보고 맞추는 것. at + 시각.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "touch-ups",
+   "ko": "(촬영 직전) 메이크업·머리 손질",
+   "ex": "I need touch-ups.",
+   "exko": "메이크업 좀 손봐야 해요.",
+   "use": [
+    [
+     "Hair and makeup touch-ups",
+     "헤어·메이크업 손질"
+    ],
+    [
+     "A quick touch-up",
+     "빠른 손질"
+    ]
+   ],
+   "mcq": [
+    "Makeup came in for touch-ups among takes.",
+    "Makeup came in to touch-ups between takes for.",
+    "Makeup came in for touch-ups between takes.",
+    "Makeup come in for touch-ups between takes yesterday."
+   ],
+   "ans": 2,
+   "note": "touch-up = 흐트러진 메이크업·머리를 살짝 손보는 것. between takes = 테이크 사이에. Makeup = 메이크업 담당.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "turnaround",
+   "ko": "촬영 종료 후 다음 집합까지의 휴식 시간",
+   "ex": "We need a 12-hour turnaround.",
+   "exko": "다음 집합까지 12시간은 쉬어야 해요.",
+   "use": [
+    [
+     "A short turnaround",
+     "짧은 휴식 시간"
+    ],
+    [
+     "A quick turnaround",
+     "촉박한 일정"
+    ]
+   ],
+   "mcq": [
+    "We wrap at midnight, so the turnaround was really short yesterday.",
+    "We wrapped in midnight, so the turnaround was really shortly.",
+    "We wrapped at midnight, so the turnaround were really short.",
+    "We wrapped at midnight, so the turnaround was really short."
+   ],
+   "ans": 3,
+   "note": "turnaround = 그날 촬영이 끝나고 다음 집합까지 쉬는 시간. 일반적으로는 '작업을 끝내 돌려주는 데 걸리는 시간'.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "script supervisor",
+   "ko": "스크립터",
+   "ex": "Ask the script supervisor.",
+   "exko": "스크립터에게 물어보세요.",
+   "use": [
+    [
+     "Check with the script supervisor",
+     "스크립터에게 확인하다"
+    ],
+    [
+     "Scripty",
+     "(현장에서 부르는 말) 스크립터"
+    ]
+   ],
+   "mcq": [
+    "The script supervisor reminded to me which hand I used.",
+    "The script supervisor reminded me which hand did I use.",
+    "The script supervisor remind me which hand I used yesterday.",
+    "The script supervisor reminded me which hand I used."
+   ],
+   "ans": 3,
+   "note": "script supervisor = 컷마다 대사·동작·소품이 이어지는지 챙기는 사람. remind 사람 = ~에게 알려 주다 (to 없이).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "shot list",
+   "ko": "촬영할 컷 목록",
+   "ex": "What's on the shot list?",
+   "exko": "오늘 찍을 컷이 뭐예요?",
+   "use": [
+    [
+     "Today's shot list",
+     "오늘 찍을 컷 목록"
+    ],
+    [
+     "Get through the shot list",
+     "계획한 컷을 다 찍다"
+    ]
+   ],
+   "mcq": [
+    "We still have six shots left on the shot list.",
+    "We still have six shot left on the shot list.",
+    "We still has six shots left on the shot list.",
+    "We still have six shots leave on the shot list."
+   ],
+   "ans": 0,
+   "note": "shot list = 그날 찍을 컷을 순서대로 적은 목록. have N left = ~가 남아 있다 (left!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "wrap party",
+   "ko": "쫑파티",
+   "ex": "Are you going to the wrap party?",
+   "exko": "쫑파티 갈 거예요?",
+   "use": [
+    [
+     "Throw a wrap party",
+     "쫑파티를 열다"
+    ],
+    [
+     "At the wrap party",
+     "쫑파티에서"
+    ]
+   ],
+   "mcq": [
+    "I met the directors family at the wrap party is.",
+    "I met the director's family at the wrap party.",
+    "I met the director's family in the wrap party at.",
+    "I meet the director's family at the wrap party last week."
+   ],
+   "ans": 1,
+   "note": "wrap party = 촬영을 다 끝내고 여는 파티. That's a wrap! = 촬영 끝났습니다! at a party (at!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "second team",
+   "ko": "대역 (조명·카메라 맞출 때 서는 사람들)",
+   "ex": "Second team, please.",
+   "exko": "대역분들 들어와 주세요.",
+   "use": [
+    [
+     "Bring in second team",
+     "대역을 세우다"
+    ],
+    [
+     "Second team is up.",
+     "대역 차례예요."
+    ]
+   ],
+   "mcq": [
+    "Second team stands in while the crew set up the lights is.",
+    "Second team stands in while the crew sets up the lights.",
+    "Second team stand in while the crew sets up the lights.",
+    "Second team stands in during the crew sets up the lights."
+   ],
+   "ans": 1,
+   "note": "second team = 주연 대신 서서 조명·카메라를 맞추게 해 주는 대역(stand-ins). while + 문장 (during + 명사).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "last looks",
+   "ko": "촬영 직전 마지막 점검",
+   "ex": "Last looks!",
+   "exko": "마지막 점검 들어갑니다!",
+   "use": [
+    [
+     "Call last looks",
+     "마지막 점검을 외치다"
+    ],
+    [
+     "Final touches",
+     "마지막 손질"
+    ]
+   ],
+   "mcq": [
+    "They called last looks, so makeup ran in.",
+    "They call last looks, so makeup ran in yesterday.",
+    "They called last looks, so makeup ran in is.",
+    "They called last looks, so makeup runned in."
+   ],
+   "ans": 0,
+   "note": "last looks = 카메라 돌리기 직전에 헤어·메이크업·의상이 마지막으로 손보는 시간. run - ran.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "moving on",
+   "ko": "다음 장면으로 넘어갑니다",
+   "ex": "Moving on!",
+   "exko": "넘어갑니다!",
+   "use": [
+    [
+     "We're moving on.",
+     "다음으로 넘어가요."
+    ],
+    [
+     "Move on to the next setup",
+     "다음 세팅으로 넘어가다"
+    ]
+   ],
+   "mcq": [
+    "We got the shot, so we moving on.",
+    "We get the shot, so we're moving on yesterday.",
+    "We got the shot, so we're move on.",
+    "We got the shot, so we're moving on."
+   ],
+   "ans": 3,
+   "note": "Moving on! = 이 컷은 됐으니 다음으로 넘어간다는 말. We got the shot = 원하는 컷을 건졌다. move on to N.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "meal break",
+   "ko": "식사 시간",
+   "ex": "When's the meal break?",
+   "exko": "식사 시간이 언제예요?",
+   "use": [
+    [
+     "Break for lunch",
+     "점심 먹으러 쉬다"
+    ],
+    [
+     "A 30-minute meal break",
+     "30분 식사 시간"
+    ]
+   ],
+   "mcq": [
+    "We get meal a break every six hours.",
+    "We get a meal break every six hour.",
+    "We get a meal break every six hours.",
+    "We gets a meal break every six hours."
+   ],
+   "ans": 2,
+   "note": "meal break = 촬영 중 식사 시간. 현장에서는 That's lunch! 로 알려요. every six hours = 6시간마다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "walk-through",
+   "ko": "동선을 걸으며 맞춰 보는 것",
+   "ex": "Let's do a walk-through.",
+   "exko": "동선 한번 맞춰 봅시다.",
+   "use": [
+    [
+     "Do a quick walk-through",
+     "동선을 빠르게 맞춰 보다"
+    ],
+    [
+     "Walk through the scene",
+     "장면을 걸으며 맞춰 보다"
+    ]
+   ],
+   "mcq": [
+    "We made a quick walk-through before shooting the scene.",
+    "We did quick a walk-through before shooting the scene.",
+    "We did a quick walk-through before shooting the scene.",
+    "We did a quick walk-through before shoot the scene."
+   ],
+   "ans": 2,
+   "note": "walk-through = 연기를 다 하지 않고 동선만 맞춰 보는 리허설. do a walk-through (do!). before + ~ing.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "catch up with",
+   "ko": "~와 밀린 얘기를 나누다",
+   "ex": "I need to catch up with you.",
+   "exko": "너랑 밀린 얘기 좀 해야 해.",
+   "use": [
+    [
+     "Catch up with an old friend",
+     "옛 친구와 밀린 얘기를 하다"
+    ],
+    [
+     "Let's catch up soon.",
+     "조만간 만나서 얘기하자."
+    ]
+   ],
+   "mcq": [
+    "I catched up with an old friend over coffee.",
+    "I caught up with an old friend over coffee.",
+    "I caught up to an old friend over coffee with.",
+    "I caught up with an old friend over a coffees."
+   ],
+   "ans": 1,
+   "note": "catch up with 사람 = 오랜만에 만나 그동안 얘기를 나누다 (catch - caught). over coffee = 커피 마시면서.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "flake on",
+   "ko": "(약속을) 펑크 내다",
+   "ex": "He flaked on me again.",
+   "exko": "걔 또 약속 펑크 냈어.",
+   "use": [
+    [
+     "Flake on plans",
+     "약속을 펑크 내다"
+    ],
+    [
+     "A flaky friend",
+     "약속을 잘 어기는 친구"
+    ]
+   ],
+   "mcq": [
+    "She flaked on me at the last minute.",
+    "She flaked on me in the last minute at.",
+    "She flake on me at the last minute yesterday.",
+    "She flaked to me at the last minute."
+   ],
+   "ans": 0,
+   "note": "flake on 사람 = 약속해 놓고 안 나오다 (구어). flaky = 약속을 잘 깨는. at the last minute = 막판에.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "plus-one",
+   "ko": "동반 손님",
+   "ex": "Can I bring a plus-one?",
+   "exko": "한 명 데려가도 돼요?",
+   "use": [
+    [
+     "Bring a plus-one",
+     "동반 손님을 데려가다"
+    ],
+    [
+     "Be my plus-one",
+     "내 동반 손님이 되다"
+    ]
+   ],
+   "mcq": [
+    "Do you want be my plus-one at the premiere?",
+    "Do you want to be my plus-one in the premiere at?",
+    "Do you want to be my plus-one at the premiere?",
+    "Do you wants to be my plus-one at the premiere?"
+   ],
+   "ans": 2,
+   "note": "plus-one = 초대받은 사람이 데려가는 동반 1명. 결혼식, 파티, 시사회 초대에 써요. premiere = 시사회.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "housewarming",
+   "ko": "집들이",
+   "ex": "We're having a housewarming.",
+   "exko": "집들이를 해요.",
+   "use": [
+    [
+     "A housewarming party",
+     "집들이 파티"
+    ],
+    [
+     "A housewarming gift",
+     "집들이 선물"
+    ]
+   ],
+   "mcq": [
+    "I'm having housewarming a party next Saturday.",
+    "I'm having a housewarming party next Saturday.",
+    "I'm having a housewarming party in next Saturday.",
+    "I'm have a housewarming party next Saturday."
+   ],
+   "ans": 1,
+   "note": "housewarming (party) = 집들이. have/throw a housewarming. next Saturday 앞에는 전치사를 안 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "get-together",
+   "ko": "가벼운 모임",
+   "ex": "We're having a small get-together.",
+   "exko": "조촐하게 모여요.",
+   "use": [
+    [
+     "A family get-together",
+     "가족 모임"
+    ],
+    [
+     "A casual get-together",
+     "가벼운 모임"
+    ]
+   ],
+   "mcq": [
+    "We having a little get-together at my place on Friday.",
+    "We're having a little get-together at my place in Friday.",
+    "We're having a little get-together at my place on Friday.",
+    "We're having a little get-together in my place on Friday at."
+   ],
+   "ans": 2,
+   "note": "get-together = 편하게 모이는 자리 (명사). get together = 모이다 (동사). at my place = 우리 집에서.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "potluck",
+   "ko": "각자 음식을 가져오는 모임",
+   "ex": "It's a potluck.",
+   "exko": "각자 음식 하나씩 가져오는 모임이에요.",
+   "use": [
+    [
+     "A potluck dinner",
+     "각자 음식을 가져오는 저녁 모임"
+    ],
+    [
+     "Bring a dish",
+     "음식 하나를 가져가다"
+    ]
+   ],
+   "mcq": [
+    "It's a potluck, so everyone brings a dish.",
+    "It a potluck, so everyone brings a dish.",
+    "It's a potluck, so everyone brings dish a.",
+    "It's a potluck, so everyone bring a dish."
+   ],
+   "ans": 0,
+   "note": "potluck = 참석자가 음식을 하나씩 가져와 나눠 먹는 모임. What should I bring? = 뭘 가져갈까요? everyone + 단수 동사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "rain or shine",
+   "ko": "날씨와 상관없이",
+   "ex": "We're going, rain or shine.",
+   "exko": "비가 오든 말든 갑니다.",
+   "use": [
+    [
+     "Rain or shine",
+     "비가 오나 해가 뜨나"
+    ],
+    [
+     "The event is rain or shine.",
+     "행사는 우천 시에도 진행돼요."
+    ]
+   ],
+   "mcq": [
+    "The market is open every Sunday, rain or shines.",
+    "The market open every Sunday, rain or shine.",
+    "The market is open every Sunday, rain or shine.",
+    "The market is open every Sundays, rain and shine."
+   ],
+   "ans": 2,
+   "note": "rain or shine = 날씨가 어떻든. 행사 안내문에 자주 써요. 무슨 일이 있어도 하겠다는 뜻으로도 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "double-book",
+   "ko": "약속을 겹치게 잡다",
+   "ex": "I double-booked myself.",
+   "exko": "약속을 겹치게 잡아 버렸어요.",
+   "use": [
+    [
+     "Double-book myself",
+     "내 약속을 겹치게 잡다"
+    ],
+    [
+     "Double-booked",
+     "약속이 겹친"
+    ]
+   ],
+   "mcq": [
+    "Sorry, I double-booked myself to Friday night for.",
+    "Sorry, I double-book myself for Friday night yesterday.",
+    "Sorry, I double-booked me for Friday night.",
+    "Sorry, I double-booked myself for Friday night."
+   ],
+   "ans": 3,
+   "note": "double-book = 같은 시간에 약속을 두 개 잡다. double-book myself (me X). I'm double-booked = 약속이 겹쳤어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "squeeze in",
+   "ko": "(바쁜 일정에) 끼워 넣다",
+   "ex": "Can you squeeze me in?",
+   "exko": "저 좀 끼워 넣어 주실 수 있어요?",
+   "use": [
+    [
+     "Squeeze in a workout",
+     "짬을 내 운동하다"
+    ],
+    [
+     "Squeeze you in at 3",
+     "3시에 끼워 넣다"
+    ]
+   ],
+   "mcq": [
+    "I can squeeze in a quick lunch before my audition is.",
+    "I can squeeze in a quick lunch before my audition.",
+    "I can squeezing in a quick lunch before my audition.",
+    "I can squeeze on a quick lunch before my audition in."
+   ],
+   "ans": 1,
+   "note": "squeeze in N = 빡빡한 일정에 ~을 끼워 넣다. squeeze 사람 in = (예약 없이) 봐 주다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pencil in",
+   "ko": "(바뀔 수 있게) 일단 일정에 넣다",
+   "ex": "Pencil me in for Tuesday.",
+   "exko": "화요일로 일단 잡아 주세요.",
+   "use": [
+    [
+     "Pencil in a meeting",
+     "회의를 일단 잡아 두다"
+    ],
+    [
+     "Pencil it in",
+     "일단 적어 두다"
+    ]
+   ],
+   "mcq": [
+    "Let's pencil in lunch to next Thursday for.",
+    "Let's pencil on lunch for next Thursday in.",
+    "Let's penciling in lunch for next Thursday.",
+    "Let's pencil in lunch for next Thursday."
+   ],
+   "ans": 3,
+   "note": "pencil in = 연필로 적듯 '확정은 아니지만 일단' 잡아 두다. pencil 사람 in for + 날짜.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "swing by",
+   "ko": "잠깐 들르다",
+   "ex": "I'll swing by later.",
+   "exko": "이따 잠깐 들를게.",
+   "use": [
+    [
+     "Swing by my place",
+     "우리 집에 잠깐 들르다"
+    ],
+    [
+     "Swing by the store",
+     "가게에 잠깐 들르다"
+    ]
+   ],
+   "mcq": [
+    "Can you swing by my place in your way home?",
+    "Can you swing by to my place on your way home?",
+    "Can you swinging by my place on your way home?",
+    "Can you swing by my place on your way home?"
+   ],
+   "ans": 3,
+   "note": "swing by = 가는 길에 잠깐 들르다 (stop by보다 가벼운 말). on your way home = 집에 가는 길에 (on!).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "stop by",
+   "ko": "잠깐 들르다",
+   "ex": "Stop by anytime.",
+   "exko": "언제든 들르세요.",
+   "use": [
+    [
+     "Stop by the office",
+     "사무실에 들르다"
+    ],
+    [
+     "Stop by after work",
+     "퇴근하고 들르다"
+    ]
+   ],
+   "mcq": [
+    "I'll stop by after work to dropping off your keys.",
+    "I'll stop by after work to drop off your keys.",
+    "I'll stop by after work drop off your keys.",
+    "I'll stopping by after work to drop off your keys."
+   ],
+   "ans": 1,
+   "note": "stop by = 잠깐 들르다. Stop by anytime = 아무 때나 와요. to V = ~하러 (to + 동사원형).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pick up from",
+   "ko": "~에서 데려오다",
+   "ex": "I'll pick you up from the airport.",
+   "exko": "공항에서 태워 올게.",
+   "use": [
+    [
+     "Pick up from school",
+     "학교에서 데려오다"
+    ],
+    [
+     "Pick me up at 7",
+     "7시에 데리러 오다"
+    ]
+   ],
+   "mcq": [
+    "Can you picking me up from the airport on Sunday?",
+    "Can you pick up me from the airport on Sunday?",
+    "Can you pick me up to the airport on Sunday from?",
+    "Can you pick me up from the airport on Sunday?"
+   ],
+   "ans": 3,
+   "note": "pick 사람 up from 장소 = ~에서 차로 데려오다. 대명사는 가운데에: pick me up (pick up me X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "head out",
+   "ko": "출발하다, 나서다",
+   "ex": "I'm about to head out.",
+   "exko": "이제 막 나가려던 참이에요.",
+   "use": [
+    [
+     "Head out early",
+     "일찍 나서다"
+    ],
+    [
+     "Head out for lunch",
+     "점심 먹으러 나가다"
+    ]
+   ],
+   "mcq": [
+    "I'm heading out now, so I'll there in twenty minutes.",
+    "I heading out now, so I'll be there in twenty minutes.",
+    "I'm heading out now, so I'll be there in twenty minutes.",
+    "I'm heading out now, so I'll be there after twenty minutes in."
+   ],
+   "ans": 2,
+   "note": "head out = 나서다, 출발하다. in twenty minutes = 20분 뒤에 (in!). I'm heading out = 나 이제 나가.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "head over",
+   "ko": "(그쪽으로) 가다",
+   "ex": "I'll head over now.",
+   "exko": "지금 그쪽으로 갈게.",
+   "use": [
+    [
+     "Head over to your place",
+     "너희 집으로 가다"
+    ],
+    [
+     "Head over there",
+     "그쪽으로 가다"
+    ]
+   ],
+   "mcq": [
+    "I'll head over to your place after dinner is.",
+    "I'll head over your place to after dinner.",
+    "I'll head over to your place after dinner.",
+    "I'll heading over to your place after dinner."
+   ],
+   "ans": 2,
+   "note": "head over (to 장소) = 그쪽으로 가다. 상대가 있는 곳으로 갈 때 자연스러워요. head over to N.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "stay in",
+   "ko": "(나가지 않고) 집에 있다",
+   "ex": "I'm staying in tonight.",
+   "exko": "오늘 밤은 집에 있을래요.",
+   "use": [
+    [
+     "Stay in and watch a movie",
+     "집에서 영화나 보다"
+    ],
+    [
+     "A night in",
+     "집에서 보내는 밤"
+    ]
+   ],
+   "mcq": [
+    "I think I'll just stay in and order food tonight.",
+    "I think I'll just stay in and ordering food tonight.",
+    "I think I'll just staying in and order food tonight.",
+    "I think I just will stay at in and order food tonight."
+   ],
+   "ans": 0,
+   "note": "stay in = 밖에 안 나가고 집에 있다 ↔ go out. a night in = 집에서 보내는 저녁.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "night out",
+   "ko": "밖에서 노는 밤",
+   "ex": "We had a fun night out.",
+   "exko": "밖에서 재밌게 놀았어요.",
+   "use": [
+    [
+     "A night out with friends",
+     "친구들과 밖에서 노는 밤"
+    ],
+    [
+     "Girls' night out",
+     "여자들끼리 노는 밤"
+    ]
+   ],
+   "mcq": [
+    "I need night a out with my friends.",
+    "I need a night out by my friends with.",
+    "I needs a night out with my friends.",
+    "I need a night out with my friends."
+   ],
+   "ans": 3,
+   "note": "night out = 저녁에 밖에서 먹고 마시며 노는 것 ↔ night in. a night out with 사람.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "game night",
+   "ko": "모여서 게임 하는 밤",
+   "ex": "We're doing game night on Friday.",
+   "exko": "금요일에 모여서 게임 해요.",
+   "use": [
+    [
+     "Host a game night",
+     "게임 모임을 열다"
+    ],
+    [
+     "Board game night",
+     "보드게임 하는 밤"
+    ]
+   ],
+   "mcq": [
+    "We hosts a game night once a month.",
+    "We host a game night one time a months.",
+    "We host a game night once the month.",
+    "We host a game night once a month."
+   ],
+   "ans": 3,
+   "note": "game night = 친구들과 모여 보드게임·카드게임을 하는 저녁. once a month = 한 달에 한 번. host = 열다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "low-key",
+   "ko": "조용한, 소박한 / 은근히",
+   "ex": "Let's keep it low-key.",
+   "exko": "조용히 하자.",
+   "use": [
+    [
+     "A low-key birthday",
+     "조촐한 생일"
+    ],
+    [
+     "I low-key love it.",
+     "은근히 좋아해."
+    ]
+   ],
+   "mcq": [
+    "I wants a low-key birthday this year, just dinner with friends.",
+    "I want a low-key birthday this year, just dinner by friends with.",
+    "I want low-key a birthday this year, just dinner with friends.",
+    "I want a low-key birthday this year, just dinner with friends."
+   ],
+   "ans": 3,
+   "note": "low-key = 떠들썩하지 않은, 조촐한. 구어에서 부사로 '은근히': I low-key love it. keep it low-key = 조용히 하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "last-minute",
+   "ko": "막판의, 임박해서 하는",
+   "ex": "It was a last-minute plan.",
+   "exko": "갑자기 잡은 약속이었어요.",
+   "use": [
+    [
+     "A last-minute change",
+     "막판 변경"
+    ],
+    [
+     "Last-minute plans",
+     "갑자기 잡은 약속"
+    ]
+   ],
+   "mcq": [
+    "Sorry for the last-minute change of plans.",
+    "Sorry for the last-minute change of plans is.",
+    "Sorry for the last-minutes change of plans.",
+    "Sorry to the last-minute change of plans for."
+   ],
+   "ans": 0,
+   "note": "last-minute = 임박해서 하는 (형용사, 하이픈). at the last minute = 막판에 (부사구, 하이픈 없음).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "walk-in clinic",
+   "ko": "예약 없이 가는 병원",
+   "ex": "Is there a walk-in clinic nearby?",
+   "exko": "근처에 예약 없이 가는 병원 있어요?",
+   "use": [
+    [
+     "Go to a walk-in clinic",
+     "예약 없이 가는 병원에 가다"
+    ],
+    [
+     "Walk-ins welcome",
+     "예약 없이 오셔도 됩니다"
+    ]
+   ],
+   "mcq": [
+    "I went a walk-in clinic to because I couldn't get an appointment.",
+    "I go to a walk-in clinic because I couldn't get an appointment yesterday.",
+    "I went to a walk-in clinic because I couldn't got an appointment.",
+    "I went to a walk-in clinic because I couldn't get an appointment."
+   ],
+   "ans": 3,
+   "note": "walk-in clinic = 예약 없이 가서 진료받는 곳. walk-in = 예약 없이 온 손님. get an appointment = 예약을 잡다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "co-pay",
+   "ko": "진료 때마다 내는 본인 부담금",
+   "ex": "My co-pay is thirty dollars.",
+   "exko": "본인 부담금이 30달러예요.",
+   "use": [
+    [
+     "A thirty-dollar co-pay",
+     "30달러 본인 부담금"
+    ],
+    [
+     "Pay the co-pay",
+     "본인 부담금을 내다"
+    ]
+   ],
+   "mcq": [
+    "I have a thirty-dollar co-pay for each visits.",
+    "I have a thirty-dollar co-pay for each visit.",
+    "I has a thirty-dollar co-pay for each visit.",
+    "I have a thirty-dollars co-pay for each visit."
+   ],
+   "ans": 1,
+   "note": "co-pay (copay) = 보험이 있어도 진료·약마다 내는 정해진 금액. for each visit = 방문할 때마다 (each + 단수).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "deductible",
+   "ko": "보험 적용 전 본인이 먼저 내야 하는 금액",
+   "ex": "I haven't met my deductible.",
+   "exko": "본인 부담 한도를 아직 못 채웠어요.",
+   "use": [
+    [
+     "Meet my deductible",
+     "본인 부담 한도를 채우다"
+    ],
+    [
+     "A high deductible",
+     "높은 본인 부담 한도"
+    ]
+   ],
+   "mcq": [
+    "My plan has a two-thousand-dollar deductible.",
+    "My plan has two-thousand-dollar a deductible.",
+    "My plan have a two-thousand-dollar deductible.",
+    "My plan has a two-thousands-dollar deductible."
+   ],
+   "ans": 0,
+   "note": "deductible = 보험이 내 주기 전에 내가 먼저 부담해야 하는 연간 금액. meet my deductible = 그 금액을 다 채우다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "health insurance",
+   "ko": "건강 보험",
+   "ex": "Do you have health insurance?",
+   "exko": "건강 보험 있으세요?",
+   "use": [
+    [
+     "Get health insurance",
+     "건강 보험에 들다"
+    ],
+    [
+     "Through work",
+     "직장을 통해"
+    ]
+   ],
+   "mcq": [
+    "I get my health insurances through the union.",
+    "I gets my health insurance through the union.",
+    "I get my health insurance by the union through.",
+    "I get my health insurance through the union."
+   ],
+   "ans": 3,
+   "note": "health insurance = 건강 보험. get insurance through N = ~을 통해 보험에 들다. the union = 노조 (배우 노조 SAG-AFTRA 등).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "in-network",
+   "ko": "보험 적용 병원·의사에 해당하는",
+   "ex": "Is this doctor in-network?",
+   "exko": "이 의사는 보험 적용이 되나요?",
+   "use": [
+    [
+     "An in-network doctor",
+     "보험 적용되는 의사"
+    ],
+    [
+     "Out-of-network",
+     "보험 적용 밖의"
+    ]
+   ],
+   "mcq": [
+    "Make sure the doctor is in-network before you go.",
+    "Make sure the doctor are in-network before you go.",
+    "Make sure the doctor in-network is before you go.",
+    "Make sure the doctor is in-network before you will go."
+   ],
+   "ans": 0,
+   "note": "in-network = 내 보험과 계약된 (병원·의사) ↔ out-of-network. 적용 밖이면 훨씬 비싸요. before 절에는 will을 안 써요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "refill a prescription",
+   "ko": "처방약을 다시 받다",
+   "ex": "I need to refill my prescription.",
+   "exko": "처방약을 다시 받아야 해요.",
+   "use": [
+    [
+     "Refill my prescription",
+     "처방약을 다시 받다"
+    ],
+    [
+     "No refills left",
+     "남은 재처방 횟수 없음"
+    ]
+   ],
+   "mcq": [
+    "I called the pharmacy to refilling my prescription.",
+    "I call the pharmacy to refill my prescription yesterday.",
+    "I called to the pharmacy to refill my prescription.",
+    "I called the pharmacy to refill my prescription."
+   ],
+   "ans": 3,
+   "note": "refill a prescription = 같은 처방약을 다시 받다. call 장소 (to 없이). 병에 Refills: 2 처럼 남은 횟수가 적혀 있어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "primary care",
+   "ko": "1차 진료, 주치의",
+   "ex": "Who's your primary care doctor?",
+   "exko": "주치의가 누구예요?",
+   "use": [
+    [
+     "My primary care doctor",
+     "내 주치의"
+    ],
+    [
+     "See my primary care doctor",
+     "주치의에게 진료받다"
+    ]
+   ],
+   "mcq": [
+    "You should to see your primary care doctor first.",
+    "You should see your primary care doctor first.",
+    "You should see your primary care doctor at first of.",
+    "You should seeing your primary care doctor first."
+   ],
+   "ans": 1,
+   "note": "primary care (doctor) = 먼저 찾아가는 주치의. 전문의는 specialist. see a doctor = 진료받다. should + 동사원형.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "fill out a form",
+   "ko": "서류를 작성하다",
+   "ex": "Please fill out this form.",
+   "exko": "이 서류를 작성해 주세요.",
+   "use": [
+    [
+     "Fill out the paperwork",
+     "서류를 작성하다"
+    ],
+    [
+     "Fill it out",
+     "그걸 작성하다"
+    ]
+   ],
+   "mcq": [
+    "I had to fill out three forms before seeing the doctor.",
+    "I had to fill out three form before seeing the doctor.",
+    "I had to filling out three forms before seeing the doctor.",
+    "I had to fill out three forms before see the doctor."
+   ],
+   "ans": 0,
+   "note": "fill out a form = 서류 빈칸을 채우다. 대명사는 가운데에: fill it out. before + ~ing.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pharmacy pickup",
+   "ko": "약국에서 약 찾기",
+   "ex": "Your prescription is ready for pickup.",
+   "exko": "처방약 찾아가시면 됩니다.",
+   "use": [
+    [
+     "Ready for pickup",
+     "찾아갈 준비가 된"
+    ],
+    [
+     "Pick up my prescription",
+     "처방약을 찾다"
+    ]
+   ],
+   "mcq": [
+    "I got a text say my prescription is ready for pickup.",
+    "I get a text saying my prescription is ready for pickup yesterday.",
+    "I got a text saying my prescription is ready to pickup for.",
+    "I got a text saying my prescription is ready for pickup."
+   ],
+   "ans": 3,
+   "note": "ready for pickup = 찾아가면 되는 상태. 약국이 문자로 알려 줘요. pick up my prescription = 약을 찾다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "pain reliever",
+   "ko": "진통제",
+   "ex": "Do you have a pain reliever?",
+   "exko": "진통제 있어요?",
+   "use": [
+    [
+     "Take a pain reliever",
+     "진통제를 먹다"
+    ],
+    [
+     "Over-the-counter pain reliever",
+     "처방 없이 사는 진통제"
+    ]
+   ],
+   "mcq": [
+    "I ate a pain reliever for my headache.",
+    "I took a pain reliever for my headache.",
+    "I took a pain reliever to my headache for.",
+    "I take a pain reliever for my headache yesterday."
+   ],
+   "ans": 1,
+   "note": "pain reliever = 진통제 (painkiller보다 약한 느낌). take medicine = 약을 먹다 (eat X). take - took.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "allergy medicine",
+   "ko": "알레르기 약",
+   "ex": "I need allergy medicine.",
+   "exko": "알레르기 약이 필요해요.",
+   "use": [
+    [
+     "Take allergy medicine",
+     "알레르기 약을 먹다"
+    ],
+    [
+     "Seasonal allergies",
+     "계절성 알레르기"
+    ]
+   ],
+   "mcq": [
+    "I taking allergy medicine every spring.",
+    "I take allergy medicine every spring.",
+    "I take allergy medicine every the spring.",
+    "I take allergy medicines every springs."
+   ],
+   "ans": 1,
+   "note": "allergy medicine = 알레르기 약. medicine은 보통 셀 수 없는 명사. I'm allergic to N = ~에 알레르기가 있어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "physical exam",
+   "ko": "건강 검진",
+   "ex": "I'm due for a physical.",
+   "exko": "건강 검진 받을 때가 됐어요.",
+   "use": [
+    [
+     "An annual physical",
+     "연례 건강 검진"
+    ],
+    [
+     "Get a physical",
+     "건강 검진을 받다"
+    ]
+   ],
+   "mcq": [
+    "I get a physical exam once the year.",
+    "I get a physically exam once a year.",
+    "I get a physical exam once a year.",
+    "I gets a physical exam once a year."
+   ],
+   "ans": 2,
+   "note": "physical (exam) = 건강 검진. an annual physical = 1년에 한 번 받는 검진. once a year = 1년에 한 번.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "insurance card",
+   "ko": "보험 카드",
+   "ex": "Can I see your insurance card?",
+   "exko": "보험 카드 보여 주시겠어요?",
+   "use": [
+    [
+     "Bring my insurance card",
+     "보험 카드를 가져가다"
+    ],
+    [
+     "ID and insurance card",
+     "신분증과 보험 카드"
+    ]
+   ],
+   "mcq": [
+    "Don't forget bring your ID and insurance card.",
+    "Don't forget to bring your ID and insurance card.",
+    "Don't forgetting to bring your ID and insurance card.",
+    "Don't forget to bringing your ID and insurance card."
+   ],
+   "ans": 1,
+   "note": "insurance card = 보험 가입자 카드. 병원 접수 때 신분증과 같이 내요. forget to V = ~할 것을 잊다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "out of pocket",
+   "ko": "자기 돈으로 내는",
+   "ex": "I paid out of pocket.",
+   "exko": "제 돈으로 냈어요.",
+   "use": [
+    [
+     "Pay out of pocket",
+     "자비로 내다"
+    ],
+    [
+     "Out-of-pocket costs",
+     "본인 부담 비용"
+    ]
+   ],
+   "mcq": [
+    "I had to pay two hundred dollars out of pocket.",
+    "I had to paid two hundred dollars out of pocket.",
+    "I had to pay two hundreds dollars out of pocket.",
+    "I had pay two hundred dollars out from pocket."
+   ],
+   "ans": 0,
+   "note": "out of pocket = 보험이 안 돼서 내 돈으로. pay out of pocket = 자비로 내다. two hundred dollars (hundred에 -s 없음).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "flu shot",
+   "ko": "독감 예방 주사",
+   "ex": "Did you get your flu shot?",
+   "exko": "독감 주사 맞았어요?",
+   "use": [
+    [
+     "Get a flu shot",
+     "독감 주사를 맞다"
+    ],
+    [
+     "A free flu shot",
+     "무료 독감 주사"
+    ]
+   ],
+   "mcq": [
+    "I get a flu shot every falls.",
+    "I hit a flu shot every fall.",
+    "I gets a flu shot every fall.",
+    "I get a flu shot every fall."
+   ],
+   "ans": 3,
+   "note": "flu shot = 독감 예방 주사. get a shot = 주사를 맞다 (hit X). shot = 주사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "appointment slot",
+   "ko": "예약 가능한 시간",
+   "ex": "Do you have any slots open?",
+   "exko": "비는 예약 시간 있어요?",
+   "use": [
+    [
+     "An open slot",
+     "비어 있는 시간"
+    ],
+    [
+     "The earliest slot",
+     "가장 빠른 시간"
+    ]
+   ],
+   "mcq": [
+    "The earliest appointment slot is in next Wednesday.",
+    "The earliest appointment slot is next Wednesday.",
+    "The earliest appointment slot are next Wednesday.",
+    "The most early appointment slot is next Wednesday."
+   ],
+   "ans": 1,
+   "note": "slot = 예약 가능한 시간 한 칸. the earliest slot = 가장 빠른 시간. next Wednesday 앞에는 전치사 없이.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "lab results",
+   "ko": "검사 결과",
+   "ex": "Are my lab results back?",
+   "exko": "검사 결과 나왔나요?",
+   "use": [
+    [
+     "Get the lab results",
+     "검사 결과를 받다"
+    ],
+    [
+     "Results come back",
+     "결과가 나오다"
+    ]
+   ],
+   "mcq": [
+    "My lab results came back normal.",
+    "My lab results came back normally.",
+    "My lab results was came back normal.",
+    "My lab results come back normal yesterday."
+   ],
+   "ans": 0,
+   "note": "lab results = 혈액 검사 같은 검사 결과. come back normal = 정상으로 나오다 (come back + 형용사).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "generic brand",
+   "ko": "복제약, 일반 상표 제품",
+   "ex": "Is there a generic?",
+   "exko": "복제약 있어요?",
+   "use": [
+    [
+     "The generic version",
+     "복제약"
+    ],
+    [
+     "Generic or name-brand",
+     "복제약이냐 상표 약이냐"
+    ]
+   ],
+   "mcq": [
+    "The generic version is much more cheaper than the name brand.",
+    "The generic version is much cheaper than the name brand.",
+    "The generic version are much cheaper than the name brand.",
+    "The generic version is much cheaper that the name brand."
+   ],
+   "ans": 1,
+   "note": "generic = 상표 약과 성분은 같고 값이 싼 약·제품 ↔ name brand. much cheaper than = 훨씬 싼 (more cheaper X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "medical history",
+   "ko": "병력",
+   "ex": "Any family medical history?",
+   "exko": "가족 병력이 있나요?",
+   "use": [
+    [
+     "My medical history",
+     "내 병력"
+    ],
+    [
+     "Family history of",
+     "~의 가족력"
+    ]
+   ],
+   "mcq": [
+    "The nurse ask about my medical history yesterday.",
+    "The nurse asked about my medical history.",
+    "The nurse asked about my medical histories is.",
+    "The nurse asked me about my medical history to."
+   ],
+   "ans": 1,
+   "note": "medical history = 지금까지 앓은 병·수술 기록. family history of N = ~ 가족력. ask about N = ~에 대해 묻다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "book an appointment",
+   "ko": "예약을 잡다",
+   "ex": "I'd like to book an appointment.",
+   "exko": "예약을 잡고 싶어요.",
+   "use": [
+    [
+     "Book an appointment online",
+     "온라인으로 예약하다"
+    ],
+    [
+     "Cancel my appointment",
+     "예약을 취소하다"
+    ]
+   ],
+   "mcq": [
+    "I'd like to book an appointment to next week for.",
+    "I'd like book an appointment for next week.",
+    "I'd like to booking an appointment for next week.",
+    "I'd like to book an appointment for next week."
+   ],
+   "ans": 3,
+   "note": "book/make an appointment = 진료·상담 예약을 잡다. 식당은 reservation. I'd like to V = ~하고 싶어요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "get away with",
+   "ko": "(잘못을 하고도) 그냥 넘어가다",
+   "ex": "You won't get away with it.",
+   "exko": "그냥 넘어가지는 못할 거야.",
+   "use": [
+    [
+     "Get away with lying",
+     "거짓말하고도 안 걸리다"
+    ],
+    [
+     "Get away with murder",
+     "무슨 짓을 해도 안 혼나다"
+    ]
+   ],
+   "mcq": [
+    "He was late again, but he get away with it.",
+    "He was late again, but he got away with.",
+    "He was late again, but he got away with it.",
+    "He was late again, but he got away of it with."
+   ],
+   "ans": 2,
+   "note": "get away with N = 잘못하고도 벌받지 않고 넘어가다. get - got. 뒤에 it이나 ~ing를 붙여요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "look out for",
+   "ko": "~를 챙기다, 조심해서 살피다",
+   "ex": "Look out for each other.",
+   "exko": "서로 챙겨 주세요.",
+   "use": [
+    [
+     "Look out for scams",
+     "사기를 조심하다"
+    ],
+    [
+     "Look out for my little brother",
+     "내 남동생을 챙기다"
+    ]
+   ],
+   "mcq": [
+    "My older sister always looked out for me.",
+    "My older sister always look out for me when we were kids.",
+    "My older sister always looking out for me.",
+    "My older sister always looked out to me for."
+   ],
+   "ans": 0,
+   "note": "look out for 사람 = ~를 챙기고 보살피다. look out for N = ~을 조심해서 살피다. Look out! = 조심해!",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "bump into",
+   "ko": "우연히 마주치다",
+   "ex": "I bumped into my ex.",
+   "exko": "전 애인과 우연히 마주쳤어요.",
+   "use": [
+    [
+     "Bump into an old friend",
+     "옛 친구와 마주치다"
+    ],
+    [
+     "Bump into a table",
+     "탁자에 부딪히다"
+    ]
+   ],
+   "mcq": [
+    "I bumped to my old manager at the grocery store into.",
+    "I bumped into my old manager at the grocery store.",
+    "I bump into my old manager at the grocery store yesterday.",
+    "I bumped into my old manager in the grocery store at."
+   ],
+   "ans": 1,
+   "note": "bump into 사람 = 우연히 마주치다 (run into와 같아요). 원래 뜻은 '~에 부딪히다'.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "turn out",
+   "ko": "(결과가) ~로 드러나다, 되다",
+   "ex": "It turned out fine.",
+   "exko": "결과적으로 괜찮았어요.",
+   "use": [
+    [
+     "Turn out well",
+     "잘되다"
+    ],
+    [
+     "It turns out that",
+     "알고 보니 ~다"
+    ]
+   ],
+   "mcq": [
+    "The audition turn out better than I expected.",
+    "The audition turned out more better than I expected.",
+    "The audition turned out better than I expected.",
+    "The audition turned out better that I expected."
+   ],
+   "ans": 2,
+   "note": "turn out + 형용사/부사 = 결과가 ~로 나오다. It turns out (that) 문장 = 알고 보니 ~다. better than.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "give in",
+   "ko": "(결국) 굴복하다, 못 이기고 들어주다",
+   "ex": "I finally gave in.",
+   "exko": "결국 내가 졌어요.",
+   "use": [
+    [
+     "Give in to pressure",
+     "압박에 굴복하다"
+    ],
+    [
+     "Don't give in.",
+     "굴복하지 마."
+    ]
+   ],
+   "mcq": [
+    "My nephew kept asking, so I gave in and bought him ice cream.",
+    "My nephew kept asking, so I gived in and bought him ice cream.",
+    "My nephew kept ask, so I gave in and bought him ice cream.",
+    "My nephew kept asking, so I gave in and buy him ice cream."
+   ],
+   "ans": 0,
+   "note": "give in = 버티다가 결국 들어주다 (give - gave). give in to N = ~에 굴복하다. give up(포기하다)과 달라요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "give up on",
+   "ko": "~에 대한 기대를 접다",
+   "ex": "Don't give up on me.",
+   "exko": "나 포기하지 마.",
+   "use": [
+    [
+     "Give up on a dream",
+     "꿈을 접다"
+    ],
+    [
+     "Give up on dating",
+     "연애를 포기하다"
+    ]
+   ],
+   "mcq": [
+    "I almost give up on acting, but I'm glad I didn't.",
+    "I almost gave up on acting, but I'm glad I didn't.",
+    "I almost gave up on act, but I'm glad I didn't.",
+    "I almost gave up acting on, but I'm glad I didn't."
+   ],
+   "ans": 1,
+   "note": "give up on N = ~가 잘될 거라는 기대를 버리다. give up on 사람 = ~를 포기하다. on 뒤에 명사나 ~ing.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "back out of",
+   "ko": "(하기로 한 것에서) 발을 빼다",
+   "ex": "He backed out of the deal.",
+   "exko": "그가 계약에서 발을 뺐어요.",
+   "use": [
+    [
+     "Back out of a deal",
+     "계약에서 발을 빼다"
+    ],
+    [
+     "Back out at the last minute",
+     "막판에 발을 빼다"
+    ]
+   ],
+   "mcq": [
+    "She backed out from of the trip at the last minute.",
+    "She backed out of the trip in the last minute at.",
+    "She back out of the trip at the last minute yesterday.",
+    "She backed out of the trip at the last minute."
+   ],
+   "ans": 3,
+   "note": "back out (of N) = 하기로 해 놓고 빠지다. back out of a deal/plan. at the last minute = 막판에.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "set up",
+   "ko": "준비하다, 설치하다, 소개해 주다",
+   "ex": "Can you help me set up?",
+   "exko": "준비하는 것 좀 도와줄래요?",
+   "use": [
+    [
+     "Set up a meeting",
+     "회의를 잡다"
+    ],
+    [
+     "Set me up with",
+     "나에게 ~를 소개해 주다"
+    ]
+   ],
+   "mcq": [
+    "My friend set me up with her coworker.",
+    "My friend setted me up with her coworker.",
+    "My friend set up me with her coworker.",
+    "My friend set me up to her coworker with."
+   ],
+   "ans": 0,
+   "note": "set up = 준비·설치하다, (회의를) 잡다. set 사람 up with 사람 = 소개팅을 주선하다. set - set, 대명사는 가운데.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "take over",
+   "ko": "넘겨받다, 장악하다",
+   "ex": "I'll take over from here.",
+   "exko": "여기서부터는 제가 맡을게요.",
+   "use": [
+    [
+     "Take over the business",
+     "사업을 넘겨받다"
+    ],
+    [
+     "Take over for me",
+     "나 대신 맡다"
+    ]
+   ],
+   "mcq": [
+    "Can you take over to me while I'm on break for?",
+    "Can you taking over for me while I'm on break?",
+    "Can you take over for me during I'm on break?",
+    "Can you take over for me while I'm on break?"
+   ],
+   "ans": 3,
+   "note": "take over = 넘겨받아 맡다. take over for 사람 = ~ 대신 맡다. while + 문장 (during + 명사).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "take on",
+   "ko": "(일·책임을) 맡다",
+   "ex": "I took on too much.",
+   "exko": "일을 너무 많이 맡았어요.",
+   "use": [
+    [
+     "Take on a new role",
+     "새 역할을 맡다"
+    ],
+    [
+     "Take on more work",
+     "일을 더 맡다"
+    ]
+   ],
+   "mcq": [
+    "I can't take on another project right now.",
+    "I can't take in on another project right now.",
+    "I can't taking on another project right now.",
+    "I can't take on another projects right now."
+   ],
+   "ans": 0,
+   "note": "take on N = 일·책임·역할을 맡다. take on too much = 감당 못 할 만큼 맡다. another + 단수 명사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "come up",
+   "ko": "(일이) 갑자기 생기다, (화제가) 나오다",
+   "ex": "Something came up.",
+   "exko": "일이 좀 생겼어요.",
+   "use": [
+    [
+     "Something came up at work.",
+     "회사에 일이 생겼어요."
+    ],
+    [
+     "It came up in conversation.",
+     "대화 중에 그 얘기가 나왔어요."
+    ]
+   ],
+   "mcq": [
+    "Sorry, something came up, and I can't make tonight it.",
+    "Sorry, something came up, and I can't made it tonight.",
+    "Sorry, something came up, and I can't make it tonight.",
+    "Sorry, something come up, and I can't make it tonight."
+   ],
+   "ans": 2,
+   "note": "come up = 예상치 못한 일이 생기다. Something came up 은 약속을 취소할 때 쓰는 말. can't make it = 못 가요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "check in on",
+   "ko": "~가 괜찮은지 살펴보다",
+   "ex": "I'll check in on her.",
+   "exko": "그녀가 괜찮은지 볼게요.",
+   "use": [
+    [
+     "Check in on my parents",
+     "부모님 안부를 살피다"
+    ],
+    [
+     "Just checking in",
+     "그냥 안부 확인차"
+    ]
+   ],
+   "mcq": [
+    "I call to check in on my grandmother yesterday.",
+    "I called to check in on my grandmother.",
+    "I called to checking in on my grandmother.",
+    "I called to check in to my grandmother on."
+   ],
+   "ans": 1,
+   "note": "check in on 사람 = 잘 지내는지 들여다보다. Just checking in = 그냥 안부 물어보려고요. check in(체크인하다)과 구별.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "reach out",
+   "ko": "연락하다",
+   "ex": "Thanks for reaching out.",
+   "exko": "연락 주셔서 감사해요.",
+   "use": [
+    [
+     "Reach out to",
+     "~에게 연락하다"
+    ],
+    [
+     "Feel free to reach out.",
+     "편하게 연락 주세요."
+    ]
+   ],
+   "mcq": [
+    "Feel free reach out if you have any questions.",
+    "Feel free to reaching out if you have any questions.",
+    "Feel free to reach out if you will have any questions.",
+    "Feel free to reach out if you have any questions."
+   ],
+   "ans": 3,
+   "note": "reach out (to 사람) = 먼저 연락하다. 이메일에서 contact보다 부드러운 말. Feel free to V = 편하게 ~하세요.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "follow up on",
+   "ko": "~에 대해 후속 확인을 하다",
+   "ex": "I'm following up on my email.",
+   "exko": "보낸 메일 건으로 다시 연락드려요.",
+   "use": [
+    [
+     "Follow up on a request",
+     "요청 건을 다시 확인하다"
+    ],
+    [
+     "Follow up with her",
+     "그녀에게 다시 연락하다"
+    ]
+   ],
+   "mcq": [
+    "I'm just following up on the audition from last week.",
+    "I just following up on the audition from last week.",
+    "I'm just following up to the audition from last week on.",
+    "I'm just follow up on the audition from last week."
+   ],
+   "ans": 0,
+   "note": "follow up on N = 앞서 한 일에 대해 다시 확인·연락하다. follow up with 사람 = ~에게 다시 연락하다.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "get along with",
+   "ko": "~와 잘 지내다",
+   "ex": "I get along with everyone.",
+   "exko": "누구와도 잘 지내요.",
+   "use": [
+    [
+     "Get along with my roommate",
+     "룸메이트와 잘 지내다"
+    ],
+    [
+     "We get along well.",
+     "우리는 잘 지내요."
+    ]
+   ],
+   "mcq": [
+    "I get along really good with my castmates.",
+    "I get along really well to my castmates with.",
+    "I get along really well with my castmates.",
+    "I gets along really well with my castmates."
+   ],
+   "ans": 2,
+   "note": "get along with 사람 = ~와 사이좋게 지내다. get along well (good X). castmates = 같이 출연하는 배우들.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "talk out of",
+   "ko": "설득해서 ~을 못 하게 하다",
+   "ex": "She talked me out of it.",
+   "exko": "그녀가 말려서 안 했어요.",
+   "use": [
+    [
+     "Talk him out of quitting",
+     "그만두지 않게 설득하다"
+    ],
+    [
+     "Talk me out of it",
+     "나를 말리다"
+    ]
+   ],
+   "mcq": [
+    "My friends talk me out of texting my ex last night.",
+    "My friends talked me out of texting my ex.",
+    "My friends talked me out of text my ex.",
+    "My friends talked out me of texting my ex."
+   ],
+   "ans": 1,
+   "note": "talk 사람 out of N/~ing = 설득해서 ~을 안 하게 하다 ↔ talk 사람 into ~ing. 대명사는 가운데.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "stand out",
+   "ko": "눈에 띄다, 두드러지다",
+   "ex": "You really stand out.",
+   "exko": "정말 눈에 띄어요.",
+   "use": [
+    [
+     "Stand out from the crowd",
+     "남들보다 돋보이다"
+    ],
+    [
+     "Stand out in an audition",
+     "오디션에서 눈에 띄다"
+    ]
+   ],
+   "mcq": [
+    "Her performance really stood out from the rest.",
+    "Her performance really stand out from the rest yesterday.",
+    "Her performance really stood out to the rest from.",
+    "Her performance really standed out from the rest."
+   ],
+   "ans": 0,
+   "note": "stand out = 돋보이다 (stand - stood). stand out from N = ~ 사이에서 두드러지다. outstanding = 뛰어난.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "iron out",
+   "ko": "(문제를) 해결하다, 다듬다",
+   "ex": "We need to iron out the details.",
+   "exko": "세부 사항을 정리해야 해요.",
+   "use": [
+    [
+     "Iron out the details",
+     "세부 사항을 조율하다"
+    ],
+    [
+     "Iron out a problem",
+     "문제를 해결하다"
+    ]
+   ],
+   "mcq": [
+    "We still need iron out a few details in the contract.",
+    "We still need to ironing out a few details in the contract.",
+    "We still need to iron out a few details in the contract.",
+    "We still need to iron out a few detail in the contract."
+   ],
+   "ans": 2,
+   "note": "iron out = 다림질로 주름을 펴듯 자잘한 문제·차이를 풀다. iron out the details/kinks. a few + 복수 명사.",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "get through",
+   "ko": "(힘든 일을) 견뎌 내다, 끝내다",
+   "ex": "We'll get through this.",
+   "exko": "우리 이거 이겨 낼 거야.",
+   "use": [
+    [
+     "Get through the day",
+     "하루를 버티다"
+    ],
+    [
+     "Get through a tough time",
+     "힘든 시기를 견디다"
+    ]
+   ],
+   "mcq": [
+    "I don't know how I got through to last week by.",
+    "I don't know how did I get through last week.",
+    "I don't know how I got through last week.",
+    "I don't know how I get through last week."
+   ],
+   "ans": 2,
+   "note": "get through N = 힘든 일·시간을 견뎌 내다 (get - got). 간접의문문은 how I got (how did I get X).",
+   "wk": "2026-W51"
+  },
+  {
+   "w": "let go of",
+   "ko": "놓다, 떨쳐 내다",
+   "ex": "Let go of my hand.",
+   "exko": "내 손 놔.",
+   "use": [
+    [
+     "Let go of the past",
+     "과거를 떨쳐 내다"
+    ],
+    [
+     "Let it go",
+     "그냥 잊어버려"
+    ]
+   ],
+   "mcq": [
+    "It took me a long time to let go of that mistake.",
+    "It taked me a long time to let go of that mistake.",
+    "It took me a long time let go of that mistake.",
+    "It took me a long time to letting go of that mistake."
+   ],
+   "ans": 0,
+   "note": "let go of N = 붙잡고 있던 것을 놓다, 마음에서 내려놓다. Let it go = 그냥 잊어. It took me 시간 to V.",
+   "wk": "2026-W51"
   }
  ]
 }
