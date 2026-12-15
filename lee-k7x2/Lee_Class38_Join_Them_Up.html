@@ -1,0 +1,255 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lee · Class 38 · Join Them Up</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html,body{margin:0}
+body{background:#0B1730;color:#F4EFE3;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;padding:18px 32px 32px}
+button{font:inherit;cursor:pointer}textarea{font:inherit}
+.brand{font-size:11px;letter-spacing:3px;color:#C9A432;font-weight:700}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.title{font-family:Georgia,serif;font-size:28px;font-weight:700;margin-top:2px}
+.scorebox{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.stat{display:flex;flex-direction:column;align-items:flex-end}
+.stat span{font-size:11px;letter-spacing:2px;color:#9AA6BF;font-weight:700}
+.stat .big{font-family:Georgia,serif;font-size:34px;font-weight:700;color:#E4C05C;line-height:1.05}
+.stat .big small{font-size:16px;color:#9AA6BF;font-weight:400}
+.btn{height:38px;padding:0 16px;border-radius:10px;border:1px solid #2C426B;background:#14254A;color:#F4EFE3;font-weight:700;font-size:14px}
+.btn.gold{background:#C9A432;color:#0B1730;border-color:#C9A432}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tab{min-width:40px;padding:7px 12px;border-radius:20px;border:1px solid #2C426B;background:transparent;font-size:14px;color:#9AA6BF;font-weight:700}
+.tab.on{background:#C9A432;color:#0B1730;border-color:#C9A432}
+.tab.done{color:#6FD3C4;border-color:#2f6f68}.tab.on.done{color:#0B1730}
+.tab.tb{border-style:dashed}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;margin-top:12px}
+@media (max-width:1100px){.wrap{grid-template-columns:1fr}}
+.pat{background:#14254A;border:1px solid #2C426B;border-left:5px solid #C9A432;border-radius:14px;padding:14px 22px;margin-bottom:12px}
+.pat .l{font-size:11px;letter-spacing:3px;color:#C9A432;font-weight:700}
+.pat .p{font-family:Georgia,serif;font-size:38px;font-weight:700;color:#E4C05C;line-height:1.25;margin:2px 0}
+.pat .k{color:#9AA6BF;font-size:16px}
+.pat .ex{margin-top:10px;padding-top:10px;border-top:1px dashed #2C426B;font-size:19px}
+.pat .ex i{font-style:normal;font-size:11px;letter-spacing:3px;color:#9AA6BF;font-weight:700;margin-right:10px}
+u.mw{text-decoration:underline;text-decoration-color:#C9A432;text-decoration-thickness:3px;text-underline-offset:4px;font-weight:700}
+.how{font-size:14px;color:#9AA6BF;margin:2px 0 10px}
+.how b{color:#E4C05C;font-weight:700}
+.card{background:#101F3F;border:1px solid #2C426B;border-radius:14px;padding:12px 14px 12px;margin-bottom:12px}
+.card .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.num{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:20px;font-weight:700;color:#0B1730;background:#E4C05C;border-radius:9px;flex:none}
+.tag{font-size:11px;letter-spacing:2.5px;font-weight:700;padding:4px 10px;border-radius:12px;border:1px solid}
+.tag.join{color:#6FD3C4;border-color:#2f6f68}.tag.new{color:#E4C05C;border-color:#6b5a22}
+.q{font-size:20px;font-weight:500;line-height:1.4;flex:1;min-width:260px}
+.blocks{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px 44px}
+.block{background:#F7F2E7;color:#1B2A47;border-radius:10px;padding:7px 12px;font-size:17px;font-weight:500}
+.block::before{content:"▣ ";color:#C9A432}
+.plus{color:#9AA6BF;font-size:20px;align-self:center}
+.inrow{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;margin-top:10px}
+.inrow textarea{width:100%;min-height:78px;resize:vertical;background:#F7F2E7;color:#1B2A47;border:0;border-radius:12px;padding:12px 14px;font-size:19px;line-height:1.45}
+.inrow textarea:focus{outline:3px solid #C9A432}
+.star{border-radius:12px;border:1px solid #2C426B;background:#14254A;color:#56657F;font-size:34px;line-height:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.star small{font-size:10.5px;letter-spacing:1px;color:#9AA6BF;font-weight:700}
+.star.on{background:#E4C05C;color:#0B1730;border-color:#E4C05C}.star.on small{color:#0B1730}
+.meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;min-height:26px}
+.wc{font-family:Georgia,serif;font-size:18px;font-weight:700;color:#E4C05C;margin-right:6px}
+.wc small{font-family:"Noto Sans KR",sans-serif;font-size:12px;color:#9AA6BF;font-weight:500}
+.hit{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:12px;background:#C9A432;color:#0B1730}
+.hit.glue{background:#6FD3C4}
+.miss{font-size:12.5px;color:#56657F}
+.clean{margin-top:8px}
+.clean textarea{width:100%;min-height:40px;resize:vertical;background:transparent;color:#F4EFE3;border:1px dashed #2C426B;border-radius:10px;padding:8px 12px;font-size:16px;line-height:1.4}
+.clean textarea::placeholder{color:#56657F}
+.clean textarea:focus{outline:2px solid #6FD3C4}
+.nav{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:6px}
+.side{display:flex;flex-direction:column;gap:12px}
+.panel{background:#101F3F;border:1px solid #2C426B;border-radius:14px;padding:12px 14px}
+.panel h3{margin:0 0 8px;font-size:11px;letter-spacing:3px;color:#C9A432}
+.panel .sub{font-size:12px;color:#9AA6BF;margin:-4px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13.5px;padding:4px 10px;border-radius:12px;border:1px solid #2C426B;color:#C9D1E3;line-height:1.35}
+.chip.lit{background:#C9A432;color:#0B1730;border-color:#C9A432;font-weight:700}
+.sent{font-size:14.5px;line-height:1.45;padding:5px 0;border-bottom:1px dashed #22365C;color:#E8E2D3}
+.sent:last-child{border-bottom:0}
+.legend{font-size:12px;color:#9AA6BF}
+.best{display:none}
+.best h2{font-family:Georgia,serif;font-size:34px;margin:14px 0 4px}
+.picked{display:flex;flex-direction:column;gap:10px;margin:12px 0 18px}
+.pk{background:#F7F2E7;color:#1B2A47;border-radius:14px;padding:14px 18px;font-size:22px;line-height:1.45;font-weight:500;border-left:8px solid #C9A432}
+.pk small{display:block;font-size:12px;color:#6b7a99;font-weight:700;letter-spacing:1px;margin-bottom:4px}
+.list .it{display:grid;grid-template-columns:90px minmax(0,1fr) 70px 86px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #22365C;font-size:15.5px}
+.list .it .w{font-family:Georgia,serif;color:#E4C05C;font-weight:700}
+.list .it button{height:32px;border-radius:9px;border:1px solid #2C426B;background:#14254A;color:#9AA6BF;font-weight:700;font-size:12.5px}
+.list .it button.on{background:#E4C05C;color:#0B1730;border-color:#E4C05C}
+.foot{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12.5px;color:#9AA6BF}
+</style></head><body>
+<div class="top">
+  <div><div class="brand">LEE · CLASS 38 · DO ENGLISH WITH BRIAN</div><div class="title">Join Them Up</div></div>
+  <div class="scorebox">
+    <div class="stat"><span>STARS</span><div class="big"><b id="st">0</b><small> / 30 · GOAL 20</small></div></div>
+    <div class="stat"><span>LONGEST</span><div class="big"><b id="lg">0</b><small> words</small></div></div>
+    <button class="btn gold" id="bSave">기록 저장</button>
+  </div>
+</div>
+<div class="tabs" id="tabs"></div>
+<div class="wrap">
+  <div>
+    <div id="game">
+      <div class="pat"><div class="l" id="rl"></div><div class="p" id="rp"></div><div class="k" id="rk"></div>
+        <div class="ex"><i>EXAMPLE</i><span id="rex"></span></div></div>
+      <div class="how">Lee: 연결 틀로 <b>한 문장</b>을 최대한 길게 말해요. 오른쪽 블록을 많이 붙일수록 좋아요. &nbsp;·&nbsp; Brian: 그대로 받아 적어요. &nbsp;·&nbsp; ★ = 15단어 이상 + 연결 틀 + 예전 틀 하나 이상</div>
+      <div id="cards"></div>
+      <div class="nav"><button class="btn" id="bClear">이 라운드 지우기</button><button class="btn" id="bPrev">← 이전</button><button class="btn gold" id="bNext">다음 →</button></div>
+    </div>
+    <div class="best" id="best">
+      <h2>Best 3</h2>
+      <div class="how">오늘 문장 중 Lee가 제일 마음에 드는 세 개를 골라요. 고른 문장은 위에 크게 떠요. 한 번씩 다시 읽어요.</div>
+      <div class="picked" id="picked"></div>
+      <div class="list" id="list"></div>
+      <div class="nav"><button class="btn" id="bBack">← 라운드로</button></div>
+    </div>
+  </div>
+  <div class="side">
+    <div class="panel"><h3>MY BLOCKS</h3><div class="sub">예전 수업 틀 · 문장에 들어가면 금색으로 켜져요</div><div class="chips" id="chips"></div></div>
+    <div class="panel"><h3>MY SENTENCES</h3><div class="sub">Class 37에서 Lee가 한 진짜 문장</div><div id="sents"></div></div>
+    <div class="panel legend"><u class="mw">금색 밑줄</u> = My Words (지난주 단어)</div>
+  </div>
+</div>
+<div class="foot"><span>적은 내용은 이 브라우저에 자동으로 남아요. 수업이 끝나면 <b style="color:#E4C05C">기록 저장</b>을 눌러 파일로 받아 Lee 폴더에 넣어 주세요.</span>
+  <button class="btn" id="bReset">전체 초기화</button></div>
+<script>
+const M=w=>'<u class="mw">'+w+'</u>';
+const R=[
+{p:"Even though ~, ~.",k:"~인데도 ~해요",ex:"Even though the client was angry, I stayed calm.",g:/\beven though\b/i,
+ q:[{t:"join",b:["I've never been married.","On a first date, I always pay for everything."]},
+    {t:"new",q:"It's really "+M("cold")+" these days. Do you still run outside?"},
+    {t:"new",q:"December is "+M("full")+" of year-end parties. Which one will you attend, busy or not?"}]},
+{p:"~ while ~.",k:"~하는 동안 / ~하면서",ex:"I check my email while I eat breakfast.",g:/\bwhile\b/i,
+ q:[{t:"join",b:["I couldn't take the subway when I was "+M("poor")+"."]},
+    {t:"new",q:"What do you do in the car while you're stuck in traffic "+M("early")+" in the morning?"},
+    {t:"new",q:"Singapore is "+M("hot")+" all year. What did you do there while you set up your company?"}]},
+{p:"~ so ~ that ~.",k:"너무 ~해서 ~했어요",ex:"The call was so long that I missed lunch.",g:/\bso\b(\s+[\w'’-]+){1,3}\s+that\b/i,
+ q:[{t:"join",b:["I get "+M("tired")+" when I drink a lot."]},
+    {t:"new",q:"Have you ever had food that was way too "+M("salty")+"? What happened?"},
+    {t:"new",q:"When was the last time you were really "+M("happy")+" at work? What happened?"}]},
+{p:"~ instead of ~ing.",k:"~하는 대신 ~해요",ex:"I take the stairs instead of taking the elevator.",g:/\binstead of\b/i,
+ q:[{t:"join",b:["I used to eat junk food, but now I try to eat "+M("healthy")+" food."]},
+    {t:"new",q:"On a "+M("dark")+" winter morning, do you run outside or on a treadmill?"},
+    {t:"new",q:"After a workout, when you're "+M("thirsty")+", what do you drink — water, a protein shake, or beer?"}]},
+{p:"Whenever ~, ~.",k:"~할 때마다 ~해요",ex:"Whenever I'm stressed, I lift weights.",g:/\bwhenever\b/i,
+ q:[{t:"join",b:["The last time I felt "+M("sad")+" was yesterday."]},
+    {t:"new",q:"When a "+M("new")+" person joins your company, what do you do on their first day?"},
+    {t:"new",q:"When you get home "+M("late")+", what's the first thing you do?"}]},
+{p:"~ not only ~ but also ~.",k:"~뿐만 아니라 ~도",ex:"My trainer is not only strong but also funny.",g:/\bnot only\b/i,
+ q:[{t:"join",b:["I get "+M("hungry")+" when I work out."]},
+    {t:"new",q:"Is a "+M("bright")+" person always a good CEO?"},
+    {t:"new",q:"What makes a good employee at Beam Monster? Is being "+M("quick")+" enough?"}]},
+{p:"By the time ~, ~.",k:"~할 때쯤엔 이미 ~",ex:"By the time I got home, everyone was asleep.",g:/\bby the time\b/i,
+ q:[{t:"join",b:["I'm planning to move my company next year."]},
+    {t:"new",q:"How "+M("old")+" will you be in 2035? What will Beam Monster be by then?"},
+    {t:"new",q:"On your busiest day this year, how many calls had you made by dinner?"}]},
+{p:"The more ~, the more ~.",k:"~할수록 더 ~",ex:"The more I run, the more I eat.",g:/\bthe (more|less|[a-z]+er)\b[^.!?]*\bthe (more|less|[a-z]+er)\b/i,
+ q:[{t:"join",b:["I'm planning to get more investment next year."]},
+    {t:"new",q:"Does spicy food get easier with practice?"},
+    {t:"new",q:"Does dating get easier or harder with age?"}]},
+{p:"As long as ~, ~.",k:"~하기만 하면 ~",ex:"As long as I sleep seven hours, I feel fine.",g:/\bas long as\b/i,
+ q:[{t:"join",b:["It's too "+M("dangerous")+" to eat pufferfish."]},
+    {t:"new",q:"Can you sleep anywhere? Does the bed have to be "+M("soft")+"?"},
+    {t:"new",q:"What's your rule for a good weekend?"}]},
+{p:"No matter how ~, ~.",k:"아무리 ~해도 ~",ex:"No matter how busy I am, I stretch every morning.",g:/\bno matter how\b/i,
+ q:[{t:"join",b:["On a first date, I never order spicy food."]},
+    {t:"new",q:"Is there one thing you never skip, even in your busiest week?"},
+    {t:"new",q:"How much can you drink before you stop? Is there a line you never cross?"}]}
+];
+const B=[
+["I've never ~",/\bI(['’]ve| have) never\b/i],
+["I used to ~, but now I ~",/\bused to\b/i],
+["I get ~ when ~",/\bget(s)? [\w'’-]+( [\w'’-]+)? when\b/i],
+["It's too ~ to ~",/\btoo [\w'’-]+( [\w'’-]+)? to\b/i],
+["I can ~ in ~",/\bcan\b[^.!?]*\bin (a |an |one |two |three |four |five |six |seven |eight |nine |ten |\d)/i],
+["Last year, I ~ for the first time",/\bfor the first time\b/i],
+["On a first date, I always ~ / I never ~",/\bon (a|the|my) first date\b/i],
+["The last time I ~ was ~",/\bthe last time\b/i],
+["I ~ every ~, even when I'm ~",/\beven when\b/i],
+["I couldn't ~ when I was ~",/\bcould(n['’]t| not)\b[^.!?]*\bwhen I was\b/i],
+["I'm planning to ~ next year",/\bplanning to\b/i],
+["My ~ is ~er than ~",/\b([a-z]+er|more [a-z]+) than\b/i],
+["~ because ~",/\bbecause\b/i],
+["~, so ~",/(,\s*so\b)|(\bso (I|we|my|he|she|it|they|the)\b)/i],
+["~, but ~",/\bbut\b/i],
+["~ when ~",/\bwhen\b/i],
+["The best part was ~",/\bthe best part\b/i],
+["I'm trying to ~",/\btrying to\b/i],
+["That's why ~",/\bthat['’]?s why\b/i],
+["The reason I ~ is ~",/\bthe reason\b/i],
+["What I ~ is ~",/\bwhat I [a-z]+ (is|was)\b/i],
+["~, which ~",/,\s*which\b/i],
+["a person who / a place where / a day when",/\b(person who|place where|day when)\b/i],
+["It makes me feel ~",/\bmakes? (me|you|us|him|her) feel\b/i],
+["If I ~, I get ~",/\bif\b/i]
+];
+const SENTS=["I've never been married.","I used to eat junk food, but now I try to eat "+M("healthy")+" food.","I get "+M("tired")+" when I drink a lot.","I get "+M("hungry")+" when I work out.","It's too "+M("dangerous")+" to eat pufferfish.","I can't finish this project in two days.","On a first date, I always pay for everything.","On a first date, I never order spicy food.","The last time I felt "+M("sad")+" was yesterday.","I stretch every morning, even when I feel great.","I couldn't take the subway when I was "+M("poor")+".","I'm planning to move my company next year.","I'm planning to get more investment next year."];
+const KEY="lee_c38_v1";
+function blank(){return {cur:0,r:R.map(()=>({t:["","",""],c:["","",""],m:[0,0,0]})),best:[]};}
+let S=null;try{S=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
+if(!S||!S.r||S.r.length!==R.length)S=blank();
+if(!S.best)S.best=[];
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const $=id=>document.getElementById(id);
+function esc(s){return String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));}
+function plain(h){return h.replace(/<[^>]+>/g,"");}
+function words(t){const m=t.trim().match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g);return m?m.length:0;}
+function hits(t){return B.filter(b=>b[1].test(t)).map(b=>b[0]);}
+function glue(i,t){return R[i].g.test(t);}
+function autoStar(i,k){const t=S.r[i].t[k];return words(t)>=15&&glue(i,t)&&hits(t).length>0;}
+function starred(i,k){const m=S.r[i].m[k];return m===1||(m===0&&autoStar(i,k));}
+function totals(){let s=0,lg=0;S.r.forEach((x,i)=>x.t.forEach((t,k)=>{if(starred(i,k))s++;lg=Math.max(lg,words(t));}));$("st").textContent=s;$("lg").textContent=lg;}
+function roundDone(i){return S.r[i].t.every(t=>t.trim());}
+function tabs(bestOn){const t=$("tabs");t.innerHTML="";
+  R.forEach((r,i)=>{const b=document.createElement("button");b.className="tab"+(!bestOn&&i===S.cur?" on":"")+(roundDone(i)?" done":"");b.textContent=i+1;b.title=r.p;b.onclick=()=>{S.cur=i;save();show();};t.appendChild(b);});
+  const b=document.createElement("button");b.className="tab tb"+(bestOn?" on":"");b.textContent="BEST 3";b.onclick=best;t.appendChild(b);}
+function lightChips(){const all=S.r[S.cur].t.join(" \n ");const on=new Set(hits(all));
+  $("chips").innerHTML=B.map(b=>'<span class="chip'+(on.has(b[0])?" lit":"")+'">'+esc(b[0])+"</span>").join("");}
+function metaHTML(i,k){const t=S.r[i].t[k];if(!t.trim())return '<span class="miss">Brian이 받아 적으면 단어 수와 쓴 틀이 여기 떠요.</span>';
+  let h='<span class="wc">'+words(t)+' <small>words</small></span>';
+  h+=glue(i,t)?'<span class="hit glue">'+esc(R[i].p)+"</span>":'<span class="miss">연결 틀 아직</span>';
+  h+=hits(t).map(x=>'<span class="hit">'+esc(x)+"</span>").join("");return h;}
+function show(){$("game").style.display="block";$("best").style.display="none";
+  const i=S.cur,r=R[i],x=S.r[i];
+  $("rl").textContent="ROUND "+(i+1)+" OF "+R.length;$("rp").textContent=r.p;$("rk").textContent=r.k;$("rex").textContent=r.ex;
+  const box=$("cards");box.innerHTML="";
+  r.q.forEach((q,k)=>{const c=document.createElement("div");c.className="card";
+    let head='<div class="head"><div class="num">'+(k+1)+'</div>';
+    if(q.t==="join"){head+='<span class="tag join">JOIN</span><div class="q">이 블록에서 시작해서 이어 붙여요. 더 붙일수록 좋아요.</div></div>';
+      head+='<div class="blocks">'+q.b.map((b,j)=>(j?'<span class="plus">+</span>':"")+'<span class="block">'+b+"</span>").join("")+"</div>";}
+    else{head+='<span class="tag new">NEW STORY</span><div class="q">'+q.q+"</div></div>";}
+    c.innerHTML=head+'<div class="inrow"><textarea placeholder="Lee의 문장을 그대로 적어요"></textarea><button class="star"><span>★</span><small>STAR</small></button></div><div class="meta"></div><div class="clean"><textarea placeholder="CLEAN VERSION (필요할 때만)"></textarea></div>';
+    const ta=c.querySelector(".inrow textarea"),cl=c.querySelector(".clean textarea"),st=c.querySelector(".star"),mt=c.querySelector(".meta");
+    ta.value=x.t[k];cl.value=x.c[k];
+    const paint=()=>{mt.innerHTML=metaHTML(i,k);st.classList.toggle("on",starred(i,k));st.querySelector("small").textContent=x.m[k]===0?"AUTO":"BRIAN";};
+    ta.oninput=()=>{x.t[k]=ta.value;save();paint();lightChips();totals();tabs(false);};
+    cl.oninput=()=>{x.c[k]=cl.value;save();};
+    st.onclick=()=>{const on=starred(i,k);x.m[k]=on?-1:1;if(x.m[k]===1&&autoStar(i,k))x.m[k]=0;if(x.m[k]===-1&&!autoStar(i,k))x.m[k]=0;save();paint();totals();};
+    paint();box.appendChild(c);});
+  lightChips();totals();tabs(false);}
+function allItems(){const a=[];S.r.forEach((x,i)=>x.t.forEach((t,k)=>{if(t.trim())a.push({i,k,t,c:x.c[k],w:words(t)});}));return a;}
+function best(){$("game").style.display="none";$("best").style.display="block";tabs(true);totals();
+  const a=allItems(),key=o=>o.i+"-"+o.k;
+  S.best=S.best.filter(id=>a.some(o=>key(o)===id));
+  $("picked").innerHTML=S.best.length?S.best.map((id,n)=>{const o=a.find(z=>key(z)===id);return '<div class="pk"><small>BEST '+(n+1)+" · ROUND "+(o.i+1)+" · "+esc(R[o.i].p)+" · "+o.w+" words</small>"+esc(o.c.trim()||o.t)+"</div>";}).join(""):'<div class="how">아래에서 PICK을 눌러 골라요.</div>';
+  $("list").innerHTML=a.map(o=>'<div class="it"><div style="color:#9AA6BF;font-size:12.5px;font-weight:700">R'+(o.i+1)+" · "+(o.k+1)+"</div><div>"+esc(o.t)+'</div><div class="w">'+o.w+'</div><button data-id="'+key(o)+'" class="'+(S.best.includes(key(o))?"on":"")+'">'+(S.best.includes(key(o))?"PICKED":"PICK")+"</button></div>").join("")||'<div class="how">아직 적은 문장이 없어요.</div>';
+  $("list").querySelectorAll("button").forEach(b=>b.onclick=()=>{const id=b.dataset.id;if(S.best.includes(id))S.best=S.best.filter(z=>z!==id);else{if(S.best.length>=3)S.best.shift();S.best.push(id);}save();best();});}
+function exportTxt(){totals();const d=new Date(),pad=n=>String(n).padStart(2,"0"),ds=d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+  let o="Lee · Class 38 · Join Them Up\r\n저장: "+ds+" "+pad(d.getHours())+":"+pad(d.getMinutes())+"\r\nSTARS: "+$("st").textContent+" / 30 (goal 20) · LONGEST: "+$("lg").textContent+" words\r\n";
+  R.forEach((r,i)=>{const x=S.r[i];if(!x.t.some(t=>t.trim()))return;
+    o+="\r\n[Round "+(i+1)+"] "+r.p+"  ("+r.k+")\r\n";
+    r.q.forEach((q,k)=>{const t=x.t[k];if(!t.trim())return;
+      o+="  "+(k+1)+". "+(q.t==="join"?"JOIN: "+q.b.map(plain).join(" + "):"NEW: "+plain(q.q))+"\r\n";
+      o+="     LEE: "+t.trim()+"\r\n";
+      if(x.c[k].trim())o+="     CLEAN: "+x.c[k].trim()+"\r\n";
+      o+="     "+words(t)+" words"+(starred(i,k)?" · ★":"")+(hits(t).length?" · blocks: "+hits(t).join(" | "):"")+"\r\n";});});
+  if(S.best.length){o+="\r\n[BEST 3]\r\n";const a=allItems();S.best.forEach((id,n)=>{const z=a.find(v=>(v.i+"-"+v.k)===id);if(z)o+="  "+(n+1)+". "+(z.c.trim()||z.t.trim())+"\r\n";});}
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+o],{type:"text/plain;charset=utf-8"}));a.download="Lee_Class38_Record_"+ds+".txt";document.body.appendChild(a);a.click();a.remove();}
+$("sents").innerHTML=SENTS.map(s=>'<div class="sent">'+s+"</div>").join("");
+$("bNext").onclick=()=>{if(S.cur<R.length-1){S.cur++;save();show();window.scrollTo(0,0);}else best();};
+$("bPrev").onclick=()=>{if(S.cur>0){S.cur--;save();show();window.scrollTo(0,0);}};
+$("bBack").onclick=show;$("bSave").onclick=exportTxt;
+$("bClear").onclick=()=>{const x=S.r[S.cur];if(x.t.some(t=>t.trim())&&!window.__c){window.__c=1;$("bClear").textContent="한 번 더 누르면 지워져요";setTimeout(()=>{window.__c=0;$("bClear").textContent="이 라운드 지우기";},2500);return;}
+  window.__c=0;$("bClear").textContent="이 라운드 지우기";S.r[S.cur]={t:["","",""],c:["","",""],m:[0,0,0]};save();show();};
+$("bReset").onclick=()=>{if(!window.__r){window.__r=1;$("bReset").textContent="한 번 더 누르면 전부 지워져요";setTimeout(()=>{window.__r=0;$("bReset").textContent="전체 초기화";},2500);return;}
+  window.__r=0;$("bReset").textContent="전체 초기화";S=blank();save();show();};
+show();
+</script></body></html>

@@ -1,0 +1,141 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lee · Class 39 · How Was It, Really?</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html,body{margin:0}
+body{background:#0B1730;color:#F4EFE3;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;padding:18px 32px 32px}
+button{font:inherit;cursor:pointer}textarea{font:inherit}
+.brand{font-size:11px;letter-spacing:3px;color:#C9A432;font-weight:700}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.title{font-family:Georgia,serif;font-size:28px;font-weight:700;margin-top:2px}
+.btn{height:38px;padding:0 16px;border-radius:10px;border:1px solid #2C426B;background:#14254A;color:#F4EFE3;font-weight:700;font-size:14px}
+.btn.gold{background:#C9A432;color:#0B1730;border-color:#C9A432}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tab{min-width:40px;padding:7px 12px;border-radius:20px;border:1px solid #2C426B;background:transparent;font-size:14px;color:#9AA6BF;font-weight:700}
+.tab.on{background:#C9A432;color:#0B1730;border-color:#C9A432}
+.tab.done{color:#6FD3C4;border-color:#2f6f68}.tab.on.done{color:#0B1730}
+.tab.qt{border-style:dashed}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:20px;margin-top:12px}
+@media (max-width:1100px){.wrap{grid-template-columns:1fr}}
+.pat{background:#14254A;border:1px solid #2C426B;border-left:5px solid #C9A432;border-radius:14px;padding:14px 22px}
+.pat .l{font-size:11px;letter-spacing:3px;color:#C9A432;font-weight:700}
+.pat .p{font-family:Georgia,serif;font-size:38px;font-weight:700;color:#E4C05C;line-height:1.25;margin:2px 0}
+.pat .k{color:#9AA6BF;font-size:16px}
+.pat .ex{margin-top:10px;padding-top:10px;border-top:1px dashed #2C426B;font-size:19px}
+.pat .ex i{font-style:normal;font-size:11px;letter-spacing:3px;color:#9AA6BF;font-weight:700;margin-right:10px}
+.pat .mix{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pat .mix span{font-family:Georgia,serif;font-size:18px;font-weight:700;color:#E4C05C;border:1px solid #2C426B;border-radius:10px;padding:5px 12px;background:#0F1F3E}
+.adj{color:#E4C05C;font-weight:700}
+.how{font-size:14px;color:#9AA6BF;margin:12px 0 8px}
+.row{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;margin-bottom:12px}
+.n{display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:26px;font-weight:700;color:#0B1730;background:#E4C05C;border-radius:12px}
+.q{font-size:18px;margin:2px 0 6px;line-height:1.4}
+.q b{font-size:11px;letter-spacing:2px;color:#C9A432;margin-right:8px}
+u.mw{text-decoration:underline;text-decoration-color:#C9A432;text-decoration-thickness:3px;text-underline-offset:4px}
+.row textarea{width:100%;min-height:64px;resize:vertical;background:#F7F2E7;color:#1B2A47;border:0;border-radius:12px;padding:12px 14px;font-size:19px;line-height:1.4;display:block}
+.row textarea::placeholder{color:#A6A08F}
+.row textarea:focus{outline:3px solid #C9A432}
+.nav{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:6px}
+.side{background:#14254A;border:1px solid #2C426B;border-radius:14px;padding:14px 16px;align-self:start}
+.side h4{margin:0 0 6px;font-size:11px;letter-spacing:3px;color:#C9A432}
+.side .sub{font-size:12px;color:#9AA6BF;margin-bottom:8px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.pill{border:1.5px solid #C9A432;border-radius:16px;padding:3px 11px;font-size:15px}
+.pill small{color:#9AA6BF;font-size:12px;margin-left:5px}
+.pill.new{border-color:#6FD3C4}
+.pill.deg{border-color:#2C426B;background:#0F1F3E}
+.foot{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12.5px;color:#9AA6BF}
+</style></head><body>
+<div class="top">
+  <div><div class="brand">LEE · CLASS 39 · DO ENGLISH WITH BRIAN</div><div class="title">How Was It, Really?</div></div>
+  <button class="btn gold" id="bSave">기록 저장</button>
+</div>
+<div class="tabs" id="tabs"></div>
+<div class="wrap">
+  <div>
+    <div class="pat" id="pat"></div>
+    <div class="how">Lee: Brian 질문에 이 틀로 답해요. 형용사가 막히면 오른쪽 단어장에서 골라요. &nbsp;·&nbsp; Brian: 그대로 받아 적고, 틀린 자리는 바로 고쳐요.</div>
+    <div id="rows"></div>
+    <div class="nav"><button class="btn" id="bClear">이 라운드 지우기</button><button class="btn" id="bPrev">← 이전</button><button class="btn gold" id="bNext">다음 →</button></div>
+  </div>
+  <div class="side" id="side"></div>
+</div>
+<div class="foot"><span><u class="mw">금색 밑줄</u> = My Words (지난주 단어) &nbsp;·&nbsp; 적은 내용은 이 브라우저에 자동으로 남아요. 수업이 끝나면 <b style="color:#E4C05C">기록 저장</b>을 눌러 파일로 받아 Lee 폴더에 넣어 주세요.</span>
+  <button class="btn" id="bReset">전체 초기화</button></div>
+<script>
+const M=w=>'<u class="mw">'+w+'</u>';
+const A=w=>'<span class="adj">'+w+'</span>';
+const KNOWN=["new","old","soft","salty","healthy","dark","bright","cold","quick","dangerous"];
+const DEG=[["pretty","꽤"],["really","정말"],["a bit","좀"],["way too","너무"]];
+const R=[
+{l:"보기 vs 실제",p:"It looked ~, but it was ~.",k:"보기엔 ~했는데, 실제로는 ~했어요",ex:"The new gym looked "+A("nice")+", but it was really "+A("crowded")+".",
+ q:["Your trainer, on the very first day. What did you "+M("think")+" of him?","Did you ever "+M("travel")+" somewhere that was different from the photos?","What about food? Did you ever "+M("find")+" a dish that surprised you?"],
+ w:[["scary","무서운"],["crowded","붐비는"],["cozy","아늑한"],["greasy","느끼한"],["tiny","아주 작은"]]},
+{l:"제일",p:"It's the most ~ ~ I've ever ~.",k:"지금까지 ~한 것 중에 제일 ~해요",ex:"It's the most "+A("expensive")+" watch I've ever bought.",
+ q:["What's the most expensive thing you've ever bought? Did you really "+M("need")+" it?","What's the best restaurant you "+M("know")+" in Seoul?","Who's the most interesting person who ever "+M("came")+" to your office?"],
+ w:[["expensive","비싼"],["boring","지루한"],["exciting","신나는"],["delicious","맛있는"],["comfortable","편한"]]},
+{l:"생각보다",p:"It's not as ~ as I thought.",k:"생각만큼 ~하진 않아요",ex:"Boxing is not as "+A("hard")+" as I thought.",
+ q:["Running a company — is it as hard as people "+M("say")+"?","Something you "+M("wanted")+" to try for a long time and finally did. How was it?","A famous restaurant people "+M("talk")+" about a lot. Was it really that good?"],
+ w:[["hard","힘든"],["simple","간단한"],["cheap","싼"],["serious","진지한"],["busy","바쁜"]]},
+{l:"충분히",p:"It's ~ enough to ~.",k:"~할 만큼 ~해요",ex:"My office is "+A("close")+" enough to walk to.",
+ q:["Where do you "+M("live")+"? Is it close enough to walk to the office?","Is your English good enough to "+M("meet")+" a foreign client alone?","Is your gym close enough to "+M("go")+" to every morning?"],
+ w:[["close","가까운"],["strong","강한"],["big","큰"],["smart","똑똑한"],["ready","준비된"]]},
+{l:"사람 인상",p:"He seems ~. / She seems ~.",k:"(그 사람) ~해 보여요",ex:"My new designer seems "+A("shy")+", but she's really "+A("smart")+".",
+ q:["When you first "+M("saw")+" your newest employee, how did they seem?","A famous person you "+M("like")+". What kind of person does he or she seem to be?","Your neighbors — do you ever "+M("hear")+" them? What kind of people do they seem to be?"],
+ w:[["shy","수줍은"],["calm","차분한"],["friendly","친근한"],["honest","솔직한"],["nervous","긴장한"]]},
+{quick:[0,1,2,3,4],l:"섞어서",
+ q:["Tell me about the last movie you "+M("saw")+".","What app do you "+M("use")+" the most?","Who "+M("helped")+" you the most when you started your company?"]},
+{l:"기분",p:"I'm ~ about ~.",k:"~ 때문에 기대돼요 / 걱정돼요",ex:"I'm a little "+A("worried")+" about my knee.",
+ q:["Is there anything you "+M("want")+" to do before the year ends? Are you excited about it?","Anything you're worried about at work? Who do you "+M("talk")+" to about it?","Are you picky about anything — coffee, food, clothes? What do you "+M("look")+" for?"],
+ w:[["excited","신나는"],["worried","걱정되는"],["curious","궁금한"],["upset","속상한"],["picky","까다로운"]]},
+{l:"맛",p:"It tastes ~, but ~.",k:"맛은 ~한데 ~해요",ex:"It tastes a bit "+A("sweet")+", but it's really good.",
+ q:["A food you "+M("like")+" that most people don't. How does it taste?","Have you ever eaten something strange while "+M("traveling")+"?","After a workout, what do you "+M("need")+" to eat or drink? How does it taste?"],
+ w:[["sweet","단"],["spicy","매운"],["sour","신"],["bitter","쓴"],["fresh","신선한"]]},
+{l:"동시에",p:"It was ~ and ~ at the same time.",k:"~하면서 동시에 ~했어요",ex:"My first marathon was "+A("painful")+" and "+A("exciting")+" at the same time.",
+ q:[M("Think")+" back to the day you started Beam Monster. How was it?","Have you ever "+M("written")+" a long email in English? How was it?","Tell me about the first time you "+M("met")+" someone on a blind date."],
+ w:[["awkward","어색한"],["sore","뻐근한"],["proud","뿌듯한"],["relaxing","편안한"],["stressful","스트레스 받는"]]},
+{l:"좋은 의미로",p:"It was ~, in a good way.",k:"좋은 의미로 ~했어요",ex:"The workout was "+A("tiring")+", in a good way.",
+ q:["A trip that was tiring, but you "+M("know")+" it was worth it.","Was there a time you "+M("studied")+" really hard for something? How was it?","A loud place you enjoy — a bar, a concert, a stadium? Do you "+M("go")+" there often?"],
+ w:[["tiring","지치는"],["weird","이상한"],["intense","강렬한"],["messy","정신없는"],["loud","시끄러운"]]},
+{l:"찾는 사람",p:"I'm looking for someone ~.",k:"~한 사람을 찾고 있어요",ex:"I'm looking for someone "+A("honest")+" and "+A("careful")+".",
+ q:["Beam Monster is hiring. What does the new person "+M("need")+" to be good at?","What kind of person do you hope to "+M("meet")+" this year?","A personal trainer — what kind of person can "+M("help")+" you the most?"],
+ w:[["reliable","믿을 만한"],["patient","참을성 있는"],["kind","친절한"],["outgoing","활발한"],["careful","꼼꼼한"]]},
+{quick:[6,7,8,9,10],l:"섞어서",
+ q:["What do people usually "+M("say")+" about your company?","What's the best news you "+M("heard")+" this year?","Why do you "+M("study")+" English? What kind of English speaker do you hope to be?"]}
+];
+const KEY="lee_c39_v1";
+function blank(){return {cur:0,r:R.map(()=>["","",""])};}
+let S=null;try{S=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
+if(!S||!S.r||S.r.length!==R.length)S=blank();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const $=id=>document.getElementById(id);
+function plain(h){return h.replace(/<[^>]+>/g,"");}
+function label(i){return R[i].quick?"Q":String(R.slice(0,i+1).filter(x=>!x.quick).length);}
+function done(i){return S.r[i].every(t=>t.trim());}
+function tabs(){const t=$("tabs");t.innerHTML="";
+  R.forEach((r,i)=>{const b=document.createElement("button");b.className="tab"+(i===S.cur?" on":"")+(done(i)?" done":"")+(r.quick?" qt":"");b.textContent=label(i);b.title=r.quick?"섞어서":r.p;b.onclick=()=>{S.cur=i;save();show();};t.appendChild(b);});}
+function pills(a,c){return a.map(x=>Array.isArray(x)?'<span class="pill '+c+'">'+x[0]+'<small>'+x[1]+'</small></span>':'<span class="pill">'+x+'</span>').join("");}
+function show(){const i=S.cur,r=R[i];
+  if(r.quick){$("pat").innerHTML='<div class="l">QUICK · '+r.l+'</div><div class="p" style="font-family:Noto Sans KR,sans-serif;font-size:28px">'+(r.quick[0]===0?'1~5번':'6~10번')+' 틀 아무거나로 답해요</div><div class="mix">'+r.quick.map(j=>'<span>'+R[j].p+'</span>').join("")+'</div>';}
+  else{$("pat").innerHTML='<div class="l">ROUND '+label(i)+' · '+r.l+'</div><div class="p">'+r.p+'</div><div class="k">'+r.k+'</div><div class="ex"><i>EXAMPLE</i>'+r.ex+'</div>';}
+  const box=$("rows");box.innerHTML="";
+  r.q.forEach((q,k)=>{const d=document.createElement("div");d.className="row";
+    d.innerHTML='<div class="n">'+(k+1)+'</div><div><div class="q"><b>BRIAN</b>'+q+'</div><textarea placeholder="Lee의 답을 여기에 받아 적어요"></textarea></div>';
+    const ta=d.querySelector("textarea");ta.value=S.r[i][k];ta.oninput=()=>{S.r[i][k]=ta.value;save();tabs();};box.appendChild(d);});
+  let nw=r.quick?r.quick.flatMap(j=>R[j].w):r.w;
+  $("side").innerHTML='<h4>아는 말</h4><div class="sub">2주 전 My Words 단어</div><div class="pills">'+pills(KNOWN,"")+'</div>'+
+    '<h4>새 말</h4><div class="sub">'+(r.quick?"앞 라운드에서 본 단어":"이번 라운드에 처음 보는 단어")+'</div><div class="pills">'+pills(nw,"new")+'</div>'+
+    '<h4>정도 붙이기</h4><div class="pills">'+pills(DEG,"deg")+'</div>';
+  $("bNext").disabled=i===R.length-1;$("bPrev").disabled=i===0;tabs();}
+function exportTxt(){const d=new Date(),pad=n=>String(n).padStart(2,"0"),ds=d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+  let o="Lee · Class 39 · How Was It, Really?\r\n저장: "+ds+" "+pad(d.getHours())+":"+pad(d.getMinutes())+"\r\n";
+  R.forEach((r,i)=>{const x=S.r[i];if(!x.some(t=>t.trim()))return;
+    o+="\r\n["+(r.quick?"Quick":"Round "+label(i))+"] "+(r.quick?"섞어서":r.p+"  ("+r.k+")")+"\r\n";
+    r.q.forEach((q,k)=>{if(!x[k].trim())return;o+="  "+(k+1)+". BRIAN: "+plain(q)+"\r\n     LEE: "+x[k].trim()+"\r\n";});});
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+o],{type:"text/plain;charset=utf-8"}));a.download="Lee_Class39_Record_"+ds+".txt";document.body.appendChild(a);a.click();a.remove();}
+$("bNext").onclick=()=>{if(S.cur<R.length-1){S.cur++;save();show();window.scrollTo(0,0);}};
+$("bPrev").onclick=()=>{if(S.cur>0){S.cur--;save();show();window.scrollTo(0,0);}};
+$("bSave").onclick=exportTxt;
+$("bClear").onclick=()=>{if(S.r[S.cur].some(t=>t.trim())&&!window.__c){window.__c=1;$("bClear").textContent="한 번 더 누르면 지워져요";setTimeout(()=>{window.__c=0;$("bClear").textContent="이 라운드 지우기";},2500);return;}
+  window.__c=0;$("bClear").textContent="이 라운드 지우기";S.r[S.cur]=["","",""];save();show();};
+$("bReset").onclick=()=>{if(!window.__r){window.__r=1;$("bReset").textContent="한 번 더 누르면 전부 지워져요";setTimeout(()=>{window.__r=0;$("bReset").textContent="전체 초기화";},2500);return;}
+  window.__r=0;$("bReset").textContent="전체 초기화";S=blank();save();show();};
+show();
+</script></body></html>
