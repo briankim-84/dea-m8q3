@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read It Again · Olivia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1730;--card:#F4EFE4;--ink:#1B2A47;--gold:#C9A432;--note:#8A5A12;--mute:#AAB4CC}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);font-family:'Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:4px 16px 28px}
+.eyebrow{font-size:11px;letter-spacing:.28em;color:var(--gold);font-weight:700;margin-top:14px}
+h1{font-family:Georgia,'Gelasio',serif;font-size:30px;margin:4px 0 2px;color:#F4EFE4}
+.lead{font-size:13px;color:var(--mute);margin-bottom:14px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{flex:1;border:1.5px solid #33456B;background:transparent;color:var(--mute);border-radius:12px;padding:9px 6px 8px;font-family:Georgia,'Gelasio',serif;font-size:15px;line-height:1.2;cursor:pointer}
+.tabs button small{display:block;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:10.5px;margin-top:3px;opacity:.8}
+.tabs button.on{background:var(--gold);border-color:var(--gold);color:#0B1730;font-weight:700}
+.sheet{background:var(--card);border-radius:14px;padding:20px 26px 16px}
+.ahead{border-bottom:1px solid #D9D0BC;padding-bottom:12px;margin-bottom:6px}
+.ahead h2{font-family:Georgia,'Gelasio',serif;font-size:23px;margin:0 0 5px}
+.meta{font-size:12.5px;color:#6B6452;line-height:1.6}
+.meta a{color:var(--note);font-weight:700;text-decoration:none;white-space:nowrap}
+.bar{display:flex;gap:10px;align-items:center;margin:12px 0 2px;font-size:12px;color:#6B6452}
+.sw{border:1.5px solid var(--ink);color:var(--ink);border-radius:999px;padding:6px 15px;font-weight:700;background:transparent;white-space:nowrap;font-size:13px;font-family:inherit;cursor:pointer}
+.hide .sw{background:var(--ink);color:#F4EFE4}
+.n{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:700;display:block;margin:10px 0 -8px}
+.p{font-family:Georgia,'Gelasio',serif;font-size:19px;line-height:2.5;margin:0 0 8px}
+ruby{ruby-position:over;ruby-align:center;cursor:pointer;white-space:nowrap}
+ruby .w{border-bottom:2px dotted var(--gold)}
+rt{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:11.5px;color:var(--note);font-weight:500;white-space:nowrap;letter-spacing:0}
+rt svg{width:13px;height:11px;vertical-align:-1px;margin-right:2px}
+.hide rt{visibility:hidden}
+.hide ruby.show rt{visibility:visible}
+.hide ruby.show .w{background:#F0E2B0}
+.foot{display:flex;gap:10px;margin-top:18px}
+.foot a,.foot button{flex:1;text-align:center;text-decoration:none;border-radius:12px;padding:12px 8px;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer}
+.foot .o{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.foot .nx{background:var(--ink);color:#F4EFE4;border:1.5px solid var(--ink)}
+@media(max-width:600px){.wrap{padding:2px 12px 24px}h1{font-size:25px}.sheet{padding:16px 17px 14px}.ahead h2{font-size:20px}.p{font-size:18px;line-height:2.3}.bar{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">OLIVIA · READ IT AGAIN</div>
+  <h1>Read It Again</h1>
+  <div class="lead">수업에서 읽은 기사 세 편이에요. 뜻은 참고만 하세요.</div>
+  <div class="tabs" id="tabs"></div>
+  <div class="sheet" id="sheet">
+    <div class="ahead"><h2 id="ttl"></h2><div class="meta"><span id="src"></span> · 기사 내용을 짧게 다시 쓴 글이에요 · <a id="link1" target="_blank" rel="noopener" href="#">원문 보기 ↗</a></div></div>
+    <div class="bar"><button class="sw" id="sw" type="button">메모 가리기</button><span id="hint"></span></div>
+    <div id="body"></div>
+    <div class="foot"><a class="o" id="link2" target="_blank" rel="noopener" href="#">원문 읽기 ↗</a><button class="nx" id="next" type="button"></button></div>
+  </div>
+</div>
+<script>
+/* {영어|뜻} = 뜻 메모가 붙는 말 */
+var A=[
+ {id:"cop31",tab:"COP31",cls:"Class 12",title:"COP31: No Deal",src:"The National News Desk · Nov 22, 2026",
+  url:"https://thenationaldesk.com/news/americas-news-now/cop31-collapses-without-deal-as-nations-clash-over-fossil-fuels-and-climate-funding",
+  p:[
+  "COP31, this year's U.N. climate conference, ended on Sunday in Antalya, Türkiye, with no {overarching|전체를 아우르는} deal. {Negotiators|협상 대표들} could not agree on the words about fossil fuels, or on {climate funding|기후 대응 자금}.",
+  "The talks {ran into overtime|예정 시간을 넘겼다} and became the longest U.N. climate conference {on record|기록상}. Even so, the final {draft|초안} did not name coal, oil, or gas. The EU, Panama, the Marshall Islands, and others said it was too weak.",
+  "An early draft had asked the world to {transition away from|~에서 벗어나 옮겨 가다} fossil fuels right away. {Oil-producing countries|산유국들} were against it, so those words were taken out. Darragh O'Brien, the Irish minister who speaks for the EU on climate, said the EU could not support a deal that left fossil fuels out. The COP31 president, Murat Kurum, said there was no {consensus|의견 일치}.",
+  "Money was the other {sticking point|걸림돌}. The draft wanted to at least {triple|세 배로 늘리다} the money that helps countries {adapt to|~에 적응하다} a changing climate by 2035. But it gave no dollar amount and no {baseline|기준점} to measure from.",
+  "This kind of {breakdown|결렬} is rare. The last COP that ended without its main political agreement was Copenhagen in 2009. And the timing is bad: the world is expected to pass the 1.5°C {warming limit|온난화 한계선} of the Paris Agreement. The U.N. says today's policies point to about 2.8°C by 2100.",
+  "Not everything failed. Outside the main talks, more than 80 countries {backed|지지했다} a new target: by 2035, electricity should have a 35% {share|비중} of the world's energy use, according to a BBC report."
+  ]},
+ {id:"hunger",tab:"Hunger",cls:"Class 13",title:"Five Hunger Hotspots",src:"World Food Programme · Nov 27, 2026",
+  url:"https://www.wfp.org/stories/5-hunger-hotspots-world-cannot-afford-ignore-2027",
+  p:[
+  "Conflict, {displacement|(전쟁 등으로) 집을 떠남}, rising food prices, extreme weather, and {diminishing|줄어드는} {humanitarian|인도적인} funding are making hunger worse in some of the world's most {fragile|취약한} places.",
+  "A new {early-warning|조기 경보} report from WFP and FAO names 16 hunger hotspots. In these places, {acute food insecurity|극심한 식량 불안} is expected to {deteriorate|악화되다} between December 2026 and May 2027.",
+  "Five are of the highest concern: Sudan, South Sudan, Somalia, northern Nigeria, and Yemen. Hunger there is {persistent|계속되는}. All five have been on the list again and again since 2022. Aid has helped to {avert|막다, 피하다} the worst, but aid to these five countries fell 62 percent between 2022 and 2025.",
+  "Sudan comes first. Fighting pushes families from their homes, {disrupts|지장을 주다} markets, and {restricts|제한하다} the work of aid groups. About 19.5 million people are in {Crisis or worse|'위기' 단계 이상}. In two camps, {malnutrition|영양실조} has passed the {threshold|기준선} for {famine|기근}.",
+  "South Sudan has been at the highest level of concern in every report since 2022. {Renewed|다시 시작된} violence has forced about 484,000 people from their homes since January 2026. In Somalia, families were still recovering from earlier {droughts|가뭄} when new shocks arrived. About 5.3 million people there face Crisis or worse, and El Niño may bring floods.",
+  "In northern Nigeria, violence makes food harder to grow, move, sell, and buy. About 23.3 million people may face Crisis or worse in the {lean season|식량이 부족한 철} of June to August 2027. Yemen depends on food from abroad, so trouble for ships in the Red Sea pushes costs up.",
+  "WFP does more than hand out emergency food and cash. It also gives farmers seeds, tools, and {irrigation|물 대기(관개)}, and helps people who keep {livestock|가축} with feed and animal care. The goal is to protect {livelihoods|생계}, not only lives.",
+  "The report is a warning as much as a list. WFP calls its approach {anticipatory action|사전 대응}: help people get ready before a drought or flood {strikes|닥치다}. With FAO, it wants to protect 9 million people in 22 countries from El Niño. In late October, that plan still had a {funding gap|모자라는 자금} of 125 million dollars."
+  ]},
+ {id:"plastics",tab:"Plastics",cls:"Class 14",title:"Four Years, No Treaty",src:"AP · Dec 5, 2026",
+  url:"https://www.wsls.com/news/world/2026/12/04/plastics-treaty-chair-seeks-common-ground-as-countries-remain-divided-over-plastic-production-limits/",
+  p:[
+  "After four years of talks, the world still has no {landmark|역사적인} treaty to end plastic pollution. Countries have {clashed over|~을 두고 충돌했다} what the treaty should cover, and that is {stalling|지연시키는} the talks.",
+  "Julio Cordano, the chair of the U.N. committee that is writing the treaty, has written a new {roadmap|계획안(로드맵)}. It is a guide with options, and it is meant to end the {impasse|교착 상태}. Environmental groups are angry. They say it could {rule out|~을 배제하다} limits on how much plastic is made.",
+  "Production is the key {sticking point|걸림돌}. About 100 countries want the treaty to slow the {exponential|기하급수적인} growth of plastic production. The EU will not accept a treaty that covers only waste. The United States and oil producers such as Saudi Arabia are against any limit. The U.S. prefers {waste management|폐기물 관리} and reuse.",
+  "Critics did not hold back. One group said the guide reads like a {wish list|희망 사항 목록} from the U.S. and Saudi Arabia. Another said that taking out production limits ignores the science and what most countries want. Others want action on {toxic|독성 있는} chemicals and on {skyrocketing|치솟는} production.",
+  "The plastics industry sees it differently. An industry group called the guide a positive step. But it is against an option to {phase out|단계적으로 없애다} products with dangerous chemicals, and it warned that production limits could have {unintended consequences|의도하지 않은 결과} and raise costs.",
+  "Cordano {pushed back|반박했다}. He said the differences between countries are real but {solvable|풀 수 있는}, and he asked delegates to be flexible and {pragmatic|실용적인}. He also said the guide still has legal {obligations|의무} and a {financing mechanism|자금 지원 체계} for developing countries.",
+  "Waiting has a cost. The OECD says that if nothing changes, the {leakage|유출} of plastic into the environment will rise 50 percent by 2040.",
+  "It was supposed to be finished already. In March 2022, 175 nations agreed to write a {legally binding|법적 구속력이 있는} treaty by the end of 2024. The 2024 talks in South Korea {adjourned|회의를 멈췄다} with no deal, and so did the talks in Geneva in 2025. Talks are {set to resume|다시 시작될 예정인} in Nairobi in March. Cordano believes a {meaningful|의미 있는} treaty is still possible there."
+  ]}
+];
+var TAIL='<svg viewBox="0 0 13 11" aria-hidden="true"><path d="M1 10 C1 4 5 2 8 4 c2 2 0 4-2 3 c-2-1 0-5 6-6" fill="none" stroke="#C9A432" stroke-width="1.3" stroke-linecap="round"/></svg>';
+var cur=0,hidden=false;
+function $(i){return document.getElementById(i);}
+function mark(t){return t.replace(/\{([^|]+)\|([^}]+)\}([,.?!;:]?)/g,function(m,w,k,pt){return '<ruby><span class="w">'+w+'</span>'+pt+'<rt>'+TAIL+k+'</rt></ruby>';});}
+function setHide(h){hidden=h;$('sheet').classList.toggle('hide',h);$('sw').textContent=h?'메모 보기':'메모 가리기';
+  $('hint').textContent=h?'밑줄 친 말을 누르면 그 뜻만 보여요':'메모와 함께 한 번, 그다음 가리고 한 번';
+  if(!h){var s=document.querySelectorAll('ruby.show');for(var i=0;i<s.length;i++)s[i].classList.remove('show');}}
+function show(i,scroll){cur=i;var a=A[i];
+  var b=$('tabs').children;for(var j=0;j<b.length;j++)b[j].className=(j===i?'on':'');
+  $('ttl').textContent=a.title;$('src').textContent=a.src;$('link1').href=a.url;$('link2').href=a.url;
+  $('body').innerHTML=a.p.map(function(t,k){return '<span class="n">'+(k+1)+'</span><p class="p">'+mark(t)+'</p>';}).join('');
+  $('next').textContent=(i<A.length-1)?'다음 기사 →':'처음 기사로 →';
+  try{history.replaceState(null,'','#'+a.id);}catch(e){}
+  if(scroll){try{document.querySelector('.wrap').scrollIntoView();}catch(e){}}}
+$('tabs').innerHTML=A.map(function(a){return '<button type="button">'+a.tab+'<small>'+a.cls+'</small></button>';}).join('');
+Array.prototype.forEach.call($('tabs').children,function(b,i){b.onclick=function(){show(i,false);};});
+$('sw').onclick=function(){setHide(!hidden);};
+$('next').onclick=function(){show((cur+1)%A.length,true);};
+$('body').onclick=function(e){var r=e.target.closest?e.target.closest('ruby'):null;if(r&&hidden)r.classList.toggle('show');};
+var start=0,h=(location.hash||'').replace('#','');for(var i=0;i<A.length;i++)if(A[i].id===h)start=i;
+setHide(false);show(start,false);
+</script>
+</body>
+</html>

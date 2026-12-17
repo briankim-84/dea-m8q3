@@ -128,6 +128,11 @@
     <span class="tx"><span class="t">Class Notes</span><span class="d">내 수업 자료</span></span>
     <span class="go">보러가기→</span>
   </a>
+  <a class="todo" href="after.html">
+    <span class="chk"></span>
+    <span class="tx"><span class="t">After Class</span><span class="d">내 복습 자료</span></span>
+    <span class="go">보러가기→</span>
+  </a>
   <a class="todo" href="../level/">
     <span class="chk"></span>
     <span class="tx"><span class="t">내 단어 레벨</span><span class="d">지금 내가 아는 단어 수</span></span>
@@ -146,7 +151,7 @@
 })();
 </script>
 <script>
-/* Class Notes 새 자료 배지 */
+/* Class Notes / After Class 새 자료 배지 */
 (async function(){
   const FOLDER="olivia-h4t2";
   try{
@@ -154,14 +159,19 @@
     if(!r.ok) return;
     const files=(await r.json()).filter(x=>x.type==="file").map(x=>x.name);
     const notes=files.filter(f=>/\.pdf$/i.test(f)).sort();
-    const el=document.querySelector('a.todo[href="notes.html"]'); if(!el) return;
-    const key="dewb:seen:"+FOLDER+":notes", seen=localStorage.getItem(key);
-    if(seen===null){ try{localStorage.setItem(key,JSON.stringify(notes));}catch(e){} return; }
-    let old=[]; try{ old=JSON.parse(seen)||[]; }catch(e){}
-    if(notes.some(f=>!old.includes(f))){
-      el.classList.add("fresh2");
-      const t=el.querySelector(".t");
-      if(t && !el.querySelector(".badge")) t.insertAdjacentHTML("beforeend",' <span class="badge">NEW</span>');
+    const after=files.filter(f=>/\.html$/i.test(f)&&!/^(index|after|notes|viewer|interview|almostright)\.html$/i.test(f)).sort();
+    mark('a.todo[href="notes.html"]',"dewb:seen:"+FOLDER+":notes",notes);
+    mark('a.todo[href="after.html"]',"dewb:seen:"+FOLDER+":after",after);
+    function mark(sel,key,list){
+      const el=document.querySelector(sel); if(!el) return;
+      const seen=localStorage.getItem(key);
+      if(seen===null){ try{localStorage.setItem(key,JSON.stringify(list));}catch(e){} return; }
+      let old=[]; try{ old=JSON.parse(seen)||[]; }catch(e){}
+      if(list.some(f=>!old.includes(f))){
+        el.classList.add("fresh2");
+        const t=el.querySelector(".t");
+        if(t && !el.querySelector(".badge")) t.insertAdjacentHTML("beforeend",' <span class="badge">NEW</span>');
+      }
     }
   }catch(e){}
 })();
