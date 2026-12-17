@@ -90,6 +90,7 @@
   .trow{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;color:var(--navy);padding:8px 0;border-bottom:1px dashed var(--line);}
   .trow span{color:var(--mute);font-size:12px;flex:none;}
   .trow .ok{color:var(--ok);font-weight:700;} .trow .no{color:var(--no);font-weight:700;}
+  .trow .tnew{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.5px;border-radius:999px;padding:1px 7px;margin-left:5px;background:#FFF3C4;color:#5C4700;vertical-align:1px;}
   .tdraft{font-size:14.5px;line-height:1.55;color:var(--navy);font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:9px 11px;margin:4px 0 8px;white-space:pre-wrap;}
   .tdraft.wip{font-weight:400;color:var(--mute);border-style:dashed;}
   .tdraft i{display:block;font-style:normal;font-size:11.5px;color:var(--mute);font-weight:400;margin-top:3px;}
@@ -109,6 +110,7 @@ if(!/[?&]view=brian/.test(location.search)) document.write('<script src="../dewb
 const P=new URLSearchParams(location.search);
 const FOLDER=(P.get("s")||"").replace(/[^a-z0-9-]/g,"");
 const TEACHER=P.get("view")==="brian";
+const SINCE=+P.get("since")||0;      /* 진도 체크에서 넘어올 때: 이 시각 뒤에 적거나 녹음한 날에 NEW 표시 */
 const KEY="dewb:eod:"+FOLDER;
 const $=id=>document.getElementById(id);
 const app=()=>$("app");
@@ -353,7 +355,8 @@ async function teacherView(){
         const play = r.au ? `<button class="tplay" data-k="eod-${i}">▶ 녹음 듣기 · ${fmtSec(r.au.s)}</button>` : "";
         const fb = (r.draft||r.au||r.done) ? `<div class="tfb"><textarea data-i="${i}" placeholder="Feedback 적기">${esc(r.fb||"")}</textarea>
             <div class="row2"><button class="pri" data-i="${i}">${r.fb?"고쳐서 보내기":"보내기"}</button><span class="st" id="fst${i}">${r.ft?"보냄 · "+fmt(r.ft):""}</span></div></div>` : "";
-        return `<div class="trow"><div><b>${i+1}일 차</b> · ${dateOf(i)}(${dowOf(i)})${i===t?" · 오늘":""}<br>${esc(d.expr)}</div>${stt}</div>${body}${play}${fb}`;
+        const nw = SINCE && ((+r.dt||0)>SINCE || (r.done&&(+r.t||0)>SINCE) || (r.au&&(+r.au.t||0)>SINCE));
+        return `<div class="trow"><div><b>${i+1}일 차</b>${nw?`<i class="tnew">NEW</i>`:""} · ${dateOf(i)}(${dowOf(i)})${i===t?" · 오늘":""}<br>${esc(d.expr)}</div>${stt}</div>${body}${play}${fb}`;
       };
       const last=Math.min(t,n-1); let h="";
       if(last<0) return `<div class="sub">아직 시작 전이에요.</div>`;
