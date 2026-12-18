@@ -9002,6 +9002,506 @@
    "ans": 0,
    "note": "intelligent = 지적인, 머리가 좋은 (명사는 intelligence). smart보다 격식 있는 말. 모음으로 시작해서 an.",
    "wk": "2026-W51"
+  },
+  {
+   "w": "component",
+   "ko": "구성 요소, 부품",
+   "ex": "Trust is a key component of any relationship.",
+   "exko": "신뢰는 모든 관계의 핵심 요소예요.",
+   "use": [
+    [
+     "A key component",
+     "핵심 요소"
+    ],
+    [
+     "Electronic components",
+     "전자 부품"
+    ]
+   ],
+   "mcq": [
+    "Sleep are an essential component of good health.",
+    "Sleep is an essential component of good health.",
+    "Sleep is an essential component good health of.",
+    "Sleep is an essentially component of good health."
+   ],
+   "ans": 1,
+   "note": "component = 전체를 이루는 한 부분. a key/essential component of N = N의 핵심 요소. 기계 부품도 component.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "expectation",
+   "ko": "기대, 예상",
+   "ex": "The movie didn't meet my expectations.",
+   "exko": "그 영화는 기대에 못 미쳤어요.",
+   "use": [
+    [
+     "Meet expectations",
+     "기대에 부응하다"
+    ],
+    [
+     "Exceed expectations",
+     "기대를 뛰어넘다"
+    ]
+   ],
+   "mcq": [
+    "The hotel exceeded our expect.",
+    "The hotel exceeded our expectations.",
+    "The hotel exceed our expectations last year.",
+    "The hotel exceeded to our expectations."
+   ],
+   "ans": 1,
+   "note": "expectation = 기대 (동사는 expect). meet/exceed expectations = 기대에 부응하다/뛰어넘다. have high expectations = 기대가 크다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "explanation",
+   "ko": "설명",
+   "ex": "Thanks for the clear explanation.",
+   "exko": "알기 쉽게 설명해 줘서 고마워요.",
+   "use": [
+    [
+     "A clear explanation",
+     "명확한 설명"
+    ],
+    [
+     "Give an explanation",
+     "설명하다"
+    ]
+   ],
+   "mcq": [
+    "She gave a detailed explanation me.",
+    "She gave me a detailed explanation.",
+    "She gived me a detailed explanation.",
+    "She gave me a detailed explain."
+   ],
+   "ans": 1,
+   "note": "explanation = 설명 (동사는 explain — 철자 주의: explanation). give an explanation = 설명하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "procedure",
+   "ko": "절차, 시술",
+   "ex": "Please follow the safety procedures.",
+   "exko": "안전 절차를 따라 주세요.",
+   "use": [
+    [
+     "Follow the procedure",
+     "절차를 따르다"
+    ],
+    [
+     "A standard procedure",
+     "표준 절차"
+    ]
+   ],
+   "mcq": [
+    "What's the procedure getting a refund for?",
+    "What's the procedure for getting a refund?",
+    "What the procedure is for getting a refund?",
+    "What's the procedure for get a refund?"
+   ],
+   "ans": 1,
+   "note": "procedure = 정해진 절차 / 병원 시술. the procedure for ~ing = ~하는 절차. standard procedure = 늘 하는 절차.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "replacement",
+   "ko": "교체(품), 후임",
+   "ex": "I need a replacement for my charger.",
+   "exko": "충전기를 새것으로 바꿔야 해요.",
+   "use": [
+    [
+     "A replacement part",
+     "교체 부품"
+    ],
+    [
+     "Find a replacement",
+     "대신할 사람·물건을 찾다"
+    ]
+   ],
+   "mcq": [
+    "They sent me a replacement for free.",
+    "They sent me a replace for free.",
+    "They sended me a replacement for free.",
+    "They sent a replacement me for free."
+   ],
+   "ans": 0,
+   "note": "replacement = 대신하는 물건·사람 (동사는 replace). a replacement for N = N을 대신할 것.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "commitment",
+   "ko": "약속, 헌신, 책임",
+   "ex": "Getting a dog is a big commitment.",
+   "exko": "개를 키우는 건 큰 책임이 따르는 일이에요.",
+   "use": [
+    [
+     "Make a commitment",
+     "약속하다, 책임지기로 하다"
+    ],
+    [
+     "A long-term commitment",
+     "장기적인 약속"
+    ]
+   ],
+   "mcq": [
+    "I can't make a commitment right now.",
+    "I can't make a commit right now.",
+    "I can't making a commitment right now.",
+    "I can't make commitment a right now."
+   ],
+   "ans": 0,
+   "note": "commitment = 끝까지 하겠다는 약속, 그에 따르는 책임 (동사는 commit). make a commitment = 약속하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "principle",
+   "ko": "원칙",
+   "ex": "It's against my principles.",
+   "exko": "그건 제 원칙에 어긋나요.",
+   "use": [
+    [
+     "In principle",
+     "원칙적으로는"
+    ],
+    [
+     "A basic principle",
+     "기본 원칙"
+    ]
+   ],
+   "mcq": [
+    "I agrees with you in principle.",
+    "I agree you with in principle.",
+    "I agree with you in principal.",
+    "I agree with you in principle."
+   ],
+   "ans": 3,
+   "note": "principle = 원칙. in principle = 원칙적으로는. against my principles = 내 원칙에 어긋나는. principal(교장, 주된)과 철자가 달라요.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "inspiration",
+   "ko": "영감, 자극이 되는 것",
+   "ex": "Where do you get your inspiration?",
+   "exko": "영감은 어디에서 얻어요?",
+   "use": [
+    [
+     "A source of inspiration",
+     "영감의 원천"
+    ],
+    [
+     "Find inspiration",
+     "영감을 찾다"
+    ]
+   ],
+   "mcq": [
+    "Her story was an inspiration me to.",
+    "Her story were an inspiration to me.",
+    "Her story was an inspire to me.",
+    "Her story was an inspiration to me."
+   ],
+   "ans": 3,
+   "note": "inspiration = 영감, 힘이 되는 사람·일 (동사는 inspire). an inspiration to 사람 = ~에게 자극이 되는 존재.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "priority",
+   "ko": "우선순위, 우선할 일",
+   "ex": "Safety is our top priority.",
+   "exko": "안전이 최우선이에요.",
+   "use": [
+    [
+     "A top priority",
+     "최우선 사항"
+    ],
+    [
+     "Set priorities",
+     "우선순위를 정하다"
+    ]
+   ],
+   "mcq": [
+    "My family is my firstly priority.",
+    "My family is my priority first.",
+    "My family is my first prior.",
+    "My family is my first priority."
+   ],
+   "ans": 3,
+   "note": "priority = 먼저 챙겨야 하는 것. top/first priority = 최우선. set priorities = 우선순위를 정하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "conclusion",
+   "ko": "결론",
+   "ex": "What's your conclusion?",
+   "exko": "결론이 뭐예요?",
+   "use": [
+    [
+     "In conclusion",
+     "결론적으로"
+    ],
+    [
+     "Come to a conclusion",
+     "결론에 이르다"
+    ]
+   ],
+   "mcq": [
+    "Don't jump to conclude.",
+    "Don't jump to conclusions.",
+    "Don't jumping to conclusions.",
+    "Don't jump on conclusions."
+   ],
+   "ans": 1,
+   "note": "conclusion = 결론 (동사는 conclude). jump to conclusions = 성급하게 단정하다. come to a conclusion = 결론을 내리다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "ownership",
+   "ko": "소유(권), 주인 의식",
+   "ex": "Take ownership of your work.",
+   "exko": "자기 일에 주인 의식을 가지세요.",
+   "use": [
+    [
+     "Take ownership",
+     "책임지고 맡다"
+    ],
+    [
+     "Home ownership",
+     "주택 소유"
+    ]
+   ],
+   "mcq": [
+    "She took ownership of the project.",
+    "She taked ownership of the project.",
+    "She took ownership the project of.",
+    "She took owner of the project."
+   ],
+   "ans": 0,
+   "note": "ownership = 소유(권) / 내 일이라는 책임감 (owner = 주인). take ownership of N = N을 책임지고 맡다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "occasion",
+   "ko": "때, 특별한 행사",
+   "ex": "I only wear this on special occasions.",
+   "exko": "이건 특별한 날에만 입어요.",
+   "use": [
+    [
+     "A special occasion",
+     "특별한 날"
+    ],
+    [
+     "On occasion",
+     "가끔"
+    ]
+   ],
+   "mcq": [
+    "We only eat out on special occasions.",
+    "We only eat out on specially occasions.",
+    "We only eats out on special occasions.",
+    "We only eat out in special occasions."
+   ],
+   "ans": 0,
+   "note": "occasion = 특별한 때·행사. on special occasions = 특별한 날에 (on을 써요). on occasion = 가끔.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "emotion",
+   "ko": "감정",
+   "ex": "He doesn't show his emotions.",
+   "exko": "그는 감정을 드러내지 않아요.",
+   "use": [
+    [
+     "Show emotion",
+     "감정을 드러내다"
+    ],
+    [
+     "Mixed emotions",
+     "복잡한 감정"
+    ]
+   ],
+   "mcq": [
+    "She couldn't hid her emotions.",
+    "She couldn't hide emotions her.",
+    "She couldn't hide her emotions.",
+    "She couldn't hide her emotional."
+   ],
+   "ans": 2,
+   "note": "emotion = 감정 (형용사는 emotional). show/hide emotions = 감정을 드러내다/숨기다. mixed emotions = 복잡한 심정.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "instruction",
+   "ko": "지시, 설명(서)",
+   "ex": "Read the instructions first.",
+   "exko": "설명서를 먼저 읽으세요.",
+   "use": [
+    [
+     "Follow the instructions",
+     "설명대로 하다"
+    ],
+    [
+     "Step-by-step instructions",
+     "단계별 설명"
+    ]
+   ],
+   "mcq": [
+    "I followed the instruct, but it didn't work.",
+    "I followed to the instructions, but it didn't work.",
+    "I followed the instructions, but it didn't worked.",
+    "I followed the instructions, but it didn't work."
+   ],
+   "ans": 3,
+   "note": "instructions = 설명서, 지시 사항 (보통 복수). follow the instructions = 설명대로 하다 (동사는 instruct).",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "achievement",
+   "ko": "성취, 업적",
+   "ex": "Finishing a marathon is a great achievement.",
+   "exko": "마라톤 완주는 대단한 성취예요.",
+   "use": [
+    [
+     "A great achievement",
+     "대단한 성취"
+    ],
+    [
+     "A sense of achievement",
+     "성취감"
+    ]
+   ],
+   "mcq": [
+    "I felt a real sense of achieve.",
+    "I feeled a real sense of achievement.",
+    "I felt a real sense achievement of.",
+    "I felt a real sense of achievement."
+   ],
+   "ans": 3,
+   "note": "achievement = 노력해서 이뤄 낸 것 (동사는 achieve). a sense of achievement = 성취감.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "destruction",
+   "ko": "파괴",
+   "ex": "The fire caused a lot of destruction.",
+   "exko": "화재로 많은 것이 파괴됐어요.",
+   "use": [
+    [
+     "Cause destruction",
+     "파괴를 일으키다"
+    ],
+    [
+     "The destruction of nature",
+     "자연 파괴"
+    ]
+   ],
+   "mcq": [
+    "The earthquake caused massive destroy.",
+    "The earthquake caused massively destruction.",
+    "The earthquake causing massive destruction.",
+    "The earthquake caused massive destruction."
+   ],
+   "ans": 3,
+   "note": "destruction = 파괴 (동사는 destroy, 형용사는 destructive). cause destruction = 파괴를 일으키다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "objective",
+   "ko": "목표",
+   "ex": "Our main objective is to cut costs.",
+   "exko": "우리의 주된 목표는 비용을 줄이는 거예요.",
+   "use": [
+    [
+     "The main objective",
+     "주된 목표"
+    ],
+    [
+     "Achieve an objective",
+     "목표를 달성하다"
+    ]
+   ],
+   "mcq": [
+    "What the objective is of this meeting?",
+    "What's the objective of this meeting?",
+    "What's the objective this meeting of?",
+    "What's the objectives of this meeting?"
+   ],
+   "ans": 1,
+   "note": "objective = 구체적으로 정한 목표. the objective of N = N의 목표. achieve an objective = 목표를 달성하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "privacy",
+   "ko": "사생활, 프라이버시",
+   "ex": "I need some privacy.",
+   "exko": "혼자 있을 시간이 좀 필요해요.",
+   "use": [
+    [
+     "Respect my privacy",
+     "내 사생활을 존중하다"
+    ],
+    [
+     "Privacy settings",
+     "공개 범위 설정"
+    ]
+   ],
+   "mcq": [
+    "Please respect my privacy.",
+    "Please respect to my privacy.",
+    "Please respect my private.",
+    "Please respects my privacy."
+   ],
+   "ans": 0,
+   "note": "privacy = 남에게 방해받지 않는 내 영역 (형용사는 private). respect my privacy = 사생활을 존중하다 (respect 뒤에 바로 목적어).",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "absence",
+   "ko": "부재, 결석, 없음",
+   "ex": "He took over in my absence.",
+   "exko": "제가 없는 동안 그가 대신 맡았어요.",
+   "use": [
+    [
+     "In my absence",
+     "내가 없는 동안"
+    ],
+    [
+     "A leave of absence",
+     "휴직"
+    ]
+   ],
+   "mcq": [
+    "Who's in charge your absence in?",
+    "Who in charge is in your absence?",
+    "Who's in charge in your absent?",
+    "Who's in charge in your absence?"
+   ],
+   "ans": 3,
+   "note": "absence = 자리에 없음 (형용사는 absent, 반대: presence). in my absence = 내가 없는 동안. a leave of absence = 휴직.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "impression",
+   "ko": "인상",
+   "ex": "He made a good first impression.",
+   "exko": "그는 첫인상이 좋았어요.",
+   "use": [
+    [
+     "A first impression",
+     "첫인상"
+    ],
+    [
+     "Make a good impression",
+     "좋은 인상을 주다"
+    ]
+   ],
+   "mcq": [
+    "I want to make a good impress on her parents.",
+    "I want to make a good impression on her parents.",
+    "I want to making a good impression on her parents.",
+    "I want to make a good impression her parents on."
+   ],
+   "ans": 1,
+   "note": "impression = 인상 (동사는 impress). make a good impression on 사람 = ~에게 좋은 인상을 주다.",
+   "wk": "2026-W52"
   }
  ]
 }

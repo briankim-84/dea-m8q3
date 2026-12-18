@@ -1,0 +1,282 @@
+{
+  "week": "2026-W52",
+  "label": "12월 21일 주",
+  "levels": {
+    "warmup": {
+      "cards": [
+        {
+          "expr": "No way!",
+          "ipa": "/noʊ weɪ/",
+          "ko": "말도 안 돼!, 설마!",
+          "ex": "No way! You got tickets for the concert?"
+        },
+        {
+          "expr": "📘 단어: traffic / flight",
+          "ipa": [
+            "/ˈtræfɪk/",
+            "/flaɪt/"
+          ],
+          "ko": "교통(량), 차량 흐름 / 항공편",
+          "ex": "I was stuck in traffic. → My flight was delayed. (heavy traffic, miss a flight)"
+        },
+        {
+          "expr": "It depends",
+          "ipa": "/ɪt dɪˈpɛndz/",
+          "ko": "상황에 따라 달라요",
+          "ex": "Do you eat out a lot? — It depends on my schedule."
+        },
+        {
+          "expr": "📘 단어: option / trouble",
+          "ipa": [
+            "/ˈɑːpʃən/",
+            "/ˈtrʌbəl/"
+          ],
+          "ko": "선택지 / 문제, 곤란",
+          "ex": "We have two options. → I'm having trouble sleeping. (have no option, have trouble ~ing)"
+        },
+        {
+          "expr": "Here you go",
+          "ipa": "/hɪr ju ɡoʊ/",
+          "ko": "여기 있어요",
+          "ex": "Can I borrow your pen? — Sure, here you go."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "___ way! You won the lottery?",
+          "options": [
+            "Not",
+            "No",
+            "Any",
+            "None"
+          ],
+          "answer": 1,
+          "note": "No way! = 말도 안 돼! 믿기 어려운 얘기를 들었을 때 써요."
+        },
+        {
+          "q": "Sorry I'm late. I was stuck in ___ .",
+          "options": [
+            "traffic",
+            "flight",
+            "option",
+            "trouble"
+          ],
+          "answer": 0,
+          "note": "be stuck in traffic = 차가 막혀서 꼼짝 못 하다. traffic은 셀 수 없는 명사예요."
+        },
+        {
+          "q": "Are you coming to the party? — It ___ . I might have to work.",
+          "options": [
+            "decides",
+            "depends",
+            "defends",
+            "demands"
+          ],
+          "answer": 1,
+          "note": "It depends = 상황에 따라 달라요. It depends on N = N에 달렸어요."
+        },
+        {
+          "q": "I'm having ___ sleeping these days.",
+          "options": [
+            "option",
+            "traffic",
+            "flight",
+            "trouble"
+          ],
+          "answer": 3,
+          "note": "have trouble ~ing = ~하는 게 잘 안 되다."
+        },
+        {
+          "q": "Can you pass me the salt? — Sure, here you ___ .",
+          "options": [
+            "go",
+            "come",
+            "get",
+            "take"
+          ],
+          "answer": 0,
+          "note": "Here you go = 여기 있어요. 물건을 건네줄 때 써요. Here you are도 같은 뜻."
+        }
+      ]
+    },
+    "intermediate": {
+      "cards": [
+        {
+          "expr": "Have a blast",
+          "ipa": "/hæv ə blæst/",
+          "ko": "신나게 즐기다",
+          "ex": "We had a blast at the holiday party."
+        },
+        {
+          "expr": "📘 단어: priority / occasion",
+          "ipa": [
+            "/praɪˈɔːrəti/",
+            "/əˈkeɪʒən/"
+          ],
+          "ko": "우선순위, 우선할 일 / 특별한 때·행사",
+          "ex": "Safety is our top priority. → I only wear this on special occasions. (a top priority, on special occasions)"
+        },
+        {
+          "expr": "On the house",
+          "ipa": "/ɑːn ðə haʊs/",
+          "ko": "가게에서 서비스로 주는, 무료인",
+          "ex": "The dessert is on the house."
+        },
+        {
+          "expr": "📘 단어: expectation / impression",
+          "ipa": [
+            "/ˌɛkspɛkˈteɪʃən/",
+            "/ɪmˈprɛʃən/"
+          ],
+          "ko": "기대 / 인상",
+          "ex": "The movie didn't meet my expectations. → He made a good first impression. (exceed expectations, make a good impression on 사람)"
+        },
+        {
+          "expr": "Give or take",
+          "ipa": "/ɡɪv ɔːr teɪk/",
+          "ko": "대략, 조금 차이는 있어도",
+          "ex": "It takes an hour, give or take ten minutes."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Thanks for inviting me. I had a ___ !",
+          "options": [
+            "blast",
+            "burst",
+            "boost",
+            "blow"
+          ],
+          "answer": 0,
+          "note": "have a blast = 정말 신나게 놀다. Have a blast! = 재밌게 놀다 와요."
+        },
+        {
+          "q": "I have a lot to do, so I need to set my ___ .",
+          "options": [
+            "occasions",
+            "impressions",
+            "priorities",
+            "expectations"
+          ],
+          "answer": 2,
+          "note": "set priorities = 우선순위를 정하다. a top priority = 최우선으로 할 일."
+        },
+        {
+          "q": "It's your birthday? Then this drink is on the ___ .",
+          "options": [
+            "home",
+            "house",
+            "shop",
+            "store"
+          ],
+          "answer": 1,
+          "note": "on the house = 가게가 돈을 안 받고 주는. '가게(house)가 낸다'는 그림이에요."
+        },
+        {
+          "q": "I wore a suit because I wanted to make a good ___ .",
+          "options": [
+            "priority",
+            "occasion",
+            "expectation",
+            "impression"
+          ],
+          "answer": 3,
+          "note": "make a good impression (on 사람) = 좋은 인상을 주다."
+        },
+        {
+          "q": "The drive takes three hours, give or ___ .",
+          "options": [
+            "get",
+            "make",
+            "take",
+            "put"
+          ],
+          "answer": 2,
+          "note": "give or take = 대략 그 정도. give or take ten minutes = 10분쯤 차이는 날 수 있어요."
+        }
+      ]
+    },
+    "challenge": {
+      "cards": [
+        {
+          "expr": "Take it with a grain of salt",
+          "ipa": "/teɪk ɪt wɪð ə ɡreɪn əv sɔːlt/",
+          "ko": "곧이곧대로 믿지 않다, 걸러서 듣다",
+          "ex": "He exaggerates a lot, so take it with a grain of salt."
+        },
+        {
+          "expr": "📘 단어: deadline / consensus",
+          "ipa": [
+            "/ˈdɛdlaɪn/",
+            "/kənˈsɛnsəs/"
+          ],
+          "ko": "마감 기한 / 합의, 의견 일치",
+          "ex": "We have to meet the deadline. → We couldn't reach a consensus. (meet/miss a deadline, reach a consensus)"
+        },
+        {
+          "expr": "Raise the bar",
+          "ipa": "/reɪz ðə bɑːr/",
+          "ko": "기준을 높이다",
+          "ex": "Her performance really raised the bar for everyone."
+        },
+        {
+          "expr": "📘 단어: verify / exceed",
+          "ipa": [
+            "/ˈvɛrəfaɪ/",
+            "/ɪkˈsiːd/"
+          ],
+          "ko": "(사실인지) 확인하다 / 넘다, 초과하다",
+          "ex": "Please verify your email address. → The cost exceeded our budget. (verify that S+V, exceed the limit)"
+        },
+        {
+          "expr": "Turn over a new leaf",
+          "ipa": "/tɜːrn ˈoʊvər ə nuː liːf/",
+          "ko": "마음을 고쳐먹고 새 출발하다",
+          "ex": "I'm turning over a new leaf in the new year."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "I read that online, so I'd take it with a ___ .",
+          "hint": "소금 한 알 (걸러서 듣다)",
+          "accept": [
+            "grain of salt"
+          ],
+          "note": "take it with a grain of salt = 그대로 다 믿지 말고 걸러서 듣다."
+        },
+        {
+          "q": "We worked all weekend to meet the ___ .",
+          "hint": "마감 기한 (d로 시작)",
+          "accept": [
+            "deadline"
+          ],
+          "note": "meet a deadline = 마감을 맞추다. miss a deadline = 마감을 놓치다."
+        },
+        {
+          "q": "Their new phone really ___ for the whole industry.",
+          "hint": "막대를 올렸다 (과거형, 기준을 높이다)",
+          "accept": [
+            "raised the bar"
+          ],
+          "note": "raise the bar = 기대 수준을 한 단계 높이다 (raise - raised)."
+        },
+        {
+          "q": "Before you log in, we need to ___ your identity.",
+          "hint": "(맞는지) 확인하다 (v로 시작)",
+          "accept": [
+            "verify"
+          ],
+          "note": "verify = 맞는지 확인하다. verify my identity = 본인 인증을 하다."
+        },
+        {
+          "q": "New year, new me. I'm going to turn over a ___ .",
+          "hint": "새 잎 (새 출발하다)",
+          "accept": [
+            "new leaf"
+          ],
+          "note": "turn over a new leaf = 나쁜 습관을 버리고 새사람이 되다. leaf는 책의 '장'을 뜻해요."
+        }
+      ]
+    }
+  }
+}

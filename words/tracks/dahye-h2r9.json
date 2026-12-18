@@ -9002,6 +9002,506 @@
    "ans": 0,
    "note": "advice = 조언. 셀 수 없는 명사: an advice X, advices X → some advice, a piece of advice. 동사는 advise.",
    "wk": "2026-W51"
+  },
+  {
+   "w": "purpose",
+   "ko": "목적",
+   "ex": "What's the purpose of your visit?",
+   "exko": "방문 목적이 뭐예요?",
+   "use": [
+    [
+     "On purpose",
+     "일부러"
+    ],
+    [
+     "The main purpose",
+     "주된 목적"
+    ]
+   ],
+   "mcq": [
+    "I didn't do it in purpose.",
+    "I didn't do it on purpose.",
+    "I didn't do it on purposes.",
+    "I didn't did it on purpose."
+   ],
+   "ans": 1,
+   "note": "purpose = 목적. on purpose = 일부러 (반대: by accident = 실수로). the purpose of N = N의 목적.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "weather",
+   "ko": "날씨",
+   "ex": "How's the weather today?",
+   "exko": "오늘 날씨 어때요?",
+   "use": [
+    [
+     "Nice weather",
+     "좋은 날씨"
+    ],
+    [
+     "The weather forecast",
+     "일기 예보"
+    ]
+   ],
+   "mcq": [
+    "The weather are really nice today.",
+    "The weather is really nice today.",
+    "The weather is really nicely today.",
+    "A weather is really nice today."
+   ],
+   "ans": 1,
+   "note": "weather = 날씨. 셀 수 없는 명사라 a weather X. How's the weather? = 날씨 어때요?",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "distance",
+   "ko": "거리",
+   "ex": "It's within walking distance.",
+   "exko": "걸어갈 수 있는 거리예요.",
+   "use": [
+    [
+     "Walking distance",
+     "걸어갈 수 있는 거리"
+    ],
+    [
+     "From a distance",
+     "멀리서"
+    ]
+   ],
+   "mcq": [
+    "My office are within walking distance.",
+    "My office is walking within distance.",
+    "My office is within walk distance.",
+    "My office is within walking distance."
+   ],
+   "ans": 3,
+   "note": "distance = 거리. within walking distance = 걸어갈 만한 거리 안에. long-distance = 장거리의.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "traffic",
+   "ko": "교통(량), 차량 흐름",
+   "ex": "I was stuck in traffic.",
+   "exko": "차가 막혀서 꼼짝 못 했어요.",
+   "use": [
+    [
+     "Heavy traffic",
+     "심한 교통 체증"
+    ],
+    [
+     "Stuck in traffic",
+     "차가 막혀 있는"
+    ]
+   ],
+   "mcq": [
+    "Sorry I'm late. Traffic were terrible.",
+    "Sorry I'm late. Traffic was terrible.",
+    "Sorry I'm late. Traffics was terrible.",
+    "Sorry I late. Traffic was terrible."
+   ],
+   "ans": 1,
+   "note": "traffic = 도로 위 차량 흐름. 셀 수 없는 명사 (traffics X). heavy traffic = 차가 많이 막힘, stuck in traffic = 막혀서 못 감.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "airport",
+   "ko": "공항",
+   "ex": "I'll pick you up at the airport.",
+   "exko": "공항으로 데리러 갈게요.",
+   "use": [
+    [
+     "At the airport",
+     "공항에서"
+    ],
+    [
+     "An airport shuttle",
+     "공항 셔틀버스"
+    ]
+   ],
+   "mcq": [
+    "I need to be at airport the by six.",
+    "I need be at the airport by six.",
+    "I needs to be at the airport by six.",
+    "I need to be at the airport by six."
+   ],
+   "ans": 3,
+   "note": "airport = 공항. at the airport = 공항에서. pick 사람 up at the airport = 공항으로 데리러 가다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "wedding",
+   "ko": "결혼식",
+   "ex": "I'm going to a wedding this weekend.",
+   "exko": "이번 주말에 결혼식에 가요.",
+   "use": [
+    [
+     "A wedding ring",
+     "결혼반지"
+    ],
+    [
+     "A wedding anniversary",
+     "결혼기념일"
+    ]
+   ],
+   "mcq": [
+    "My friend's wedding is next month.",
+    "My friend's wedding are next month.",
+    "My friend wedding's is next month.",
+    "My friend's wedding is month next."
+   ],
+   "ans": 0,
+   "note": "wedding = 결혼식. go to a wedding = 결혼식에 가다. '결혼하다'는 get married.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "budget",
+   "ko": "예산",
+   "ex": "We have a tight budget.",
+   "exko": "예산이 빠듯해요.",
+   "use": [
+    [
+     "On a budget",
+     "한정된 예산으로"
+    ],
+    [
+     "Over budget",
+     "예산 초과"
+    ]
+   ],
+   "mcq": [
+    "I'm in a tight budget this month.",
+    "I on a tight budget this month.",
+    "I'm on a tight budgets this month.",
+    "I'm on a tight budget this month."
+   ],
+   "ans": 3,
+   "note": "budget = 예산. on a budget = 돈을 아껴 써야 하는. a tight budget = 빠듯한 예산, over budget = 예산 초과.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "interview",
+   "ko": "면접, 인터뷰",
+   "ex": "I have a job interview tomorrow.",
+   "exko": "내일 취업 면접이 있어요.",
+   "use": [
+    [
+     "A job interview",
+     "취업 면접"
+    ],
+    [
+     "Go to an interview",
+     "면접을 보러 가다"
+    ]
+   ],
+   "mcq": [
+    "How was you interview?",
+    "How were your interview?",
+    "How your interview was?",
+    "How was your interview?"
+   ],
+   "ans": 3,
+   "note": "interview = 면접, 인터뷰. have an interview = 면접이 있다. a job interview = 취업 면접.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "flight",
+   "ko": "항공편, 비행",
+   "ex": "My flight was delayed.",
+   "exko": "제 비행기가 지연됐어요.",
+   "use": [
+    [
+     "Catch a flight",
+     "비행기를 타다"
+    ],
+    [
+     "A direct flight",
+     "직항편"
+    ]
+   ],
+   "mcq": [
+    "I missing my flight this morning.",
+    "I missed flight my this morning.",
+    "I missed my flight this morning.",
+    "I missed my fly this morning."
+   ],
+   "ans": 2,
+   "note": "flight = 항공편 (동사는 fly). miss a flight = 비행기를 놓치다, a direct flight = 직항.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "freedom",
+   "ko": "자유",
+   "ex": "I love the freedom of living alone.",
+   "exko": "혼자 사는 자유가 좋아요.",
+   "use": [
+    [
+     "Freedom of choice",
+     "선택의 자유"
+    ],
+    [
+     "Freedom to V",
+     "~할 자유"
+    ]
+   ],
+   "mcq": [
+    "I want more freedom at work.",
+    "I want more free at work.",
+    "I want more freedom at the works.",
+    "I wants more freedom at work."
+   ],
+   "ans": 0,
+   "note": "freedom = 자유 (형용사는 free). freedom to V = ~할 자유.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "location",
+   "ko": "위치, 장소",
+   "ex": "The hotel is in a great location.",
+   "exko": "그 호텔은 위치가 아주 좋아요.",
+   "use": [
+    [
+     "A great location",
+     "좋은 위치"
+    ],
+    [
+     "Share my location",
+     "내 위치를 공유하다"
+    ]
+   ],
+   "mcq": [
+    "Can you send me you location?",
+    "Can you send me your location?",
+    "Can you sending me your location?",
+    "Can you send your location me?"
+   ],
+   "ans": 1,
+   "note": "location = 위치. send/share my location = 위치를 보내다. in a great location = 위치가 좋은 곳에.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "screen",
+   "ko": "화면",
+   "ex": "My phone screen is cracked.",
+   "exko": "휴대폰 화면이 깨졌어요.",
+   "use": [
+    [
+     "On the screen",
+     "화면에"
+    ],
+    [
+     "A touch screen",
+     "터치스크린"
+    ]
+   ],
+   "mcq": [
+    "I look at a screen all day.",
+    "I look a screen all day.",
+    "I look at a screen all days.",
+    "I looking at a screen all day."
+   ],
+   "ans": 0,
+   "note": "screen = 화면. on the screen = 화면에. look at a screen = 화면을 보다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "surface",
+   "ko": "표면",
+   "ex": "Wipe the surface with a cloth.",
+   "exko": "천으로 표면을 닦으세요.",
+   "use": [
+    [
+     "On the surface",
+     "표면에, 겉으로는"
+    ],
+    [
+     "A flat surface",
+     "평평한 면"
+    ]
+   ],
+   "mcq": [
+    "Put it on a flat surface.",
+    "Put it on flat a surface.",
+    "Puts it on a flat surface.",
+    "Put it on a flatly surface."
+   ],
+   "ans": 0,
+   "note": "surface = 표면. on the surface = 표면에 / 겉보기에는. a flat surface = 평평한 곳.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "owner",
+   "ko": "주인, 소유자",
+   "ex": "Who's the owner of this car?",
+   "exko": "이 차 주인이 누구예요?",
+   "use": [
+    [
+     "A business owner",
+     "사업주"
+    ],
+    [
+     "A dog owner",
+     "개 주인"
+    ]
+   ],
+   "mcq": [
+    "She's the own of this café.",
+    "She's the owner of this café.",
+    "She the owner of this café.",
+    "She's the owner this café of."
+   ],
+   "ans": 1,
+   "note": "owner = 주인 (동사는 own = 소유하다). the owner of N = N의 주인.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "engine",
+   "ko": "엔진",
+   "ex": "The engine won't start.",
+   "exko": "엔진이 안 걸려요.",
+   "use": [
+    [
+     "Start the engine",
+     "시동을 걸다"
+    ],
+    [
+     "A search engine",
+     "검색 엔진"
+    ]
+   ],
+   "mcq": [
+    "Turning off the engine, please you.",
+    "Turn off the engine, please.",
+    "Turns off the engine, please.",
+    "Turn off engine the, please."
+   ],
+   "ans": 1,
+   "note": "engine = 엔진. start/turn off the engine = 시동을 걸다/끄다. a search engine = 검색 엔진.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "bottom",
+   "ko": "맨 아래, 바닥",
+   "ex": "It's at the bottom of the page.",
+   "exko": "페이지 맨 아래에 있어요.",
+   "use": [
+    [
+     "At the bottom",
+     "맨 아래에"
+    ],
+    [
+     "The bottom shelf",
+     "맨 아래 칸"
+    ]
+   ],
+   "mcq": [
+    "Sign you name at the bottom.",
+    "Sign your name at the bottom.",
+    "Signs your name at the bottom.",
+    "Sign your name at bottom the."
+   ],
+   "ans": 1,
+   "note": "bottom = 맨 아래 (반대: top). at the bottom of N = N의 맨 아래에.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "benefit",
+   "ko": "혜택, 이점",
+   "ex": "This job has great benefits.",
+   "exko": "이 직장은 복지가 아주 좋아요.",
+   "use": [
+    [
+     "Health benefits",
+     "건강상 이점 / 의료 혜택"
+    ],
+    [
+     "The benefits of exercise",
+     "운동의 이점"
+    ]
+   ],
+   "mcq": [
+    "What are the benefit of this plans?",
+    "What the benefits are of this plan?",
+    "What is the benefits of this plan?",
+    "What are the benefits of this plan?"
+   ],
+   "ans": 3,
+   "note": "benefit = 혜택, 이점. the benefits of N = N의 좋은 점. 회사 복지도 benefits라고 해요.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "solution",
+   "ko": "해결책",
+   "ex": "We need to find a solution.",
+   "exko": "해결책을 찾아야 해요.",
+   "use": [
+    [
+     "Find a solution",
+     "해결책을 찾다"
+    ],
+    [
+     "A simple solution",
+     "간단한 해결책"
+    ]
+   ],
+   "mcq": [
+    "There's a simple solution this problem to.",
+    "There are a simple solution to this problem.",
+    "There's a simply solution to this problem.",
+    "There's a simple solution to this problem."
+   ],
+   "ans": 3,
+   "note": "solution = 해결책 (동사는 solve). a solution to N = N의 해결책 (to를 써요).",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "challenge",
+   "ko": "어려운 일, 도전",
+   "ex": "Learning English is a challenge.",
+   "exko": "영어를 배우는 건 쉽지 않은 일이에요.",
+   "use": [
+    [
+     "A big challenge",
+     "큰 어려움"
+    ],
+    [
+     "Face a challenge",
+     "어려움에 맞서다"
+    ]
+   ],
+   "mcq": [
+    "Waking up early is challenge a for me.",
+    "Waking up early is a challenge for me.",
+    "Waking up early is a challenge me for.",
+    "Wake up early are a challenge for me."
+   ],
+   "ans": 1,
+   "note": "challenge = 쉽지 않아서 노력이 필요한 일. a big challenge = 큰 어려움. face a challenge = 어려움에 맞서다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "damage",
+   "ko": "피해, 손상",
+   "ex": "The storm caused a lot of damage.",
+   "exko": "폭풍 때문에 피해가 컸어요.",
+   "use": [
+    [
+     "Cause damage",
+     "피해를 주다"
+    ],
+    [
+     "Water damage",
+     "물로 인한 손상"
+    ]
+   ],
+   "mcq": [
+    "The rain causing a lot of damage.",
+    "The rain caused a lot of damages.",
+    "The rain caused a lots of damage.",
+    "The rain caused a lot of damage."
+   ],
+   "ans": 3,
+   "note": "damage = 피해, 손상. 셀 수 없는 명사 (a lot of damage). cause damage = 피해를 주다.",
+   "wk": "2026-W52"
   }
  ]
 }

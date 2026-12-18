@@ -2502,6 +2502,506 @@
    "ans": 3,
    "note": "tense = 긴장한, 분위기가 팽팽한 (명사는 tension). my shoulders are tense = 어깨가 뭉쳤어요.",
    "wk": "2026-W51"
+  },
+  {
+   "w": "imply",
+   "ko": "넌지시 나타내다, 암시하다",
+   "ex": "Are you implying that I lied?",
+   "exko": "제가 거짓말했다는 말인가요?",
+   "use": [
+    [
+     "Imply that S+V",
+     "~라고 넌지시 말하다"
+    ],
+    [
+     "As the name implies",
+     "이름에서 알 수 있듯이"
+    ]
+   ],
+   "mcq": [
+    "I didn't mean to imply you that were wrong.",
+    "I didn't meant to imply that you were wrong.",
+    "I didn't mean to imply that you were wrong.",
+    "I didn't mean implying that you were wrong."
+   ],
+   "ans": 2,
+   "note": "imply = 직접 말하지 않고 넌지시 나타내다 (명사는 implication). imply that S+V. 듣는 쪽이 짐작하는 건 infer.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "regulate",
+   "ko": "규제하다, 조절하다",
+   "ex": "The government regulates the industry.",
+   "exko": "정부가 그 업계를 규제해요.",
+   "use": [
+    [
+     "Regulate the temperature",
+     "온도를 조절하다"
+    ],
+    [
+     "Strictly regulated",
+     "엄격하게 규제되는"
+    ]
+   ],
+   "mcq": [
+    "This system regulate the room temperature.",
+    "This system regulates to the room temperature.",
+    "This system regulates the room temperature.",
+    "This system is regulates the room temperature."
+   ],
+   "ans": 2,
+   "note": "regulate = 규칙으로 관리하다 / 일정하게 조절하다 (명사는 regulation). strictly regulated = 엄격히 규제되는.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "admire",
+   "ko": "존경하다, 감탄하다",
+   "ex": "I really admire your courage.",
+   "exko": "당신의 용기를 정말 존경해요.",
+   "use": [
+    [
+     "Admire 사람 for N",
+     "~의 N을 높이 사다"
+    ],
+    [
+     "Admire the view",
+     "경치를 감상하다"
+    ]
+   ],
+   "mcq": [
+    "I admire her to her honesty.",
+    "I admire her for her honesty.",
+    "I admiring her for her honesty.",
+    "I admire to her for her honesty."
+   ],
+   "ans": 1,
+   "note": "admire = 대단하다고 여기다, 감탄하며 바라보다 (명사는 admiration). admire 사람 for N = ~의 N을 높이 사다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "condemn",
+   "ko": "강하게 비난하다",
+   "ex": "World leaders condemned the attack.",
+   "exko": "세계 지도자들이 그 공격을 규탄했어요.",
+   "use": [
+    [
+     "Condemn violence",
+     "폭력을 규탄하다"
+    ],
+    [
+     "Be widely condemned",
+     "널리 비난받다"
+    ]
+   ],
+   "mcq": [
+    "The decision was widely condemned.",
+    "The decision was widely condemn.",
+    "The decision widely condemned was.",
+    "The decision was wide condemned."
+   ],
+   "ans": 0,
+   "note": "condemn = 도덕적으로 잘못됐다고 강하게 비난하다 (끝의 n은 소리 안 나요). be widely condemned = 널리 비난받다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "grasp",
+   "ko": "이해하다, 꽉 잡다",
+   "ex": "I couldn't grasp what he was saying.",
+   "exko": "그가 하는 말을 이해할 수 없었어요.",
+   "use": [
+    [
+     "Grasp the concept",
+     "개념을 이해하다"
+    ],
+    [
+     "Hard to grasp",
+     "이해하기 어려운"
+    ]
+   ],
+   "mcq": [
+    "It took me a while to grasped the idea.",
+    "It took me a while to grasp the idea.",
+    "It taked me a while to grasp the idea.",
+    "It took me a while grasp to the idea."
+   ],
+   "ans": 1,
+   "note": "grasp = 꽉 잡다 / (어려운 것을) 완전히 이해하다. grasp the concept = 개념을 이해하다. hard to grasp = 이해하기 어려운.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "enforce",
+   "ko": "(법·규칙을) 집행하다",
+   "ex": "The police enforce the law.",
+   "exko": "경찰은 법을 집행해요.",
+   "use": [
+    [
+     "Enforce the rules",
+     "규칙을 지키게 하다"
+    ],
+    [
+     "Strictly enforced",
+     "엄격히 시행되는"
+    ]
+   ],
+   "mcq": [
+    "The dress code is strictly enforced here.",
+    "The dress code strictly enforces here.",
+    "The dress code is strict enforced here.",
+    "The dress code is strictly enforce here."
+   ],
+   "ans": 0,
+   "note": "enforce = 법·규칙을 실제로 지키게 하다 (명사는 enforcement). strictly enforced = 엄격히 적용되는.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "forbid",
+   "ko": "금지하다",
+   "ex": "My parents forbade me to go.",
+   "exko": "부모님이 제가 가는 걸 금하셨어요.",
+   "use": [
+    [
+     "Forbid 사람 to V",
+     "~가 V하는 것을 금하다"
+    ],
+    [
+     "Strictly forbidden",
+     "엄격히 금지된"
+    ]
+   ],
+   "mcq": [
+    "Smoking is strictly forbidden here.",
+    "Smoking is strictly forbade here.",
+    "Smoking is strictly forbid here.",
+    "Smoking strictly forbidden is here."
+   ],
+   "ans": 0,
+   "note": "forbid = 금지하다 (forbid - forbade - forbidden). be strictly forbidden = 엄격히 금지되어 있다. God forbid = 그런 일은 없어야지.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "relieve",
+   "ko": "덜어 주다, 완화하다",
+   "ex": "This medicine will relieve the pain.",
+   "exko": "이 약이 통증을 덜어 줄 거예요.",
+   "use": [
+    [
+     "Relieve stress",
+     "스트레스를 풀다"
+    ],
+    [
+     "Relieve pain",
+     "통증을 완화하다"
+    ]
+   ],
+   "mcq": [
+    "I goes for a run to relieve stress.",
+    "I go for a run to relief stress.",
+    "I go for a run to relieve stress.",
+    "I go for a run relieve to stress."
+   ],
+   "ans": 2,
+   "note": "relieve = 고통·부담을 덜어 주다 (명사는 relief, 형용사는 relieved). relieve stress = 스트레스를 풀다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "terrify",
+   "ko": "몹시 겁나게 하다",
+   "ex": "Heights terrify me.",
+   "exko": "저는 높은 곳이 너무 무서워요.",
+   "use": [
+    [
+     "Be terrified of",
+     "~을 몹시 무서워하다"
+    ],
+    [
+     "Absolutely terrifying",
+     "정말 무시무시한"
+    ]
+   ],
+   "mcq": [
+    "I terrified of public speaking.",
+    "I'm terrified of public speaking.",
+    "I'm terrifying of public speaking.",
+    "I'm terrified public speaking of."
+   ],
+   "ans": 1,
+   "note": "terrify = 몹시 겁주다. 내가 무서울 때는 I'm terrified of N, 무섭게 만드는 대상은 terrifying.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "consume",
+   "ko": "소비하다, 먹다",
+   "ex": "This car consumes a lot of fuel.",
+   "exko": "이 차는 연료를 많이 먹어요.",
+   "use": [
+    [
+     "Consume energy",
+     "에너지를 소비하다"
+    ],
+    [
+     "Time-consuming",
+     "시간이 많이 드는"
+    ]
+   ],
+   "mcq": [
+    "Americans are consume a lot of sugar.",
+    "Americans consume a lot of sugar.",
+    "Americans consumes a lot of sugar.",
+    "Americans consume a lot sugar of."
+   ],
+   "ans": 1,
+   "note": "consume = 다 써 버리다, 먹고 마시다 (명사는 consumption, 사람은 consumer). time-consuming = 시간이 많이 드는.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "verify",
+   "ko": "(사실인지) 확인하다",
+   "ex": "Please verify your email address.",
+   "exko": "이메일 주소를 인증해 주세요.",
+   "use": [
+    [
+     "Verify my identity",
+     "본인 확인을 하다"
+    ],
+    [
+     "Verify that S+V",
+     "~인지 확인하다"
+    ]
+   ],
+   "mcq": [
+    "We needs to verify your identity first.",
+    "We need verifying your identity first.",
+    "We need to verify your identity first.",
+    "We need to verify of your identity first."
+   ],
+   "ans": 2,
+   "note": "verify = 맞는지 증거로 확인하다 (명사는 verification). verify my identity = 본인 인증을 하다. verify that S+V.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "squeeze",
+   "ko": "꽉 짜다, 비집고 넣다",
+   "ex": "Squeeze a lemon over the fish.",
+   "exko": "생선 위에 레몬을 짜세요.",
+   "use": [
+    [
+     "Squeeze in",
+     "비집고 들어가다, 짬을 내어 넣다"
+    ],
+    [
+     "Squeeze my hand",
+     "내 손을 꽉 쥐다"
+    ]
+   ],
+   "mcq": [
+    "Can you squeezing me in tomorrow morning?",
+    "Can you squeezes me in tomorrow morning?",
+    "Can you squeeze me in tomorrow morning?",
+    "Can you squeeze in me tomorrow morning?"
+   ],
+   "ans": 2,
+   "note": "squeeze = 꽉 쥐다·짜다. squeeze 사람 in = 빡빡한 일정에 끼워 넣어 주다 (대명사는 가운데: squeeze me in).",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "offend",
+   "ko": "기분 상하게 하다",
+   "ex": "I didn't mean to offend you.",
+   "exko": "기분 상하게 하려던 건 아니었어요.",
+   "use": [
+    [
+     "Be offended by",
+     "~에 기분이 상하다"
+    ],
+    [
+     "Easily offended",
+     "쉽게 기분 상하는"
+    ]
+   ],
+   "mcq": [
+    "I hope I didn't offend anyone.",
+    "I hope I not offend anyone.",
+    "I hope I didn't offend to anyone.",
+    "I hope I didn't offended anyone."
+   ],
+   "ans": 0,
+   "note": "offend = 말·행동으로 기분 상하게 하다 (명사는 offense, 형용사는 offensive). be offended by N = N 때문에 기분이 상하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "steer",
+   "ko": "조종하다, 이끌다",
+   "ex": "She steered the conversation away from politics.",
+   "exko": "그녀는 대화를 정치 얘기에서 다른 쪽으로 돌렸어요.",
+   "use": [
+    [
+     "Steer clear of",
+     "~을 멀리하다"
+    ],
+    [
+     "Steer the conversation",
+     "대화를 이끌다"
+    ]
+   ],
+   "mcq": [
+    "I'd steer clear of that neighborhood at night.",
+    "I'd steer clear that neighborhood of at night.",
+    "I'd steering clear of that neighborhood at night.",
+    "I'd steer clean of that neighborhood at night."
+   ],
+   "ans": 0,
+   "note": "steer = 운전대를 돌려 방향을 잡다 / 원하는 쪽으로 이끌다. steer clear of N = N을 멀리하다. steering wheel = 운전대.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "absorb",
+   "ko": "흡수하다, 받아들이다",
+   "ex": "This towel absorbs water quickly.",
+   "exko": "이 수건은 물을 빨리 흡수해요.",
+   "use": [
+    [
+     "Absorb information",
+     "정보를 받아들이다"
+    ],
+    [
+     "Be absorbed in",
+     "~에 푹 빠져 있다"
+    ]
+   ],
+   "mcq": [
+    "He was so absorbed in his book that he miss his stop.",
+    "He was so absorbing in his book that he missed his stop.",
+    "He was so absorbed on his book that he missed his stop.",
+    "He was so absorbed in his book that he missed his stop."
+   ],
+   "ans": 3,
+   "note": "absorb = 빨아들이다 / (정보를) 소화하다. be absorbed in N = N에 푹 빠져 있다 (in을 써요).",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "exceed",
+   "ko": "넘다, 초과하다",
+   "ex": "The cost exceeded our budget.",
+   "exko": "비용이 예산을 초과했어요.",
+   "use": [
+    [
+     "Exceed the limit",
+     "한도를 넘다"
+    ],
+    [
+     "Exceed expectations",
+     "기대를 뛰어넘다"
+    ]
+   ],
+   "mcq": [
+    "Don't exceeds the speed limit.",
+    "Don't exceed the speed limit.",
+    "Don't exceeding the speed limit.",
+    "Don't exceed over the speed limit."
+   ],
+   "ans": 1,
+   "note": "exceed = 정해진 수·한도를 넘다 (명사는 excess). 뒤에 바로 목적어가 와요. exceed expectations = 기대 이상이다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "exclude",
+   "ko": "제외하다",
+   "ex": "The price excludes tax.",
+   "exko": "그 가격은 세금 제외예요.",
+   "use": [
+    [
+     "Exclude 사람 from N",
+     "~을 N에서 빼다"
+    ],
+    [
+     "Feel excluded",
+     "소외감을 느끼다"
+    ]
+   ],
+   "mcq": [
+    "I felt excluding from the group.",
+    "I feeled excluded from the group.",
+    "I felt excluded of the group.",
+    "I felt excluded from the group."
+   ],
+   "ans": 3,
+   "note": "exclude = 빼다, 제외하다 (반대: include, 명사는 exclusion). exclude A from B = A를 B에서 빼다. feel excluded = 소외감을 느끼다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "interpret",
+   "ko": "해석하다, 통역하다",
+   "ex": "How do you interpret this sentence?",
+   "exko": "이 문장을 어떻게 해석해요?",
+   "use": [
+    [
+     "Interpret A as B",
+     "A를 B로 받아들이다"
+    ],
+    [
+     "Interpret the data",
+     "자료를 해석하다"
+    ]
+   ],
+   "mcq": [
+    "She interpreted his silence agreement as.",
+    "She interpreting his silence as agreement.",
+    "She interpreted his silence as agreement.",
+    "She interpreted his silence like agree."
+   ],
+   "ans": 2,
+   "note": "interpret = 뜻을 풀이하다 / 통역하다 (명사는 interpretation, 통역사는 interpreter). interpret A as B = A를 B로 받아들이다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "violate",
+   "ko": "위반하다, 침해하다",
+   "ex": "He violated the terms of the contract.",
+   "exko": "그는 계약 조건을 위반했어요.",
+   "use": [
+    [
+     "Violate the law",
+     "법을 위반하다"
+    ],
+    [
+     "Violate my privacy",
+     "내 사생활을 침해하다"
+    ]
+   ],
+   "mcq": [
+    "Posting that photo violates to my privacy.",
+    "Posting that photo violates my privacy.",
+    "Posting that photo violate my privacy.",
+    "Post that photo violates my privacy."
+   ],
+   "ans": 1,
+   "note": "violate = 법·규칙·권리를 어기다 (명사는 violation). violate the rules = 규칙을 어기다. violate my privacy = 사생활을 침해하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "mislead",
+   "ko": "오해하게 만들다, 속이다",
+   "ex": "The ad misled customers.",
+   "exko": "그 광고는 소비자를 속였어요.",
+   "use": [
+    [
+     "Be misled by",
+     "~에 속다"
+    ],
+    [
+     "A misleading title",
+     "오해를 부르는 제목"
+    ]
+   ],
+   "mcq": [
+    "Don't misled by the low price.",
+    "Don't be mislead by the low price.",
+    "Don't be misleading by the low price.",
+    "Don't be misled by the low price."
+   ],
+   "ans": 3,
+   "note": "mislead = 잘못된 인상을 줘서 오해하게 하다 (mislead - misled - misled). misleading = 오해를 부르는.",
+   "wk": "2026-W52"
   }
  ]
 }

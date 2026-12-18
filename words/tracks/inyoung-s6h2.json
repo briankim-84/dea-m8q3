@@ -6502,6 +6502,506 @@
    "ans": 2,
    "note": "supportive = 응원하고 힘이 되어 주는 (동사는 support). be supportive of N = ~을 지지하다 (of!).",
    "wk": "2026-W51"
+  },
+  {
+   "w": "negotiation",
+   "ko": "협상",
+   "ex": "The negotiations took three months.",
+   "exko": "협상은 석 달이 걸렸어요.",
+   "use": [
+    [
+     "Under negotiation",
+     "협상 중인"
+    ],
+    [
+     "Salary negotiation",
+     "연봉 협상"
+    ]
+   ],
+   "mcq": [
+    "The price is still under negotiation.",
+    "The price still is negotiation under.",
+    "The price is still under negotiate.",
+    "The price is still below negotiation."
+   ],
+   "ans": 0,
+   "note": "negotiation = 협상 (동사는 negotiate). under negotiation = 협상 중. salary negotiation = 연봉 협상.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "scenario",
+   "ko": "시나리오, 예상되는 상황",
+   "ex": "Let's prepare for the worst-case scenario.",
+   "exko": "최악의 상황에 대비합시다.",
+   "use": [
+    [
+     "The worst-case scenario",
+     "최악의 경우"
+    ],
+    [
+     "A likely scenario",
+     "있을 법한 상황"
+    ]
+   ],
+   "mcq": [
+    "In the worst-case scenario, we lose will a day.",
+    "On the worst-case scenario, we'll lose a day.",
+    "In the worst-case scenario, we'll losing a day.",
+    "In the worst-case scenario, we'll lose a day."
+   ],
+   "ans": 3,
+   "note": "scenario = 앞으로 벌어질 수 있는 상황. the worst-case/best-case scenario = 최악/최선의 경우. in that scenario = 그런 경우에는.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "assignment",
+   "ko": "과제, 맡은 일",
+   "ex": "I have to finish this assignment by Friday.",
+   "exko": "금요일까지 이 과제를 끝내야 해요.",
+   "use": [
+    [
+     "Hand in an assignment",
+     "과제를 제출하다"
+    ],
+    [
+     "A work assignment",
+     "업무상 맡은 일"
+    ]
+   ],
+   "mcq": [
+    "She on assignment is in Tokyo.",
+    "She's in assignment at Tokyo.",
+    "She's on assign in Tokyo.",
+    "She's on assignment in Tokyo."
+   ],
+   "ans": 3,
+   "note": "assignment = 맡겨진 과제·업무 (동사는 assign). on assignment = 임무를 맡아 나가 있는. hand in an assignment = 과제를 내다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "significance",
+   "ko": "중요성, 의미",
+   "ex": "I didn't realize the significance of his words.",
+   "exko": "그의 말이 얼마나 중요한지 몰랐어요.",
+   "use": [
+    [
+     "Of great significance",
+     "매우 중요한"
+    ],
+    [
+     "Historical significance",
+     "역사적 의미"
+    ]
+   ],
+   "mcq": [
+    "This place has great historical significance.",
+    "This place has great historical significant.",
+    "This place has greatly historical significance.",
+    "This place have great historical significance."
+   ],
+   "ans": 0,
+   "note": "significance = 중요성, 담긴 의미 (형용사는 significant). the significance of N = N의 중요성.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "acceptance",
+   "ko": "수락, 받아들임",
+   "ex": "I got an acceptance letter from the school.",
+   "exko": "그 학교에서 합격 통지서를 받았어요.",
+   "use": [
+    [
+     "An acceptance letter",
+     "합격 통지서"
+    ],
+    [
+     "Gain acceptance",
+     "인정받다"
+    ]
+   ],
+   "mcq": [
+    "The idea slow gained acceptance.",
+    "The idea slowly gained acceptance.",
+    "The idea slowly gaining acceptance.",
+    "The idea slowly gained accept."
+   ],
+   "ans": 1,
+   "note": "acceptance = 받아들임, 수락 (동사는 accept). gain acceptance = 널리 받아들여지다. an acceptance speech = 수상 소감.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "loyalty",
+   "ko": "충성심, 의리",
+   "ex": "I value loyalty in a friend.",
+   "exko": "저는 친구의 의리를 중요하게 생각해요.",
+   "use": [
+    [
+     "Brand loyalty",
+     "브랜드 충성도"
+    ],
+    [
+     "Show loyalty",
+     "의리를 보이다"
+    ]
+   ],
+   "mcq": [
+    "He showed great loyalty the team to.",
+    "He showed great loyalty to the team.",
+    "He shown great loyalty to the team.",
+    "He showed great loyal to the team."
+   ],
+   "ans": 1,
+   "note": "loyalty = 변함없이 곁을 지키는 마음 (형용사는 loyal). loyalty to N = N에 대한 의리. brand loyalty = 브랜드 충성도.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "notion",
+   "ko": "생각, 관념",
+   "ex": "I reject the notion that money buys happiness.",
+   "exko": "돈으로 행복을 살 수 있다는 생각에 동의하지 않아요.",
+   "use": [
+    [
+     "The notion that S+V",
+     "~라는 생각"
+    ],
+    [
+     "A vague notion",
+     "막연한 생각"
+    ]
+   ],
+   "mcq": [
+    "I had no notion of what did she mean.",
+    "I had no notion of what she meant.",
+    "I had not notion of what she meant.",
+    "I had no notion what of she meant."
+   ],
+   "ans": 1,
+   "note": "notion = (다소 막연한) 생각·관념. the notion that S+V = ~라는 생각. have no notion of N = N을 전혀 모르다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "remark",
+   "ko": "발언, 한마디",
+   "ex": "He made a rude remark about my cooking.",
+   "exko": "그는 제 요리에 대해 무례한 말을 했어요.",
+   "use": [
+    [
+     "Make a remark",
+     "한마디 하다"
+    ],
+    [
+     "Opening remarks",
+     "개회사"
+    ]
+   ],
+   "mcq": [
+    "She made few a remarks about the plan.",
+    "She made a few remarks about the plan.",
+    "She made a few remark about the plan.",
+    "She maked a few remarks about the plan."
+   ],
+   "ans": 1,
+   "note": "remark = 짧게 던진 말, 발언. make a remark = 한마디 하다. opening/closing remarks = 개회사/폐회사.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "timeline",
+   "ko": "추진 일정",
+   "ex": "What's the timeline for this project?",
+   "exko": "이 프로젝트 일정이 어떻게 돼요?",
+   "use": [
+    [
+     "A tight timeline",
+     "빠듯한 일정"
+    ],
+    [
+     "Set a timeline",
+     "일정을 잡다"
+    ]
+   ],
+   "mcq": [
+    "We're working a tight timeline on.",
+    "We're working on a tight timeline.",
+    "We're work on a tight timeline.",
+    "We're working on a tightly timeline."
+   ],
+   "ans": 1,
+   "note": "timeline = 언제까지 무엇을 할지 정한 일정. a tight timeline = 빠듯한 일정. the timeline for N = N의 일정.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "duration",
+   "ko": "지속 기간",
+   "ex": "Please stay seated for the duration of the flight.",
+   "exko": "비행하는 동안 자리에 앉아 계세요.",
+   "use": [
+    [
+     "For the duration of",
+     "~하는 동안 내내"
+    ],
+    [
+     "A short duration",
+     "짧은 기간"
+    ]
+   ],
+   "mcq": [
+    "The duration of the course is six weeks.",
+    "The duration of the course are six weeks.",
+    "The during of the course is six weeks.",
+    "The duration the course of is six weeks."
+   ],
+   "ans": 0,
+   "note": "duration = 어떤 일이 이어지는 기간. for the duration of N = N이 진행되는 동안 내내.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "intensity",
+   "ko": "강도, 세기",
+   "ex": "I increased the intensity of my workouts.",
+   "exko": "운동 강도를 높였어요.",
+   "use": [
+    [
+     "High intensity",
+     "고강도"
+    ],
+    [
+     "The intensity of the pain",
+     "통증의 세기"
+    ]
+   ],
+   "mcq": [
+    "The storm is grow in intensity.",
+    "The storm is growing in intensity.",
+    "The storm is growing in intense.",
+    "The storm is growing intensity in."
+   ],
+   "ans": 1,
+   "note": "intensity = 강도, 세기 (형용사는 intense). high-intensity = 고강도의. grow in intensity = 점점 세지다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "observation",
+   "ko": "관찰, 관찰한 내용",
+   "ex": "That's an interesting observation.",
+   "exko": "흥미로운 지적이네요.",
+   "use": [
+    [
+     "Under observation",
+     "관찰 중인"
+    ],
+    [
+     "Make an observation",
+     "관찰한 바를 말하다"
+    ]
+   ],
+   "mcq": [
+    "The patient are under observation.",
+    "The patient is under observation.",
+    "The patient is below observation.",
+    "The patient is under observe."
+   ],
+   "ans": 1,
+   "note": "observation = 관찰 / 지켜보고 한 말 (동사는 observe). under observation = 관찰 중. make an observation = 본 것을 말하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "prospect",
+   "ko": "전망, 가능성",
+   "ex": "I'm excited about the prospect of moving abroad.",
+   "exko": "해외로 이사할 수 있다는 생각에 설레요.",
+   "use": [
+    [
+     "Job prospects",
+     "취업 전망"
+    ],
+    [
+     "The prospect of ~ing",
+     "~하게 될 가능성"
+    ]
+   ],
+   "mcq": [
+    "Her job prospects is good.",
+    "Her job prospect are well.",
+    "Her prospects job are good.",
+    "Her job prospects are good."
+   ],
+   "ans": 3,
+   "note": "prospect = 앞으로 일어날 가능성, 전망. job prospects = 취업 전망. the prospect of ~ing = ~하게 될 가능성.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "reminder",
+   "ko": "상기시켜 주는 것, 알림",
+   "ex": "I set a reminder on my phone.",
+   "exko": "휴대폰에 알림을 설정했어요.",
+   "use": [
+    [
+     "Set a reminder",
+     "알림을 설정하다"
+    ],
+    [
+     "A friendly reminder",
+     "다시 한번 알려 드리는 안내"
+    ]
+   ],
+   "mcq": [
+    "Just a friendly remind: the meeting is at ten.",
+    "Just a friendly reminder: the meeting are at ten.",
+    "Just a friend reminder: the meeting is at ten.",
+    "Just a friendly reminder: the meeting is at ten."
+   ],
+   "ans": 3,
+   "note": "reminder = 잊지 않게 알려 주는 것 (동사는 remind). set a reminder = 알림을 맞추다. a friendly reminder = 정중하게 다시 알릴 때.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "deadline",
+   "ko": "마감 기한",
+   "ex": "The deadline is this Friday.",
+   "exko": "마감은 이번 주 금요일이에요.",
+   "use": [
+    [
+     "Meet a deadline",
+     "마감을 맞추다"
+    ],
+    [
+     "Miss a deadline",
+     "마감을 놓치다"
+    ]
+   ],
+   "mcq": [
+    "We has to meet the deadline no matter what.",
+    "We have to meet to the deadline no matter what.",
+    "We have to meet the deadline no matter what.",
+    "We have to meeting the deadline no matter what."
+   ],
+   "ans": 2,
+   "note": "deadline = 마감 기한. meet/miss a deadline = 마감을 맞추다/놓치다. a tight deadline = 빠듯한 마감.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "consensus",
+   "ko": "합의, 의견 일치",
+   "ex": "We couldn't reach a consensus.",
+   "exko": "합의에 이르지 못했어요.",
+   "use": [
+    [
+     "Reach a consensus",
+     "합의에 이르다"
+    ],
+    [
+     "A general consensus",
+     "대체적인 의견 일치"
+    ]
+   ],
+   "mcq": [
+    "The team finally reached to a consensus.",
+    "The team finally reached consensus a.",
+    "The team finally reaching a consensus.",
+    "The team finally reached a consensus."
+   ],
+   "ans": 3,
+   "note": "consensus = 모두가 동의한 결론. reach a consensus = 합의에 이르다 (reach 뒤에 바로 목적어). the general consensus = 대체적인 의견.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "implication",
+   "ko": "영향, 함축된 의미",
+   "ex": "This decision has serious implications.",
+   "exko": "이 결정은 큰 영향을 미쳐요.",
+   "use": [
+    [
+     "Have implications for",
+     "~에 영향을 미치다"
+    ],
+    [
+     "Legal implications",
+     "법적 영향"
+    ]
+   ],
+   "mcq": [
+    "What are the implications of this change?",
+    "What is the implications of this change?",
+    "What are the imply of this change?",
+    "What the implications are of this change?"
+   ],
+   "ans": 0,
+   "note": "implication = 뒤따를 영향 / 넌지시 담긴 뜻 (동사는 imply). have implications for N = N에 영향을 미치다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "assumption",
+   "ko": "가정, 추측",
+   "ex": "Don't make assumptions about people.",
+   "exko": "사람에 대해 함부로 넘겨짚지 마세요.",
+   "use": [
+    [
+     "Make an assumption",
+     "넘겨짚다, 가정하다"
+    ],
+    [
+     "A false assumption",
+     "잘못된 가정"
+    ]
+   ],
+   "mcq": [
+    "That's a false assume.",
+    "That's a false assumption.",
+    "That's a falsely assumption.",
+    "That a false assumption is."
+   ],
+   "ans": 1,
+   "note": "assumption = 확인 없이 그럴 거라고 여기는 것 (동사는 assume). make an assumption = 넘겨짚다. on the assumption that S+V = ~라는 가정하에.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "expertise",
+   "ko": "전문 지식·기술",
+   "ex": "She has expertise in marketing.",
+   "exko": "그녀는 마케팅 분야의 전문 지식이 있어요.",
+   "use": [
+    [
+     "Area of expertise",
+     "전문 분야"
+    ],
+    [
+     "Technical expertise",
+     "기술적 전문성"
+    ]
+   ],
+   "mcq": [
+    "That's outside my area of expertise.",
+    "That's outside my areas of expertises.",
+    "That outside my area of expertise is.",
+    "That's outside my area of expert."
+   ],
+   "ans": 0,
+   "note": "expertise = 전문 지식·기술 (사람은 expert). 셀 수 없는 명사. expertise in N = N 분야의 전문성. my area of expertise = 내 전문 분야.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "limitation",
+   "ko": "한계, 제약",
+   "ex": "Every tool has its limitations.",
+   "exko": "모든 도구에는 한계가 있어요.",
+   "use": [
+    [
+     "Know your limitations",
+     "자기 한계를 알다"
+    ],
+    [
+     "Time limitations",
+     "시간 제약"
+    ]
+   ],
+   "mcq": [
+    "We have to work within our limitations.",
+    "We have to work our limitations within.",
+    "We have to work within our limited.",
+    "We have to working within our limitations."
+   ],
+   "ans": 0,
+   "note": "limitation = 할 수 있는 범위의 한계 (동사는 limit). know your limitations = 자기 한계를 알다.",
+   "wk": "2026-W52"
   }
  ]
 }

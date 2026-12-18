@@ -1502,6 +1502,506 @@
    "ans": 1,
    "note": "reasonable = 합리적인, 가격이 적당한 (명사는 reason). Be reasonable! = 억지 부리지 마.",
    "wk": "2026-W51"
+  },
+  {
+   "w": "advantage",
+   "ko": "장점, 유리한 점",
+   "ex": "Being tall is an advantage in basketball.",
+   "exko": "키가 큰 건 농구에서 유리해요.",
+   "use": [
+    [
+     "Take advantage of",
+     "~을 잘 활용하다"
+    ],
+    [
+     "Have an advantage",
+     "유리하다"
+    ]
+   ],
+   "mcq": [
+    "You should taking advantage of this chance.",
+    "You should take advantage this chance of.",
+    "You should take advantages of this chance.",
+    "You should take advantage of this chance."
+   ],
+   "ans": 3,
+   "note": "advantage = 장점, 유리한 점 (반대: disadvantage). take advantage of N = N을 잘 활용하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "customer",
+   "ko": "손님, 고객",
+   "ex": "She's a regular customer.",
+   "exko": "그분은 단골손님이에요.",
+   "use": [
+    [
+     "Customer service",
+     "고객 서비스"
+    ],
+    [
+     "A regular customer",
+     "단골손님"
+    ]
+   ],
+   "mcq": [
+    "The customer is wait at the counter.",
+    "The customer is waiting at the counter.",
+    "The customer are waiting at the counter.",
+    "The customer is waiting the counter at."
+   ],
+   "ans": 1,
+   "note": "customer = 가게·회사의 손님. a regular customer = 단골. customer service = 고객 센터.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "influence",
+   "ko": "영향(력)",
+   "ex": "My teacher had a big influence on me.",
+   "exko": "선생님이 저에게 큰 영향을 주셨어요.",
+   "use": [
+    [
+     "Have an influence on",
+     "~에 영향을 주다"
+    ],
+    [
+     "A bad influence",
+     "나쁜 영향을 주는 사람"
+    ]
+   ],
+   "mcq": [
+    "Friends has a big influence on teenagers.",
+    "Friends have big a influence on teenagers.",
+    "Friends have a big influence on teenagers.",
+    "Friends have a big influence to teenagers."
+   ],
+   "ans": 2,
+   "note": "influence = 영향. have an influence on N = N에 영향을 주다 (on을 써요). a bad influence = 나쁜 물을 들이는 사람.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "background",
+   "ko": "배경, 경력",
+   "ex": "Tell me about your background.",
+   "exko": "어떤 일을 해 오셨는지 말씀해 주세요.",
+   "use": [
+    [
+     "In the background",
+     "뒤쪽에, 배경에"
+    ],
+    [
+     "A background check",
+     "신원 조회"
+    ]
+   ],
+   "mcq": [
+    "I can hear music in background the.",
+    "I can hearing music in the background.",
+    "I can hear music in the background.",
+    "I can hear music the background in."
+   ],
+   "ans": 2,
+   "note": "background = 배경 (사진의 뒤쪽, 사람의 경력·출신). in the background = 뒤에서.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "memory",
+   "ko": "기억(력), 추억",
+   "ex": "I have a bad memory.",
+   "exko": "저는 기억력이 안 좋아요.",
+   "use": [
+    [
+     "A good memory",
+     "좋은 기억력 / 좋은 추억"
+    ],
+    [
+     "Childhood memories",
+     "어린 시절 추억"
+    ]
+   ],
+   "mcq": [
+    "I have great memories that trip of.",
+    "I have great memory of that trips.",
+    "I have great memories of that trip.",
+    "I has great memories of that trip."
+   ],
+   "ans": 2,
+   "note": "memory = 기억력 / 추억. have a good memory = 기억력이 좋다. memories of N = N의 추억 (추억은 보통 복수).",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "skill",
+   "ko": "기술, 능력",
+   "ex": "Cooking is a useful skill.",
+   "exko": "요리는 쓸모 있는 기술이에요.",
+   "use": [
+    [
+     "Communication skills",
+     "의사소통 능력"
+    ],
+    [
+     "Learn a new skill",
+     "새 기술을 배우다"
+    ]
+   ],
+   "mcq": [
+    "I want to improving my English skills.",
+    "I want improve my English skills.",
+    "I want to improve my English skills.",
+    "I want to improve my English skilled."
+   ],
+   "ans": 2,
+   "note": "skill = 배워서 익히는 능력. improve my skills = 실력을 키우다. communication skills = 소통 능력.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "responsibility",
+   "ko": "책임",
+   "ex": "It's my responsibility.",
+   "exko": "그건 제 책임이에요.",
+   "use": [
+    [
+     "Take responsibility",
+     "책임을 지다"
+    ],
+    [
+     "A big responsibility",
+     "큰 책임"
+    ]
+   ],
+   "mcq": [
+    "You should take responsible for your mistake.",
+    "You should take responsibility for your mistake.",
+    "You should take responsibility your mistake for.",
+    "You should takes responsibility for your mistake."
+   ],
+   "ans": 1,
+   "note": "responsibility = 책임 (형용사는 responsible). take responsibility for N = N에 책임을 지다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "conversation",
+   "ko": "대화",
+   "ex": "We had a long conversation.",
+   "exko": "우리는 오래 대화했어요.",
+   "use": [
+    [
+     "Have a conversation",
+     "대화하다"
+    ],
+    [
+     "Start a conversation",
+     "말을 걸다"
+    ]
+   ],
+   "mcq": [
+    "I had nice a conversation with my neighbor.",
+    "I had a nice conversation with my neighbor.",
+    "I haved a nice conversation with my neighbor.",
+    "I had a nice conversation my neighbor with."
+   ],
+   "ans": 1,
+   "note": "conversation = 대화. have a conversation with 사람 = ~와 대화하다. start a conversation = 말을 걸다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "variety",
+   "ko": "다양함, 여러 종류",
+   "ex": "This store has a wide variety of snacks.",
+   "exko": "이 가게는 과자 종류가 아주 많아요.",
+   "use": [
+    [
+     "A variety of",
+     "여러 가지의"
+    ],
+    [
+     "A wide variety",
+     "아주 다양한 종류"
+    ]
+   ],
+   "mcq": [
+    "The menu have a variety of dishes.",
+    "The menu has a variety of dishes.",
+    "The menu has a variety of dish.",
+    "The menu has variety a of dishes."
+   ],
+   "ans": 1,
+   "note": "variety = 다양함. a variety of + 복수 명사 = 여러 가지 ~. a wide variety = 아주 다양함.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "strength",
+   "ko": "힘, 강점",
+   "ex": "What's your biggest strength?",
+   "exko": "가장 큰 강점이 뭐예요?",
+   "use": [
+    [
+     "Strengths and weaknesses",
+     "강점과 약점"
+    ],
+    [
+     "Build strength",
+     "힘을 기르다"
+    ]
+   ],
+   "mcq": [
+    "Patience are one of my strengths.",
+    "Patience is one my of strengths.",
+    "Patience is one of my strengths.",
+    "Patience is one of my strength."
+   ],
+   "ans": 2,
+   "note": "strength = 힘, 강점 (형용사는 strong, 반대: weakness). one of my strengths = 내 강점 중 하나 (복수).",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "option",
+   "ko": "선택지",
+   "ex": "We have two options.",
+   "exko": "선택지가 두 가지 있어요.",
+   "use": [
+    [
+     "Have no option",
+     "선택의 여지가 없다"
+    ],
+    [
+     "The best option",
+     "가장 좋은 선택"
+    ]
+   ],
+   "mcq": [
+    "Taking the subway is best the option.",
+    "Take the subway is the best option.",
+    "Taking the subway is the best option.",
+    "Taking the subway are the best option."
+   ],
+   "ans": 2,
+   "note": "option = 고를 수 있는 것. have no option = 다른 방법이 없다. the best option = 가장 나은 선택.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "method",
+   "ko": "방법",
+   "ex": "This is a simple method.",
+   "exko": "이건 간단한 방법이에요.",
+   "use": [
+    [
+     "A payment method",
+     "결제 수단"
+    ],
+    [
+     "A teaching method",
+     "교수법"
+    ]
+   ],
+   "mcq": [
+    "What's the best method for learn words?",
+    "What's the best methods for learning words?",
+    "What the best method is for learning words?",
+    "What's the best method for learning words?"
+   ],
+   "ans": 3,
+   "note": "method = 체계적인 방법. a method for ~ing = ~하는 방법. a payment method = 결제 수단.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "trouble",
+   "ko": "문제, 곤란",
+   "ex": "I'm having trouble sleeping.",
+   "exko": "잠을 잘 못 자고 있어요.",
+   "use": [
+    [
+     "Have trouble ~ing",
+     "~하는 데 어려움을 겪다"
+    ],
+    [
+     "Get in trouble",
+     "혼나다, 곤란해지다"
+    ]
+   ],
+   "mcq": [
+    "I had trouble found your house.",
+    "I had trouble finding your house.",
+    "I had troubles finding your house.",
+    "I had trouble to find your house."
+   ],
+   "ans": 1,
+   "note": "trouble = 곤란, 문제. have trouble ~ing = ~하는 게 잘 안 되다 (~ing를 써요). get in trouble = 혼나다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "concern",
+   "ko": "걱정, 우려",
+   "ex": "Thank you for your concern.",
+   "exko": "걱정해 주셔서 감사해요.",
+   "use": [
+    [
+     "A major concern",
+     "큰 걱정거리"
+    ],
+    [
+     "Express concern",
+     "우려를 나타내다"
+    ]
+   ],
+   "mcq": [
+    "My main concern are the price.",
+    "My main concern is the price.",
+    "My mainly concern is the price.",
+    "My main concern the price is."
+   ],
+   "ans": 1,
+   "note": "concern = 걱정, 신경 쓰이는 점. my main concern = 내가 제일 걱정하는 것. be concerned about N = N을 걱정하다.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "injury",
+   "ko": "부상",
+   "ex": "He has a knee injury.",
+   "exko": "그는 무릎 부상이 있어요.",
+   "use": [
+    [
+     "A serious injury",
+     "심한 부상"
+    ],
+    [
+     "Recover from an injury",
+     "부상에서 회복하다"
+    ]
+   ],
+   "mcq": [
+    "She miss the game because of an injury.",
+    "She missed the game because of an injure.",
+    "She missed the game because of an injury.",
+    "She missed the game because an injury."
+   ],
+   "ans": 2,
+   "note": "injury = 부상 (동사는 injure, 형용사는 injured). because of an injury = 부상 때문에.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "reaction",
+   "ko": "반응",
+   "ex": "What was his reaction?",
+   "exko": "그의 반응이 어땠어요?",
+   "use": [
+    [
+     "An allergic reaction",
+     "알레르기 반응"
+    ],
+    [
+     "A strong reaction",
+     "강한 반응"
+    ]
+   ],
+   "mcq": [
+    "Her reaction to the news were surprising.",
+    "Her react to the news was surprising.",
+    "Her reaction to the news was surprising.",
+    "Her reaction the news to was surprising."
+   ],
+   "ans": 2,
+   "note": "reaction = 반응 (동사는 react). reaction to N = N에 대한 반응.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "emergency",
+   "ko": "비상 상황, 응급",
+   "ex": "Call me if there's an emergency.",
+   "exko": "급한 일이 생기면 전화해요.",
+   "use": [
+    [
+     "In an emergency",
+     "비상시에"
+    ],
+    [
+     "The emergency room",
+     "응급실"
+    ]
+   ],
+   "mcq": [
+    "In an emergency, call 911.",
+    "In an emergency, calls 911.",
+    "In a emergency, call 911.",
+    "In an emergency, calling 911."
+   ],
+   "ans": 0,
+   "note": "emergency = 급히 대처해야 하는 상황. in an emergency = 비상시에. the emergency room(ER) = 응급실.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "failure",
+   "ko": "실패",
+   "ex": "Don't be afraid of failure.",
+   "exko": "실패를 두려워하지 마세요.",
+   "use": [
+    [
+     "A complete failure",
+     "완전한 실패"
+    ],
+    [
+     "Learn from failure",
+     "실패에서 배우다"
+    ]
+   ],
+   "mcq": [
+    "The plan was complete a failure.",
+    "The plan was a complete failure.",
+    "The plan was a completely failure.",
+    "The plan were a complete failure."
+   ],
+   "ans": 1,
+   "note": "failure = 실패 (동사는 fail). a complete failure = 완전한 실패. fear of failure = 실패에 대한 두려움.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "behavior",
+   "ko": "행동",
+   "ex": "His behavior was rude.",
+   "exko": "그의 행동은 무례했어요.",
+   "use": [
+    [
+     "Good behavior",
+     "바른 행동"
+    ],
+    [
+     "Bad behavior",
+     "나쁜 행동"
+    ]
+   ],
+   "mcq": [
+    "I sorry about my behavior last night.",
+    "I'm sorry about my behavior last night.",
+    "I'm sorry my behavior about last night.",
+    "I'm sorry about my behave last night."
+   ],
+   "ans": 1,
+   "note": "behavior = 행동 (동사는 behave). 보통 셀 수 없는 명사로 써요. good/bad behavior = 바른/나쁜 행동.",
+   "wk": "2026-W52"
+  },
+  {
+   "w": "appearance",
+   "ko": "외모, 겉모습",
+   "ex": "Don't judge people by their appearance.",
+   "exko": "겉모습으로 사람을 판단하지 마세요.",
+   "use": [
+    [
+     "Physical appearance",
+     "외모"
+    ],
+    [
+     "Change my appearance",
+     "겉모습을 바꾸다"
+    ]
+   ],
+   "mcq": [
+    "He care a lot about his appearance.",
+    "He cares a lot about his appearance.",
+    "He cares a lot his appearance about.",
+    "He cares a lot about his appear."
+   ],
+   "ans": 1,
+   "note": "appearance = 겉모습 (동사는 appear). care about my appearance = 외모에 신경 쓰다.",
+   "wk": "2026-W52"
   }
  ]
 }
