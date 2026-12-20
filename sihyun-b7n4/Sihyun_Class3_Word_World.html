@@ -71,9 +71,11 @@ kbd{background:#1b2540;color:#fff;border-radius:6px;padding:1px 6px;font-size:12
 // ================= data =================
 var A=["duck","sock","bell","drum","frog","crab"],B=["flag","clock","plant","truck","brush","star"],
     C=["ship","shell","chick","sheep","cheese","moon"],D=["snake","cake","whale","train","snail","crown"];
-var ALL=A.concat(B,C,D);
+var E=["tent","gift","milk","plug","sled","hand"],F=["kite","bike","bone","rose","goat","boat"],G2=["coat","soap","rain","nine","smile","plate"];
+var ALL=A.concat(B,C,D,E,F,G2);
 var PIC={duck:"🦆",sock:"🧦",bell:"🔔",drum:"🥁",frog:"🐸",crab:"🦀",flag:"🚩",clock:"⏰",plant:"🌱",truck:"🚚",brush:"🖌️",star:"⭐",
  ship:"🚢",shell:"🐚",chick:"🐥",sheep:"🐑",cheese:"🧀",moon:"🌙",snake:"🐍",cake:"🎂",whale:"🐋",train:"🚂",snail:"🐌",crown:"👑"};
+Object.assign(PIC,{tent:"⛺",gift:"🎁",milk:"🥛",plug:"🔌",sled:"🛷",hand:"✋",kite:"🪁",bike:"🚲",bone:"🦴",rose:"🌹",goat:"🐐",boat:"⛵",coat:"🧥",soap:"🧼",rain:"🌧️",nine:"9️⃣",smile:"😊",plate:"🍽️"});
 var GAMES=[
  {id:"garden",name:"Word Garden",icon:"🌱",col:0x3ddc68,rounds:[
   {k:"ROUND 1",t:"Morning · Plant!",s:"씨앗 단어를 읽으면 싹이 쑥!",mode:"read",items:A},
@@ -98,7 +100,19 @@ var GAMES=[
  {id:"defense",name:"Block Defense",icon:"🛡️",col:0xff5a5a,rounds:[
   {k:"ROUND 1",t:"Wave 1 · Slimes",s:"맨 앞 슬라임 단어를 읽으면 탑이 쏴요",mode:"read",items:["ship","sheep","moon","cake","train","crown"]},
   {k:"ROUND 2",t:"Wave 2 · Speedy!",s:"Brian이 말한 몬스터를 눌러요",mode:"pick",items:["shell","chick","cheese","snake","whale","snail"],pairs:true},
-  {k:"ROUND 3",t:"BOSS!",s:"방패의 말을 하나씩 읽으면 방패가 깨져요",mode:"read",items:["a sheep on a train","a crown on a whale","the chick is big","a snail on a ship","a cake and cheese"]}]}
+  {k:"ROUND 3",t:"BOSS!",s:"방패의 말을 하나씩 읽으면 방패가 깨져요",mode:"read",items:["a sheep on a train","a crown on a whale","the chick is big","a snail on a ship","a cake and cheese"]}]},
+ {id:"defsnow",name:"Snow Defense",icon:"❄️",col:0x6fd3ff,rounds:[
+  {k:"ROUND 1",t:"Wave 1 · Snow Slimes",s:"맨 앞 슬라임 단어를 읽으면 탑이 쏴요",mode:"read",items:E},
+  {k:"ROUND 2",t:"Wave 2 · Ice Speedy!",s:"Brian이 말한 몬스터를 눌러요",mode:"pick",items:["sled","milk","hand","tent","plug","gift"],pairs:true},
+  {k:"ROUND 3",t:"ICE BOSS!",s:"방패의 말을 하나씩 읽으면 방패가 깨져요",mode:"read",items:["a gift in a tent","milk in my hand","a red sled","the tent is big","a gift on a sled"]}]},
+ {id:"deflava",name:"Lava Defense",icon:"🌋",col:0xff7a45,rounds:[
+  {k:"ROUND 1",t:"Wave 1 · Lava Slimes",s:"맨 앞 슬라임 단어를 읽으면 탑이 쏴요",mode:"read",items:F},
+  {k:"ROUND 2",t:"Wave 2 · Fire Speedy!",s:"Brian이 말한 몬스터를 눌러요",mode:"pick",items:["boat","kite","rose","bike","goat","bone"],pairs:true},
+  {k:"ROUND 3",t:"LAVA BOSS!",s:"방패의 말을 하나씩 읽으면 방패가 깨져요",mode:"read",items:["a goat on a boat","a kite and a bike","the bone is big","a rose on a bike","my red kite"]}]},
+ {id:"defnight",name:"Night Defense",icon:"🌙",col:0x8a6bff,rounds:[
+  {k:"ROUND 1",t:"Wave 1 · Night Slimes",s:"맨 앞 슬라임 단어를 읽으면 탑이 쏴요",mode:"read",items:G2},
+  {k:"ROUND 2",t:"Wave 2 · Shadow Speedy!",s:"Brian이 말한 몬스터를 눌러요",mode:"pick",items:["rain","plate","coat","smile","soap","nine"],pairs:true},
+  {k:"ROUND 3",t:"KING BOSS!",s:"방패의 말을 하나씩 읽으면 방패가 깨져요",mode:"read",items:["a coat in the rain","nine big plates","soap on a plate","a goat in a coat","smile in the rain"]}]}
 ];
 var COLS={shirt:["#21b6a8","#ff5a5a","#3fa7ff","#3ddc68","#ffd23f","#b46bff","#1b2540"],hat:["#ff5a36","#ffd23f","#ffffff","#3ddc68","#ff7ac8","#1b2540","none"],pants:["#2b3a67","#1b2540","#7a4a2a","#3fa7ff"],cape:["none","#ff5a5a","#3fa7ff","#ffd23f","#b46bff"]};
 // ================= state =================
@@ -232,7 +246,7 @@ function roundClear(){var gi=R.gi,ri=R.ri;card(null);banner(null);sfx("win");add
  if(R.ctl.finale)R.ctl.finale();
  setTimeout(function(){if(ri<2){overlay("ROUND CLEAR!","+30 🪙","다음 라운드로!",function(){startRound(gi,ri+1)},"Next ▶")}
   else{S.cleared[GAMES[gi].id]=true;addCoins(50);save();var n=Object.keys(S.cleared).length;
-   overlay("GAME CLEAR! ⭐",GAMES[gi].name,"+50 🪙 · "+n+" / 6 games",function(){if(n%2===0&&S.eggs<n/2){goEggShop()}else goLobby()},n%2===0&&S.eggs<n/2?"Egg Shop ▶":"Lobby ▶")}},1100)}
+   overlay("GAME CLEAR! ⭐",GAMES[gi].name,"+50 🪙 · "+n+" / "+GAMES.length+" games",function(){if(n%2===0&&S.eggs<n/2){goEggShop()}else goLobby()},n%2===0&&S.eggs<n/2?"Egg Shop ▶":"Lobby ▶")}},1100)}
 // clickable registration
 function clickable(obj,item){item.obj=item.obj||obj;obj.traverse(function(o){o.userData.item=item});clickables.push(obj)}
 var ray=new THREE.Raycaster(),mv=new THREE.Vector2();
@@ -455,11 +469,15 @@ BUILD.defense=function(ri,rd){
   correct:function(it,done){var s=shields.pop();zap(towers[R.idx%3],new THREE.Vector3(-2,2.5,0),function(){if(s){burst(new THREE.Vector3(-2,3,0),24,[s.material.color.getHex(),0xffffff],8);scene.remove(s)}hp--;banner("👑 BOSS! · Shield "+"🟦".repeat(hp)+"⬜".repeat(5-hp),"night");
    if(hp<=0){tween(.8,function(p){boss.scale.setScalar(1-p);boss.rotation.y+=.3},function(){scene.remove(boss);burst(new THREE.Vector3(-2,3,0),60,[0xffd23f,0xffffff,0xff5a5a,0x3ddc68],10)})}});setTimeout(done,hp<=1?1000:500)},
   wrong:function(){shake(boss)}}};
+function themedDefense(skies){return function(ri,rd){var c=BUILD.defense(ri,rd);var k=skies[ri];scene.background=new THREE.Color(k);if(scene.fog)scene.fog.color.set(k);return c}}
+BUILD.defsnow=themedDefense([0xdff3ff,0xa9d8ff,0x24365e]);
+BUILD.deflava=themedDefense([0xffb38a,0xff7a45,0x3a0d0d]);
+BUILD.defnight=themedDefense([0x5a6ab0,0x3a2f7a,0x120a2a]);
 // ================= LOBBY =================
 var hero=null;
 function goLobby(){R=null;card(null);banner(null);prog(null);rdots(null);$("panel").style.display="none";$("ov").style.display="none";ovCb=null;
  newScene({sky:0x8fd3ff});baseplate("#9aa3b5",100);hudTop("Sihyun's Lobby","🏠","포털을 눌러서 게임 시작");hudCoins();
- GAMES.forEach(function(G,i){var a=-1.05+i*.42,r=14,x=Math.sin(a)*r,z=-Math.cos(a)*r+2;var g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=-a;scene.add(g);
+ GAMES.forEach(function(G,i){var NG=GAMES.length,a=(NG>6?-1.16+i*(2.32/(NG-1)):-1.05+i*.42),r=(NG>6?20:14),x=Math.sin(a)*r,z=-Math.cos(a)*r+2;var g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=-a;scene.add(g);
   var done=S.cleared[G.id];var c=done?0xffd23f:G.col;box(.9,6,.9,c,-2.2,3,0,g);box(.9,6,.9,c,2.2,3,0,g);box(5.3,.9,.9,c,0,6.4,0,g);
   var pm=new THREE.Mesh(new THREE.PlaneGeometry(3.5,5.6),new THREE.MeshBasicMaterial({color:G.col,transparent:true,opacity:.55}));pm.position.set(0,2.9,0);g.add(pm);
   updaters.push(function(){pm.material.opacity=.45+Math.sin(T*3+i)*.12});
