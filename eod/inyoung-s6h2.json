@@ -212,6 +212,216 @@
     ]
    ],
    "try": "내가 당연하게 여겼던 것(또는 사람)을 하나 말해 보세요."
+  },
+  {
+   "expr": "I have yet to ~",
+   "ipa": "/aɪ hæv jɛt tə/",
+   "ko": "아직 ~하지 못했어요",
+   "point": "'아직 안 했다'를 좀 더 격식 있게. 언젠가는 할 거라는 느낌이 있어요. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I have yet to try that new place.",
+     "그 새로 생긴 곳엔 아직 못 가 봤어요."
+    ],
+    [
+     "We have yet to hear back from them.",
+     "그쪽에서 아직 답을 못 받았어요."
+    ],
+    [
+     "I have yet to meet anyone who dislikes her.",
+     "그녀를 싫어하는 사람은 아직 못 봤어요."
+    ]
+   ],
+   "try": "하려고 했지만 아직 못 한 일을 말해 보세요."
+  },
+  {
+   "expr": "it wouldn't hurt to ~",
+   "ipa": "/ɪt ˈwʊdnt hɜːrt tə/",
+   "ko": "~해서 나쁠 건 없죠",
+   "point": "부담 없이 권하거나 제안할 때. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "It wouldn't hurt to ask one more time.",
+     "한 번 더 물어봐서 나쁠 건 없죠."
+    ],
+    [
+     "It wouldn't hurt to double-check the numbers.",
+     "숫자를 다시 확인해서 나쁠 건 없어요."
+    ],
+    [
+     "It wouldn't hurt to get some rest.",
+     "좀 쉬어도 나쁠 건 없죠."
+    ]
+   ],
+   "try": "누군가에게, 또는 나 자신에게 가볍게 권하고 싶은 일을 말해 보세요."
+  },
+  {
+   "expr": "I could do without ~",
+   "ipa": "/aɪ kʊd duː wɪˈðaʊt/",
+   "ko": "~는 없었으면 좋겠어요",
+   "point": "싫은 걸 돌려서 말할 때. '없어도 된다'보다 '없는 게 낫다'에 가까워요.",
+   "ex": [
+    [
+     "I could do without the Monday meetings.",
+     "월요일 회의는 없었으면 좋겠어요."
+    ],
+    [
+     "I could do without his comments.",
+     "그의 한마디는 안 들어도 되는데요."
+    ],
+    [
+     "I could do without this humidity.",
+     "이 습기만 없으면 좋겠어요."
+    ]
+   ],
+   "try": "없었으면 하는 것 하나를 돌려서 말해 보세요."
+  },
+  {
+   "expr": "~ rubs me the wrong way",
+   "ipa": "/rʌbz miː ðə rɔːŋ weɪ/",
+   "ko": "~가 왠지 거슬려요",
+   "point": "딱 집어 말하긴 어려운데 신경에 거슬릴 때. 주어는 사람, 말투, 행동.",
+   "ex": [
+    [
+     "The way he talks rubs me the wrong way.",
+     "그의 말투가 왠지 거슬려요."
+    ],
+    [
+     "Something about that ad rubs me the wrong way.",
+     "그 광고는 뭔가 거슬려요."
+    ],
+    [
+     "She rubbed everyone the wrong way on her first day.",
+     "그녀는 첫날부터 모두의 신경을 건드렸어요."
+    ]
+   ],
+   "try": "이유는 모르겠는데 거슬리는 것을 말해 보세요."
+  },
+  {
+   "expr": "I can't get over ~",
+   "ipa": "/aɪ kænt ɡɛt ˈoʊvər/",
+   "ko": "~가 아직도 믿기지 않아요, 계속 생각나요",
+   "point": "놀라움이나 충격이 가시지 않을 때. 뒤에 명사나 how/what 절.",
+   "ex": [
+    [
+     "I can't get over how fast she learned it.",
+     "그녀가 그걸 얼마나 빨리 배웠는지 아직도 놀라워요."
+    ],
+    [
+     "I can't get over that ending.",
+     "그 결말이 계속 생각나요."
+    ],
+    [
+     "He still can't get over the breakup.",
+     "그는 아직 이별을 못 잊었어요."
+    ]
+   ],
+   "try": "아직도 놀랍거나 자꾸 생각나는 일을 말해 보세요."
+  },
+  {
+   "expr": "~ is beyond me",
+   "ipa": "/ɪz bɪˈjɑːnd miː/",
+   "ko": "~는 도무지 이해가 안 돼요",
+   "point": "내 이해 범위를 넘는다는 뜻. 주어 자리에 why/how 절을 자주 써요.",
+   "ex": [
+    [
+     "Why he quit is beyond me.",
+     "그가 왜 그만뒀는지 도무지 모르겠어요."
+    ],
+    [
+     "How she does it all is beyond me.",
+     "그녀가 그걸 어떻게 다 해내는지 모르겠어요."
+    ],
+    [
+     "Quantum physics is beyond me.",
+     "양자물리학은 저한테 너무 어려워요."
+    ]
+   ],
+   "try": "아무리 생각해도 이해 안 되는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm better off ~ing",
+   "ipa": "/aɪm ˈbɛtər ɔːf/",
+   "ko": "~하는 편이 나아요",
+   "point": "그렇게 하는 쪽이 나에게 더 이롭다는 뜻. off 뒤에 ~ing, 또는 without + 명사.",
+   "ex": [
+    [
+     "I'm better off taking the subway.",
+     "지하철 타는 편이 나아요."
+    ],
+    [
+     "You're better off without him.",
+     "그 사람 없는 편이 나아요."
+    ],
+    [
+     "We'd be better off waiting until next year.",
+     "내년까지 기다리는 편이 낫겠어요."
+    ]
+   ],
+   "try": "이렇게 하는 편이 낫다고 생각하는 일을 말해 보세요."
+  },
+  {
+   "expr": "get the hang of ~",
+   "ipa": "/ɡɛt ðə hæŋ əv/",
+   "ko": "~에 감을 잡다",
+   "point": "처음엔 서툴다가 요령이 생길 때. of 뒤에 명사나 ~ing.",
+   "ex": [
+    [
+     "I'm finally getting the hang of driving here.",
+     "여기서 운전하는 데 드디어 감이 잡혀요."
+    ],
+    [
+     "It's hard at first, but you'll get the hang of it.",
+     "처음엔 어렵지만 곧 감 잡을 거예요."
+    ],
+    [
+     "I never got the hang of skiing.",
+     "스키는 끝내 감을 못 잡았어요."
+    ]
+   ],
+   "try": "요즘 감이 잡히기 시작한 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm in no position to ~",
+   "ipa": "/aɪm ɪn noʊ pəˈzɪʃən tə/",
+   "ko": "~할 처지가 아니에요",
+   "point": "그럴 자격이나 형편이 안 될 때. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I'm in no position to give advice.",
+     "제가 조언할 처지가 아니에요."
+    ],
+    [
+     "We're in no position to turn down the offer.",
+     "우리는 그 제안을 거절할 형편이 아니에요."
+    ],
+    [
+     "He's in no position to complain.",
+     "그는 불평할 처지가 아니죠."
+    ]
+   ],
+   "try": "내가 그럴 처지가 아니라고 느끼는 일을 말해 보세요."
+  },
+  {
+   "expr": "I wouldn't put it past ~ to ~",
+   "ipa": "/aɪ ˈwʊdnt pʊt ɪt pæst/",
+   "ko": "~라면 ~하고도 남죠",
+   "point": "그 사람이라면 충분히 그럴 수 있다는 뜻. 보통 안 좋은 일에 써요. past 뒤에 사람, to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I wouldn't put it past him to show up late again.",
+     "그 사람이라면 또 늦고도 남죠."
+    ],
+    [
+     "I wouldn't put it past her to quit without telling anyone.",
+     "그녀라면 말없이 그만두고도 남아요."
+    ],
+    [
+     "I wouldn't put it past them to raise the price again.",
+     "그 사람들이라면 가격을 또 올리고도 남죠."
+    ]
+   ],
+   "try": "'그 사람이라면 그러고도 남지' 싶은 일을 말해 보세요."
   }
  ]
 }

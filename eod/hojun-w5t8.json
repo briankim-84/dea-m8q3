@@ -212,6 +212,216 @@
     ]
    ],
    "try": "방해받았을 때 하고 있던 일을 넣어 말해 보세요."
+  },
+  {
+   "expr": "I wish I could ~",
+   "ipa": "/aɪ wɪʃ aɪ kʊd/",
+   "ko": "~할 수 있으면 좋을 텐데요",
+   "point": "지금은 할 수 없어서 아쉬운 일을 말할 때. could 뒤에 동사원형. 정중하게 거절할 때도 써요.",
+   "ex": [
+    [
+     "I wish I could stay longer.",
+     "더 있을 수 있으면 좋을 텐데요."
+    ],
+    [
+     "I wish I could speak Spanish.",
+     "스페인어를 할 줄 알면 좋을 텐데요."
+    ],
+    [
+     "I wish I could, but I have to work.",
+     "그러고 싶은데 일해야 해요."
+    ]
+   ],
+   "try": "지금은 못 하지만 할 수 있으면 좋겠는 일을 말해 보세요."
+  },
+  {
+   "expr": "I should have p.p.",
+   "ipa": "/aɪ ʃʊd hæv/",
+   "ko": "~했어야 했는데요",
+   "point": "지나간 일에 대한 후회. have 뒤에 과거분사(p.p.)를 써요. 말할 때는 should've로 줄이고, 반대는 shouldn't have.",
+   "ex": [
+    [
+     "I should have left earlier.",
+     "더 일찍 나왔어야 했는데요."
+    ],
+    [
+     "I should have brought an umbrella.",
+     "우산을 가져왔어야 했어요."
+    ],
+    [
+     "I shouldn't have said that.",
+     "그 말은 하지 말았어야 했어요."
+    ]
+   ],
+   "try": "'그때 그럴걸' 하고 후회되는 일을 말해 보세요."
+  },
+  {
+   "expr": "I don't feel up to ~ing",
+   "ipa": "/aɪ doʊnt fiːl ʌp tə/",
+   "ko": "~할 기운이 없어요",
+   "point": "몸이나 마음이 따라 주지 않을 때. to 뒤에 ~ing나 명사. I don't feel up to it.도 자주 써요.",
+   "ex": [
+    [
+     "I don't feel up to going out tonight.",
+     "오늘 밤엔 나갈 기운이 없어요."
+    ],
+    [
+     "I'm tired. I don't feel up to cooking.",
+     "피곤해요. 요리할 기운이 없어요."
+    ],
+    [
+     "Do you feel up to a short walk?",
+     "잠깐 걸을 만해요?"
+    ]
+   ],
+   "try": "요즘 할 기운이 안 나는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "It's about time (that) ~",
+   "ipa": "/ɪts əˈbaʊt taɪm/",
+   "ko": "이제 ~할 때가 됐어요",
+   "point": "진작 했어야 하는 일을 이제 할 때라고 말할 때. 뒤 문장의 동사는 과거형으로 써요.",
+   "ex": [
+    [
+     "It's about time we got a new sofa.",
+     "이제 소파를 바꿀 때가 됐어요."
+    ],
+    [
+     "It's about time you took a break.",
+     "이제 좀 쉴 때가 됐어요."
+    ],
+    [
+     "You finally called. It's about time!",
+     "드디어 전화했네요. 진작 좀 하지!"
+    ]
+   ],
+   "try": "'이제는 할 때가 됐다' 싶은 일을 말해 보세요."
+  },
+  {
+   "expr": "I can't afford to ~",
+   "ipa": "/aɪ kænt əˈfɔːrd tə/",
+   "ko": "~할 여유가 없어요",
+   "point": "돈뿐 아니라 시간이나 상황에 여유가 없을 때도 써요. to 뒤에 동사원형. 명사를 바로 붙여도 돼요.",
+   "ex": [
+    [
+     "I can't afford to take a day off this week.",
+     "이번 주엔 하루 쉴 여유가 없어요."
+    ],
+    [
+     "We can't afford to make another mistake.",
+     "또 실수할 여유가 없어요."
+    ],
+    [
+     "I can't afford a new car right now.",
+     "지금은 새 차를 살 형편이 안 돼요."
+    ]
+   ],
+   "try": "지금은 여유가 없어서 못 하는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm tempted to ~",
+   "ipa": "/aɪm ˈtɛmptɪd tə/",
+   "ko": "~하고 싶은 마음이 굴뚝같아요",
+   "point": "하면 안 되거나 망설여지는데 마음이 자꾸 끌릴 때. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I'm tempted to order dessert.",
+     "디저트를 시키고 싶은 마음이 굴뚝같아요."
+    ],
+    [
+     "I'm tempted to just stay home.",
+     "그냥 집에 있을까 싶어요."
+    ],
+    [
+     "I was tempted to buy it, but I didn't.",
+     "사고 싶었지만 참았어요."
+    ]
+   ],
+   "try": "참고 있지만 자꾸 끌리는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I didn't mean to ~",
+   "ipa": "/aɪ ˈdɪdnt miːn tə/",
+   "ko": "~하려던 건 아니었어요",
+   "point": "일부러 그런 게 아니라고 해명하거나 사과할 때. to 뒤에 동사원형.",
+   "ex": [
+    [
+     "I didn't mean to interrupt.",
+     "방해하려던 건 아니었어요."
+    ],
+    [
+     "Sorry, I didn't mean to wake you up.",
+     "미안해요, 깨우려던 건 아니었어요."
+    ],
+    [
+     "I didn't mean to hurt your feelings.",
+     "기분 상하게 하려던 건 아니었어요."
+    ]
+   ],
+   "try": "일부러 그런 건 아니었던 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "As long as ~",
+   "ipa": "/əz lɔːŋ əz/",
+   "ko": "~하기만 하면요",
+   "point": "조건 하나만 지켜지면 괜찮다고 할 때. 뒤에 문장을 붙이고, 앞으로의 일이어도 현재형으로 써요.",
+   "ex": [
+    [
+     "You can borrow it as long as you bring it back.",
+     "돌려주기만 하면 빌려 가도 돼요."
+    ],
+    [
+     "I don't mind as long as it's quiet.",
+     "조용하기만 하면 상관없어요."
+    ],
+    [
+     "As long as you're happy, I'm happy.",
+     "당신이 좋으면 저도 좋아요."
+    ]
+   ],
+   "try": "'이것만 지켜지면 괜찮다' 싶은 조건을 넣어 말해 보세요."
+  },
+  {
+   "expr": "I can't stand ~ing",
+   "ipa": "/aɪ kænt stænd/",
+   "ko": "~하는 걸 못 참겠어요",
+   "point": "정말 싫어서 견디기 힘들 때. stand 뒤에 ~ing나 명사.",
+   "ex": [
+    [
+     "I can't stand waiting in long lines.",
+     "긴 줄 서는 건 못 참겠어요."
+    ],
+    [
+     "I can't stand the smell of cigarettes.",
+     "담배 냄새는 정말 못 견디겠어요."
+    ],
+    [
+     "She can't stand being late.",
+     "그녀는 늦는 걸 못 참아요."
+    ]
+   ],
+   "try": "정말 못 참겠는 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "It took me (시간) to ~",
+   "ipa": "/ɪt tʊk mi/",
+   "ko": "~하는 데 (시간)이 걸렸어요",
+   "point": "어떤 일을 하는 데 시간이 얼마나 들었는지 말할 때. me 뒤에 시간, to 뒤에 동사원형.",
+   "ex": [
+    [
+     "It took me two hours to get here.",
+     "여기 오는 데 두 시간 걸렸어요."
+    ],
+    [
+     "It took me a while to get used to it.",
+     "익숙해지는 데 시간이 좀 걸렸어요."
+    ],
+    [
+     "How long did it take you to finish?",
+     "끝내는 데 얼마나 걸렸어요?"
+    ]
+   ],
+   "try": "생각보다 오래 걸렸던 일을 하나 말해 보세요."
   }
  ]
 }
