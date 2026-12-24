@@ -26,6 +26,7 @@
   .item{display:flex;align-items:center;gap:12px;text-decoration:none;padding:11px 0 11px 4px;}
   .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);flex-shrink:0;}
   .item .t{font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.35;}
+  .item .t .d{display:block;font-size:11px;font-weight:500;color:#A39A82;margin-top:1px;}
   .item .k{font-size:10.5px;color:#A39A82;background:rgba(201,164,50,.14);border-radius:4px;padding:2px 7px;margin-left:2px;white-space:nowrap;}
   .item .go{margin-left:auto;font-family:'Nanum Pen Script';font-size:18px;color:var(--gold);white-space:nowrap;}
   .empty,.loading{font-family:'Nanum Pen Script';font-size:21px;color:#B0A78E;padding:16px 0;}
@@ -53,8 +54,12 @@ const PREFIX=/^Times_/i, EXTRA=["Olivia_Read_It_Again.html"];
 function mine(f){ return /\.html$/i.test(f) && (PREFIX.test(f) || EXTRA.includes(f)); }
 function labelOf(n){
   let s=n.replace(/\.html$/i,"").replace(PREFIX,"").replace(/^Olivia_/i,"")
-         .replace(/^\d{1,3}[_ -]+/,"").replace(/_/g," ").replace(/\s+/g," ").trim();
+         .replace(/^20\d{2}[-_.]?[01]\d[-_.]?[0-3]\d[_ -]*/,"").replace(/^\d{1,3}[_ -]+/,"").replace(/_/g," ").replace(/\s+/g," ").trim();
   return s || n;
+}
+function dateOf(n){
+  const m=n.match(/(20\d{2})[-_.]?([01]\d)[-_.]?([0-3]\d)/);
+  return m ? Number(m[2])+"/"+Number(m[3]) : "";
 }
 function sortKey(n){
   let m=n.match(/(20\d{2})[-_.]?([01]\d)[-_.]?([0-3]\d)/);
@@ -71,7 +76,7 @@ function render(files){
   }
   document.getElementById("list").innerHTML=items.map(f=>
     `<a class="item" href="viewer.html?from=times&f=${encodeURIComponent(f)}">
-       <span class="dot"></span><span class="t">${labelOf(f)}</span>
+       <span class="dot"></span><span class="t">${labelOf(f)}${dateOf(f)?`<span class="d">${dateOf(f)}</span>`:""}</span>
        <span class="k">기사</span><span class="go">열기→</span></a>`).join("");
 }
 async function load(){
