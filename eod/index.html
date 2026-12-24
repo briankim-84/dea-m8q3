@@ -55,6 +55,8 @@
   .spk{border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;
     padding:5px 12px;font-family:inherit;font-size:13px;cursor:pointer;}
   .point{font-size:13.5px;color:var(--navy);line-height:1.65;background:#FDF6E3;border-radius:10px;padding:11px 13px;margin-bottom:12px;}
+  .why{font-size:13.5px;color:var(--navy);line-height:1.65;border-left:3px solid var(--gold);padding:1px 0 1px 12px;margin:0 2px 14px;}
+  .why b{display:block;font-size:12px;color:var(--gold);margin-bottom:2px;}
   .ex{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;margin-bottom:8px;}
   .ex .en{font-size:15px;font-weight:600;color:var(--navy);line-height:1.5;}
   .ex .kr{font-size:12.5px;color:var(--mute);margin-top:3px;}
@@ -292,6 +294,7 @@ function view(){
       <div class="spks"><button class="spk" id="sp1">🔊 듣기</button><button class="spk" id="sp2">🐢 천천히</button></div>
     </div>
     <div class="point">${esc(d.point)}</div>
+    ${d.why?`<div class="why"><b>왜 이렇게 말할까?</b>${esc(d.why)}</div>`:""}
     ${d.ex.map(e=>`<div class="ex"><div class="en">${esc(e[0])}<button class="sspk" data-say="${esc(e[0])}">🔊</button></div><div class="kr">${esc(e[1])}</div></div>`).join("")}
     <div class="h">TODAY'S MISSION</div>
     <div class="mission">${esc(d.try)}</div>

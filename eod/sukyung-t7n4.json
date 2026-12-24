@@ -281,6 +281,7 @@
    "ipa": "/aɪ fərˈɡɑːt tə/",
    "ko": "~하는 걸 깜빡했어요",
    "point": "해야 할 일을 잊고 안 했을 때. to 뒤에 동사원형.",
+   "why": "forget은 for-(멀리 벗어나)와 get(잡다)이 합쳐진 말이에요. 머릿속에 잡고 있던 걸 놓쳤다는 뜻이죠. to는 앞으로 할 일을 가리켜서, forgot to ~는 해야 할 일을 놓쳐서 못 했다는 뜻이 돼요.",
    "ex": [
     [
      "I forgot to call her.",
@@ -302,6 +303,7 @@
    "ipa": "/aɪm ˈtraɪɪŋ tə/",
    "ko": "~하려고 노력 중이에요",
    "point": "아직 잘 안 되지만 애쓰고 있는 일. to 뒤에 동사원형.",
+   "why": "try는 원래 '골라내다, 가려내다'라는 뜻이었어요. 좋은지 가려내려면 직접 해 봐야 하니 '해 보다'가 됐죠. trial(시험, 재판)과 뿌리가 같아요. 아직 해 보는 중이라 am trying으로 써요.",
    "ex": [
     [
      "I'm trying to eat less sugar.",
@@ -323,6 +325,7 @@
    "ipa": "/aɪm ˈwɜːrid əˈbaʊt/",
    "ko": "~가 걱정돼요",
    "point": "마음에 걸리는 일이나 사람을 말할 때. about 뒤에 명사나 ~ing.",
+   "why": "worry는 원래 '목을 조르다'라는 뜻이었어요. 그게 '괴롭히다'를 거쳐 '걱정시키다'가 됐어요. 걱정거리가 나를 괴롭히는 거라서, 내가 주어일 때는 I'm worried로 써요.",
    "ex": [
     [
      "I'm worried about the test.",
@@ -344,6 +347,7 @@
    "ipa": "/aɪm ˈtaɪərd əv/",
    "ko": "~하는 게 지겨워요",
    "point": "같은 일이 계속돼서 싫증 났을 때. of 뒤에 ~ing나 명사. 피곤하다는 뜻이 아니에요.",
+   "why": "tired는 '지친'이에요. 같은 일이 계속되면 몸이 아니라 마음이 지치죠. of는 그 원인을 가리켜요. sick of ~(~에 질리다)도 같은 방식이에요.",
    "ex": [
     [
      "I'm tired of eating the same thing.",
@@ -365,6 +369,7 @@
    "ipa": "/aɪm nɑːt ʃʊr haʊ tə/",
    "ko": "어떻게 ~하는지 잘 모르겠어요",
    "point": "방법을 몰라서 도움이 필요할 때. to 뒤에 동사원형.",
+   "why": "how to ~는 how I should ~(어떻게 해야 할지)를 줄인 말이에요. what to ~(무엇을 할지), where to ~(어디로 갈지)도 같은 방식이에요.",
    "ex": [
     [
      "I'm not sure how to use this app.",
@@ -386,6 +391,7 @@
    "ipa": "/aɪm ɡlæd/",
    "ko": "~해서 다행이에요",
    "point": "일이 잘돼서 기쁘거나 마음이 놓일 때. 뒤에 문장을 그대로 붙여요.",
+   "why": "glad는 원래 '밝은, 빛나는'이라는 뜻이었어요. 기뻐서 얼굴이 환해지는 모습이죠. 뒤의 that은 말할 때 보통 빼요.",
    "ex": [
     [
      "I'm glad you came.",
@@ -407,6 +413,7 @@
    "ipa": "/ɪts maɪ fɜːrst taɪm/",
    "ko": "~하는 건 처음이에요",
    "point": "처음 해 보는 일을 말할 때. time 뒤에 ~ing. 장소는 It's my first time here.처럼 써요.",
+   "why": "to ~는 앞으로 할 일, ~ing는 지금 하고 있거나 해 본 일을 가리켜요. 처음 해 보는 '경험'을 말하니까 ~ing를 써요. 14일 차 I forgot to ~와 비교해 보세요.",
    "ex": [
     [
      "It's my first time trying Thai food.",
