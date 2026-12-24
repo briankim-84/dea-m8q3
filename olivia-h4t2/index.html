@@ -71,6 +71,8 @@
   .mstat span{display:block;font-size:9.5px;line-height:1.25;word-break:keep-all;}
   @media (max-width:360px){.me .mrow{grid-template-columns:repeat(2,minmax(0,1fr));}}
   .me .meline{margin-top:9px;font-family:'Nanum Pen Script';font-size:16.5px;color:#8A8268;text-align:center;}
+  a.todo.jfy{border:1.5px dashed var(--gold);border-radius:14px;padding:13px 14px 12px;margin:16px 0 8px;background:rgba(201,164,50,.06);}
+  a.todo.jfy .t{font-family:'Nanum Pen Script';font-size:26px;font-weight:400;color:var(--gold);line-height:1.05;}
 </style>
 <script src="../dewb-sync.js"></script>
 </head>
@@ -93,6 +95,10 @@
   </div>
 
 
+  <a class="todo jfy" href="foryou.html">
+    <span class="tx"><span class="t">Just for you</span><span class="d">Only for Olivia</span></span>
+    <span class="go">보러가기→</span>
+  </a>
   <a class="todo wq" href="../weekly/">
     <span class="chk"></span>
     <span class="tx"><span class="t">Weekly Quiz</span><span class="badge">NEW</span><span class="d">이번 주 퀴즈, 내 레벨로 도전</span></span>
@@ -159,7 +165,7 @@
     if(!r.ok) return;
     const files=(await r.json()).filter(x=>x.type==="file").map(x=>x.name);
     const notes=files.filter(f=>/\.pdf$/i.test(f)).sort();
-    const after=files.filter(f=>/\.html$/i.test(f)&&!/^(index|after|notes|viewer|interview|almostright)\.html$/i.test(f)).sort();
+    const after=files.filter(f=>/\.html$/i.test(f)&&!/^(index|foryou|times|after|notes|viewer|interview|almostright)\.html$/i.test(f)&&!/^Times_/i.test(f)&&f!=="Olivia_Read_It_Again.html").sort();
     mark('a.todo[href="notes.html"]',"dewb:seen:"+FOLDER+":notes",notes);
     mark('a.todo[href="after.html"]',"dewb:seen:"+FOLDER+":after",after);
     function mark(sel,key,list){
