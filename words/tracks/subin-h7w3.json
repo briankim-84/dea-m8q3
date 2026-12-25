@@ -2002,6 +2002,506 @@
    "ans": 3,
    "note": "damage = 피해, 손상. 셀 수 없는 명사 (a lot of damage). cause damage = 피해를 주다.",
    "wk": "2026-W52"
+  },
+  {
+   "w": "announce",
+   "ko": "발표하다, 알리다",
+   "ex": "They announced the winner last night.",
+   "exko": "어젯밤에 우승자를 발표했어요.",
+   "use": [
+    [
+     "Announce a plan",
+     "계획을 발표하다"
+    ],
+    [
+     "Make an announcement",
+     "발표를 하다"
+    ]
+   ],
+   "mcq": [
+    "The company announced a new product.",
+    "The company announced about a new product.",
+    "The company was announce a new product.",
+    "The company announcing a new product."
+   ],
+   "ans": 0,
+   "note": "announce = (공식적으로) 발표하다. announce about X — 바로 목적어가 와요. 명사는 announcement (make an announcement).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "publish",
+   "ko": "출판하다, (글을) 싣다",
+   "ex": "She published her first book last year.",
+   "exko": "그녀는 작년에 첫 책을 냈어요.",
+   "use": [
+    [
+     "Publish a book",
+     "책을 내다"
+    ],
+    [
+     "Get published",
+     "(글이) 실리다, 출간되다"
+    ]
+   ],
+   "mcq": [
+    "The article was published online.",
+    "The article were published online.",
+    "The article published was online.",
+    "The article was publish online."
+   ],
+   "ans": 0,
+   "note": "publish = 책·글을 세상에 내놓다. be published = 출간되다, 실리다. publisher = 출판사.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "establish",
+   "ko": "설립하다, 자리 잡게 하다",
+   "ex": "The company was established in 1995.",
+   "exko": "그 회사는 1995년에 세워졌어요.",
+   "use": [
+    [
+     "Establish a company",
+     "회사를 세우다"
+    ],
+    [
+     "Establish a routine",
+     "생활 습관을 잡다"
+    ]
+   ],
+   "mcq": [
+    "They established the school on 2010.",
+    "They established the school in 2010.",
+    "They establishing the school in 2010.",
+    "They was established the school in 2010."
+   ],
+   "ans": 1,
+   "note": "establish = 세우다, 자리 잡게 하다. well-established = 자리를 잘 잡은 (a well-established brand).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "suppose",
+   "ko": "~라고 생각하다, 짐작하다",
+   "ex": "I suppose you're right.",
+   "exko": "당신 말이 맞는 것 같네요.",
+   "use": [
+    [
+     "I suppose so",
+     "그런 것 같아요"
+    ],
+    [
+     "Be supposed to",
+     "~하기로 되어 있다"
+    ]
+   ],
+   "mcq": [
+    "I'm supposed to be there by nine.",
+    "I'm supposed be there by nine.",
+    "I'm suppose to be there by nine.",
+    "I supposed to be there by nine."
+   ],
+   "ans": 0,
+   "note": "suppose = (확실하진 않지만) 그렇다고 생각하다. be supposed to = ~하기로 되어 있다 (d를 빼먹지 않게 주의).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "produce",
+   "ko": "생산하다, 만들어 내다",
+   "ex": "This factory produces car parts.",
+   "exko": "이 공장은 자동차 부품을 만들어요.",
+   "use": [
+    [
+     "Produce results",
+     "결과를 내다"
+    ],
+    [
+     "Produce a movie",
+     "영화를 제작하다"
+    ]
+   ],
+   "mcq": [
+    "The farm produces fresh milks.",
+    "The farm is produce fresh milk.",
+    "The farm produce fresh milk.",
+    "The farm produces fresh milk."
+   ],
+   "ans": 3,
+   "note": "produce = 만들어 내다. 명사는 product(제품), production(생산). producer = 제작자.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "locate",
+   "ko": "위치를 찾아내다, (~에) 두다",
+   "ex": "The hotel is located near the station.",
+   "exko": "그 호텔은 역 근처에 있어요.",
+   "use": [
+    [
+     "Be located in",
+     "~에 위치해 있다"
+    ],
+    [
+     "Locate the problem",
+     "문제가 어디 있는지 찾아내다"
+    ]
+   ],
+   "mcq": [
+    "Our office is locate downtown.",
+    "Our office located is downtown.",
+    "Our office is located downtown.",
+    "Our office is locating downtown."
+   ],
+   "ans": 2,
+   "note": "be located in/near N = ~에 있다. locate = 어디 있는지 찾아내다. 명사는 location(위치).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "count",
+   "ko": "세다, 중요하다",
+   "ex": "Count to ten slowly.",
+   "exko": "천천히 열까지 세요.",
+   "use": [
+    [
+     "Count on me",
+     "나만 믿어요"
+    ],
+    [
+     "Lose count",
+     "세다가 잊어버리다"
+    ]
+   ],
+   "mcq": [
+    "You can count me on.",
+    "You can count in me.",
+    "You can count on me.",
+    "You can counting on me."
+   ],
+   "ans": 2,
+   "note": "count = 세다. count on 사람 = ~를 믿고 기대다. It counts = 그게 중요해요 (Every vote counts).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "handle",
+   "ko": "다루다, 처리하다",
+   "ex": "Don't worry. I can handle it.",
+   "exko": "걱정 마세요. 제가 처리할 수 있어요.",
+   "use": [
+    [
+     "Handle a problem",
+     "문제를 처리하다"
+    ],
+    [
+     "Handle with care",
+     "조심히 다루다"
+    ]
+   ],
+   "mcq": [
+    "She handled with the situation well.",
+    "She handled the situation well.",
+    "She handling the situation well.",
+    "She was handle the situation well."
+   ],
+   "ans": 1,
+   "note": "handle + 목적어 = ~을 처리하다, 감당하다 (handle with the situation X). I can't handle it = 감당이 안 돼요.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "remove",
+   "ko": "없애다, 치우다, 벗다",
+   "ex": "Please remove your shoes.",
+   "exko": "신발을 벗어 주세요.",
+   "use": [
+    [
+     "Remove a stain",
+     "얼룩을 지우다"
+    ],
+    [
+     "Remove from the list",
+     "목록에서 빼다"
+    ]
+   ],
+   "mcq": [
+    "Please removing your shoes at the door.",
+    "Please remove your shoes at the door.",
+    "Please remove your shoes the door at.",
+    "Please remove off your shoes at the door."
+   ],
+   "ans": 1,
+   "note": "remove = 있던 자리에서 없애다. remove A from B = B에서 A를 빼다. take off보다 격식 있는 말.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "spread",
+   "ko": "퍼지다, 퍼뜨리다, 펴 바르다",
+   "ex": "The news spread quickly.",
+   "exko": "그 소식은 빠르게 퍼졌어요.",
+   "use": [
+    [
+     "Spread the word",
+     "널리 알리다"
+    ],
+    [
+     "Spread butter on",
+     "~에 버터를 바르다"
+    ]
+   ],
+   "mcq": [
+    "The rumor was spreaded fast.",
+    "The rumor spread fastly.",
+    "The rumor spreaded fast.",
+    "The rumor spread fast."
+   ],
+   "ans": 3,
+   "note": "spread - spread - spread (과거형도 모양이 같아요). spread the word = 소식을 널리 알리다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "appreciate",
+   "ko": "고맙게 생각하다, 진가를 알다",
+   "ex": "I really appreciate your help.",
+   "exko": "도와주셔서 정말 고마워요.",
+   "use": [
+    [
+     "I appreciate it",
+     "고마워요"
+    ],
+    [
+     "I'd appreciate it if",
+     "~해 주시면 감사하겠습니다"
+    ]
+   ],
+   "mcq": [
+    "I appreciate your help.",
+    "I appreciate to your help.",
+    "I appreciating your help.",
+    "I am appreciate your help."
+   ],
+   "ans": 0,
+   "note": "appreciate + 고마운 일 (your help, it). thank는 사람이 목적어예요 (Thank you). I'd appreciate it if you could ~ = 정중한 부탁.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "shoot",
+   "ko": "쏘다, 촬영하다",
+   "ex": "They're shooting a movie downtown.",
+   "exko": "시내에서 영화를 찍고 있어요.",
+   "use": [
+    [
+     "Shoot a video",
+     "영상을 찍다"
+    ],
+    [
+     "A photo shoot",
+     "사진 촬영"
+    ]
+   ],
+   "mcq": [
+    "We were shot the video in one day.",
+    "We shot the video in one day.",
+    "We shooted the video in one day.",
+    "We shot the video in one days."
+   ],
+   "ans": 1,
+   "note": "shoot - shot - shot. '쏘다' 말고 '촬영하다'로도 자주 써요. a shoot = 촬영 (명사).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "stick",
+   "ko": "붙이다, 붙다",
+   "ex": "Stick the note on the fridge.",
+   "exko": "그 메모를 냉장고에 붙여 두세요.",
+   "use": [
+    [
+     "Stick to the plan",
+     "계획대로 하다"
+    ],
+    [
+     "Stick with it",
+     "포기하지 않고 계속하다"
+    ]
+   ],
+   "mcq": [
+    "Let's stick the plan to.",
+    "Let's stick to the plan.",
+    "Let's sticking to the plan.",
+    "Let's stuck to the plan."
+   ],
+   "ans": 1,
+   "note": "stick - stuck - stuck. stick to N = N을 바꾸지 않고 지키다. be stuck = 꼼짝 못 하다 (I'm stuck in traffic).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "roll",
+   "ko": "구르다, 굴리다, 말다",
+   "ex": "The ball rolled under the couch.",
+   "exko": "공이 소파 밑으로 굴러갔어요.",
+   "use": [
+    [
+     "Roll up your sleeves",
+     "소매를 걷다"
+    ],
+    [
+     "Roll down the window",
+     "창문을 내리다"
+    ]
+   ],
+   "mcq": [
+    "Can you rolling down the window?",
+    "Can you rolled down the window?",
+    "Can you roll the window to down?",
+    "Can you roll down the window?"
+   ],
+   "ans": 3,
+   "note": "roll = 구르다, 둥글게 말다. roll up = 말아 올리다, roll down = 내리다. a roll of tape = 테이프 한 롤.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "kick",
+   "ko": "차다",
+   "ex": "He kicked the ball into the net.",
+   "exko": "그가 공을 골대 안으로 찼어요.",
+   "use": [
+    [
+     "Kick the ball",
+     "공을 차다"
+    ],
+    [
+     "Kick off",
+     "(경기·행사를) 시작하다"
+    ]
+   ],
+   "mcq": [
+    "She kicked the ball hard.",
+    "She was kick the ball hard.",
+    "She kicking the ball hard.",
+    "She kicked to the ball hard."
+   ],
+   "ans": 0,
+   "note": "kick + 목적어 = ~을 차다 (kick to the ball X). kick off = 시작하다 (The meeting kicks off at ten).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "transfer",
+   "ko": "옮기다, 갈아타다, 이체하다",
+   "ex": "I need to transfer money to my savings.",
+   "exko": "저축 계좌로 돈을 옮겨야 해요.",
+   "use": [
+    [
+     "Transfer money",
+     "돈을 이체하다"
+    ],
+    [
+     "Transfer at",
+     "~에서 갈아타다"
+    ]
+   ],
+   "mcq": [
+    "You need to transferring at the next station.",
+    "You need transfer at the next station.",
+    "You need to transfer the next station at.",
+    "You need to transfer at the next station."
+   ],
+   "ans": 3,
+   "note": "transfer = 한 곳에서 다른 곳으로 옮기다. 돈·전화·학교·교통편에 다 써요. transfer A to B = A를 B로 옮기다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "cover",
+   "ko": "덮다, 다루다, (비용을) 대다",
+   "ex": "Cover the pot with a lid.",
+   "exko": "냄비에 뚜껑을 덮으세요.",
+   "use": [
+    [
+     "Cover the cost",
+     "비용을 대다"
+    ],
+    [
+     "I've got you covered",
+     "내가 챙길게요"
+    ]
+   ],
+   "mcq": [
+    "Does the price cover breakfast?",
+    "Does the price covers breakfast?",
+    "Does the price covering breakfast?",
+    "Do the price cover breakfast?"
+   ],
+   "ans": 0,
+   "note": "cover = 덮다. 뜻이 넓어서 '(비용·범위를) 포함하다', '(주제를) 다루다'로도 써요. I've got you covered = 걱정 마세요, 내가 챙길게요.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "respect",
+   "ko": "존중하다, 존경하다",
+   "ex": "I respect your decision.",
+   "exko": "당신의 결정을 존중해요.",
+   "use": [
+    [
+     "Respect each other",
+     "서로 존중하다"
+    ],
+    [
+     "With all due respect",
+     "외람된 말씀이지만"
+    ]
+   ],
+   "mcq": [
+    "I really respect her opinion.",
+    "I am really respect her opinion.",
+    "I really respect to her opinion.",
+    "I really respecting her opinion."
+   ],
+   "ans": 0,
+   "note": "respect + 목적어 (respect to X). 명사로도 써요: have respect for N = N을 존경하다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "focus",
+   "ko": "집중하다",
+   "ex": "I can't focus with all this noise.",
+   "exko": "이렇게 시끄러워서는 집중이 안 돼요.",
+   "use": [
+    [
+     "Focus on",
+     "~에 집중하다"
+    ],
+    [
+     "Stay focused",
+     "집중을 유지하다"
+    ]
+   ],
+   "mcq": [
+    "Let's focus one thing on at a time.",
+    "Let's focusing on one thing at a time.",
+    "Let's focus at one thing at a time.",
+    "Let's focus on one thing at a time."
+   ],
+   "ans": 3,
+   "note": "focus on N = N에 집중하다. 명사로도 써요: lose focus = 집중을 잃다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "doubt",
+   "ko": "의심하다, 아닐 거라고 생각하다",
+   "ex": "I doubt he'll come.",
+   "exko": "그는 안 올 것 같아요.",
+   "use": [
+    [
+     "I doubt it",
+     "아닐걸요"
+    ],
+    [
+     "No doubt",
+     "틀림없이"
+    ]
+   ],
+   "mcq": [
+    "I doubt it will rain today.",
+    "I doubt it rain will today.",
+    "I doubt it will rains today.",
+    "I am doubt it will rain today."
+   ],
+   "ans": 0,
+   "note": "doubt의 b는 소리 나지 않아요. I doubt it = 아닐 것 같아요. no doubt = 의심할 것 없이, 틀림없이.",
+   "wk": "2026-W53"
   }
  ]
 }

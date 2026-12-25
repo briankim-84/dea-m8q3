@@ -3002,6 +3002,506 @@
    "ans": 3,
    "note": "mislead = 잘못된 인상을 줘서 오해하게 하다 (mislead - misled - misled). misleading = 오해를 부르는.",
    "wk": "2026-W52"
+  },
+  {
+   "w": "tendency",
+   "ko": "경향, 버릇",
+   "ex": "I have a tendency to overthink.",
+   "exko": "저는 생각이 너무 많은 편이에요.",
+   "use": [
+    [
+     "Have a tendency to",
+     "~하는 경향이 있다"
+    ],
+    [
+     "A growing tendency",
+     "점점 강해지는 경향"
+    ]
+   ],
+   "mcq": [
+    "He has a tendency interrupting people to.",
+    "He have a tendency to interrupt people.",
+    "He has a tendency to interrupt people.",
+    "He has a tend to interrupt people."
+   ],
+   "ans": 2,
+   "note": "tendency = 자꾸 그렇게 되는 경향 (동사는 tend to). have a tendency to 동사 = ~하는 편이다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "coincidence",
+   "ko": "우연의 일치",
+   "ex": "What a coincidence!",
+   "exko": "이런 우연이 있나요!",
+   "use": [
+    [
+     "By coincidence",
+     "우연히"
+    ],
+    [
+     "A pure coincidence",
+     "순전한 우연"
+    ]
+   ],
+   "mcq": [
+    "It's not coincidence that they both quits.",
+    "It's no coincidence that they both quit.",
+    "It's no coincidence they that both quit.",
+    "It's no coincide that they both quit."
+   ],
+   "ans": 1,
+   "note": "coincidence = 우연히 겹친 일 (동사는 coincide). It's no coincidence that S+V = ~인 건 우연이 아니다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "conscience",
+   "ko": "양심",
+   "ex": "I have a guilty conscience.",
+   "exko": "양심에 찔려요.",
+   "use": [
+    [
+     "A clear conscience",
+     "떳떳한 마음"
+    ],
+    [
+     "A guilty conscience",
+     "양심의 가책"
+    ]
+   ],
+   "mcq": [
+    "I couldn't do it in good conscious.",
+    "I couldn't do it good in conscience.",
+    "I couldn't did it in good conscience.",
+    "I couldn't do it in good conscience."
+   ],
+   "ans": 3,
+   "note": "conscience(양심)와 conscious(의식하는)는 철자와 발음이 달라요. in good conscience = 양심상 떳떳하게.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "incentive",
+   "ko": "동기, 장려책",
+   "ex": "There's no incentive to work harder.",
+   "exko": "더 열심히 일할 이유가 없어요.",
+   "use": [
+    [
+     "A financial incentive",
+     "금전적 장려책"
+    ],
+    [
+     "An incentive to",
+     "~할 동기"
+    ]
+   ],
+   "mcq": [
+    "Bonuses give people an incentive to stay.",
+    "Bonuses gives people an incentive to stay.",
+    "Bonuses give people an incentive staying to.",
+    "Bonuses give people a incentive to stay."
+   ],
+   "ans": 0,
+   "note": "incentive = 하고 싶게 만드는 것 (보너스·혜택). an incentive to 동사 / for 사람. 모음으로 시작해서 an incentive.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "frustration",
+   "ko": "답답함, 좌절감",
+   "ex": "I could hear the frustration in her voice.",
+   "exko": "그녀의 목소리에서 답답함이 느껴졌어요.",
+   "use": [
+    [
+     "Out of frustration",
+     "답답한 나머지"
+    ],
+    [
+     "Vent my frustration",
+     "답답한 마음을 털어놓다"
+    ]
+   ],
+   "mcq": [
+    "He slam the door out of frustration yesterday.",
+    "He slammed the door out of frustration.",
+    "He slammed the door out frustration of.",
+    "He slammed the door out of frustrate."
+   ],
+   "ans": 1,
+   "note": "frustration = 뜻대로 안 돼서 답답한 마음 (형용사는 frustrated / frustrating). out of frustration = 답답한 나머지.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "curiosity",
+   "ko": "호기심",
+   "ex": "I opened it out of curiosity.",
+   "exko": "궁금해서 열어 봤어요.",
+   "use": [
+    [
+     "Out of curiosity",
+     "궁금해서"
+    ],
+    [
+     "Satisfy my curiosity",
+     "궁금증을 풀다"
+    ]
+   ],
+   "mcq": [
+    "Just out curiosity of, how much was it?",
+    "Just out of curious, how much was it?",
+    "Just out of curiosity, how much was it?",
+    "Just out of curiosity, how much were it?"
+   ],
+   "ans": 2,
+   "note": "curiosity = 궁금해하는 마음 (형용사는 curious). Just out of curiosity = 그냥 궁금해서 묻는데.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "caution",
+   "ko": "조심, 신중",
+   "ex": "Please proceed with caution.",
+   "exko": "조심해서 진행하세요.",
+   "use": [
+    [
+     "With caution",
+     "조심해서"
+    ],
+    [
+     "A word of caution",
+     "주의 한마디"
+    ]
+   ],
+   "mcq": [
+    "We should treats these numbers with caution.",
+    "We should treat these numbers with caution.",
+    "We should treat these numbers with cautious.",
+    "We should treat these numbers caution with."
+   ],
+   "ans": 1,
+   "note": "caution = 조심 (형용사는 cautious). with caution = 조심스럽게. err on the side of caution = 만일을 생각해 조심하는 쪽을 택하다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "suspicion",
+   "ko": "의심, 혐의",
+   "ex": "I had a suspicion he was lying.",
+   "exko": "그가 거짓말하는 것 같다는 느낌이 들었어요.",
+   "use": [
+    [
+     "Arouse suspicion",
+     "의심을 사다"
+    ],
+    [
+     "Under suspicion",
+     "혐의를 받는"
+    ]
+   ],
+   "mcq": [
+    "His story raised my suspicious.",
+    "His story my suspicions raised.",
+    "His story risen my suspicions.",
+    "His story raised my suspicions."
+   ],
+   "ans": 3,
+   "note": "suspicion = 뭔가 수상하다는 생각 (형용사는 suspicious, 동사는 suspect). have a suspicion that S+V.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "obstacle",
+   "ko": "장애물",
+   "ex": "Money is the biggest obstacle.",
+   "exko": "돈이 가장 큰 걸림돌이에요.",
+   "use": [
+    [
+     "Overcome an obstacle",
+     "장애물을 넘다"
+    ],
+    [
+     "An obstacle to",
+     "~의 걸림돌"
+    ]
+   ],
+   "mcq": [
+    "We overcame every obstacle in our way.",
+    "We overcomed every obstacle in our way.",
+    "We overcame every obstacle on our way in.",
+    "We overcame every obstacles in our way."
+   ],
+   "ans": 0,
+   "note": "obstacle = 앞을 가로막는 것. an obstacle to N = N의 걸림돌. overcome an obstacle = 장애물을 넘다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "credibility",
+   "ko": "신뢰성",
+   "ex": "That mistake hurt his credibility.",
+   "exko": "그 실수로 그의 신뢰성이 떨어졌어요.",
+   "use": [
+    [
+     "Lose credibility",
+     "신뢰를 잃다"
+    ],
+    [
+     "Gain credibility",
+     "신뢰를 얻다"
+    ]
+   ],
+   "mcq": [
+    "The report lacks credible.",
+    "The report lacks credibility.",
+    "The report lack credibility.",
+    "The report lacks of credibility."
+   ],
+   "ans": 1,
+   "note": "credibility = 믿을 만하다는 평가 (형용사는 credible). lack + 목적어 (lack of credibility는 명사구일 때만).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "gratitude",
+   "ko": "감사하는 마음",
+   "ex": "I'd like to express my gratitude.",
+   "exko": "감사의 마음을 전하고 싶어요.",
+   "use": [
+    [
+     "Express gratitude",
+     "감사를 표하다"
+    ],
+    [
+     "A sense of gratitude",
+     "감사하는 마음"
+    ]
+   ],
+   "mcq": [
+    "She wrote a note to show her grateful.",
+    "She writed a note to show her gratitude.",
+    "She wrote a note show to her gratitude.",
+    "She wrote a note to show her gratitude."
+   ],
+   "ans": 3,
+   "note": "gratitude = 고마워하는 마음 (형용사는 grateful). thanks보다 격식 있고 깊은 말. in gratitude for N = N에 감사하며.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "necessity",
+   "ko": "필요성, 꼭 필요한 것",
+   "ex": "A car is a necessity here.",
+   "exko": "여기서는 차가 꼭 있어야 해요.",
+   "use": [
+    [
+     "Out of necessity",
+     "어쩔 수 없이"
+    ],
+    [
+     "A basic necessity",
+     "기본 필수품"
+    ]
+   ],
+   "mcq": [
+    "I learned cook out of necessity.",
+    "I learned to cook out of necessity.",
+    "I learned to cook out of necessary.",
+    "I learned to cook necessity out of."
+   ],
+   "ans": 1,
+   "note": "necessity = 없으면 안 되는 것 (형용사는 necessary). out of necessity = 필요해서 어쩔 수 없이.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "likelihood",
+   "ko": "가능성",
+   "ex": "There's little likelihood of rain.",
+   "exko": "비가 올 가능성은 거의 없어요.",
+   "use": [
+    [
+     "In all likelihood",
+     "십중팔구"
+    ],
+    [
+     "The likelihood of",
+     "~의 가능성"
+    ]
+   ],
+   "mcq": [
+    "In all likely, the meeting will be canceled.",
+    "On all likelihood, the meeting will be canceled.",
+    "In all likelihood, the meeting will canceled.",
+    "In all likelihood, the meeting will be canceled."
+   ],
+   "ans": 3,
+   "note": "likelihood = 그렇게 될 가능성 (형용사는 likely). in all likelihood = 거의 틀림없이.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "shortage",
+   "ko": "부족",
+   "ex": "There's a shortage of nurses.",
+   "exko": "간호사가 부족해요.",
+   "use": [
+    [
+     "A shortage of",
+     "~의 부족"
+    ],
+    [
+     "A labor shortage",
+     "일손 부족"
+    ]
+   ],
+   "mcq": [
+    "The city is facing a water short.",
+    "The city facing is a water shortage.",
+    "The city is facing a water shortage.",
+    "The city are facing a water shortage."
+   ],
+   "ans": 2,
+   "note": "shortage = 필요한 만큼 없는 상태 (형용사는 short). a shortage of N. be short on N = N이 모자라다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "obsession",
+   "ko": "집착, 푹 빠진 것",
+   "ex": "Coffee is my latest obsession.",
+   "exko": "요즘 커피에 푹 빠져 있어요.",
+   "use": [
+    [
+     "An obsession with",
+     "~에 대한 집착"
+    ],
+    [
+     "Become an obsession",
+     "집착이 되다"
+    ]
+   ],
+   "mcq": [
+    "His obsession to details slows down us.",
+    "His obsession with details slow us down.",
+    "His obsession with details slows us down.",
+    "His obsess with details slows us down."
+   ],
+   "ans": 2,
+   "note": "obsession = 머릿속에서 떠나지 않는 것 (형용사는 obsessed). an obsession with N.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "clarity",
+   "ko": "명확함, 선명함",
+   "ex": "I need more clarity on my role.",
+   "exko": "제 역할이 뭔지 더 분명히 알고 싶어요.",
+   "use": [
+    [
+     "For clarity",
+     "분명히 하기 위해"
+    ],
+    [
+     "With clarity",
+     "명확하게"
+    ]
+   ],
+   "mcq": [
+    "Let me repeating that for clarity.",
+    "Let me repeat that for clear.",
+    "Let me repeat for that clarity.",
+    "Let me repeat that for clarity."
+   ],
+   "ans": 3,
+   "note": "clarity = 분명함 (형용사는 clear, 동사는 clarify). for clarity = 헷갈리지 않게.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "discretion",
+   "ko": "재량, 신중함",
+   "ex": "I'll leave it to your discretion.",
+   "exko": "당신 판단에 맡길게요.",
+   "use": [
+    [
+     "At your discretion",
+     "당신 재량으로"
+    ],
+    [
+     "Use discretion",
+     "신중하게 판단하다"
+    ]
+   ],
+   "mcq": [
+    "Tipping is at your discrete.",
+    "Tipping are at your discretion.",
+    "Tipping is your at discretion.",
+    "Tipping is at your discretion."
+   ],
+   "ans": 3,
+   "note": "discretion = 알아서 판단할 권한, 입이 무거운 신중함 (형용사는 discreet). at 사람's discretion = ~의 재량으로.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "rejection",
+   "ko": "거절, 불합격",
+   "ex": "Actors deal with rejection all the time.",
+   "exko": "배우들은 늘 거절을 겪어요.",
+   "use": [
+    [
+     "Fear of rejection",
+     "거절당할까 하는 두려움"
+    ],
+    [
+     "A rejection letter",
+     "불합격 통지서"
+    ]
+   ],
+   "mcq": [
+    "I've learn not to take rejection personally.",
+    "I've learned not to take reject personally.",
+    "I've learned not taking rejection personally to.",
+    "I've learned not to take rejection personally."
+   ],
+   "ans": 3,
+   "note": "rejection = 거절당하는 것 (동사는 reject). take N personally = N을 나에 대한 공격으로 받아들이다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "sensation",
+   "ko": "느낌, 감각, 큰 화제",
+   "ex": "I felt a burning sensation in my throat.",
+   "exko": "목이 타는 듯한 느낌이 들었어요.",
+   "use": [
+    [
+     "A burning sensation",
+     "화끈거리는 느낌"
+    ],
+    [
+     "Cause a sensation",
+     "큰 화제가 되다"
+    ]
+   ],
+   "mcq": [
+    "The video became an overnight sensational.",
+    "The video became an overnight sensation.",
+    "The video became a overnight sensation.",
+    "The video become an overnight sensation yesterday."
+   ],
+   "ans": 1,
+   "note": "sensation = 몸으로 느끼는 감각, 또는 세상을 떠들썩하게 하는 것. an overnight sensation = 하룻밤 사이에 뜬 화제.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "aftermath",
+   "ko": "(큰일의) 여파, 직후",
+   "ex": "Many people lost their homes in the aftermath.",
+   "exko": "그 일의 여파로 많은 사람이 집을 잃었어요.",
+   "use": [
+    [
+     "In the aftermath of",
+     "~의 여파로"
+    ],
+    [
+     "Deal with the aftermath",
+     "뒷수습을 하다"
+    ]
+   ],
+   "mcq": [
+    "Prices rised in the aftermath of the storm.",
+    "Prices rose in the aftermath of the storm.",
+    "Prices rose on the aftermath of the storm at.",
+    "Prices rose in aftermath the of storm."
+   ],
+   "ans": 1,
+   "note": "aftermath = 큰 사고·재난이 지나간 뒤의 상황. in the aftermath of N = N의 여파 속에서.",
+   "wk": "2026-W53"
   }
  ]
 }

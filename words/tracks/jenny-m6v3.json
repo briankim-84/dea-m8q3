@@ -9002,6 +9002,506 @@
    "ans": 0,
    "note": "limitation = 할 수 있는 범위의 한계 (동사는 limit). know your limitations = 자기 한계를 알다.",
    "wk": "2026-W52"
+  },
+  {
+   "w": "examine",
+   "ko": "자세히 살펴보다, 진찰하다",
+   "ex": "The doctor examined my knee.",
+   "exko": "의사가 제 무릎을 진찰했어요.",
+   "use": [
+    [
+     "Examine closely",
+     "꼼꼼히 살펴보다"
+    ],
+    [
+     "Examine the evidence",
+     "증거를 검토하다"
+    ]
+   ],
+   "mcq": [
+    "We need to examine at the data more closely.",
+    "We need to examine the data more closely.",
+    "We need to examining the data more closely.",
+    "We need examine the data more closely."
+   ],
+   "ans": 1,
+   "note": "examine + 목적어 = 자세히 살펴보다 (examine at X). 명사는 examination. look at보다 훨씬 꼼꼼한 느낌.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "warn",
+   "ko": "경고하다, 미리 알려 주다",
+   "ex": "I warned you about this.",
+   "exko": "이럴 거라고 제가 미리 말했잖아요.",
+   "use": [
+    [
+     "Warn 사람 about",
+     "~에게 ~에 대해 경고하다"
+    ],
+    [
+     "Warn 사람 not to",
+     "~에게 ~하지 말라고 경고하다"
+    ]
+   ],
+   "mcq": [
+    "She warn me not to be late yesterday.",
+    "She warned to me not to be late.",
+    "She warned me not to be late.",
+    "She warned me to not being late."
+   ],
+   "ans": 2,
+   "note": "warn 사람 about N / warn 사람 (not) to 동사. 명사는 warning (without warning = 예고 없이).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "nominate",
+   "ko": "후보로 지명하다, 추천하다",
+   "ex": "She was nominated for Best Actress.",
+   "exko": "그녀는 여우주연상 후보에 올랐어요.",
+   "use": [
+    [
+     "Be nominated for",
+     "~ 후보에 오르다"
+    ],
+    [
+     "Nominate 사람 as",
+     "~를 ~로 추천하다"
+    ]
+   ],
+   "mcq": [
+    "The film was nominated for three awards.",
+    "The film nominated was for three awards.",
+    "The film was nominated to three awards for.",
+    "The film was nominate for three awards."
+   ],
+   "ans": 0,
+   "note": "be nominated for 상 = ~ 후보에 오르다. 명사는 nomination, 후보자는 nominee.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "decrease",
+   "ko": "줄다, 줄이다",
+   "ex": "Sales decreased by ten percent.",
+   "exko": "매출이 10퍼센트 줄었어요.",
+   "use": [
+    [
+     "Decrease by",
+     "~만큼 줄다"
+    ],
+    [
+     "Decrease in",
+     "~의 감소"
+    ]
+   ],
+   "mcq": [
+    "The number of visitors has been decrease this year.",
+    "The number of visitors has decrease this year.",
+    "The number of visitors have decreased this year.",
+    "The number of visitors has decreased this year."
+   ],
+   "ans": 3,
+   "note": "decrease = 줄다 (반대는 increase). decrease by 10% = 10%만큼 줄다. 명사로도 써요 (a decrease in sales).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "crush",
+   "ko": "으깨다, 눌러 부수다, 완전히 이기다",
+   "ex": "Crush the garlic first.",
+   "exko": "먼저 마늘을 으깨세요.",
+   "use": [
+    [
+     "Crush the competition",
+     "경쟁자를 압도하다"
+    ],
+    [
+     "Have a crush on",
+     "~에게 반하다"
+    ]
+   ],
+   "mcq": [
+    "I have a huge crush on her in high school ago.",
+    "I had a huge crush to her in high school.",
+    "I had a huge crush on her in high school.",
+    "I had a huge crushed on her in high school."
+   ],
+   "ans": 2,
+   "note": "crush = 눌러서 부수다. have a crush on 사람 = ~에게 푹 빠지다. You crushed it! = 완전 잘했어요!",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "heal",
+   "ko": "낫다, 치유하다",
+   "ex": "The cut healed in a week.",
+   "exko": "베인 상처가 일주일 만에 나았어요.",
+   "use": [
+    [
+     "Heal quickly",
+     "빨리 낫다"
+    ],
+    [
+     "Time heals",
+     "시간이 약이다"
+    ]
+   ],
+   "mcq": [
+    "It takes time a broken bone for to heal.",
+    "It take time for a broken bone to heal.",
+    "It takes time for a broken bone to healing.",
+    "It takes time for a broken bone to heal."
+   ],
+   "ans": 3,
+   "note": "heal = (상처·마음이) 낫다, 낫게 하다. 병은 보통 cure, 상처는 heal을 써요. Time heals all wounds.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "obsess",
+   "ko": "집착하다, 사로잡다",
+   "ex": "Stop obsessing over the details.",
+   "exko": "세세한 것에 그만 집착하세요.",
+   "use": [
+    [
+     "Be obsessed with",
+     "~에 푹 빠져 있다"
+    ],
+    [
+     "Obsess over",
+     "~에 집착하다"
+    ]
+   ],
+   "mcq": [
+    "I'm obsessed to this show.",
+    "I'm obsessed with this show.",
+    "I'm obsess with this show.",
+    "I obsessed am with this show."
+   ],
+   "ans": 1,
+   "note": "be obsessed with N = N에 푹 빠져 있다 (일상에서는 '완전 꽂혔어요'의 뜻). 명사는 obsession.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "frustrate",
+   "ko": "답답하게 하다, 좌절시키다",
+   "ex": "The slow internet really frustrates me.",
+   "exko": "인터넷이 느려서 정말 답답해요.",
+   "use": [
+    [
+     "Get frustrated",
+     "답답해하다"
+    ],
+    [
+     "It frustrates me that",
+     "~라는 게 답답하다"
+    ]
+   ],
+   "mcq": [
+    "I get frustrating when people don't listen.",
+    "I get frustrated when people don't listen.",
+    "I gets frustrated when people don't listen.",
+    "I get frustrate when people don't listen."
+   ],
+   "ans": 1,
+   "note": "내가 답답하면 frustrated, 답답하게 만드는 쪽이 frustrating이에요. 명사는 frustration.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "concentrate",
+   "ko": "집중하다",
+   "ex": "I can't concentrate with the TV on.",
+   "exko": "TV가 켜져 있으면 집중이 안 돼요.",
+   "use": [
+    [
+     "Concentrate on",
+     "~에 집중하다"
+    ],
+    [
+     "Hard to concentrate",
+     "집중하기 힘든"
+    ]
+   ],
+   "mcq": [
+    "I need to concentrate at my work.",
+    "I need to concentrate on my work.",
+    "I need to concentrating on my work.",
+    "I need concentrate on my work."
+   ],
+   "ans": 1,
+   "note": "concentrate on N = N에 집중하다. 명사는 concentration. focus on과 거의 같은 뜻이에요.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "pronounce",
+   "ko": "발음하다",
+   "ex": "How do you pronounce your name?",
+   "exko": "성함을 어떻게 발음해요?",
+   "use": [
+    [
+     "Pronounce correctly",
+     "정확하게 발음하다"
+    ],
+    [
+     "Hard to pronounce",
+     "발음하기 어려운"
+    ]
+   ],
+   "mcq": [
+    "I can never pronounced this word right.",
+    "I can never pronounce this word right.",
+    "I can never pronunciation this word right.",
+    "I never can pronounce right this word."
+   ],
+   "ans": 1,
+   "note": "동사는 pronounce, 명사는 pronunciation (철자에 o가 빠져요: pronounciation X).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "interact",
+   "ko": "소통하다, 교류하다",
+   "ex": "She interacts well with customers.",
+   "exko": "그녀는 손님들을 잘 응대해요.",
+   "use": [
+    [
+     "Interact with",
+     "~와 소통하다"
+    ],
+    [
+     "Interact online",
+     "온라인으로 교류하다"
+    ]
+   ],
+   "mcq": [
+    "Kids learn by interact with others.",
+    "Kids learns by interacting with others.",
+    "Kids learn by interacting to others.",
+    "Kids learn by interacting with others."
+   ],
+   "ans": 3,
+   "note": "interact with 사람 = ~와 주고받으며 지내다. 명사는 interaction, 형용사는 interactive.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "comply",
+   "ko": "(규칙·요구에) 따르다",
+   "ex": "All staff must comply with the rules.",
+   "exko": "모든 직원은 규칙을 따라야 해요.",
+   "use": [
+    [
+     "Comply with",
+     "~을 따르다"
+    ],
+    [
+     "Fail to comply",
+     "따르지 않다"
+    ]
+   ],
+   "mcq": [
+    "We have to comply with the new policy.",
+    "We have to comply the new policy.",
+    "We have to complying with the new policy.",
+    "We has to comply with the new policy."
+   ],
+   "ans": 0,
+   "note": "comply with N = (규칙·법·요청을) 따르다. with를 꼭 붙여요. 명사는 compliance.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "renew",
+   "ko": "갱신하다, 연장하다",
+   "ex": "I need to renew my passport.",
+   "exko": "여권을 갱신해야 해요.",
+   "use": [
+    [
+     "Renew a contract",
+     "계약을 연장하다"
+    ],
+    [
+     "Renew my membership",
+     "회원권을 연장하다"
+    ]
+   ],
+   "mcq": [
+    "The show was renewed for a second season.",
+    "The show was renew for a second season.",
+    "The show were renewed for a second season.",
+    "The show renewed was for a second season."
+   ],
+   "ans": 0,
+   "note": "renew = 기한이 끝나는 것을 다시 이어 가다 (여권·계약·구독). 명사는 renewal. be renewed for another season = 다음 시즌 제작이 확정되다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "induce",
+   "ko": "유도하다, 일으키다",
+   "ex": "This medicine may induce sleep.",
+   "exko": "이 약은 졸음을 일으킬 수 있어요.",
+   "use": [
+    [
+     "Induce sleep",
+     "잠이 오게 하다"
+    ],
+    [
+     "Stress-induced",
+     "스트레스로 생긴"
+    ]
+   ],
+   "mcq": [
+    "Nothing could induced me to go back.",
+    "Nothing could induce me going back to.",
+    "Nothing could induce me to go back.",
+    "Nothing could induce to me go back."
+   ],
+   "ans": 2,
+   "note": "induce = 어떤 상태나 행동을 끌어내다. induce 사람 to 동사 = ~가 ~하게 만들다. stress-induced = 스트레스가 원인인.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "deploy",
+   "ko": "배치하다, 투입하다",
+   "ex": "Troops were deployed to the border.",
+   "exko": "군대가 국경에 배치됐어요.",
+   "use": [
+    [
+     "Deploy troops",
+     "군대를 배치하다"
+    ],
+    [
+     "Deploy an update",
+     "업데이트를 배포하다"
+    ]
+   ],
+   "mcq": [
+    "The team will deploy to the update tonight.",
+    "The team will deploying the update tonight.",
+    "The team will deploy the update tonight.",
+    "The team will deploys the update tonight."
+   ],
+   "ans": 2,
+   "note": "deploy = 필요한 곳에 사람·장비를 배치하다. IT에서는 '(새 버전을) 배포하다'. 명사는 deployment.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "elevate",
+   "ko": "높이다, 끌어올리다",
+   "ex": "Keep your leg elevated.",
+   "exko": "다리를 높이 올리고 계세요.",
+   "use": [
+    [
+     "Elevate my game",
+     "실력을 한 단계 끌어올리다"
+    ],
+    [
+     "An elevated heart rate",
+     "높아진 심박수"
+    ]
+   ],
+   "mcq": [
+    "A good sauce can elevate to a simple dish.",
+    "A good sauce can elevating a simple dish.",
+    "A good sauce can elevates a simple dish.",
+    "A good sauce can elevate a simple dish."
+   ],
+   "ans": 3,
+   "note": "elevate = 높이 올리다, 수준을 끌어올리다 (elevator와 같은 뿌리). raise보다 격식 있는 말.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "bounce",
+   "ko": "튀다, 튀기다",
+   "ex": "The ball bounced off the wall.",
+   "exko": "공이 벽에 맞고 튀었어요.",
+   "use": [
+    [
+     "Bounce back",
+     "다시 일어서다, 회복하다"
+    ],
+    [
+     "Bounce ideas off",
+     "~와 아이디어를 주고받다"
+    ]
+   ],
+   "mcq": [
+    "She bounced back quick after the loss it.",
+    "She bounced quickly back after loss the.",
+    "She bounced back quickly after the loss.",
+    "She bounce back quickly after the loss yesterday."
+   ],
+   "ans": 2,
+   "note": "bounce = 튀어 오르다. bounce back = (실패·병에서) 금방 회복하다. bounce ideas off 사람 = ~에게 생각을 말해 보고 반응을 듣다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "activate",
+   "ko": "작동시키다, 활성화하다",
+   "ex": "You need to activate your card first.",
+   "exko": "먼저 카드를 활성화해야 해요.",
+   "use": [
+    [
+     "Activate an account",
+     "계정을 활성화하다"
+    ],
+    [
+     "Voice-activated",
+     "음성으로 작동하는"
+    ]
+   ],
+   "mcq": [
+    "Please activate your account within 24 hours.",
+    "Please activate your account 24 hours within.",
+    "Please activate your account in within 24 hours.",
+    "Please activating your account within 24 hours."
+   ],
+   "ans": 0,
+   "note": "activate = 쓸 수 있는 상태로 만들다 (active하게 만들다). 반대는 deactivate. 명사는 activation.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "borrow",
+   "ko": "빌리다",
+   "ex": "Can I borrow your pen?",
+   "exko": "펜 좀 빌려도 될까요?",
+   "use": [
+    [
+     "Borrow money",
+     "돈을 빌리다"
+    ],
+    [
+     "Borrow from",
+     "~에게서 빌리다"
+    ]
+   ],
+   "mcq": [
+    "I borrowed this book from the library.",
+    "I borrowed from this book the library.",
+    "I borrow this book from the library yesterday.",
+    "I borrowed this book to the library."
+   ],
+   "ans": 0,
+   "note": "borrow = 빌려 오다, lend = 빌려주다. Can I borrow ~? = Can you lend me ~? borrow A from B.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "negotiate",
+   "ko": "협상하다",
+   "ex": "We're still negotiating the price.",
+   "exko": "가격을 아직 협상하는 중이에요.",
+   "use": [
+    [
+     "Negotiate a deal",
+     "거래 조건을 협상하다"
+    ],
+    [
+     "Negotiate with",
+     "~와 협상하다"
+    ]
+   ],
+   "mcq": [
+    "She negotiate a better salary last month.",
+    "She negotiated to a better salary for.",
+    "She was negotiate a better salary.",
+    "She negotiated a better salary."
+   ],
+   "ans": 3,
+   "note": "negotiate + 조건 / negotiate with 사람. 명사는 negotiation. negotiable = 협상할 수 있는 (The price is negotiable).",
+   "wk": "2026-W53"
   }
  ]
 }

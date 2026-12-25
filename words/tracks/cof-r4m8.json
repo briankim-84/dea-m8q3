@@ -8002,6 +8002,506 @@
    "ans": 1,
    "note": "impression = 인상 (동사는 impress). make a good impression on 사람 = ~에게 좋은 인상을 주다.",
    "wk": "2026-W52"
+  },
+  {
+   "w": "exception",
+   "ko": "예외",
+   "ex": "I'll make an exception this time.",
+   "exko": "이번만 예외로 해 드릴게요.",
+   "use": [
+    [
+     "Make an exception",
+     "예외로 하다"
+    ],
+    [
+     "With the exception of",
+     "~을 빼고는"
+    ]
+   ],
+   "mcq": [
+    "Everyone came, with the except of Tom.",
+    "Everyone came, with exception the of Tom.",
+    "Everyone come, with the exception of Tom.",
+    "Everyone came, with the exception of Tom."
+   ],
+   "ans": 3,
+   "note": "exception = 예외 (전치사는 except). make an exception = 예외로 해 주다. no exceptions = 예외 없음.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "outcome",
+   "ko": "결과",
+   "ex": "We're happy with the outcome.",
+   "exko": "우리는 결과에 만족해요.",
+   "use": [
+    [
+     "A positive outcome",
+     "좋은 결과"
+    ],
+    [
+     "Predict the outcome",
+     "결과를 예측하다"
+    ]
+   ],
+   "mcq": [
+    "Nobody could predict the outcame.",
+    "Nobody could predict the outcome.",
+    "Nobody could predict outcome the.",
+    "Nobody could predicted the outcome."
+   ],
+   "ans": 1,
+   "note": "outcome = 일이 끝난 뒤의 최종 결과. the outcome of N = N의 결과. result보다 '어떻게 끝났나'에 초점.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "sequence",
+   "ko": "순서, 연속",
+   "ex": "Please follow the steps in sequence.",
+   "exko": "단계를 순서대로 따라 하세요.",
+   "use": [
+    [
+     "In sequence",
+     "순서대로"
+    ],
+    [
+     "A sequence of events",
+     "연속된 사건"
+    ]
+   ],
+   "mcq": [
+    "The scenes was shot out of sequence.",
+    "The scenes were shoot out of sequence.",
+    "The scenes were shot out sequence of.",
+    "The scenes were shot out of sequence."
+   ],
+   "ans": 3,
+   "note": "sequence = 정해진 순서, 이어지는 것. in sequence = 순서대로, out of sequence = 순서와 다르게.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "contribution",
+   "ko": "기여, 공헌",
+   "ex": "Thank you for your contribution.",
+   "exko": "기여해 주셔서 고맙습니다.",
+   "use": [
+    [
+     "Make a contribution",
+     "기여하다"
+    ],
+    [
+     "A major contribution",
+     "큰 공헌"
+    ]
+   ],
+   "mcq": [
+    "She did a big contribution to the project.",
+    "She made a big contribution the project to.",
+    "She made a big contribution to the project.",
+    "She made a big contribute to the project."
+   ],
+   "ans": 2,
+   "note": "contribution = 보탬이 되는 것 (동사는 contribute). make a contribution to N = N에 기여하다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "punishment",
+   "ko": "처벌, 벌",
+   "ex": "The punishment was too harsh.",
+   "exko": "그 처벌은 너무 가혹했어요.",
+   "use": [
+    [
+     "A harsh punishment",
+     "가혹한 처벌"
+    ],
+    [
+     "As a punishment",
+     "벌로"
+    ]
+   ],
+   "mcq": [
+    "He had to clean the room as a punishment.",
+    "He had to clean the room as a punish.",
+    "He had to clean the room a punishment as.",
+    "He had clean the room as a punishment."
+   ],
+   "ans": 0,
+   "note": "punishment = 벌 (동사는 punish). as a punishment = 벌로. punishment for N = N에 대한 벌.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "compensation",
+   "ko": "보상, 보수",
+   "ex": "He received compensation for the delay.",
+   "exko": "그는 지연에 대한 보상을 받았어요.",
+   "use": [
+    [
+     "Receive compensation",
+     "보상을 받다"
+    ],
+    [
+     "A compensation package",
+     "보수 조건"
+    ]
+   ],
+   "mcq": [
+    "They offered me compensation for the damage.",
+    "They offer me compensation for the damage yesterday.",
+    "They offered compensation me for the damage.",
+    "They offered me compensate for the damage."
+   ],
+   "ans": 0,
+   "note": "compensation = 손해에 대한 보상, 일한 대가로 받는 보수 (동사는 compensate). compensation for N.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "difficulty",
+   "ko": "어려움",
+   "ex": "I had difficulty finding the place.",
+   "exko": "그곳을 찾는 데 애를 먹었어요.",
+   "use": [
+    [
+     "Have difficulty ~ing",
+     "~하는 데 어려움을 겪다"
+    ],
+    [
+     "With difficulty",
+     "힘겹게"
+    ]
+   ],
+   "mcq": [
+    "I'm having difficulty sleeping.",
+    "I having difficulty sleeping.",
+    "I'm having difficult sleeping.",
+    "I'm having difficulty to sleep."
+   ],
+   "ans": 0,
+   "note": "have difficulty ~ing (to 동사 X). 형용사는 difficult. without difficulty = 어렵지 않게.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "expense",
+   "ko": "비용, 경비",
+   "ex": "Rent is my biggest expense.",
+   "exko": "월세가 제일 큰 지출이에요.",
+   "use": [
+    [
+     "Living expenses",
+     "생활비"
+    ],
+    [
+     "At my own expense",
+     "내 돈으로"
+    ]
+   ],
+   "mcq": [
+    "The company covers travel expenses.",
+    "The company cover travel expenses.",
+    "The company covers travel expense's.",
+    "The company covers expenses travel."
+   ],
+   "ans": 0,
+   "note": "expense = 나가는 돈 (형용사는 expensive). 출장비·생활비처럼 항목을 말할 땐 복수 expenses.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "intention",
+   "ko": "의도, 의사",
+   "ex": "I have no intention of quitting.",
+   "exko": "그만둘 생각이 전혀 없어요.",
+   "use": [
+    [
+     "Good intentions",
+     "좋은 뜻"
+    ],
+    [
+     "Have no intention of",
+     "~할 생각이 없다"
+    ]
+   ],
+   "mcq": [
+    "It wasn't my intention hurt you.",
+    "It weren't my intention to hurt you.",
+    "It wasn't my intend to hurt you.",
+    "It wasn't my intention to hurt you."
+   ],
+   "ans": 3,
+   "note": "intention = 하려는 마음 (동사는 intend). have no intention of ~ing = ~할 생각이 전혀 없다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "participation",
+   "ko": "참여, 참가",
+   "ex": "Thank you for your participation.",
+   "exko": "참여해 주셔서 감사합니다.",
+   "use": [
+    [
+     "Active participation",
+     "적극적인 참여"
+    ],
+    [
+     "Participation in",
+     "~에 참여함"
+    ]
+   ],
+   "mcq": [
+    "Your participate in the survey is optional.",
+    "Your participation on the survey is optional.",
+    "Your participation in the survey is optional.",
+    "Your participation in the survey are optional."
+   ],
+   "ans": 2,
+   "note": "participation = 참여 (동사는 participate in). participation in N = N에 참여하는 것.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "reward",
+   "ko": "보상, 상",
+   "ex": "Hard work brings its own reward.",
+   "exko": "열심히 하면 그만한 보람이 따라와요.",
+   "use": [
+    [
+     "A cash reward",
+     "현금 보상"
+    ],
+    [
+     "As a reward",
+     "상으로"
+    ]
+   ],
+   "mcq": [
+    "I bought myself a gift as a reward.",
+    "I bought myself a gift as reward a.",
+    "I bought me myself a gift as a reward.",
+    "I buyed myself a gift as a reward."
+   ],
+   "ans": 0,
+   "note": "reward = 잘한 일에 대한 보상. 동사로도 써요 (be rewarded for N). rewarding = 보람 있는.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "complaint",
+   "ko": "불만, 항의",
+   "ex": "I'd like to make a complaint.",
+   "exko": "불만 사항을 접수하고 싶어요.",
+   "use": [
+    [
+     "Make a complaint",
+     "항의하다"
+    ],
+    [
+     "File a complaint",
+     "정식으로 불만을 접수하다"
+    ]
+   ],
+   "mcq": [
+    "We got a lot of complaints about the noise.",
+    "We get a lot of complaints about the noise last week.",
+    "We got a lot of complaint about the noise.",
+    "We got a lot of complains about the noise."
+   ],
+   "ans": 0,
+   "note": "complaint는 명사, complain은 동사예요. make a complaint about N = N에 대해 항의하다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "diversity",
+   "ko": "다양성",
+   "ex": "The city is known for its diversity.",
+   "exko": "그 도시는 다양성으로 유명해요.",
+   "use": [
+    [
+     "Cultural diversity",
+     "문화적 다양성"
+    ],
+    [
+     "A diversity of",
+     "다양한 ~"
+    ]
+   ],
+   "mcq": [
+    "We value in diversity our team.",
+    "We values diversity in our team.",
+    "We value diversity in our team.",
+    "We value diverse in our team."
+   ],
+   "ans": 2,
+   "note": "diversity = 여러 종류가 섞여 있는 것 (형용사는 diverse). a diversity of opinions = 다양한 의견.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "presentation",
+   "ko": "발표, 프레젠테이션",
+   "ex": "I have to give a presentation tomorrow.",
+   "exko": "내일 발표를 해야 해요.",
+   "use": [
+    [
+     "Give a presentation",
+     "발표를 하다"
+    ],
+    [
+     "A presentation on",
+     "~에 대한 발표"
+    ]
+   ],
+   "mcq": [
+    "She did gave a great presentation on marketing.",
+    "She gave a great presentation marketing on.",
+    "She gave a great present on marketing.",
+    "She gave a great presentation on marketing."
+   ],
+   "ans": 3,
+   "note": "give a presentation (on 주제) = 발표를 하다. 동사는 present. 음식이나 물건의 '모양새'라는 뜻도 있어요.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "involvement",
+   "ko": "관여, 참여",
+   "ex": "He denied any involvement in the case.",
+   "exko": "그는 그 일에 관여한 적이 없다고 했어요.",
+   "use": [
+    [
+     "Involvement in",
+     "~에 관여함"
+    ],
+    [
+     "Parental involvement",
+     "부모의 참여"
+    ]
+   ],
+   "mcq": [
+    "Her involvement in the project was key.",
+    "Her involvement the project in was key.",
+    "Her involvement on the project were key.",
+    "Her involve in the project was key."
+   ],
+   "ans": 0,
+   "note": "involvement = 어떤 일에 얽혀 있는 것 (동사는 involve, 형용사는 involved). involvement in N.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "recommendation",
+   "ko": "추천, 권고",
+   "ex": "Do you have any recommendations?",
+   "exko": "추천해 주실 만한 게 있나요?",
+   "use": [
+    [
+     "A letter of recommendation",
+     "추천서"
+    ],
+    [
+     "On my recommendation",
+     "내 추천으로"
+    ]
+   ],
+   "mcq": [
+    "I tried the pasta on your recommendation.",
+    "I try the pasta on your recommendation yesterday.",
+    "I tried the pasta on your recommend.",
+    "I tried the pasta in your recommendation at."
+   ],
+   "ans": 0,
+   "note": "recommendation = 추천 (동사는 recommend). on 사람's recommendation = ~의 추천으로.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "consideration",
+   "ko": "고려, 배려",
+   "ex": "Thank you for your consideration.",
+   "exko": "살펴봐 주셔서 감사합니다.",
+   "use": [
+    [
+     "Take into consideration",
+     "고려하다"
+    ],
+    [
+     "Under consideration",
+     "검토 중인"
+    ]
+   ],
+   "mcq": [
+    "We'll take your age into consideration.",
+    "We'll taking your age into consideration.",
+    "We'll take your age into consider.",
+    "We'll take into your age consideration."
+   ],
+   "ans": 0,
+   "note": "consideration = 따져 보는 것, 남을 생각해 주는 마음 (동사는 consider). take N into consideration = N을 고려하다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "characteristic",
+   "ko": "특징, 특성",
+   "ex": "Patience is her best characteristic.",
+   "exko": "인내심이 그녀의 가장 큰 장점이에요.",
+   "use": [
+    [
+     "A key characteristic",
+     "핵심 특징"
+    ],
+    [
+     "Characteristic of",
+     "~의 특징인"
+    ]
+   ],
+   "mcq": [
+    "What are the main characteristics of this wine?",
+    "What are the main character of this wine?",
+    "What is the main characteristics of this wine?",
+    "What are the main characteristics this wine of?"
+   ],
+   "ans": 0,
+   "note": "characteristic = 그것만의 특징. 형용사로도 써요 (That's characteristic of him = 그 사람답네요).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "collaboration",
+   "ko": "협업, 공동 작업",
+   "ex": "The song is a collaboration between two artists.",
+   "exko": "그 노래는 두 아티스트의 협업이에요.",
+   "use": [
+    [
+     "In collaboration with",
+     "~와 협업하여"
+    ],
+    [
+     "A close collaboration",
+     "긴밀한 협업"
+    ]
+   ],
+   "mcq": [
+    "We made this in collaboration with a local brand.",
+    "We maked this in collaboration with a local brand.",
+    "We made this in collaborate with a local brand.",
+    "We made this on collaboration with a local brand."
+   ],
+   "ans": 0,
+   "note": "collaboration = 함께 만드는 일 (동사는 collaborate with). in collaboration with N = N과 함께.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "suggestion",
+   "ko": "제안",
+   "ex": "Do you have any suggestions?",
+   "exko": "제안할 게 있나요?",
+   "use": [
+    [
+     "Make a suggestion",
+     "제안하다"
+    ],
+    [
+     "Open to suggestions",
+     "제안을 기꺼이 듣는"
+    ]
+   ],
+   "mcq": [
+    "Can I making a suggestion?",
+    "Can I do a suggestion?",
+    "Can I make a suggestion?",
+    "Can I make a suggest?"
+   ],
+   "ans": 2,
+   "note": "suggestion = 제안 (동사는 suggest). make a suggestion = 제안하다. I'm open to suggestions = 의견 주시면 들을게요.",
+   "wk": "2026-W53"
   }
  ]
 }

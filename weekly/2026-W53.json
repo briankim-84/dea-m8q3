@@ -1,0 +1,282 @@
+{
+  "week": "2026-W53",
+  "label": "12월 28일 주",
+  "levels": {
+    "warmup": {
+      "cards": [
+        {
+          "expr": "Time flies",
+          "ipa": "/taɪm flaɪz/",
+          "ko": "시간 참 빨리 가네요",
+          "ex": "It's already the end of December? Time flies!"
+        },
+        {
+          "expr": "📘 단어: appreciate / doubt",
+          "ipa": [
+            "/əˈpriːʃieɪt/",
+            "/daʊt/"
+          ],
+          "ko": "고맙게 생각하다 / 아닐 거라고 생각하다, 의심하다",
+          "ex": "I really appreciate your help. → I doubt he'll come. (I appreciate it, I doubt it)"
+        },
+        {
+          "expr": "Any plans for ~?",
+          "ipa": "/ˈɛni plænz fər/",
+          "ko": "~에 뭐 할 계획 있어요?",
+          "ex": "Any plans for New Year's Eve? — Not yet. I might just stay home."
+        },
+        {
+          "expr": "📘 단어: fault / talent",
+          "ipa": [
+            "/fɔːlt/",
+            "/ˈtælənt/"
+          ],
+          "ko": "잘못, 책임 / 재능",
+          "ex": "It's not your fault. → She has a talent for music. (my fault, a natural talent)"
+        },
+        {
+          "expr": "Here's to ~",
+          "ipa": "/hɪrz tə/",
+          "ko": "~을 위하여! (건배할 때)",
+          "ex": "Here's to a great new year! — Cheers!"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wow, it's already the end of the year. Time ___ !",
+          "options": [
+            "walks",
+            "runs",
+            "flies",
+            "jumps"
+          ],
+          "answer": 2,
+          "note": "Time flies = 시간 참 빨리 가네요. 글자 그대로는 '시간이 날아간다'."
+        },
+        {
+          "q": "Thanks for coming all this way. I really ___ it.",
+          "options": [
+            "appreciate",
+            "doubt",
+            "fault",
+            "talent"
+          ],
+          "answer": 0,
+          "note": "I appreciate it = 고마워요. appreciate 뒤에는 고마운 일이 와요."
+        },
+        {
+          "q": "Any ___ for the weekend? — Nope, I'm just staying home.",
+          "options": [
+            "plan",
+            "plans",
+            "planning",
+            "planned"
+          ],
+          "answer": 1,
+          "note": "Any plans for ~? = ~에 뭐 할 계획 있어요? (Do you have any plans ~?를 줄인 말)"
+        },
+        {
+          "q": "Don't blame yourself. It's not your ___ .",
+          "options": [
+            "talent",
+            "doubt",
+            "appreciate",
+            "fault"
+          ],
+          "answer": 3,
+          "note": "It's not your fault = 당신 잘못이 아니에요. my fault = 내 잘못."
+        },
+        {
+          "q": "(잔을 들며) Here's ___ a great new year!",
+          "options": [
+            "for",
+            "to",
+            "at",
+            "with"
+          ],
+          "answer": 1,
+          "note": "Here's to N = N을 위하여! 건배할 때 써요."
+        }
+      ]
+    },
+    "intermediate": {
+      "cards": [
+        {
+          "expr": "Look back on ~",
+          "ipa": "/lʊk bæk ɑːn/",
+          "ko": "~을 돌아보다",
+          "ex": "When I look back on this year, I'm proud of how much I've grown."
+        },
+        {
+          "expr": "📘 단어: outcome / exception",
+          "ipa": [
+            "/ˈaʊtkʌm/",
+            "/ɪkˈsɛpʃən/"
+          ],
+          "ko": "결과 / 예외",
+          "ex": "We're happy with the outcome. → I'll make an exception this time. (a positive outcome, make an exception)"
+        },
+        {
+          "expr": "Get back on track",
+          "ipa": "/ɡɛt bæk ɑːn træk/",
+          "ko": "다시 제 궤도에 오르다",
+          "ex": "I skipped the gym all month. I need to get back on track."
+        },
+        {
+          "expr": "📘 단어: complaint / suggestion",
+          "ipa": [
+            "/kəmˈpleɪnt/",
+            "/səˈdʒɛstʃən/"
+          ],
+          "ko": "불만, 항의 / 제안",
+          "ex": "I'd like to make a complaint. → Do you have any suggestions? (file a complaint, make a suggestion)"
+        },
+        {
+          "expr": "Kick the habit",
+          "ipa": "/kɪk ðə ˈhæbɪt/",
+          "ko": "(나쁜) 습관을 끊다",
+          "ex": "I'm trying to kick the habit of snacking late at night."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "When I look ___ on this year, I learned a lot.",
+          "options": [
+            "up",
+            "back",
+            "down",
+            "out"
+          ],
+          "answer": 1,
+          "note": "look back on N = 지나온 N을 돌아보다."
+        },
+        {
+          "q": "The surgery went well. Everyone was happy with the ___ .",
+          "options": [
+            "exception",
+            "complaint",
+            "suggestion",
+            "outcome"
+          ],
+          "answer": 3,
+          "note": "outcome = 일이 끝난 뒤의 결과. be happy with the outcome = 결과에 만족하다."
+        },
+        {
+          "q": "I got sick and fell behind, but now I'm getting back on ___ .",
+          "options": [
+            "track",
+            "road",
+            "line",
+            "way"
+          ],
+          "answer": 0,
+          "note": "get back on track = 다시 계획대로 가다."
+        },
+        {
+          "q": "My order was wrong twice, so I filed a ___ with the manager.",
+          "options": [
+            "suggestion",
+            "exception",
+            "complaint",
+            "outcome"
+          ],
+          "answer": 2,
+          "note": "file a complaint = 정식으로 불만을 접수하다. complain은 동사, complaint는 명사."
+        },
+        {
+          "q": "He finally ___ the habit of biting his nails.",
+          "options": [
+            "hit",
+            "threw",
+            "pushed",
+            "kicked"
+          ],
+          "answer": 3,
+          "note": "kick the habit = 나쁜 습관을 끊다 (kick - kicked)."
+        }
+      ]
+    },
+    "challenge": {
+      "cards": [
+        {
+          "expr": "Out with the old, in with the new",
+          "ipa": "/aʊt wɪð ði oʊld ɪn wɪð ðə nuː/",
+          "ko": "묵은 것은 보내고 새것을 맞이하자",
+          "ex": "I threw out all my old clothes. Out with the old, in with the new!"
+        },
+        {
+          "expr": "📘 단어: renew / comply",
+          "ipa": [
+            "/rɪˈnuː/",
+            "/kəmˈplaɪ/"
+          ],
+          "ko": "갱신하다, 연장하다 / (규칙·요구에) 따르다",
+          "ex": "I need to renew my passport. → All staff must comply with the rules. (renew a contract, comply with)"
+        },
+        {
+          "expr": "Start off on the right foot",
+          "ipa": "/stɑːrt ɔːf ɑːn ðə raɪt fʊt/",
+          "ko": "시작을 잘하다, 첫 단추를 잘 끼우다",
+          "ex": "I want to start the year off on the right foot."
+        },
+        {
+          "expr": "📘 단어: coincidence / obstacle",
+          "ipa": [
+            "/koʊˈɪnsɪdəns/",
+            "/ˈɑːbstəkəl/"
+          ],
+          "ko": "우연의 일치 / 장애물",
+          "ex": "What a coincidence! → We overcame every obstacle in our way. (by coincidence, overcome an obstacle)"
+        },
+        {
+          "expr": "Old habits die hard",
+          "ipa": "/oʊld ˈhæbɪts daɪ hɑːrd/",
+          "ko": "오래된 버릇은 쉽게 안 고쳐진다",
+          "ex": "I still reach for my phone first thing in the morning. Old habits die hard."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Time to clean out my closet. Out with the old, ___ !",
+          "hint": "새것을 맞이하자 (4단어)",
+          "accept": [
+            "in with the new"
+          ],
+          "note": "Out with the old, in with the new = 묵은 것은 보내고 새것을 들이자. 새해나 대청소 때 자주 써요."
+        },
+        {
+          "q": "My passport expires next month. I need to ___ it.",
+          "hint": "갱신하다 (r로 시작)",
+          "accept": [
+            "renew"
+          ],
+          "note": "renew = 기한이 끝나는 것을 다시 이어 가다 (여권·계약·구독)."
+        },
+        {
+          "q": "I got to the office early on my first day. I wanted to start off on the ___ .",
+          "hint": "오른발 (시작을 잘하다)",
+          "accept": [
+            "right foot"
+          ],
+          "note": "start off on the right foot = 시작을 잘하다. 반대는 on the wrong foot."
+        },
+        {
+          "q": "You went to the same school as me? What a ___ !",
+          "hint": "우연의 일치 (c로 시작)",
+          "accept": [
+            "coincidence"
+          ],
+          "note": "What a coincidence! = 이런 우연이! coincidence = 우연히 겹친 일."
+        },
+        {
+          "q": "I quit coffee, but I still walk into the cafe every morning. Old habits ___ .",
+          "hint": "쉽게 안 죽는다 (2단어)",
+          "accept": [
+            "die hard"
+          ],
+          "note": "Old habits die hard = 오래된 버릇은 쉽게 안 고쳐진다."
+        }
+      ]
+    }
+  }
+}

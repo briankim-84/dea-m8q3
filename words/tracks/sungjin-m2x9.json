@@ -2002,6 +2002,506 @@
    "ans": 1,
    "note": "appearance = 겉모습 (동사는 appear). care about my appearance = 외모에 신경 쓰다.",
    "wk": "2026-W52"
+  },
+  {
+   "w": "argument",
+   "ko": "말다툼, 주장",
+   "ex": "We had an argument about money.",
+   "exko": "우리는 돈 문제로 다퉜어요.",
+   "use": [
+    [
+     "Have an argument",
+     "말다툼하다"
+    ],
+    [
+     "A strong argument",
+     "설득력 있는 주장"
+    ]
+   ],
+   "mcq": [
+    "They had an argument last night.",
+    "They had a argument last night.",
+    "They had an argument at last night.",
+    "They did an argument last night."
+   ],
+   "ans": 0,
+   "note": "argument = 말다툼, 주장. 동사 argue에서 e가 빠져요 (arguement X). get into an argument = 말다툼이 붙다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "fault",
+   "ko": "잘못, 책임, 결점",
+   "ex": "It's not your fault.",
+   "exko": "당신 잘못이 아니에요.",
+   "use": [
+    [
+     "My fault",
+     "내 잘못"
+    ],
+    [
+     "Find fault with",
+     "~의 흠을 잡다"
+    ]
+   ],
+   "mcq": [
+    "It was my faults. I'm sorry.",
+    "It was my fault. I'm sorry.",
+    "It were my fault. I'm sorry.",
+    "It was me fault. I'm sorry."
+   ],
+   "ans": 1,
+   "note": "fault = (누구의) 잘못. It's my fault = 내 탓이에요. be at fault = 책임이 있다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "temperature",
+   "ko": "온도, 기온, 체온",
+   "ex": "The temperature dropped below zero.",
+   "exko": "기온이 영하로 떨어졌어요.",
+   "use": [
+    [
+     "Room temperature",
+     "실온"
+    ],
+    [
+     "Take my temperature",
+     "체온을 재다"
+    ]
+   ],
+   "mcq": [
+    "The temperature are going down tonight.",
+    "The temperature is going down tonight.",
+    "The temperature is going to down tonight.",
+    "The temperature is go down tonight."
+   ],
+   "ans": 1,
+   "note": "temperature = 온도, 체온. have a temperature = 열이 있다. 보통 [템프러처]처럼 세 박자로 말해요.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "talent",
+   "ko": "재능",
+   "ex": "She has a talent for music.",
+   "exko": "그녀는 음악에 재능이 있어요.",
+   "use": [
+    [
+     "A natural talent",
+     "타고난 재능"
+    ],
+    [
+     "A talent show",
+     "장기 자랑"
+    ]
+   ],
+   "mcq": [
+    "He has real a talent for cooking.",
+    "He has a real talent for cooking.",
+    "He have a real talent for cooking.",
+    "He has a real talent to cooking."
+   ],
+   "ans": 1,
+   "note": "a talent for N/~ing = ~에 대한 재능. talented = 재능 있는 (a talented actor).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "requirement",
+   "ko": "요건, 필요조건",
+   "ex": "What are the requirements for this job?",
+   "exko": "이 일자리의 자격 요건이 뭐예요?",
+   "use": [
+    [
+     "Meet the requirements",
+     "요건을 충족하다"
+    ],
+    [
+     "A minimum requirement",
+     "최소 요건"
+    ]
+   ],
+   "mcq": [
+    "You must meet all the requirements.",
+    "You must meet all the requirement.",
+    "You must meeting all the requirements.",
+    "You must to meet all the requirements."
+   ],
+   "ans": 0,
+   "note": "requirement = 꼭 갖춰야 하는 조건 (동사는 require). meet the requirements = 요건을 충족하다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "opposite",
+   "ko": "반대, 반대되는 것",
+   "ex": "It was the opposite of what I expected.",
+   "exko": "제가 예상한 것과 정반대였어요.",
+   "use": [
+    [
+     "The exact opposite",
+     "정반대"
+    ],
+    [
+     "Opposites attract",
+     "반대끼리 끌린다"
+    ]
+   ],
+   "mcq": [
+    "She's the opposite of her sister.",
+    "She's the opposites of her sister.",
+    "She's opposite the of her sister.",
+    "She the opposite of her sister."
+   ],
+   "ans": 0,
+   "note": "the opposite of N = N의 반대. 형용사로도 써요 (the opposite side = 반대편).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "combination",
+   "ko": "조합, 결합",
+   "ex": "It's a great combination of flavors.",
+   "exko": "맛의 조합이 아주 좋아요.",
+   "use": [
+    [
+     "A combination of",
+     "~의 조합"
+    ],
+    [
+     "In combination with",
+     "~와 함께 써서"
+    ]
+   ],
+   "mcq": [
+    "That's a great combine of colors.",
+    "That's great a combination of colors.",
+    "That a great combination of colors.",
+    "That's a great combination of colors."
+   ],
+   "ans": 3,
+   "note": "combination = 둘 이상이 합쳐진 것 (동사는 combine). a combination of A and B = A와 B의 조합.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "desire",
+   "ko": "욕구, 바람",
+   "ex": "I have no desire to go back.",
+   "exko": "돌아가고 싶은 마음이 전혀 없어요.",
+   "use": [
+    [
+     "A strong desire",
+     "강한 바람"
+    ],
+    [
+     "A desire for change",
+     "변화를 바라는 마음"
+    ]
+   ],
+   "mcq": [
+    "She has a strong desire to learn.",
+    "She has a strong desire to learning.",
+    "She have a strong desire to learn.",
+    "She has a strong desire learn."
+   ],
+   "ans": 0,
+   "note": "desire to 동사 / desire for 명사. want보다 격식 있고 강한 말이에요.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "threat",
+   "ko": "위협, 협박",
+   "ex": "Is it a threat to our health?",
+   "exko": "그게 우리 건강에 위협이 되나요?",
+   "use": [
+    [
+     "Pose a threat",
+     "위협이 되다"
+    ],
+    [
+     "An empty threat",
+     "말뿐인 협박"
+    ]
+   ],
+   "mcq": [
+    "Pollution is threat a to our health.",
+    "Pollution is a threaten to our health.",
+    "Pollution is a threat to our health.",
+    "Pollution are a threat to our health."
+   ],
+   "ans": 2,
+   "note": "a threat to N = N에 대한 위협. 동사는 threaten(위협하다).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "circumstance",
+   "ko": "상황, 사정",
+   "ex": "Under the circumstances, we did our best.",
+   "exko": "그런 상황에서 우리는 최선을 다했어요.",
+   "use": [
+    [
+     "Under the circumstances",
+     "그런 사정에서는"
+    ],
+    [
+     "Under no circumstances",
+     "어떤 일이 있어도 ~않다"
+    ]
+   ],
+   "mcq": [
+    "It depend on the circumstances.",
+    "It depends the circumstances on.",
+    "It depends on the circumstances.",
+    "It is depends on the circumstances."
+   ],
+   "ans": 2,
+   "note": "보통 복수 circumstances로 써요. under the circumstances = 사정이 그러하니.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "danger",
+   "ko": "위험",
+   "ex": "The kids are out of danger now.",
+   "exko": "아이들은 이제 위험에서 벗어났어요.",
+   "use": [
+    [
+     "In danger",
+     "위험에 처한"
+    ],
+    [
+     "Out of danger",
+     "위험에서 벗어난"
+    ]
+   ],
+   "mcq": [
+    "Are anyone in danger?",
+    "Is anyone in dangerous?",
+    "Is anyone in danger?",
+    "Is anyone on danger?"
+   ],
+   "ans": 2,
+   "note": "danger = 위험 (형용사는 dangerous). be in danger of ~ing = ~할 위험이 있다.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "possibility",
+   "ko": "가능성",
+   "ex": "There's a possibility of rain tomorrow.",
+   "exko": "내일 비가 올 가능성이 있어요.",
+   "use": [
+    [
+     "A real possibility",
+     "충분히 있을 법한 일"
+    ],
+    [
+     "Rule out the possibility",
+     "가능성을 배제하다"
+    ]
+   ],
+   "mcq": [
+    "Are there any possibility of a refund?",
+    "Is there any possibility of a refund?",
+    "Is there any possible of a refund?",
+    "Is there any possibility a refund of?"
+   ],
+   "ans": 1,
+   "note": "possibility = 일어날 수 있는 일 (형용사는 possible). the possibility of N / that S+V.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "pleasure",
+   "ko": "기쁨, 즐거움",
+   "ex": "It's a pleasure to meet you.",
+   "exko": "만나서 반갑습니다.",
+   "use": [
+    [
+     "My pleasure",
+     "천만에요"
+    ],
+    [
+     "With pleasure",
+     "기꺼이"
+    ]
+   ],
+   "mcq": [
+    "It was a pleasure work with you.",
+    "It was a pleasure working with you.",
+    "It were a pleasure working with you.",
+    "It was pleasure a working with you."
+   ],
+   "ans": 1,
+   "note": "Thank you에 My pleasure라고 답하면 '제가 좋아서 한 일이에요'라는 뜻. 형용사는 pleasant(기분 좋은).",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "pattern",
+   "ko": "패턴, 무늬, 양식",
+   "ex": "I noticed a pattern in his behavior.",
+   "exko": "그의 행동에서 일정한 패턴을 발견했어요.",
+   "use": [
+    [
+     "A sleep pattern",
+     "수면 패턴"
+    ],
+    [
+     "Follow a pattern",
+     "일정한 양식을 따르다"
+    ]
+   ],
+   "mcq": [
+    "Do you see a pattern here?",
+    "Do you see pattern a here?",
+    "Does you see a pattern here?",
+    "Do you sees a pattern here?"
+   ],
+   "ans": 0,
+   "note": "pattern = 되풀이되는 방식, 무늬. a pattern of behavior = 행동 양식.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "personality",
+   "ko": "성격",
+   "ex": "She has a great personality.",
+   "exko": "그녀는 성격이 정말 좋아요.",
+   "use": [
+    [
+     "A strong personality",
+     "강한 성격"
+    ],
+    [
+     "A personality test",
+     "성격 검사"
+    ]
+   ],
+   "mcq": [
+    "He has a friendly personality.",
+    "He has a friendly personal.",
+    "He has friendly a personality.",
+    "He have a friendly personality."
+   ],
+   "ans": 0,
+   "note": "personality = (겉으로 드러나는) 성격. have a ~ personality로 말해요. character는 '됨됨이' 쪽에 가까워요.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "existence",
+   "ko": "존재",
+   "ex": "I didn't know about its existence.",
+   "exko": "그게 있는 줄도 몰랐어요.",
+   "use": [
+    [
+     "Come into existence",
+     "생겨나다"
+    ],
+    [
+     "In existence",
+     "현재 존재하는"
+    ]
+   ],
+   "mcq": [
+    "Do you believe the existence in of aliens?",
+    "Does you believe in the existence of aliens?",
+    "Do you believe in the exist of aliens?",
+    "Do you believe in the existence of aliens?"
+   ],
+   "ans": 3,
+   "note": "existence = 있음, 존재 (동사는 exist). the oldest company in existence = 현존하는 가장 오래된 회사.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "error",
+   "ko": "오류, 실수",
+   "ex": "There's an error in the report.",
+   "exko": "보고서에 오류가 있어요.",
+   "use": [
+    [
+     "Make an error",
+     "실수하다"
+    ],
+    [
+     "Trial and error",
+     "시행착오"
+    ]
+   ],
+   "mcq": [
+    "I found an error in the bill.",
+    "I finded an error in the bill.",
+    "I found an error on the bill in.",
+    "I found a error in the bill."
+   ],
+   "ans": 0,
+   "note": "error = (계산·글·시스템의) 오류. mistake보다 격식 있는 말. 모음으로 시작해서 an error.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "sight",
+   "ko": "시력, 보기, 광경",
+   "ex": "I lost sight of him in the crowd.",
+   "exko": "사람들 속에서 그를 놓쳤어요.",
+   "use": [
+    [
+     "At first sight",
+     "첫눈에"
+    ],
+    [
+     "Out of sight",
+     "안 보이는 곳에"
+    ]
+   ],
+   "mcq": [
+    "It was love at the first sights.",
+    "It was love at first sight.",
+    "It were love at first sight.",
+    "It was love at first see."
+   ],
+   "ans": 1,
+   "note": "sight = 보는 것, 눈에 보이는 것. catch sight of N = N을 언뜻 보다. sightseeing = 관광.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "childhood",
+   "ko": "어린 시절",
+   "ex": "I had a happy childhood.",
+   "exko": "저는 어린 시절을 행복하게 보냈어요.",
+   "use": [
+    [
+     "A childhood friend",
+     "어릴 적 친구"
+    ],
+    [
+     "In my childhood",
+     "어린 시절에"
+    ]
+   ],
+   "mcq": [
+    "We've been friends since childhood.",
+    "We've been friends for childhood.",
+    "We've been friends since child.",
+    "We've be friends since childhood."
+   ],
+   "ans": 0,
+   "note": "childhood = 어린 시절. since childhood = 어릴 때부터. childhood memories = 어릴 적 기억.",
+   "wk": "2026-W53"
+  },
+  {
+   "w": "comparison",
+   "ko": "비교",
+   "ex": "There's no comparison between the two.",
+   "exko": "그 둘은 비교가 안 돼요.",
+   "use": [
+    [
+     "In comparison",
+     "비교하면"
+    ],
+    [
+     "By comparison",
+     "그에 비해"
+    ]
+   ],
+   "mcq": [
+    "In comparison last year with, sales are up.",
+    "In comparison with last year, sales are up.",
+    "In compare with last year, sales are up.",
+    "In comparison with last year, sales is up."
+   ],
+   "ans": 1,
+   "note": "comparison = 비교 (동사는 compare A with/to B). in comparison with N = N과 비교하면.",
+   "wk": "2026-W53"
   }
  ]
 }
