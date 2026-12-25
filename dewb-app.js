@@ -8,7 +8,43 @@
   var VAPID = 'BBU0c9uHjkjI5o5JVMK2CjZzuS9EokgTdULnfRP7e6QA8AfwZX1HCeyfp-hBsOrpDB4H36TrH868eUTaIx-WUfw';
   var SID = window.DEWBSync && window.DEWBSync.sid;
   if (!SID) return;
+  /* 12월 25일(한국 시간) 하루만: 허브 제목 아래에 크리스마스 인사 + 잠깐 내리는 눈. 26일 0시가 되면 저절로 안 나온다. */
+  function holiday(){
+    try{
+      if (new Date(Date.now() + 9 * 3600e3).toISOString().slice(5, 10) !== '12-25') return;
+      if (document.getElementById('dewb-xmas')) return;
+      var anchor = document.querySelector('.note .sub') || document.querySelector('.note h1');
+      if (!anchor) return;
+      var name = (document.title.split('·')[0] || '').trim();
+      var box = document.createElement('div');
+      box.id = 'dewb-xmas';
+      box.style.cssText = 'margin:14px 0 4px;padding:13px 15px;border-radius:12px;background:#1B2A4A;color:#fff;font-family:inherit;line-height:1.5';
+      var b = document.createElement('b'); b.style.cssText = 'font-size:16px';
+      b.textContent = '\uD83C\uDF84 Merry Christmas' + (name ? ', ' + name : '') + '!';
+      var sp = document.createElement('span'); sp.style.cssText = 'display:block;font-size:13px;color:#E9DFC3;margin-top:2px';
+      sp.appendChild(document.createTextNode('Wishing you a warm and happy holiday. '));
+      var sig = document.createElement('span'); sig.style.whiteSpace = 'nowrap'; sig.textContent = '\u2014 Brian'; sp.appendChild(sig);
+      box.appendChild(b); box.appendChild(sp);
+      anchor.parentNode.insertBefore(box, anchor.nextSibling);
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var st = document.createElement('style');
+      st.textContent = '@keyframes dewbSnow{from{transform:translate3d(0,-20px,0)}to{transform:translate3d(var(--dx),105vh,0)}}'
+        + '#dewb-snow{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;transition:opacity 1.5s}'
+        + '#dewb-snow i{position:absolute;top:0;border-radius:50%;background:#fff;box-shadow:0 0 3px rgba(27,42,74,.35);animation:dewbSnow linear infinite}';
+      document.head.appendChild(st);
+      var sky = document.createElement('div'); sky.id = 'dewb-snow'; sky.setAttribute('aria-hidden', 'true');
+      for (var i = 0; i < 26; i++){
+        var f = document.createElement('i'), size = 4 + (i % 4) * 2;
+        f.style.cssText = 'left:' + ((i * 37) % 100) + '%;width:' + size + 'px;height:' + size + 'px;opacity:' + (0.55 + (i % 3) * 0.15)
+          + ';animation-duration:' + (6 + (i % 5) * 1.3) + 's;animation-delay:-' + ((i * 0.9) % 7) + 's;--dx:' + (((i % 5) - 2) * 14) + 'px';
+        sky.appendChild(f);
+      }
+      document.body.appendChild(sky);
+      setTimeout(function(){ sky.style.opacity = '0'; setTimeout(function(){ sky.remove(); st.remove(); }, 1600); }, 15000);
+    }catch(e){}
+  }
   function start(){
+    holiday();
     var first = document.querySelector('a.todo');
     if (!first || document.getElementById('dewb-noti')) return;
     try{ addPlays(); }catch(e){}
