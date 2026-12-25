@@ -639,6 +639,226 @@
     ]
    ],
    "try": "없으면 없는 대로 다른 것으로 해결했던 일을 말해 보세요."
+  },
+  {
+   "expr": "I can't shake the feeling that ~",
+   "ipa": "/aɪ kænt ʃeɪk ðə ˈfiːlɪŋ ðæt/",
+   "ko": "~라는 느낌을 떨칠 수가 없어요",
+   "point": "근거는 딱히 없는데 자꾸 드는 생각을 말할 때. that 뒤에 문장을 붙여요.",
+   "why": "shake는 '흔들다'예요. 옷에 붙은 먼지를 흔들어 털어 내듯, 몸에 붙은 것을 떼어 내는 그림이죠. shake off a cold(감기를 떨쳐 내다)처럼도 써요. 아무리 털어도 그 느낌이 안 떨어진다는 말이에요.",
+   "ex": [
+    [
+     "I can't shake the feeling that I forgot something.",
+     "뭔가 빠뜨렸다는 느낌을 떨칠 수가 없어요."
+    ],
+    [
+     "I can't shake the feeling that he's hiding something.",
+     "그가 뭔가 숨기고 있다는 느낌이 자꾸 들어요."
+    ],
+    [
+     "She couldn't shake the feeling that someone was watching her.",
+     "그녀는 누가 지켜보고 있다는 느낌을 떨칠 수 없었어요."
+    ]
+   ],
+   "try": "근거는 없지만 자꾸 드는 느낌을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm inclined to ~",
+   "ipa": "/aɪm ɪnˈklaɪnd tə/",
+   "ko": "~하는 쪽으로 마음이 기울어요",
+   "point": "의견이나 결정을 단정하지 않고 조심스럽게 말할 때. to 뒤에 동사원형. agree, think, believe가 자주 와요.",
+   "why": "incline은 '기울다, 기울이다'예요. 비탈길도 incline이라고 해요. 마음이 그쪽으로 기울어 있다는 그림이라 우리말 '마음이 기울다'와 똑같아요. 아직 다 넘어간 건 아니라서 I think보다 조심스럽게 들려요.",
+   "ex": [
+    [
+     "I'm inclined to agree with you.",
+     "당신 말에 동의하는 쪽이에요."
+    ],
+    [
+     "I'm inclined to think it was a mistake.",
+     "실수였다고 보는 쪽이에요."
+    ],
+    [
+     "I'm inclined to stay home this weekend.",
+     "이번 주말엔 집에 있는 쪽으로 마음이 기울어요."
+    ]
+   ],
+   "try": "요즘 고민 중인 일에서 마음이 기우는 쪽을 말해 보세요."
+  },
+  {
+   "expr": "I have half a mind to ~",
+   "ipa": "/aɪ hæv hæf ə maɪnd tə/",
+   "ko": "확 ~해 버릴까 싶어요",
+   "point": "화가 나거나 답답해서 '확 해 버릴까' 싶을 때. 실제로는 안 하는 경우가 많아요. to 뒤에 동사원형.",
+   "why": "여기서 mind는 '하려는 마음'이에요. make up my mind(마음을 정하다)의 mind죠. 그 마음이 절반(half)만 있다는 말이라, 하고 싶기는 한데 정말 할지는 반반이라는 뜻이 돼요.",
+   "ex": [
+    [
+     "I have half a mind to quit.",
+     "확 그만둬 버릴까 싶어요."
+    ],
+    [
+     "I have half a mind to tell him what I really think.",
+     "내 진짜 생각을 그에게 말해 버릴까 싶어요."
+    ],
+    [
+     "I had half a mind to walk out of the meeting.",
+     "회의 중에 그냥 나가 버릴까 싶었어요."
+    ]
+   ],
+   "try": "답답해서 '확 해 버릴까' 싶었던 순간을 말해 보세요."
+  },
+  {
+   "expr": "It dawned on me that ~",
+   "ipa": "/ɪt dɔːnd ɑːn mi ðæt/",
+   "ko": "문득 ~라는 걸 깨달았어요",
+   "point": "한참 뒤에야 서서히 알아차렸을 때. on 뒤에 깨달은 사람, that 뒤에 문장.",
+   "why": "dawn은 '새벽, 동이 트다'예요. 깜깜하던 것이 날이 밝으면서 서서히 보이기 시작하는 그림이죠. 그래서 번쩍 알게 된 것보다 조금씩 알게 됐을 때 어울려요. 그 빛이 내 위에 비치는 거라 on me를 써요.",
+   "ex": [
+    [
+     "It dawned on me that I had left my wallet at home.",
+     "지갑을 집에 두고 왔다는 걸 문득 깨달았어요."
+    ],
+    [
+     "It slowly dawned on me that she was right.",
+     "그녀 말이 맞았다는 걸 서서히 깨달았어요."
+    ],
+    [
+     "It never dawned on him that he might be wrong.",
+     "자기가 틀렸을 수도 있다는 생각은 그에게 전혀 들지 않았어요."
+    ]
+   ],
+   "try": "한참 지나서야 깨달은 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "~ is a far cry from ~",
+   "ipa": "/ɪz ə fɑːr kraɪ frəm/",
+   "ko": "~는 ~와는 거리가 멀어요",
+   "point": "기대하거나 비교하는 대상과 많이 다르다고 할 때. from 뒤에 명사나 ~ing.",
+   "why": "여기서 cry는 '외치는 소리'예요. 옛날에는 외치는 소리가 닿는 거리로 멀고 가까움을 말했어요. far cry는 소리쳐도 안 닿는 먼 거리죠. 스코틀랜드 작가 월터 스콧의 1819년 소설에 '먼 거리'라는 뜻으로 처음 기록돼 있어요. 지금은 '차이가 크다'는 뜻으로 써요.",
+   "ex": [
+    [
+     "This apartment is a far cry from my old place.",
+     "이 집은 예전 집과는 딴판이에요."
+    ],
+    [
+     "The movie is a far cry from the book.",
+     "영화는 책과는 거리가 멀어요."
+    ],
+    [
+     "Working from home is a far cry from what I imagined.",
+     "재택근무는 제가 상상했던 것과 많이 달라요."
+    ]
+   ],
+   "try": "기대했던 것과 많이 달랐던 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm a sucker for ~",
+   "ipa": "/aɪm ə ˈsʌkər fɔːr/",
+   "ko": "저는 ~라면 사족을 못 써요",
+   "point": "어떤 것을 너무 좋아해서 번번이 넘어간다고 할 때. 가볍고 친근한 말투예요. for 뒤에 명사.",
+   "why": "sucker는 원래 '젖을 빠는 어린 짐승'이에요. 세상 물정 모르는 어린것이라는 데서 '잘 속는 사람'이라는 뜻이 나왔다는 설명이 가장 흔해요. 1836년 미국 영어 기록이 처음이에요. 거기서 '그것만 보면 번번이 넘어가는 사람'이 됐어요.",
+   "ex": [
+    [
+     "I'm a sucker for a good love story.",
+     "저는 괜찮은 사랑 이야기라면 사족을 못 써요."
+    ],
+    [
+     "He's a sucker for anything with chocolate.",
+     "그는 초콜릿 들어간 거라면 뭐든 못 참아요."
+    ],
+    [
+     "I'm a sucker for discounts.",
+     "저는 할인이라면 그냥 못 지나쳐요."
+    ]
+   ],
+   "try": "보기만 하면 번번이 넘어가는 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "I make a point of ~ing",
+   "ipa": "/aɪ meɪk ə pɔɪnt əv/",
+   "ko": "저는 꼭 ~하려고 해요",
+   "point": "중요하게 여겨서 일부러 챙겨서 하는 일을 말할 때. of 뒤에 ~ing.",
+   "why": "point는 '요점, 중요한 점'이에요. That's the point.의 point죠. 어떤 일을 내 '중요한 점'으로 만든다는 말이라, 어쩌다 하는 게 아니라 일부러 빼먹지 않고 한다는 뜻이 돼요. of가 전치사라 뒤에 ~ing가 와요.",
+   "ex": [
+    [
+     "I make a point of calling my parents every Sunday.",
+     "저는 일요일마다 꼭 부모님께 전화해요."
+    ],
+    [
+     "She makes a point of arriving early.",
+     "그녀는 꼭 일찍 도착하려고 해요."
+    ],
+    [
+     "I make a point of not checking email after dinner.",
+     "저녁 먹은 뒤에는 일부러 메일을 안 봐요."
+    ]
+   ],
+   "try": "일부러 꼭 챙겨서 하는 습관을 하나 말해 보세요."
+  },
+  {
+   "expr": "I've come to terms with ~",
+   "ipa": "/aɪv kʌm tə tɜːrmz wɪð/",
+   "ko": "~를 받아들이게 됐어요",
+   "point": "바꿀 수 없는 힘든 일을 시간이 지나 받아들였을 때. with 뒤에 명사나 the fact that ~.",
+   "why": "terms는 '(계약의) 조건'이에요. terms and conditions의 terms죠. The two sides came to terms.라고 하면 두 쪽이 조건에 합의했다는 말이에요. 그 상대가 사람이 아니라 내 현실인 거예요. 싸우기를 멈추고 현실과 합의를 본 셈이죠.",
+   "ex": [
+    [
+     "I've come to terms with the fact that I can't please everyone.",
+     "모두를 만족시킬 수는 없다는 걸 받아들이게 됐어요."
+    ],
+    [
+     "He's still coming to terms with the loss.",
+     "그는 아직 그 상실을 받아들이는 중이에요."
+    ],
+    [
+     "It took me years to come to terms with my mistake.",
+     "제 실수를 받아들이는 데 몇 년이 걸렸어요."
+    ]
+   ],
+   "try": "시간이 지나서야 받아들이게 된 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I wouldn't go so far as to ~",
+   "ipa": "/aɪ ˈwʊdnt ɡoʊ soʊ fɑːr æz tə/",
+   "ko": "~라고까지 하지는 않겠어요",
+   "point": "상대 말이 조금 지나치다 싶어서, 그 정도는 아니라고 선을 그을 때. to 뒤에 동사원형. say나 call이 자주 와요.",
+   "why": "영어는 '정도'를 '거리'로 말해요. 너무 심하면 go too far(너무 멀리 가다)라고 하죠. so far as to ~는 '~하는 데까지'예요. would는 '나라면'이라는 가정이라서, 나라면 거기까지는 안 가겠다는 말이 돼요.",
+   "ex": [
+    [
+     "I wouldn't go so far as to call it a failure.",
+     "실패라고까지 하지는 않겠어요."
+    ],
+    [
+     "I wouldn't go so far as to say I hate it.",
+     "싫어한다고까지 말하지는 않겠어요."
+    ],
+    [
+     "I like him, but I wouldn't go so far as to trust him.",
+     "그가 좋긴 하지만 믿는다고까지는 못 하겠어요."
+    ]
+   ],
+   "try": "누가 한 말에 '그 정도는 아니다'라고 선을 그어 보세요."
+  },
+  {
+   "expr": "I take issue with ~",
+   "ipa": "/aɪ teɪk ˈɪʃuː wɪð/",
+   "ko": "~에는 동의할 수 없어요",
+   "point": "어떤 말이나 생각에 분명하게 반대할 때. 격식 있는 자리에서도 써요. with 뒤에 명사.",
+   "why": "issue는 재판에서 쓰던 말이에요. 양쪽이 다투는 '쟁점'을 가리켰어요. take issue with는 그 쟁점에서 상대와 맞서는 자리에 선다는 말이고, 1797년 기록이 있어요. 그래서 I disagree보다 딱딱하고 따지는 느낌이 나요.",
+   "ex": [
+    [
+     "I take issue with the idea that money can't buy happiness.",
+     "돈으로 행복을 살 수 없다는 생각에는 동의할 수 없어요."
+    ],
+    [
+     "I take issue with that statement.",
+     "그 말에는 동의할 수 없어요."
+    ],
+    [
+     "She took issue with the way the article described her.",
+     "그녀는 기사가 자기를 묘사한 방식에 이의를 제기했어요."
+    ]
+   ],
+   "try": "흔히들 하는 말 중에 동의하기 어려운 것을 하나 말해 보세요."
   }
  ]
 }

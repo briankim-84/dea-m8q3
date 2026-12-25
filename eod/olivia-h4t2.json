@@ -429,6 +429,226 @@
     ]
    ],
    "try": "'그 사람이라면 그러고도 남지' 싶은 일을 말해 보세요."
+  },
+  {
+   "expr": "I can't be bothered to ~",
+   "ipa": "/aɪ kænt bi ˈbɑːðərd tə/",
+   "ko": "~하기 귀찮아요",
+   "point": "할 수는 있지만 그럴 마음이 안 들 때. 영국에서 더 자주 쓰지만 미국에서도 통해요. to 뒤에 동사원형.",
+   "why": "bother는 '귀찮게 하다, 수고를 끼치다'예요. Sorry to bother you.의 bother죠. be bothered는 그 수고를 내가 떠안는 쪽이에요. 그래서 can't be bothered는 '그 수고까지 떠안을 수는 없다', 곧 '귀찮아서 안 하겠다'예요.",
+   "ex": [
+    [
+     "I can't be bothered to cook tonight.",
+     "오늘 저녁은 요리하기 귀찮아요."
+    ],
+    [
+     "He couldn't be bothered to reply.",
+     "그는 답장하는 것도 귀찮아했어요."
+    ],
+    [
+     "I can't be bothered to argue about it.",
+     "그 문제로 따지기도 귀찮아요."
+    ]
+   ],
+   "try": "요즘 귀찮아서 미루고 있는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm not one to ~",
+   "ipa": "/aɪm nɑːt wʌn tə/",
+   "ko": "저는 ~하는 사람이 아니에요",
+   "point": "평소 내 성격이나 습관과 다르다고 말할 때. 뒤에 but을 붙여 예외를 말하는 경우가 많아요. to 뒤에 동사원형.",
+   "why": "여기서 one은 숫자 1이 아니라 '사람'이에요. the one I love(내가 사랑하는 사람)의 one이죠. one to ~는 '~할 사람'이라서, I'm not one to ~는 '나는 ~할 사람이 아니다'가 돼요.",
+   "ex": [
+    [
+     "I'm not one to complain, but this is too much.",
+     "불평하는 성격은 아닌데, 이건 너무하네요."
+    ],
+    [
+     "She's not one to give up easily.",
+     "그녀는 쉽게 포기하는 사람이 아니에요."
+    ],
+    [
+     "I'm not one to gossip.",
+     "저는 남 얘기 하는 사람이 아니에요."
+    ]
+   ],
+   "try": "'원래 이런 사람은 아닌데' 싶은 내 모습을 말해 보세요."
+  },
+  {
+   "expr": "~ is easier said than done",
+   "ipa": "/ɪz ˈiːziər sɛd ðæn dʌn/",
+   "ko": "~는 말이야 쉽죠",
+   "point": "말로는 쉬워도 실제로 하기는 어렵다고 할 때. 주어 자리에 명사나 ~ing를 넣어요. Easier said than done.만 따로도 써요.",
+   "why": "said와 done은 '말해지다, 행해지다'예요. 풀어 쓰면 It is easier to be said than to be done.이에요. 말로 되기는 쉬워도 실제로 되기는 어렵다는 거죠. 짧게 줄여서 속담처럼 굳은 말이에요.",
+   "ex": [
+    [
+     "Waking up at five is easier said than done.",
+     "5시에 일어나는 건 말이야 쉽죠."
+    ],
+    [
+     "Saving money is easier said than done.",
+     "돈 모으는 건 말처럼 쉽지 않아요."
+    ],
+    [
+     "Just relax? Easier said than done.",
+     "그냥 편하게 있으라고요? 말이야 쉽죠."
+    ]
+   ],
+   "try": "말은 쉽지만 실제로는 어려운 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'd be lying if I said ~",
+   "ipa": "/aɪd bi ˈlaɪɪŋ ɪf aɪ sɛd/",
+   "ko": "~라고 하면 거짓말이죠",
+   "point": "솔직한 속마음을 털어놓을 때. said 뒤에 문장을 붙이는데, 보통 과거형으로 써요.",
+   "why": "실제로는 그렇게 말하지 않을 거라서 가정으로 말해요. 영어는 사실이 아닌 일을 가정할 때 would와 과거형(said)을 써요. 그래서 said 뒤에 오는 내용의 반대가 진짜 속마음이에요.",
+   "ex": [
+    [
+     "I'd be lying if I said I wasn't nervous.",
+     "안 떨린다고 하면 거짓말이죠."
+    ],
+    [
+     "I'd be lying if I said I didn't miss it.",
+     "그립지 않다고 하면 거짓말이에요."
+    ],
+    [
+     "I'd be lying if I said it was easy.",
+     "쉬웠다고 하면 거짓말이죠."
+    ]
+   ],
+   "try": "솔직히 인정하고 싶은 마음을 하나 말해 보세요."
+  },
+  {
+   "expr": "It goes without saying that ~",
+   "ipa": "/ɪt ɡoʊz wɪˈðaʊt ˈseɪɪŋ ðæt/",
+   "ko": "~는 말할 것도 없죠",
+   "point": "너무 당연해서 굳이 말할 필요가 없는 일을 꺼낼 때. that 뒤에 문장을 붙여요.",
+   "why": "프랑스어 cela va sans dire를 낱말 그대로 옮긴 표현이에요. 1800년대 후반부터 영어에서 쓰였어요. go without ~은 '~ 없이 지나가다'라서, 말하지 않고 넘어가도 된다는 뜻이에요.",
+   "ex": [
+    [
+     "It goes without saying that safety comes first.",
+     "안전이 먼저라는 건 말할 것도 없죠."
+    ],
+    [
+     "It goes without saying that I'll be there.",
+     "제가 가는 건 당연하죠."
+    ],
+    [
+     "It goes without saying that this stays between us.",
+     "이건 우리끼리만 아는 얘기라는 건 말 안 해도 알죠."
+    ]
+   ],
+   "try": "굳이 말하지 않아도 당연한 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I have a soft spot for ~",
+   "ipa": "/aɪ hæv ə sɔːft spɑːt fər/",
+   "ko": "~에는 마음이 약해요",
+   "point": "이유를 따지기 전에 마음이 먼저 가는 대상에 써요. for 뒤에 명사.",
+   "why": "soft spot은 '무른 곳, 약한 곳'이에요. 단단히 버티지 못하고 쉽게 눌리는 자리죠. 그 대상 앞에서는 마음이 물러진다는 뜻이에요. I have a weakness for ~도 같은 방식이에요.",
+   "ex": [
+    [
+     "I have a soft spot for old movies.",
+     "저는 옛날 영화에는 마음이 약해요."
+    ],
+    [
+     "She has a soft spot for stray cats.",
+     "그녀는 길고양이만 보면 마음이 약해져요."
+    ],
+    [
+     "I've always had a soft spot for this place.",
+     "저는 예전부터 이곳에 정이 갔어요."
+    ]
+   ],
+   "try": "이상하게 마음이 약해지는 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "~ doesn't sit right with me",
+   "ipa": "/ˈdʌzənt sɪt raɪt wɪð mi/",
+   "ko": "~가 영 마음에 걸려요",
+   "point": "딱 꼬집어 말하긴 어려워도 뭔가 옳지 않다고 느낄 때. 주어 자리에 명사나 it, that을 넣어요.",
+   "why": "sit은 '앉다'에서 '편히 자리 잡다'로 뜻이 넓어졌어요. 음식이 속에 안 맞을 때도 It doesn't sit well with me.라고 해요. 마음속에 편히 내려앉지 못하고 걸려 있다는 그림이에요.",
+   "ex": [
+    [
+     "Something about this deal doesn't sit right with me.",
+     "이 거래는 어딘가 마음에 걸려요."
+    ],
+    [
+     "The way he said it didn't sit right with me.",
+     "그가 말한 방식이 영 마음에 걸렸어요."
+    ],
+    [
+     "It just doesn't sit right with me.",
+     "그냥 마음이 편치 않아요."
+    ]
+   ],
+   "try": "최근에 왠지 마음에 걸렸던 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm having second thoughts about ~",
+   "ipa": "/aɪm ˈhævɪŋ ˈsɛkənd θɔːts əˈbaʊt/",
+   "ko": "~가 다시 망설여져요",
+   "point": "이미 정한 일인데 '이게 맞나' 하고 마음이 흔들릴 때. about 뒤에 명사나 ~ing.",
+   "why": "처음 든 생각(first thought) 다음에 다시 드는 두 번째 생각이라는 뜻이에요. 이미 정한 걸 다시 생각하니 망설임이 되죠. 이 뜻일 때는 복수형 thoughts로 써요.",
+   "ex": [
+    [
+     "I'm having second thoughts about moving.",
+     "이사하는 게 다시 망설여져요."
+    ],
+    [
+     "She's having second thoughts about the job offer.",
+     "그녀는 그 일자리 제안을 두고 다시 고민하고 있어요."
+    ],
+    [
+     "Are you having second thoughts?",
+     "마음이 흔들려요?"
+    ]
+   ],
+   "try": "정해 놓고도 다시 망설여지는 일을 말해 보세요."
+  },
+  {
+   "expr": "I can't wrap my head around ~",
+   "ipa": "/aɪ kænt ræp maɪ hɛd əˈraʊnd/",
+   "ko": "~가 도무지 이해가 안 돼요",
+   "point": "너무 복잡하거나 믿기 어려워서 머리로 받아들여지지 않을 때. around 뒤에 명사나 what, why로 시작하는 말을 붙여요.",
+   "why": "생각을 머리로 빙 둘러 감싸서 통째로 쥐는 그림이에요. 너무 크거나 복잡해서 다 감싸지지 않으니 이해가 안 되는 거죠. get my head around ~라고도 해요.",
+   "ex": [
+    [
+     "I can't wrap my head around these numbers.",
+     "이 숫자들은 도무지 이해가 안 돼요."
+    ],
+    [
+     "I still can't wrap my head around what happened.",
+     "무슨 일이 있었던 건지 아직도 실감이 안 나요."
+    ],
+    [
+     "I can't wrap my head around why he quit.",
+     "그가 왜 그만뒀는지 도무지 모르겠어요."
+    ]
+   ],
+   "try": "아직도 잘 이해되지 않는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'll make do with ~",
+   "ipa": "/aɪl meɪk duː wɪð/",
+   "ko": "~로 어떻게든 해 볼게요",
+   "point": "원하는 만큼은 아니지만 있는 것으로 해결할 때. with 뒤에 명사.",
+   "why": "여기서 do는 '하다'가 아니라 '충분하다'예요. That will do.(그거면 돼요)의 do죠. make it do, 곧 '그걸로 되게 만들다'에서 나온 말이에요.",
+   "ex": [
+    [
+     "We don't have butter, so I'll make do with oil.",
+     "버터가 없으니 기름으로 어떻게든 해 볼게요."
+    ],
+    [
+     "I'll make do with what I have.",
+     "있는 걸로 어떻게든 해 볼게요."
+    ],
+    [
+     "We had to make do with one car.",
+     "차 한 대로 어떻게든 버텨야 했어요."
+    ]
+   ],
+   "try": "없으면 없는 대로 다른 것으로 해결했던 일을 말해 보세요."
   }
  ]
 }

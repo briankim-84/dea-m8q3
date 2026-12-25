@@ -429,6 +429,226 @@
     ]
    ],
    "try": "최근에 처음 해 본 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I decided to ~",
+   "ipa": "/aɪ dɪˈsaɪdɪd tə/",
+   "ko": "~하기로 했어요",
+   "point": "마음을 정한 일을 말할 때. to 뒤에 동사원형. 안 하기로 했으면 I decided not to ~.",
+   "why": "decide는 라틴어로 '잘라 내다'라는 말에서 왔어요. scissors(가위)와 뿌리가 같아요. 여러 가지 중에 나머지를 잘라 내고 하나만 남기는 게 '정하다'죠. 정한 일은 앞으로 할 일이라 to ~를 써요.",
+   "ex": [
+    [
+     "I decided to learn English again.",
+     "영어를 다시 배우기로 했어요."
+    ],
+    [
+     "I decided to walk to work.",
+     "걸어서 출근하기로 했어요."
+    ],
+    [
+     "I decided not to buy it.",
+     "그건 안 사기로 했어요."
+    ]
+   ],
+   "try": "최근에 하기로 마음먹은 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm busy ~ing",
+   "ipa": "/aɪm ˈbɪzi/",
+   "ko": "~하느라 바빠요",
+   "point": "무엇을 하느라 바쁜지 말할 때. busy 뒤에 바로 ~ing. 명사는 with를 써서 I'm busy with work.",
+   "why": "to ~는 앞으로 할 일, ~ing는 지금 하고 있는 일이에요. 20일 차에서 본 그대로예요. 바쁜 건 지금 그 일을 하고 있어서니까 ~ing를 써요. I'm busy to cook.이라고 하면 틀려요.",
+   "ex": [
+    [
+     "I'm busy cooking dinner.",
+     "저녁 준비하느라 바빠요."
+    ],
+    [
+     "She's busy getting ready for the trip.",
+     "그녀는 여행 준비하느라 바빠요."
+    ],
+    [
+     "I was busy cleaning all day.",
+     "하루 종일 청소하느라 바빴어요."
+    ]
+   ],
+   "try": "요즘 무엇을 하느라 바쁜지 말해 보세요."
+  },
+  {
+   "expr": "I'm excited about ~",
+   "ipa": "/aɪm ɪkˈsaɪtɪd əˈbaʊt/",
+   "ko": "~가 정말 기대돼요",
+   "point": "앞으로 있을 일이 기대되고 설렐 때. about 뒤에 명사나 ~ing.",
+   "why": "excite는 '신나게 만들다'예요. 그 일이 나를 신나게 만드는 거라서, 나는 excited(신나게 된 쪽)예요. 일이나 물건은 exciting(신나게 하는 쪽)이죠. I'm exciting.이라고 하면 '나는 남을 신나게 하는 사람'이라는 말이 돼요.",
+   "ex": [
+    [
+     "I'm excited about the trip.",
+     "여행이 정말 기대돼요."
+    ],
+    [
+     "I'm excited about meeting them.",
+     "그분들 만나는 게 기대돼요."
+    ],
+    [
+     "Are you excited about your new job?",
+     "새 일이 기대돼요?"
+    ]
+   ],
+   "try": "요즘 기대하고 있는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I don't mind ~ing",
+   "ipa": "/aɪ doʊnt maɪnd/",
+   "ko": "~해도 괜찮아요",
+   "point": "남들은 싫어할 만한 일이 나는 괜찮다고 할 때. mind 뒤에 ~ing.",
+   "why": "여기서 mind는 '싫어하다, 신경 쓰다'예요. 그래서 I don't mind는 '싫지 않다, 괜찮다'예요. Do you mind if I sit here?에 Yes라고 하면 '싫어요'가 되니 조심하세요. 괜찮으면 No, go ahead.라고 해요.",
+   "ex": [
+    [
+     "I don't mind waiting.",
+     "기다려도 괜찮아요."
+    ],
+    [
+     "I don't mind cooking, but I hate doing the dishes.",
+     "요리는 괜찮은데 설거지는 싫어요."
+    ],
+    [
+     "I don't mind working late sometimes.",
+     "가끔 늦게까지 일하는 건 괜찮아요."
+    ]
+   ],
+   "try": "남들은 싫어하지만 나는 괜찮은 일을 말해 보세요."
+  },
+  {
+   "expr": "I spent (시간) ~ing",
+   "ipa": "/aɪ spɛnt/",
+   "ko": "~하느라 (시간)을 보냈어요",
+   "point": "어떤 일에 시간을 얼마나 썼는지 말할 때. spent 뒤에 시간, 그 뒤에 ~ing.",
+   "why": "spend는 돈을 쓸 때 쓰는 말이에요(spend money). 영어는 시간을 돈처럼 말해요. 그래서 시간도 spend(쓰다), save(아끼다), waste(낭비하다)해요. 그 시간 동안 하고 있던 일이라 뒤에 ~ing가 와요.",
+   "ex": [
+    [
+     "I spent two hours cleaning the house.",
+     "집 청소하느라 두 시간을 보냈어요."
+    ],
+    [
+     "I spent the whole day reading.",
+     "하루 종일 책을 읽으며 보냈어요."
+    ],
+    [
+     "She spent the weekend studying.",
+     "그녀는 주말을 공부하며 보냈어요."
+    ]
+   ],
+   "try": "어제나 주말에 무엇을 하며 시간을 보냈는지 말해 보세요."
+  },
+  {
+   "expr": "I stopped ~ing",
+   "ipa": "/aɪ stɑːpt/",
+   "ko": "~하는 걸 그만뒀어요",
+   "point": "하던 일을 그만뒀을 때. stopped 뒤에 ~ing.",
+   "why": "~ing는 하고 있던 일이에요. 그래서 stop ~ing는 '하던 걸 멈추다'예요. to ~는 앞으로 할 일이라, I stopped to rest.는 '쉬려고 (가던 길을) 멈췄다'가 돼요. 뒤에 뭐가 오느냐에 따라 뜻이 완전히 달라져요.",
+   "ex": [
+    [
+     "I stopped drinking coffee at night.",
+     "밤에 커피 마시는 걸 그만뒀어요."
+    ],
+    [
+     "It stopped raining.",
+     "비가 그쳤어요."
+    ],
+    [
+     "I stopped worrying about it.",
+     "그 일로 걱정하는 걸 그만뒀어요."
+    ]
+   ],
+   "try": "예전에 하다가 그만둔 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm in charge of ~",
+   "ipa": "/aɪm ɪn tʃɑːrdʒ əv/",
+   "ko": "제가 ~를 맡고 있어요",
+   "point": "어떤 일의 책임자라고 할 때. of 뒤에 명사나 ~ing.",
+   "why": "charge는 '짐을 싣다'라는 말에서 왔어요. car(차), cargo(화물)와 뿌리가 같아요. 그 일이 내가 진 짐이라서 '맡고 있다'가 돼요. 배터리를 charge하는 것도 전기를 채워 싣는 거예요.",
+   "ex": [
+    [
+     "I'm in charge of the new project.",
+     "제가 새 프로젝트를 맡고 있어요."
+    ],
+    [
+     "Who's in charge of dinner tonight?",
+     "오늘 저녁은 누가 맡아요?"
+    ],
+    [
+     "She's in charge of training new staff.",
+     "그녀가 신입 교육을 맡고 있어요."
+    ]
+   ],
+   "try": "집이나 회사에서 내가 맡고 있는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm proud of ~",
+   "ipa": "/aɪm praʊd əv/",
+   "ko": "~가 자랑스러워요",
+   "point": "나나 다른 사람이 한 일이 자랑스러울 때. of 뒤에 명사나 사람.",
+   "why": "of는 '~에서 나온'이라는 느낌이에요. 자랑스러운 마음이 어디에서 나왔는지를 of로 말해요. 17일 차 I'm tired of ~도 같아요. afraid of, scared of처럼 마음을 말하는 단어 뒤에 of가 자주 와요.",
+   "ex": [
+    [
+     "I'm proud of my daughter.",
+     "딸이 자랑스러워요."
+    ],
+    [
+     "I'm proud of myself for not giving up.",
+     "포기하지 않은 제 자신이 자랑스러워요."
+    ],
+    [
+     "You should be proud of your work.",
+     "당신이 한 일을 자랑스러워해도 돼요."
+    ]
+   ],
+   "try": "요즘 자랑스러운 사람이나 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm curious about ~",
+   "ipa": "/aɪm ˈkjʊriəs əˈbaʊt/",
+   "ko": "~가 궁금해요",
+   "point": "더 알고 싶은 것을 말할 때. about 뒤에 명사. how나 what으로 시작하는 말도 와요.",
+   "why": "curious는 라틴어 cura(신경 씀, 돌봄)에서 왔어요. cure(치료하다), secure(안전한), accurate(정확한)가 같은 뿌리예요. 신경이 쓰여서 더 알고 싶은 마음이 curious예요. 무엇이 궁금한지는 about으로 말해요.",
+   "ex": [
+    [
+     "I'm curious about your hometown.",
+     "당신 고향이 궁금해요."
+    ],
+    [
+     "I'm curious about how it works.",
+     "그게 어떻게 작동하는지 궁금해요."
+    ],
+    [
+     "I'm just curious.",
+     "그냥 궁금해서요."
+    ]
+   ],
+   "try": "요즘 궁금한 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm getting better at ~ing",
+   "ipa": "/aɪm ˈɡɛtɪŋ ˈbɛtər æt/",
+   "ko": "~하는 게 점점 늘고 있어요",
+   "point": "어떤 일을 전보다 잘하게 되고 있을 때. at 뒤에 ~ing나 명사.",
+   "why": "get은 '~한 상태가 되다'예요. get tired(피곤해지다)의 get이죠. be getting은 지금 그렇게 바뀌는 중이라는 말이에요. better는 good보다 한 단계 위라서, 11일 차 I'm good at ~ing이 조금씩 올라가는 중이라고 보면 돼요.",
+   "ex": [
+    [
+     "I'm getting better at cooking.",
+     "요리가 점점 늘고 있어요."
+    ],
+    [
+     "I'm getting better at speaking English.",
+     "영어 말하기가 점점 늘고 있어요."
+    ],
+    [
+     "He's getting better at driving.",
+     "그는 운전이 점점 늘고 있어요."
+    ]
+   ],
+   "try": "요즘 점점 늘고 있는 것을 하나 말해 보세요."
   }
  ]
 }

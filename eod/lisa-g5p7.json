@@ -429,6 +429,226 @@
     ]
    ],
    "try": "생각보다 오래 걸렸던 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I've been meaning to ~",
+   "ipa": "/aɪv bɪn ˈmiːnɪŋ tə/",
+   "ko": "~하려고 계속 생각만 하고 있었어요",
+   "point": "하려고 마음은 먹었는데 아직 못 한 일을 말할 때. to 뒤에 동사원형.",
+   "why": "mean에는 '~할 생각이다'라는 뜻이 있어요. 17일 차 I didn't mean to ~의 mean이죠. have been ~ing는 전부터 지금까지 죽 이어진 일이에요. 그래서 '전부터 죽 할 생각이었다', 곧 아직 못 했다는 말이 돼요.",
+   "ex": [
+    [
+     "I've been meaning to call you.",
+     "전화하려고 계속 생각만 하고 있었어요."
+    ],
+    [
+     "I've been meaning to try that restaurant.",
+     "그 식당에 한번 가 보려고 했었어요."
+    ],
+    [
+     "I've been meaning to ask you something.",
+     "물어보려던 게 있었어요."
+    ]
+   ],
+   "try": "하려고 마음만 먹고 아직 못 한 일을 말해 보세요."
+  },
+  {
+   "expr": "I can't seem to ~",
+   "ipa": "/aɪ kænt siːm tə/",
+   "ko": "아무리 해도 ~가 안 돼요",
+   "point": "애를 써도 잘 안 되는 일을 말할 때. I can't ~보다 부드럽고, 왜 안 되는지 나도 모르겠다는 느낌이 있어요. to 뒤에 동사원형.",
+   "why": "seem은 '~인 것 같다'예요. 뜻으로 보면 I seem unable to ~(못 하는 것 같다)와 같아요. 영어는 not을 문장 앞쪽으로 당겨 말하는 버릇이 있어요. I think he won't come.보다 I don't think he'll come.이 자연스러운 것과 같아요.",
+   "ex": [
+    [
+     "I can't seem to find my keys.",
+     "아무리 찾아도 열쇠가 안 보여요."
+    ],
+    [
+     "I can't seem to fall asleep these days.",
+     "요즘 아무리 해도 잠이 안 와요."
+    ],
+    [
+     "I can't seem to remember his name.",
+     "그 사람 이름이 도무지 생각이 안 나요."
+    ]
+   ],
+   "try": "요즘 아무리 해도 잘 안 되는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I managed to ~",
+   "ipa": "/aɪ ˈmænɪdʒd tə/",
+   "ko": "어떻게든 ~해냈어요",
+   "point": "어려웠지만 결국 해냈을 때. I could ~는 할 능력이 있었다는 말이고, 실제로 한 번 해낸 일에는 managed to를 써요. to 뒤에 동사원형.",
+   "why": "manage는 이탈리아어 maneggiare에서 왔어요. '손으로 다루다', 특히 '말을 다루다'라는 뜻이었고 뿌리는 라틴어 manus(손)예요. 힘센 말을 손으로 다뤄 내듯, 만만치 않은 일을 어떻게든 해냈다는 느낌이 여기서 나와요. manual(손으로 하는)도 같은 뿌리예요.",
+   "ex": [
+    [
+     "I managed to finish the report on time.",
+     "어떻게든 보고서를 제때 끝냈어요."
+    ],
+    [
+     "We managed to get tickets.",
+     "우리는 어떻게든 표를 구했어요."
+    ],
+    [
+     "How did you manage to stay calm?",
+     "어떻게 침착할 수 있었어요?"
+    ]
+   ],
+   "try": "어려웠지만 결국 해낸 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I happened to ~",
+   "ipa": "/aɪ ˈhæpənd tə/",
+   "ko": "우연히 ~하게 됐어요",
+   "point": "계획 없이 우연히 일어난 일을 말할 때. to 뒤에 동사원형. Do you happen to know ~?는 '혹시 ~ 아세요?'라는 공손한 질문이에요.",
+   "why": "happen은 옛말 hap(우연, 운)에서 왔어요. perhaps(어쩌면), mishap(불운한 사고)에 그 hap이 남아 있어요. happy도 처음에는 '운이 좋은'이라는 뜻이었어요. 그래서 happen to ~는 '운이 그렇게 돼서 ~하다', 곧 '우연히 ~하다'예요.",
+   "ex": [
+    [
+     "I happened to see her at the station.",
+     "역에서 우연히 그녀를 봤어요."
+    ],
+    [
+     "I happened to have an umbrella with me.",
+     "마침 우산을 갖고 있었어요."
+    ],
+    [
+     "Do you happen to know his number?",
+     "혹시 그분 번호 아세요?"
+    ]
+   ],
+   "try": "최근에 우연히 일어난 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I have no choice but to ~",
+   "ipa": "/aɪ hæv noʊ tʃɔɪs bʌt tə/",
+   "ko": "~할 수밖에 없어요",
+   "point": "다른 방법이 없어서 어쩔 수 없이 할 때. to 뒤에 동사원형.",
+   "why": "여기서 but은 '그러나'가 아니라 '~ 말고는'이에요. Nobody but me knows.(나 말고는 아무도 몰라요)의 but이죠. '~하는 것 말고는 고를 게 없다'는 말이라 '~할 수밖에 없다'가 돼요.",
+   "ex": [
+    [
+     "I had no choice but to cancel the trip.",
+     "여행을 취소할 수밖에 없었어요."
+    ],
+    [
+     "We have no choice but to wait.",
+     "기다릴 수밖에 없어요."
+    ],
+    [
+     "She had no choice but to tell the truth.",
+     "그녀는 사실대로 말할 수밖에 없었어요."
+    ]
+   ],
+   "try": "어쩔 수 없이 해야 했던 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm willing to ~",
+   "ipa": "/aɪm ˈwɪlɪŋ tə/",
+   "ko": "~할 마음이 있어요",
+   "point": "필요하면 하겠다고 할 때. 신나서 하고 싶다는 뜻은 아니고, 싫지 않으니 하겠다는 정도예요. to 뒤에 동사원형.",
+   "why": "will에는 '뜻, 의지'라는 뜻이 있어요. against my will(내 뜻과 달리), Where there's a will, there's a way.(뜻이 있는 곳에 길이 있다)의 will이죠. willing은 그 뜻이 있는 상태라서 '할 뜻이 있다'가 돼요.",
+   "ex": [
+    [
+     "I'm willing to help if you need me.",
+     "필요하면 도울 마음이 있어요."
+    ],
+    [
+     "I'm willing to pay more for better quality.",
+     "품질이 더 좋다면 돈을 더 낼 마음이 있어요."
+    ],
+    [
+     "Are you willing to work on weekends?",
+     "주말에도 일할 마음이 있어요?"
+    ]
+   ],
+   "try": "조건만 맞으면 기꺼이 할 수 있는 일을 말해 보세요."
+  },
+  {
+   "expr": "I can tell (that) ~",
+   "ipa": "/aɪ kæn tɛl/",
+   "ko": "~인 게 딱 보여요",
+   "point": "누가 말해 주지 않아도 보거나 들어서 알 수 있을 때. that은 보통 빼고 말해요. 뒤에 문장.",
+   "why": "tell에는 '말하다' 말고 '알아보다, 구별하다'라는 뜻이 있어요. tell the difference(차이를 알아보다), tell time(시계를 볼 줄 알다)의 tell이죠. 그래서 I can tell은 '말할 수 있다'가 아니라 '보면 안다'예요.",
+   "ex": [
+    [
+     "I can tell you're tired.",
+     "피곤한 게 딱 보여요."
+    ],
+    [
+     "I can tell she likes him.",
+     "그녀가 그를 좋아하는 게 보여요."
+    ],
+    [
+     "I could tell something was wrong.",
+     "뭔가 잘못됐다는 걸 알 수 있었어요."
+    ]
+   ],
+   "try": "말하지 않아도 보면 알 수 있는 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "Now that ~",
+   "ipa": "/naʊ ðæt/",
+   "ko": "이제 ~하니까",
+   "point": "상황이 바뀌어서 그 결과로 달라진 일을 말할 때. 뒤에 문장. 전부터 그랬던 이유에는 because를 써요.",
+   "why": "now(지금) 뒤에 that 문장을 붙여서 '~가 된 지금'이라는 말이에요. 시간과 이유를 한꺼번에 말하는 셈이죠. 그래서 새로 생긴 상황에만 써요. 바뀐 게 없으면 now가 어색해져요.",
+   "ex": [
+    [
+     "Now that I live closer, I walk to work.",
+     "이제 가까이 사니까 걸어서 출근해요."
+    ],
+    [
+     "Now that the kids are older, we travel more.",
+     "이제 아이들이 커서 여행을 더 다녀요."
+    ],
+    [
+     "Now that you mention it, he did look tired.",
+     "듣고 보니 그가 피곤해 보이긴 했어요."
+    ]
+   ],
+   "try": "최근에 상황이 바뀌어서 달라진 점을 말해 보세요."
+  },
+  {
+   "expr": "It's no wonder (that) ~",
+   "ipa": "/ɪts noʊ ˈwʌndər/",
+   "ko": "~한 것도 당연해요",
+   "point": "이유를 알고 나니 그럴 만하다고 할 때. that은 보통 빼요. No wonder ~.로 줄여서도 많이 써요.",
+   "why": "wonder는 '궁금해하다'로 많이 쓰지만 '놀라운 일'이라는 뜻도 있어요. the Seven Wonders of the World(세계 7대 불가사의)의 wonder죠. no wonder는 '놀랄 일이 아니다', 곧 '당연하다'예요.",
+   "ex": [
+    [
+     "It's no wonder you're tired. You worked all weekend.",
+     "피곤한 것도 당연해요. 주말 내내 일했잖아요."
+    ],
+    [
+     "No wonder he was late. The traffic was terrible.",
+     "그가 늦은 것도 당연해요. 길이 엄청 막혔거든요."
+    ],
+    [
+     "It's no wonder she got the job.",
+     "그녀가 합격한 것도 당연해요."
+    ]
+   ],
+   "try": "이유를 알고 나니 당연하게 느껴진 일을 말해 보세요."
+  },
+  {
+   "expr": "No matter how ~",
+   "ipa": "/noʊ ˈmætər haʊ/",
+   "ko": "아무리 ~해도",
+   "point": "어떤 조건이든 결과가 안 바뀐다고 할 때. how 뒤에 형용사나 부사를 바로 붙이고 그 뒤에 주어와 동사.",
+   "why": "matter는 '중요하다, 문제가 되다'예요. It doesn't matter.(상관없어요)의 matter죠. no matter how ~는 '얼마나 ~한지는 상관없이'예요. how busy처럼 how와 형용사가 한 덩어리라서 둘을 붙여 말해요.",
+   "ex": [
+    [
+     "No matter how busy I am, I eat breakfast.",
+     "아무리 바빠도 아침은 먹어요."
+    ],
+    [
+     "No matter how hard I try, I can't wake up early.",
+     "아무리 애써도 일찍 못 일어나요."
+    ],
+    [
+     "No matter how late it is, call me.",
+     "아무리 늦어도 전화해요."
+    ]
+   ],
+   "try": "'아무리 ~해도' 꼭 지키는 것이나 안 되는 것을 말해 보세요."
   }
  ]
 }

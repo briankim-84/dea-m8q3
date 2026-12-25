@@ -258,9 +258,9 @@ async function renderEod(){
     $("app").innerHTML=`<div class="linklist">`+list.map(s=>{
       const o=rep?eodInfo(rep,s.f):null;
       return `<a class="eodlink ${o&&o.n?"new":""}" data-f="${esc(s.f)}" href="../eod/?s=${esc(s.f)}&view=brian${o&&o.since?"&since="+o.since:""}">${esc(s.n)} · Expression of the Day${
-        o&&o.ns?`<b class="nw">새 문장 ${o.ns}</b>`:""}${o&&o.na?`<b class="nw">새 녹음 ${o.na}</b>`:""}<span>${
+        o&&o.ns?`<b class="nw">새 문장 ${o.ns}</b>`:""}${o&&o.na?`<b class="nw">새 녹음 ${o.na}</b>`:""}${o&&o.nr?`<b class="nw">새 답장 ${o.nr}</b>`:""}<span>${
         o?`${o.done}일 적음 · 녹음 ${o.au}개${o.last?" · 마지막 "+whenTxt(o.last):""}`:"적은 문장 보기 · 녹음 듣기 · Feedback 보내기"}</span></a>`; }).join("")+`</div>`+
-      (rep?`<div class="pnote">· 이름을 누르면 적은 문장 보기 · 녹음 듣기 · Feedback 보내기로 가요.<br>· '새 문장 · 새 녹음'은 그 학생 것을 마지막으로 열어 본 뒤에 생긴 것이에요.</div>`:"");
+      (rep?`<div class="pnote">· 이름을 누르면 적은 문장 보기 · 녹음 듣기 · Feedback 보내기로 가요.<br>· '새 문장 · 새 녹음 · 새 답장'은 그 학생 것을 마지막으로 열어 본 뒤에 생긴 것이에요.</div>`:"");
     bindEod();
   };
   draw(null);
@@ -348,14 +348,15 @@ function newsOf(x, rec, b){
 }
 function eodInfo(rep,f){
   const ev=pj(rep.data[f]||{},"dewb:eod:"+f)||{}, t0=+((BASE||{})["e:"+f]||{}).t||0;
-  let done=0, au=0, ns=0, na=0, last=0;
+  let done=0, au=0, ns=0, na=0, nr=0, last=0;
   for(const i in ev){ const r=ev[i]; if(!r) continue;
     const tw=Math.max(+r.dt||0, r.done?(+r.t||0):0), ta=r.au?(+r.au.t||0):0;
+    const tr=Math.max(0,...[1,2,3].map(n=>r["s"+n]?(+r["s"+n].t||0):0));      /* Feedback에 학생이 단 답장 */
     if(r.done) done++; if(r.au) au++;
-    if(tw>t0) ns++; if(ta>t0) na++;
-    last=Math.max(last,tw,ta); }
-  if(opened("e:"+f)) ns=na=0;
-  return {done, au, ns, na, n:ns+na, last, since:t0};
+    if(tw>t0) ns++; if(ta>t0) na++; if(tr>t0) nr++;
+    last=Math.max(last,tw,ta,tr); }
+  if(opened("e:"+f)) ns=na=nr=0;
+  return {done, au, ns, na, nr, n:ns+na+nr, last, since:t0};
 }
 function bindEod(){
   document.querySelectorAll("a.eodlink").forEach(a=>a.addEventListener("click",()=>{
