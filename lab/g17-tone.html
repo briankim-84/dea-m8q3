@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Tone Ladder · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.tn .sit{padding:14px 16px;margin:2px 0 10px}
+.tn .sit .kr{font:700 17px/1.4 var(--sans)}
+.tn .axis{display:flex;justify-content:space-between;font-size:12.5px;color:#9FACC2;margin:0 4px 6px}
+.tn .list{display:grid;gap:8px}
+.tn .rw{display:flex;align-items:center;gap:8px;background:var(--paper);color:var(--ink);border-radius:10px;padding:8px 8px 8px 14px;box-shadow:0 2px 0 var(--edge);transition:transform .22s cubic-bezier(.3,.7,.3,1),background .2s;min-height:60px}
+.tn .rw p{flex:1;font:600 15.5px/1.35 var(--serif)}
+.tn .rw .mv{display:flex;flex-direction:column;gap:4px}
+.tn .rw .mv button{width:40px;height:30px;border:0;border-radius:7px;background:#EEE8D6;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.tn .rw .mv button .ic{width:16px;height:16px}
+.tn .rw .mv button:disabled{opacity:.25}
+.tn .rw.ok{background:#E2F3EA;box-shadow:0 2px 0 #9CCDB5}.tn .rw.no{background:#FBE4DE;box-shadow:0 2px 0 #E3A99B;animation:shake .32s}
+.tn .rw .tag{font:600 11.5px/1.2 var(--sans);color:#4A4636;background:rgba(0,0,0,.06);padding:5px 7px;border-radius:6px;white-space:nowrap}
+.tn .locked .mv{display:none}
+</style>
+</head><body>
+<script src="kit.js"></script>
+<script>
+var USE=['친한 사이에서도 셀 수 있어요','친구·가족','동료·처음 보는 사람','윗사람·고객·격식 있는 글'];
+var TONES=[
+ [['창문을 열어 달라고 할 때',['Open the window.','Can you open the window?','Could you open the window, please?','Would you mind opening the window?'],'명령문 → Can you → Could you, please → Would you mind -ing 순서로 부드러워져요.'],
+  ['못 알아들어서 다시 물을 때',['What?','Sorry?','Could you say that again?',"I'm sorry, would you mind repeating that?"],'짧게 되묻는 말일수록 직접적이고, 길게 돌려 말할수록 공손해요.'],
+  ['카페에서 커피를 주문할 때',['Coffee.','I want a coffee.','Can I get a coffee?','Could I have a coffee, please?'],'I want ~는 요구처럼 들려요. Can I ~, Could I ~, please로 갈수록 부드러워요.'],
+  ['도와 달라고 할 때',['Help me.','Can you help me?','Could you help me with this?','I was wondering if you could help me with this.'],'I was wondering if ~는 "혹시 ~해 주실 수 있을까 해서요"처럼 가장 조심스러운 부탁이에요.']],
+ [['회의에서 반대 의견을 말할 때',["You're wrong.","I don't agree.","I'm not sure I agree.",'I see your point, but I see it a little differently.'],'상대를 주어로 한 단정(You are ~)이 가장 세요. I로 시작하고, 확신을 낮추고, 상대 말을 먼저 인정할수록 부드러워요.'],
+  ['초대를 거절할 때',['No.',"I can't come.","I'm afraid I can't make it.","I'd love to, but I'm afraid I can't make it this time."],"I'm afraid ~는 '아쉽지만'이라는 뜻의 완충 표현이에요. 가고 싶은 마음을 먼저 말하면 더 부드러워요."],
+  ['조용히 해 달라고 할 때',['Be quiet.','Can you be quiet?','Could you keep it down a little?','Sorry to bother you, but would you mind keeping it down a little?'],'a little 같은 말로 요구를 작게 만들고, 사과로 시작하면 더 공손해요.'],
+  ['마감을 늦춰 달라고 할 때',['Give me more time.','I need more time.','Could I have a little more time?','I was wondering if I could possibly have a little more time.'],'명령문 → 필요를 말하기 → 허락을 구하기 → 조심스럽게 운을 떼기 순서예요.']],
+ [['환불을 요청하는 이메일',['I want a refund.',"I'd like a refund.","I'd like to request a refund.",'I would be grateful if you could arrange a refund.'],"want → would like → would like to request → I would be grateful if ~ 순서로 격식이 올라가요."],
+  ['답장을 재촉할 때',['Answer my email.','Please reply as soon as possible.','Could you get back to me by Friday?',"I'd appreciate it if you could get back to me by Friday."],'please가 붙어도 명령문은 명령문이에요. 질문 형태나 I\'d appreciate it if ~가 더 공손해요.'],
+  ['상대의 실수를 짚을 때',['This is wrong.',"There's a mistake here.",'I think there might be a mistake here.','I may be missing something, but there seems to be a small mistake here.'],'I think, might, seems to로 확신을 낮추고, 내 쪽 가능성을 먼저 말할수록 부드러워요.'],
+  ['맡아 달라는 일을 거절할 때',["I won't do it.","I can't do it.","I'm afraid I won't be able to do it.","I'd really like to help, but unfortunately I won't be able to take this on right now."],"won't는 '안 하겠다'는 의지로 들려요. 못 하는 사정으로 말하고, 돕고 싶은 마음을 먼저 밝히면 부드러워요."]]
+];
+K.game({id:'tone',no:17,name:'Tone Ladder',ko:'같은 말, 공손한 순서로 줄 세우기',
+ how:['같은 뜻의 문장 네 개가 섞여 나옵니다','가장 직접적인 말을 위로, 가장 공손한 말을 아래로 옮깁니다','누구에게 쓰는 말인지도 함께 알려 줍니다'],
+ start:function(g){
+  var sets=K.shuffle(TONES[g.level]), si=0, right=0, rows=[];
+  g.stage.classList.add('tn');
+  function show(){var S=sets[si],order,tries=0,done=false;g.stage.innerHTML='';g.foot.innerHTML='';g.progress(si,sets.length);g.right(right+' / '+sets.length);
+    do{order=K.shuffle([0,1,2,3])}while(order.join('')==='0123');
+    var list=K.el('div',{class:'list'});g.peek={get order(){return order.slice()}};
+    g.stage.append(K.el('div',{class:'card sit'},K.el('div',{class:'kicker',text:'상황'}),K.el('div',{class:'kr',text:S[0]})),K.el('div',{class:'axis'},K.el('span',{text:'↑ 더 직접적'}),K.el('span',{text:'더 공손함 ↓'})),list);
+    function draw(marks){list.innerHTML='';order.forEach(function(id,pos){var up=K.el('button',{type:'button',class:'up','aria-label':'Move up',html:K.icon('up'),disabled:pos===0,onclick:function(){mv(pos,-1)}}),dn=K.el('button',{type:'button',class:'dn','aria-label':'Move down',html:K.icon('down'),disabled:pos===3,onclick:function(){mv(pos,1)}});
+      list.append(K.el('div',{class:'rw'+(marks?(marks[pos]?' ok':' no'):''),'data-id':id},K.el('p',{text:S[1][id]}),done?K.el('span',{class:'tag',text:USE[pos]}):K.el('div',{class:'mv'},up,dn)))})}
+    function mv(pos,d){if(done||!g.alive)return;var t=order[pos];order[pos]=order[pos+d];order[pos+d]=t;K.sfx('flip');draw()}
+    function check(){if(done||!g.alive)return;tries++;var marks=order.map(function(id,pos){return id===pos}),all=marks.every(Boolean);
+      if(all||tries>=2){done=true;if(!all)order=[0,1,2,3];if(all&&tries===1)right++;list.classList.add('locked');draw(order.map(function(){return true}));K.sfx(all?'ok':'no');g.foot.innerHTML='';
+        rows.push({ok:all&&tries===1,t:S[0],html:'<b>'+K.esc(S[0])+'</b><br>'+S[1].map(function(x){return K.esc(x)}).join('<br>'),s:S[2]});g.right(right+' / '+sets.length);
+        g.note(all?true:false,'<span class="h">'+(all?(tries===1?'한 번에 맞혔어요':'맞혔어요'):'이 순서예요')+'</span>'+K.esc(S[2]));
+        g.next(si===sets.length-1?'See result':'Next').then(function(){si++;if(si>=sets.length)return g.done({score:right,max:sets.length,rows:rows,rowsTitle:'이번 판의 상황'});show()})}
+      else{K.sfx('no');K.buzz(30);draw(marks);K.toast('빨간 줄의 자리를 다시 보세요')}}
+    draw();g.foot.append(K.el('button',{class:'btn gold wide check',type:'button',text:'Check',onclick:check}))}
+  show();
+ }});
+</script>
+</body></html>

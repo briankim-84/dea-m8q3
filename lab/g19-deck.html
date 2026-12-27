@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Expression Deck · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.dk .cal{display:grid;grid-template-columns:repeat(15,1fr);gap:3px;margin:0 0 14px;align-items:end;height:84px}
+.dk .col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;height:100%}
+.dk .col b{font:600 9.5px/1 var(--sans);color:#8F9BB3;height:12px;white-space:nowrap}
+.dk .col.key b{color:var(--goldhi)}
+.dk .col i{width:11px;height:11px;border-radius:50%;background:var(--goldhi);animation:pop .3s}
+.dk .col i.red{background:#F08A77}
+.dk .col::after{content:'';display:block;width:100%;height:2px;background:rgba(255,255,255,.16);order:9}
+.dk .col b{order:10}
+.dk .fc{min-height:230px;padding:24px 20px;display:flex;flex-direction:column;justify-content:center;gap:10px;text-align:center}
+.dk .fc .kr{font:700 20px/1.45 var(--sans)}
+.dk .fc .en{font:800 28px/1.2 var(--serif);animation:rise .25s}
+.dk .fc .ex{font:500 15.5px/1.5 var(--serif);font-style:italic;color:#5E5947}
+.dk .fc .bx{font-family:var(--pen);font-size:20px;color:var(--mute)}
+.dk .when{text-align:center;font-family:var(--pen);font-size:23px;color:var(--goldhi);min-height:28px;margin-top:12px}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="quiz.js"></script>
+<script>
+K.game({id:'deck',no:19,name:'Expression Deck',ko:'잊을 때쯤 다시 나오는 표현 복습',levels:['Warm-up','Intermediate','Challenge'],
+ how:['지난 Weekly Quiz 표현이 복습할 날짜에 맞춰 나옵니다','뜻을 보고 표현을 떠올린 뒤 카드를 뒤집습니다','Got it이면 3일, 7일, 14일 뒤로 멀어지고, Not yet이면 내일 다시'],
+ start:function(g){
+  var GAP=[1,3,7,14], cards=K.pick(window.LABQ[g.level],8).map(function(x,k){return {x:x,box:1+(k%3)}}), i=0, got=0, rows=[], cols=[], phase='';
+  g.stage.classList.add('dk');
+  var cal=K.el('div',{class:'cal','aria-hidden':'true'});for(var d=0;d<15;d++){var c=K.el('div',{class:'col'+([1,3,7,14].indexOf(d)>=0?' key':'')},K.el('b',{text:d===0?'오늘':[1,3,7,14].indexOf(d)>=0?'+'+d:''}));cols.push(c);cal.append(c)}
+  var kr=K.el('div',{class:'kr'}), en=K.el('div',{class:'en'}), ex=K.el('div',{class:'ex'}), bx=K.el('div',{class:'bx'}), when=K.el('div',{class:'when','aria-live':'polite'});
+  g.stage.append(K.el('p',{class:'lead',html:'오늘 복습할 카드 <b>'+cards.length+'장</b>. 점은 각 카드가 다시 나올 날이에요.'}),cal,K.el('div',{class:'card fc'},bx,kr,en,ex),when);
+  function show(){var c=cards[i];phase='ask';g.peek={phase:'ask'};g.progress(i,cards.length);g.right(got+' / '+cards.length);g.foot.innerHTML='';
+    bx.textContent=c.x[4]+' 퀴즈 · '+c.box+'번째 복습';kr.textContent=c.x[2];en.textContent='';ex.textContent='';
+    g.foot.append(K.el('button',{class:'btn line wide flipb',type:'button',text:'Flip',onclick:flip}))}
+  function flip(){if(phase!=='ask'||!g.alive)return;phase='rate';g.peek={phase:'rate'};K.sfx('flip');var c=cards[i];en.textContent=c.x[0];ex.textContent=c.x[3];g.foot.innerHTML='';
+    g.foot.append(K.el('div',{class:'btns'},K.el('button',{class:'btn line no',type:'button',text:'Not yet',onclick:function(){rate(false)}}),K.el('button',{class:'btn gold yes',type:'button',text:'Got it',onclick:function(){rate(true)}})))}
+  function rate(ok){if(phase!=='rate'||!g.alive)return;phase='';var c=cards[i],gap=ok?GAP[Math.min(3,c.box)]:1,grad=ok&&c.box>=3;
+    if(ok)got++;K.sfx(ok?'ok':'tap');cols[gap].insertBefore(K.el('i',{class:ok?'':'red'}),cols[gap].firstChild);
+    when.textContent=ok?(gap+'일 뒤에 다시 나와요'+(grad?' — 그다음엔 졸업':'')):'내일 다시 나와요';
+    rows.push({ok:ok,t:c.x[0],html:'<b>'+K.esc(c.x[0])+'</b> — '+K.esc(c.x[2]),s:(ok?gap+'일 뒤 복습':'내일 다시')+' · '+c.x[3]});
+    g.after(900,function(){when.textContent='';i++;if(i<cards.length)return show();
+      g.done({score:got,max:cards.length,rows:rows,rowsTitle:'다음 복습 일정',stats:[[String(cards.length-got),'내일 다시 볼 카드']]})})}
+  show();
+ }});
+</script>
+</body></html>

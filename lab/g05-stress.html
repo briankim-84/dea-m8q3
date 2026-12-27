@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Stress Tap · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.sx .mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:26px;padding:8px 0 16px}
+.sx .syl{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.sx .sy{min-width:58px;height:74px;padding:0 14px;border:0;border-radius:12px;background:var(--paper);color:var(--ink);font:800 26px/1 var(--serif);cursor:pointer;box-shadow:0 3px 0 var(--edge),0 14px 22px -14px rgba(0,0,0,.7);transition:transform .22s cubic-bezier(.3,1.5,.5,1),background .2s,opacity .2s}
+.sx .sy:active{transform:translateY(2px)}
+.sx .sy.hit{background:var(--goldhi);transform:scale(1.22);box-shadow:0 3px 0 #9C7D20;z-index:1}
+.sx .sy.low{opacity:.55;transform:scale(.9)}
+.sx .sy.no{background:#FBE4DE;color:#8E2A18;animation:shake .32s}
+.sx .sy[disabled]{pointer-events:none}
+.sx .dots{display:flex;justify-content:center;align-items:center;gap:10px;height:20px}
+.sx .dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3)}
+.sx .dots i.b{width:18px;height:18px;background:var(--goldhi)}
+.sx .ask{text-align:center;font-size:14px;color:#C9D2E0}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+var FAM=[['photograph','photography'],['economy','economic'],['democracy','democratic'],['politics','political','politician'],['competitive','competition']];
+K.game({id:'stress',no:5,name:'Stress Tap',ko:'가장 세게 읽는 곳을 누르기',audio:'stress',
+ how:['단어를 듣고 가장 세게 들리는 부분을 누릅니다','한국식 발음과 강세가 다른 단어들입니다','같은 뿌리인데 강세가 옮겨 가는 단어도 나옵니다'],
+ start:function(g){
+  var all=window.LAB.stress[g.level], items=K.shuffle(all).slice(0,10), i=0, right=0, rows=[], byWord={};
+  window.LAB.stress.forEach(function(lv){lv.forEach(function(x){byWord[x[0]]=x})});
+  function caps(x){return x[1].map(function(s,k){return k===x[2]?s.toUpperCase():s}).join('·')}
+  g.stage.classList.add('sx');
+  var syl=K.el('div',{class:'syl'}), dots=K.el('div',{class:'dots','aria-hidden':'true'}), cur, tried,
+      lb=K.listenBtn(function(){return g.say(cur[0],{text:cur[0],rate:.95})}),
+      mid=K.el('div',{class:'mid'},lb,K.el('p',{class:'ask',text:'어디를 가장 세게 읽나요?'}),syl,dots);
+  g.stage.append(mid);
+  function show(){cur=items[i];tried=false;g.peek={answer:cur[2]};g.progress(i,items.length);g.right(right+' / '+items.length);syl.innerHTML='';dots.innerHTML='';
+    cur[1].forEach(function(s,k){syl.append(K.el('button',{class:'sy',type:'button','data-k':k,text:s,onclick:function(){tap(k)}}))});g.after(250,function(){lb.go()})}
+  function tap(k){if(tried||!g.alive)return;tried=true;var ok=k===cur[2];
+    Array.prototype.forEach.call(syl.children,function(b,j){b.disabled=true;if(j===cur[2])b.classList.add('hit');else b.classList.add(j===k&&!ok?'no':'low')});
+    dots.innerHTML=cur[1].map(function(_,j){return '<i class="'+(j===cur[2]?'b':'')+'"></i>'}).join('');
+    if(ok){right++;K.sfx('ok');K.buzz(12)}else{K.sfx('no');K.buzz(30)}
+    rows.push({ok:ok,t:cur[0],html:'<b>'+K.esc(caps(cur))+'</b>',s:cur[3]});
+    var fam=FAM.filter(function(f){return f.indexOf(cur[0])>=0})[0],extra=fam?'<br><i>같은 뿌리, 다른 강세: '+fam.map(function(w){return K.esc(caps(byWord[w]))}).join(' → ')+'</i>':'';
+    g.note(ok,'<span class="h">'+(ok?'맞아요':'강세는 여기예요')+'</span><b>'+K.esc(caps(cur))+'</b> — '+K.esc(cur[3])+extra);
+    g.after(450,function(){lb.go()});g.right(right+' / '+items.length);
+    g.next(i===items.length-1?'See result':'Next').then(function(){i++;if(i>=items.length)return g.done({score:right,max:items.length,rows:rows,rowsTitle:'이번 판의 단어'});show()})}
+  show();
+ }});
+</script>
+</body></html>

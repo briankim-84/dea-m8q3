@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Listen & Rebuild · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.rb .mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:8px 0 14px;text-align:center}
+.rb .bars{display:flex;gap:8px;justify-content:center}
+.rb .bars i{width:46px;height:8px;border-radius:4px;background:rgba(255,255,255,.16);transition:background .2s}
+.rb .bars i.on{background:var(--goldhi)}.rb .bars i.was{background:rgba(235,203,98,.45)}
+.rb .head{display:flex;align-items:center;justify-content:space-between;margin:0 2px 10px;font-size:13.5px;color:#C9D2E0;min-height:40px}
+.rb .full p{font:600 16.5px/1.6 var(--serif);margin-bottom:6px}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+K.game({id:'rebuild',no:10,name:'Listen & Rebuild',ko:'듣고, 기억으로 다시 조립하기',audio:'rb',
+ how:function(lv){return ['짧은 이야기를 글 없이 두 번까지 듣습니다','들은 내용을 조각으로 다시 맞춥니다',['문장마다 다시 들을 수 있어요','들리지 않은 조각이 하나씩 섞여 있어요','다시 듣기 없이, 섞인 조각까지 가려냅니다'][lv]]},
+ start:function(g){
+  var pi=K.rand(2), P=window.LAB.rebuild[g.level][pi], N=P.s.length, key=function(i){return g.level+'AB'[pi]+i}, listens=0, playing=false, si=0, first=0, wrong=0, rows=[];
+  g.stage.classList.add('rb');
+  function playAll(bars){playing=true;var i=0;return (function nx(){if(!g.alive)return Promise.resolve();if(i>=N){playing=false;return Promise.resolve()}
+    Array.prototype.forEach.call(bars.children,function(b,k){b.className=k<i?'was':k===i?'on':''});var k=i++;return g.say(key(k),{text:P.s[k].join(' ')}).then(function(){return g.wait(280)}).then(nx)})().then(function(){Array.prototype.forEach.call(bars.children,function(b){b.className='was'})})}
+  function phaseListen(){g.stage.innerHTML='';g.foot.innerHTML='';g.progress(0,N);g.right('');g.peek={phase:'listen'};
+    var bars=K.el('div',{class:'bars'},P.s.map(function(){return K.el('i')})), info=K.el('p',{class:'lead',text:'문장 '+N+'개 · 두 번까지 들을 수 있어요'}),
+        go=K.el('button',{class:'btn gold wide go',type:'button',text:'Rebuild it',disabled:true,onclick:function(){K.stopAudio();K.sfx('pop');phaseBuild()}}),
+        lb=K.listenBtn(function(){if(playing||listens>=2)return Promise.resolve();listens++;info.textContent=listens<2?'한 번 더 들을 수 있어요':'이제 다시 맞춰 볼까요';return playAll(bars).then(function(){go.disabled=false;if(listens>=2)lb.disabled=true})});
+    g.stage.append(K.el('div',{class:'mid'},K.el('div',{class:'kicker',text:P.title}),lb,bars,info));g.foot.append(go)}
+  function phaseBuild(){g.stage.innerHTML='';g.foot.innerHTML='';
+    var s=P.s[si], bank=s.slice(), left=g.level===0?99:g.level===1?1:0;if(P.x&&P.x[si])bank.push(P.x[si]);
+    g.peek={phase:'build',answer:s};g.progress(si,N);g.right((si+1)+' / '+N);
+    var again=left?K.el('button',{class:'btn ghost sm hear',type:'button',html:K.icon('play')+'<span>Hear it</span>',onclick:function(){if(left<=0)return;left--;if(left<=0)again.disabled=true;g.say(key(si),{text:s.join(' ')})}}):null;
+    g.stage.append(K.el('div',{class:'head'},K.el('span',{text:'문장 '+(si+1)+' — 들은 순서대로'}),again));
+    K.assemble(g,g.stage,{bank:bank,target:s,onDone:function(clean,tries){if(clean)first++;wrong+=tries;rows.push({ok:clean,t:s.join(' ')});
+      g.say(key(si),{text:s.join(' ')});g.after(900,function(){si++;if(si<N)phaseBuild();else phaseEnd()})}})}
+  function phaseEnd(){g.stage.innerHTML='';g.progress(N,N);g.right(first+' / '+N);g.peek={phase:'end'};
+    var bars=K.el('div',{class:'bars'},P.s.map(function(){return K.el('i')})), lb=K.listenBtn(function(){return playing?Promise.resolve():playAll(bars)},'sm');
+    g.stage.append(K.el('div',{class:'head'},K.el('span',{text:'전체 글'}),lb),K.el('div',{class:'card full'},P.s.map(function(s){return K.el('p',{text:s.join(' ')})})),K.el('div',{style:'margin-top:14px'},bars));
+    g.next('See result').then(function(){g.done({score:first,max:N,stats:[[String(wrong),'틀린 시도']],rows:rows,rowsTitle:P.title})})}
+  phaseListen();
+ }});
+</script>
+</body></html>

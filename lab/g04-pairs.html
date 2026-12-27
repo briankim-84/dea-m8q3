@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Pair Up · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.pu .grid{display:grid;gap:8px;perspective:900px}
+.pu .grid.c3{grid-template-columns:repeat(3,1fr)}.pu .grid.c4{grid-template-columns:repeat(4,1fr)}
+.pu .cd{position:relative;height:92px;border:0;background:none;padding:0;cursor:pointer;transform-style:preserve-3d;transition:transform .38s cubic-bezier(.3,.7,.3,1)}
+.pu .c3 .cd{height:100px}
+.pu .cd.up{transform:rotateY(180deg)}
+.pu .cd .f{position:absolute;inset:0;border-radius:10px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-items:center;padding:6px}
+.pu .cd .bk{background:var(--navy);box-shadow:inset 0 0 0 1.500px rgba(235,203,98,.55),inset 0 0 0 5px var(--navy),inset 0 0 0 6px rgba(235,203,98,.25),0 2px 0 #0A1526}
+.pu .cd .bk::after{content:'';width:14px;height:14px;background:var(--goldhi);transform:rotate(45deg);border-radius:2px;opacity:.85}
+.pu .cd .ft{background:var(--paper);color:var(--ink);transform:rotateY(180deg);font:700 13px/1.25 var(--sans);text-align:center;box-shadow:0 2px 0 var(--edge);overflow-wrap:anywhere;border-top:4px solid var(--gold)}
+.pu .cd.ko .ft{border-top-color:var(--margin);font-weight:600}
+.pu .c3 .cd .ft{font-size:14.5px}
+.pu .cd.hit .ft{background:#E2F3EA;color:#14573D;box-shadow:0 2px 0 #9CCDB5}
+.pu .cd.hit{animation:pop .3s}
+.pu .last{margin-top:14px;min-height:74px}
+.pu .last .note{margin:0}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="quiz.js"></script>
+<script>
+K.game({id:'pairs',no:4,name:'Pair Up',ko:'표현과 뜻 짝 맞추기',
+ how:['카드를 두 장씩 뒤집어 표현과 뜻을 맞춥니다','실제 Weekly Quiz에 나왔던 표현들입니다','적게 뒤집을수록 좋아요'],
+ start:function(g){
+  var n=g.level===0?6:8, pool=window.LABQ[g.level].filter(function(x){return x[0].length<=24&&x[1].length<=13}), items=K.pick(pool,n), cards=[], open=[], hits=0, moves=0, lock=false;
+  items.forEach(function(it,i){cards.push({p:i,side:'en',t:it[0]});cards.push({p:i,side:'ko',t:it[1]})});cards=K.shuffle(cards);
+  g.stage.classList.add('pu');g.peek={cards:cards.map(function(c){return c.p})};
+  var grid=K.el('div',{class:'grid '+(n===6?'c3':'c4')}), last=K.el('div',{class:'last','aria-live':'polite'});
+  cards.forEach(function(c,i){c.el=K.el('button',{class:'cd '+c.side,type:'button','data-i':i,'aria-label':'Card '+(i+1),onclick:function(){flip(c)}},K.el('span',{class:'f bk'}),K.el('span',{class:'f ft',text:c.t}));grid.append(c.el)});
+  g.stage.append(grid,last);
+  function hud(){g.progress(hits,n);g.right(moves+'번')}
+  function flip(c){
+    if(lock||c.done||open.indexOf(c)>=0||!g.alive)return;
+    c.el.classList.add('up');c.el.setAttribute('aria-label',c.t);K.sfx('flip');open.push(c);
+    if(open.length<2)return;
+    moves++;lock=true;var a=open[0],b=open[1];
+    if(a.p===b.p&&a.side!==b.side){g.after(380,function(){a.done=b.done=true;a.el.classList.add('hit');b.el.classList.add('hit');K.sfx('ok');K.buzz(15);hits++;open=[];lock=false;hud();
+        var it=items[a.p];last.innerHTML='';last.append(K.el('div',{class:'note ok',html:'<b>'+K.esc(it[0])+'</b> — '+K.esc(it[2])+'<br><i>'+K.esc(it[3])+'</i>'}));
+        if(hits===n)g.after(1100,function(){g.done({score:moves,unit:'번 만에',pct:Math.min(1,1.25*n/moves),bestNum:-moves,best:moves+'번 만에',stats:[[String(n),'맞춘 짝']],rowsTitle:'이번 판의 표현',rows:items.map(function(x){return {ok:true,t:x[0],html:'<b>'+K.esc(x[0])+'</b> — '+K.esc(x[2]),s:x[3]}})})})})}
+    else{g.after(950,function(){a.el.classList.remove('up');b.el.classList.remove('up');a.el.setAttribute('aria-label','Card');b.el.setAttribute('aria-label','Card');open=[];lock=false;hud()});K.sfx('no')}
+    hud();
+  }
+  hud();
+ }});
+</script>
+</body></html>

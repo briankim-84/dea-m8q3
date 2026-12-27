@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Office Quest · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.oq .scene{position:relative;border-radius:12px;overflow:hidden;height:150px;background:#C4D1E3;box-shadow:0 14px 26px -16px rgba(0,0,0,.7)}
+.oq .scene img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
+.oq .plate{position:absolute;left:10px;bottom:10px;background:rgba(15,27,46,.86);color:#fff;font:700 12.5px/1 var(--sans);padding:7px 10px;border-radius:8px}
+.oq .plate span{font-weight:500;color:#C9D2E0}
+.oq .trust{display:flex;align-items:center;gap:10px;margin:12px 2px 14px;font-size:12.5px;color:#C9D2E0}
+.oq .meter{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.13);position:relative}
+.oq .meter i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--goldhi);transition:width .5s cubic-bezier(.2,.8,.2,1),background .3s}
+.oq .meter.lo i{background:var(--red)}.oq .meter.hi i{background:#5CC79A}
+.oq .bub{border-radius:14px;padding:12px 14px;font-size:15.5px;line-height:1.45;max-width:88%;animation:rise .2s ease-out;margin-bottom:8px}
+.oq .bub.j{background:var(--paper);color:var(--ink);border-bottom-left-radius:4px;display:flex;gap:10px;align-items:flex-start}
+.oq .bub.j .listen{margin-top:1px;width:34px;height:34px;box-shadow:0 2px 0 #9C7D20;flex:none}.oq .bub.j .listen .ic{width:15px;height:15px}
+.oq .bub.me{background:#2B4673;color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.oq .opts{margin-top:6px}
+.oq .opt{font-size:15px;font-weight:500;min-height:0;padding:13px 14px}
+.oq .tone{display:inline-block;font:700 12px/1 var(--sans);padding:5px 8px;border-radius:6px;margin-bottom:6px;color:#fff}
+.oq .tone.a{background:var(--green)}.oq .tone.b{background:var(--red)}.oq .tone.c{background:#7A8499}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+var CH=[
+ [['a','Sure. Actually, I wanted to talk to you about that.',1,'먼저 꺼내려던 얘기라고 알리면, 숨기지 않는다는 인상을 줘요.'],['b',"It's not done.",-1,'사실이지만 앞뒤 설명이 없어서 퉁명스럽게 들려요.'],['c',"Um, it's going okay, I think.",-1,'문제가 있는데 괜찮다고 흐리면 나중에 신뢰를 잃어요.']],
+ [['a',"I'm about seventy percent done, but I don't think I can finish it by Friday.",1,"어디까지 했는지와 문제를 함께 말해요. I don't think I can ~은 I can't ~보다 부드러워요."],['b','Friday is impossible. You gave me too much work.',-1,'상대 탓으로 시작하면 변명처럼 들려요.'],['c',"I'm so, so sorry. I'm really terrible at this.",-1,'사과만 길면 상대는 여전히 상황을 몰라요. 상황 설명이 먼저예요.']],
+ [['a','The data from the Busan office came in two days late, so I still need to check the numbers.',1,'이유를 사실 그대로, 남은 일과 함께 말해요.'],['b',"It's Busan's fault. They're always late.",-1,'always로 남을 탓하면 불평으로 들려요. 같은 내용도 사실만 말하면 달라져요.'],['c',"Just some things. It's complicated.",-1,'구체적이지 않으면 상대가 도와줄 수 없어요.']],
+ [['a','What if we send a draft on Friday and the final version next Wednesday?',1,'What if we ~?는 대안을 내놓을 때 쓰는 부드러운 말이에요.'],['b','You should tell the client to wait.',-1,'You should ~는 윗사람에게 지시처럼 들려요.'],['c',"I don't know. Whatever you think is best.",0,'공손해 보이지만 고민을 상대에게 넘기는 말이에요.']],
+ [['a',"Could you let the client know about the new schedule? I'll update you on Monday.",1,'Could you ~?로 부탁하고, 내가 할 일도 함께 약속해요.'],['b',"Call the client today. And don't change the deadline again.",-1,'명령문을 윗사람에게 쓰면 무례하게 들려요.'],['c','No, nothing. Sorry again.',0,'필요한 걸 말하지 않으면 일이 다시 꼬일 수 있어요.']]
+];
+var TONE={a:'알맞아요',b:'너무 세요',c:'흐릿해요'};
+K.game({id:'quest',no:6,name:'Office Quest',ko:'말투에 따라 결말이 달라지는 대화',audio:'quest',levels:false,
+ how:['금요일 마감인 보고서를 다 못 끝냈습니다','상사 James의 말에 어떻게 답할지 세 가지 중에 고릅니다','같은 내용도 말투에 따라 신뢰가 오르내립니다'],
+ start:function(g){
+  var Q=window.LAB.quest, turn=0, S=0, good=0, rows=[];
+  g.stage.classList.add('oq');
+  var fill=K.el('i'), meter=K.el('div',{class:'meter',role:'img'},fill), talk=K.el('div',{class:'talk'});
+  g.stage.append(K.el('div',{class:'scene'},K.el('img',{src:'james.svg',alt:'James'}),K.el('div',{class:'plate',html:'James <span>· your manager</span>'})),K.el('div',{class:'trust'},K.el('span',{text:'신뢰'}),meter),talk);
+  function drawMeter(){fill.style.width=Math.round((S+5)*10)+'%';meter.className='meter'+(S<=-2?' lo':S>=3?' hi':'');meter.setAttribute('aria-label','신뢰 '+(S+5)+' / 10')}
+  function bubbleJ(id,text){var lb=K.listenBtn(function(){return g.say(id,{text:text})},'sm'),b=K.el('div',{class:'bub j'},lb,K.el('div',{text:text}));talk.append(b);return lb}
+  function ask(){g.progress(turn,5);g.right((turn+1)+' / 5');talk.innerHTML='';var lb=bubbleJ('t'+turn,Q.t[turn]),opts=K.el('div',{class:'opts'}),picks=K.shuffle(CH[turn]);
+    g.peek={answer:'a'};
+    picks.forEach(function(c){opts.append(K.el('button',{class:'opt',type:'button','data-c':c[0],text:c[1],onclick:function(){answer(c,opts)}}))});talk.append(opts);g.after(200,function(){lb.go()})}
+  function answer(c,opts){if(!g.alive||opts.dataset.done)return;opts.dataset.done='1';opts.remove();K.stopAudio();K.sfx('tap');
+    talk.append(K.el('div',{class:'bub me',text:c[1]}));S=Math.max(-5,Math.min(5,S+c[2]));if(c[0]==='a')good++;
+    var best=CH[turn][0][1];rows.push({ok:c[0]==='a',t:c[1],html:K.esc(c[1])+(c[0]==='a'?'':'<br><b>더 나은 말:</b> '+K.esc(best)),s:c[3]});
+    g.after(350,function(){var k='abc'.indexOf(c[0]),lb=bubbleJ('r'+turn+c[0],Q.r[turn][k]);drawMeter();K.sfx(c[2]>0?'ok':c[2]<0?'no':'tap');lb.go();
+      g.note(c[0]==='a'?true:c[0]==='b'?false:null,'<span class="tone '+c[0]+'">'+TONE[c[0]]+'</span><br>'+K.esc(c[3])+(c[0]==='a'?'':'<br><b>더 나은 말:</b> '+K.esc(best)));
+      g.next(turn===4?'See how it ends':'Next').then(function(){turn++;if(turn<5)return ask();ending()})})}
+  function ending(){var e=S>=4?0:S>=1?1:2;g.progress(5,5);talk.innerHTML='';var lb=bubbleJ('e'+e,Q.end[e]);lb.go();
+    g.note(e===0?true:e===2?false:null,'<span class="h">'+['마감을 미뤘고, 신뢰도 얻었어요','마감은 미뤘어요','마감은 미뤘지만 신뢰를 잃었어요'][e]+'</span>알맞은 말투로 답한 횟수: <b>'+good+' / 5</b>');
+    g.next('See result').then(function(){g.done({score:good,max:5,stats:[[(S>0?'+':'')+S,'신뢰 변화']],rows:rows,rowsTitle:'내가 고른 말'})})}
+  drawMeter();ask();
+ }});
+</script>
+</body></html>

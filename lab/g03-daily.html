@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Daily Word · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.dw .board{display:grid;gap:6px;justify-content:center;margin:2px 0 14px}
+.dw .rowx{display:grid;grid-template-columns:repeat(5,var(--t));gap:6px}
+.dw{--t:min(56px,calc((100vw - 56px)/5))}
+.dw .t{width:var(--t);height:var(--t);border-radius:8px;display:grid;place-items:center;font:800 26px/1 var(--serif);text-transform:uppercase;border:2px solid rgba(255,255,255,.2);color:var(--paper)}
+.dw .t.f{background:var(--paper);color:var(--ink);border-color:var(--paper);animation:pop .12s}
+.dw .t.c{background:var(--green);border-color:var(--green);color:#fff}
+.dw .t.p{background:var(--gold);border-color:var(--gold);color:#1B2A45}
+.dw .t.a{background:#3A4A66;border-color:#3A4A66;color:#C8D1E0}
+.dw .t.flip{animation:tflip .32s ease-in}
+.dw .rowx.bad{animation:shake .32s}
+@keyframes tflip{0%{transform:rotateX(0)}50%{transform:rotateX(90deg)}100%{transform:rotateX(0)}}
+.dw .kb{display:grid;gap:6px;margin:auto -10px 0;padding-top:8px;user-select:none;-webkit-user-select:none}
+.dw .kr{display:flex;gap:4px;justify-content:center}
+.dw .k{flex:1;max-width:38px;height:50px;border:0;border-radius:7px;background:rgba(255,255,255,.16);color:var(--paper);font:700 15px/1 var(--sans);text-transform:uppercase;cursor:pointer;display:grid;place-items:center;padding:0}
+.dw .k.w{flex:1.6;max-width:62px;font-size:12px;text-transform:none}
+.dw .k:active{background:rgba(255,255,255,.3)}
+.dw .k.c{background:var(--green);color:#fff}.dw .k.p{background:var(--gold);color:#1B2A45}.dw .k.a{background:rgba(255,255,255,.05);color:#6F7C95}
+.dw .wc{padding:16px 18px;margin-bottom:12px;animation:rise .25s}
+.dw .wc .big{font-size:32px}
+.dw .wc p{font-size:14.5px;line-height:1.5;margin-top:4px}
+.dw .wc p.ex{color:#5E5947;font-style:italic;font-family:var(--serif);font-size:15.5px}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="words5.js"></script>
+<script>
+var LIST=[
+ [['learn','배우다','I want to learn how to swim.'],['sleep','자다','I usually sleep seven hours.'],['dream','꿈, 꿈꾸다','I had a strange dream last night.'],['laugh','웃다','She always makes me laugh.'],['bread','빵','I bought some fresh bread.'],['clean','깨끗한, 청소하다','I clean my room on Sundays.'],['happy','행복한',"I'm happy to see you."],['visit','방문하다','We visit my parents every month.'],['early','일찍','I got up early today.'],['bring','가져오다','Can you bring your laptop?']],
+ [['delay','지연, 미루다','There was a long delay at the airport.'],['agree','동의하다','I agree with you.'],['admit','인정하다','I have to admit I was wrong.'],['avoid','피하다','I try to avoid sugar.'],['guess','추측하다','Can you guess the answer?'],['trust','믿다, 신뢰','I trust my team.'],['apply','지원하다, 적용하다','I want to apply for the job.'],['adapt','적응하다','It takes time to adapt.'],['brief','짧은, 간단한','Let me give you a brief summary.'],['staff','직원들','We need more staff this month.']],
+ [['vague','모호한','His answer was vague.'],['blunt','직설적인',"To be blunt, I don't like it."],['grief','큰 슬픔','She was overcome with grief.'],['exert','(힘·영향을) 쓰다','They tried to exert pressure on him.'],['deter','단념시키다','High prices deter buyers.'],['evoke','불러일으키다','The song can evoke old memories.'],['abate','누그러지다','We waited for the storm to abate.'],['petty','사소한, 속 좁은',"Don't be so petty."],['amend','수정하다','They agreed to amend the contract.'],['quell','가라앉히다','He tried to quell their fears.']]
+];
+K.game({id:'daily',no:3,name:'Daily Word',ko:'오늘의 다섯 글자 단어',
+ how:['여섯 번 안에 단어를 맞힙니다','초록은 자리까지 맞음, 금색은 자리만 다름','맞히면 뜻과 예문이 나옵니다'],
+ onIntro:function(sheet,lv){var d=K.store.get('lab:daily:'+lv,null);if(d&&d.day===K.day()){sheet.querySelector('.best').textContent='오늘 단어는 풀었어요. 연습 단어가 나옵니다.'}},
+ start:function(g){
+  var list=LIST[g.level], dayN=Math.floor((K.now()+9*3600e3)/864e5), st=K.store.get('lab:daily:'+g.level,null), daily=!(st&&st.day===K.day()),
+      pn=daily?0:(K.store.get('lab:daily:n:'+g.level,0)|0)+1, item=list[(dayN+pn)%list.length], target=item[0], valid=(' '+(window.W5||'')+' '),
+      guesses=[], cur='', over=false, keyState={}, busy=false;
+  if(!daily)K.store.set('lab:daily:n:'+g.level,pn);
+  g.stage.classList.add('dw');g.peek={answer:target};g.right(daily?'Today':'Practice');
+  var board=K.el('div',{class:'board',role:'grid','aria-label':'Guesses'}), rows=[], kb=K.el('div',{class:'kb'});
+  for(var r=0;r<6;r++){var rx=K.el('div',{class:'rowx'});for(var c=0;c<5;c++)rx.append(K.el('div',{class:'t'}));rows.push(rx);board.append(rx)}
+  ['qwertyuiop','asdfghjkl','+zxcvbnm-'].forEach(function(line){var kr=K.el('div',{class:'kr'});line.split('').forEach(function(ch){
+    var lab=ch==='+'?'Enter':ch==='-'?'Del':ch;kr.append(K.el('button',{class:'k'+(ch==='+'||ch==='-'?' w':''),type:'button','data-k':ch,'aria-label':ch==='-'?'Delete':lab,text:lab,onclick:function(){press(ch)}}))});kb.append(kr)});
+  g.stage.append(board,kb);
+  function paint(){var rx=rows[guesses.length];if(!rx)return;for(var i=0;i<5;i++){var t=rx.children[i];t.textContent=cur[i]||'';t.className='t'+(cur[i]?' f':'')}}
+  function judge(gs){var res=['a','a','a','a','a'],pool={},i;for(i=0;i<5;i++){if(gs[i]===target[i])res[i]='c';else pool[target[i]]=(pool[target[i]]||0)+1}
+    for(i=0;i<5;i++)if(res[i]!=='c'&&pool[gs[i]]>0){res[i]='p';pool[gs[i]]--}return res}
+  function bad(msg){var rx=rows[guesses.length];rx.classList.remove('bad');void rx.offsetWidth;rx.classList.add('bad');K.sfx('no');K.toast(msg)}
+  function press(ch){
+    if(over||busy||!g.alive)return;
+    if(ch==='-'){cur=cur.slice(0,-1);paint();return}
+    if(ch==='+'){if(cur.length<5)return bad('다섯 글자를 채워 주세요');if(valid.indexOf(' '+cur+' ')<0)return bad('단어 목록에 없어요');return reveal()}
+    if(cur.length<5&&/^[a-z]$/.test(ch)){cur+=ch;K.sfx('tap');paint()}
+  }
+  function reveal(){busy=true;var gs=cur,res=judge(gs),rx=rows[guesses.length];guesses.push(res);cur='';
+    res.forEach(function(s,i){g.after(i*220,function(){var t=rx.children[i];t.classList.add('flip');g.after(160,function(){t.className='t '+s;K.sfx('flip')})})});
+    g.after(5*220+200,function(){
+      gs.split('').forEach(function(ch,i){var rank={c:3,p:2,a:1},old=keyState[ch];if(!old||rank[res[i]]>rank[old])keyState[ch]=res[i]});
+      Array.prototype.forEach.call(kb.querySelectorAll('.k'),function(b){var s=keyState[b.getAttribute('data-k')];if(s)b.className='k '+s});
+      busy=false;var win=gs===target;
+      if(win||guesses.length===6)finish(win)})}
+  function finish(win){over=true;if(daily)K.store.set('lab:daily:'+g.level,{day:K.day(),win:win,n:guesses.length});
+    K.sfx(win?'win':'lose');kb.hidden=true;
+    var share='DEWB Daily Word '+(win?guesses.length:'X')+'/6\n'+guesses.map(function(r){return r.map(function(s){return s==='c'?'🟩':s==='p'?'🟨':'⬛'}).join('')}).join('\n');
+    g.stage.append(K.el('div',{class:'card wc'},K.el('div',{class:'kicker',text:win?'맞혔어요':'정답은'}),K.el('div',{class:'big',text:target}),K.el('p',{html:'<b>'+K.esc(item[1])+'</b>'}),K.el('p',{class:'ex',text:item[2]})));
+    g.foot.append(K.el('div',{class:'btns'},K.el('button',{class:'btn ghost copy',type:'button',text:'Copy result',onclick:function(){var ok=function(){K.toast('결과를 복사했어요')},no=function(){K.toast('복사가 안 되는 브라우저예요')};try{navigator.clipboard.writeText(share).then(ok,no)}catch(e){no()}}}),
+      K.el('button',{class:'btn gold fin',type:'button',text:'Finish',onclick:function(){g.done({score:win?guesses.length:'X',max:6,pct:win?1-(guesses.length-1)*0.1:0.2,best:win?guesses.length+'번 만에':null,stats:[[win?'성공':'실패',daily?'오늘의 단어':'연습 단어']],rowsTitle:'오늘 익힌 단어',rows:[{ok:win,t:target,html:'<b>'+K.esc(target)+'</b> — '+K.esc(item[1]),s:item[2]}]})}})))}
+  function onKey(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var k=e.key;if(k==='Enter'){e.preventDefault();press('+')}else if(k==='Backspace'){e.preventDefault();press('-')}else if(/^[a-zA-Z]$/.test(k))press(k.toLowerCase())}
+  document.addEventListener('keydown',onKey);g.onCleanup(function(){document.removeEventListener('keydown',onKey)});
+  paint();
+ }});
+</script>
+</body></html>

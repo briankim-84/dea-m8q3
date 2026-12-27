@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Sentence Builder · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.sbd .prompt{padding:16px 18px;margin-bottom:14px}
+.sbd .prompt .kr{font:700 18px/1.45 var(--sans)}
+.sbd .stage3{display:flex;flex-direction:column;gap:12px}
+.sbd .hintl{font:600 17px/1.6 var(--serif);color:#C9D2E0;letter-spacing:.5px;word-break:normal}
+.sbd input.ty{width:100%;height:54px;border-radius:12px;border:2px solid transparent;background:var(--paper);color:var(--ink);font:600 17px/1 var(--sans);padding:0 14px;outline:none}
+.sbd input.ty:focus{border-color:var(--goldhi)}
+.sbd input.ty.no{border-color:var(--red);animation:shake .32s}
+.sbd .steps{display:flex;gap:6px;align-items:center}
+.sbd .steps i{font:700 12px/1 var(--sans);font-style:normal;padding:6px 9px;border-radius:13px;background:rgba(255,255,255,.1);color:#9FACC2}
+.sbd .steps i.on{background:var(--goldhi);color:#1B2A45}
+.sbd .top2{display:flex;justify-content:space-between;align-items:center;margin:0 2px 10px}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+K.game({id:'builder',no:13,name:'Sentence Builder',ko:'도움을 줄여 가며 영작하기',audio:'sb',
+ how:['같은 문장을 세 번 만듭니다','처음엔 큰 조각, 다음엔 단어, 마지막엔 직접 씁니다','도움이 줄어들수록 스스로 떠올리게 됩니다'],
+ start:function(g){
+  var S=window.LAB.builder[g.level], rounds=[], ri=0, first=0, firstBy={};
+  [0,1,2].forEach(function(p){K.shuffle(S.map(function(x,k){return k})).forEach(function(k){rounds.push({p:p,k:k})})});
+  g.stage.classList.add('sbd');
+  function norm(t){return t.toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?]/g,'').replace(/\s+/g,' ').trim()}
+  function words(en){return en.split(' ')}
+  function show(){var r=rounds[ri],it=S[r.k];g.stage.innerHTML='';g.foot.innerHTML='';g.progress(ri,rounds.length);g.right((ri+1)+' / '+rounds.length);
+    g.stage.append(K.el('div',{class:'top2'},K.el('div',{class:'steps'},['조각','단어','직접 쓰기'].map(function(t,k){return K.el('i',{class:k===r.p?'on':'',text:t})}))),K.el('div',{class:'card prompt'},K.el('div',{class:'kicker',text:'영어로'}),K.el('div',{class:'kr',text:it.ko})));
+    function ok(clean){if(clean){first++;firstBy[r.k]=(firstBy[r.k]||0)+1}g.say(g.level+'-'+r.k,{text:it.en});g.after(r.p===2?400:1000,function(){if(r.p===2){g.note(true,'<b>'+K.esc(it.en)+'</b>');g.next(ri===rounds.length-1?'See result':'Next').then(adv)}else adv()})}
+    if(r.p===0){g.peek={pass:0,answer:it.c};K.assemble(g,g.stage,{bank:it.c,target:it.c,onDone:ok})}
+    else if(r.p===1){var w=words(it.en);g.peek={pass:1,answer:w};K.assemble(g,g.stage,{bank:w.concat(it.x||[]),target:w,placeholder:'단어를 순서대로 누르세요',onDone:ok})}
+    else{g.peek={pass:2,answer:it.en};var tries=0,hint=words(it.en).map(function(x){return x.replace(/^([A-Za-z’'])([A-Za-z’']*)/,function(m,a,b){return a+b.replace(/[A-Za-z]/g,'_')})}).join(' '),
+        inp=K.el('input',{class:'ty',type:'text',autocomplete:'off',autocapitalize:'off',autocorrect:'off',spellcheck:'false',enterkeyhint:'done','aria-label':'Type the sentence in English',placeholder:'여기에 영어로 쓰세요'}),
+        chk=K.el('button',{class:'btn gold wide check',type:'button',text:'Check',onclick:check});
+      function check(){if(!g.alive||inp.disabled)return;var v=norm(inp.value);if(!v)return;var good=[it.en].concat(it.alt||[]).some(function(a){return norm(a)===v});
+        if(good){inp.disabled=true;chk.remove();K.sfx('ok');K.buzz(12);ok(tries===0);return}
+        tries++;K.sfx('no');K.buzz(30);inp.classList.remove('no');void inp.offsetWidth;inp.classList.add('no');
+        if(tries>=2){inp.disabled=true;chk.remove();g.say(g.level+'-'+r.k,{text:it.en});g.note(false,'<span class="h">이렇게 써요</span><b>'+K.esc(it.en)+'</b>');g.next(ri===rounds.length-1?'See result':'Next').then(adv)}
+        else{var a=norm(it.en).split(' '),b=v.split(' '),k=0;while(k<a.length&&a[k]===b[k])k++;K.toast(k?(k+1)+'번째 단어부터 다시 보세요':'첫 단어부터 다시 보세요')}}
+      inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();check()}});
+      g.stage.append(K.el('div',{class:'stage3'},K.el('div',{class:'hintl',text:hint}),inp));g.foot.append(chk)}
+  }
+  function adv(){ri++;if(ri<rounds.length)return show();
+    g.done({score:first,max:rounds.length,rowsTitle:'이번 판의 문장',rows:S.map(function(it,k){return {ok:(firstBy[k]||0)===3,t:it.en,html:'<b>'+K.esc(it.en)+'</b> — 한 번에 맞힌 단계 '+(firstBy[k]||0)+' / 3',s:it.ko}})})}
+  show();
+ }});
+</script>
+</body></html>

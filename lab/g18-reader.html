@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Leveled Reader · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.rd .pg{padding:22px 20px 18px;margin-top:2px}
+.rd .pg h2{font:800 26px/1.15 var(--serif);margin-bottom:12px}
+.rd .pg p{font:500 18px/1.75 var(--serif);word-break:normal;overflow-wrap:break-word}
+.rd .pg .s{border-radius:4px;transition:background .25s}
+.rd .pg .s.on{background:#FBF0C4}
+.rd .gw{border-bottom:2px dotted var(--gold);cursor:pointer;border-radius:3px}
+.rd .gw.sv{background:#FBF0C4}
+.rd .bar2{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 10px;min-height:48px}
+.rd .pop{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom));width:min(420px,calc(100vw - 32px));background:#0B1422;color:#fff;border-radius:14px;padding:12px 12px 12px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 14px 40px rgba(0,0,0,.55);z-index:30;animation:rise .18s ease-out}
+.rd .pop b{font:800 18px/1.2 var(--serif)}.rd .pop span{font-size:14.5px;color:#DDE4EF}
+.rd .pop div{flex:1;display:flex;flex-direction:column;gap:2px}
+.rd .q{padding:16px 18px;margin:2px 0 12px}
+.rd .q .kr{font:700 17px/1.45 var(--sans)}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+K.game({id:'reader',no:18,name:'Leveled Reader',ko:'같은 이야기를 내 수준으로 읽기',audio:'read',
+ how:['같은 이야기가 세 단계 난이도로 준비되어 있습니다','밑줄 친 단어를 누르면 뜻이 나오고, 단어장에 담을 수 있습니다','다 읽으면 읽은 속도와 이해도를 알려 줍니다'],
+ start:function(g){
+  var R=window.LAB.reader[g.level], t0=Date.now(), saved=[], wpm=0, qi=0, right=0, rows=[], words=R.s.join(' ').split(/\s+/).length, playing=false, pop=null;
+  g.stage.classList.add('rd');
+  function closePop(){if(pop){pop.remove();pop=null}}
+  g.onCleanup(closePop);
+  function reading(){g.peek={phase:'read'};g.progress(0,4);g.right('');
+    var p=K.el('p'), sent=[];
+    R.s.forEach(function(s,si){var sp=K.el('span',{class:'s','data-s':si});s.split(' ').forEach(function(tok,k){var key=tok.toLowerCase().replace(/[^a-z-]/g,'');
+        if(R.g[key])sp.append(K.el('span',{class:'gw',role:'button',tabindex:'0','data-w':key,text:tok,onclick:function(){gloss(key,this)},onkeydown:function(e){if(e.key==='Enter')gloss(key,this)}}));else sp.append(tok);if(k<s.split(' ').length-1)sp.append(' ')});
+      sent.push(sp);p.append(sp,' ')});
+    var lb=K.listenBtn(function(){if(playing){K.stopAudio();return Promise.resolve()}playing=true;var i=0;return (function nx(){if(!g.alive||!playing||i>=R.s.length){playing=false;sent.forEach(function(x){x.classList.remove('on')});return Promise.resolve()}
+        sent.forEach(function(x,k){x.classList.toggle('on',k===i)});var k=i++;return g.say(g.level+'-'+k,{text:R.s[k]}).then(function(ok){if(ok===false&&K.clip('read',g.level+'-'+k)){playing=false}return g.wait(220)}).then(nx)})()},'sm');
+    g.stage.append(K.el('div',{class:'bar2'},K.el('span',{class:'chip',text:words+' words'}),lb),K.el('article',{class:'sheet pg'},K.el('h2',{text:R.title}),p));
+    g.foot.append(K.el('button',{class:'btn gold wide donebtn',type:'button',text:'Done reading',onclick:function(){playing=false;K.stopAudio();closePop();var mins=(Date.now()-t0)/60000;wpm=Math.max(1,Math.round(words/Math.max(mins,1/600)));K.sfx('pop');ask()}}))}
+  function gloss(key,el){closePop();K.sfx('tap');var has=saved.indexOf(key)>=0;
+    var sv=K.el('button',{class:'btn gold sm savew',type:'button',text:has?'Saved':'Save',disabled:has,onclick:function(){if(saved.indexOf(key)<0)saved.push(key);el.classList.add('sv');Array.prototype.forEach.call(g.stage.querySelectorAll('.gw[data-w="'+key+'"]'),function(x){x.classList.add('sv')});K.sfx('ok');closePop();K.toast('단어장에 담았어요 ('+saved.length+')')}});
+    pop=K.el('div',{class:'pop',role:'dialog'},K.el('div',null,K.el('b',{text:key}),K.el('span',{text:R.g[key]})),sv,K.el('button',{class:'ib',type:'button','aria-label':'Close',html:K.icon('close'),onclick:closePop}));g.stage.append(pop)}
+  function ask(){var q=R.q[qi],locked=false;g.stage.innerHTML='';g.foot.innerHTML='';g.progress(qi+1,4);g.right(right+' / '+R.q.length);g.peek={phase:'q',answer:q[1][0]};
+    var opts=K.el('div',{class:'opts'});g.stage.append(K.el('div',{class:'card q'},K.el('div',{class:'kicker',text:'질문 '+(qi+1)}),K.el('div',{class:'kr',text:q[0]})),opts);
+    K.shuffle(q[1]).forEach(function(t){opts.append(K.el('button',{class:'opt',type:'button','data-a':t,text:t,onclick:function(){if(locked||!g.alive)return;locked=true;var ok=t===q[1][0];
+      Array.prototype.forEach.call(opts.children,function(x){x.disabled=true;if(x.getAttribute('data-a')===q[1][0])x.classList.add('ok');else if(x===this)x.classList.add('no');else x.classList.add('dim')},this);
+      if(ok){right++;K.sfx('ok')}else K.sfx('no');rows.push({ok:ok,t:q[0],s:'답: '+q[1][0]});g.right(right+' / '+R.q.length);
+      g.next(qi===R.q.length-1?'See result':'Next').then(function(){qi++;if(qi<R.q.length)return ask();
+        g.done({score:right,max:R.q.length,stats:[[String(wpm),'1분에 읽은 단어'],[String(saved.length),'담은 단어']],rows:rows.concat(saved.map(function(w){return {ok:null,t:w,html:'<b>'+K.esc(w)+'</b> — '+K.esc(R.g[w]),s:'단어장에 담음'}})),rowsTitle:'질문과 담은 단어'})})}}))})}
+  reading();
+ }});
+</script>
+</body></html>

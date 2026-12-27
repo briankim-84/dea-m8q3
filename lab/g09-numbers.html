@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Numbers by Ear · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.nb .mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:30px;padding:8px 0 14px}
+.nb .opt{min-height:74px;font:800 23px/1.15 var(--serif);text-align:center;font-variant-numeric:lining-nums;padding:8px}
+.nb .opt.long{font-size:16.5px}
+.nb .ask{text-align:center;font-size:14px;color:#C9D2E0;margin-top:-12px}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+K.game({id:'numbers',no:9,name:'Numbers by Ear',ko:'숫자·가격·날짜 듣고 고르기',
+ how:function(lv){return ['소리를 듣고 맞는 숫자를 고릅니다',['thirteen과 thirty, 시각, 가격','연도, 날짜, 큰 숫자, 편명','백만·십억, 퍼센트, 소수, 분수'][lv]+'가 나옵니다','헷갈리기 쉬운 숫자들이 보기로 나옵니다']},
+ start:function(g){
+  var sp='num'+g.level, src=window.LAB.num[g.level], items=K.shuffle(src.map(function(x,k){return {k:k,x:x}})), i=0, right=0, rows=[], cur, locked;
+  K.loadAudio(sp);g.stage.classList.add('nb');
+  var opts=K.el('div',{class:'opts two'}), lb=K.listenBtn(function(){return K.play(sp,String(cur.k),{text:cur.x.say})});
+  g.stage.append(K.el('div',{class:'mid'},lb,K.el('p',{class:'ask',text:'들린 숫자를 고르세요'}),opts));
+  function show(){cur=items[i];locked=false;g.peek={answer:cur.x.a};g.progress(i,items.length);g.right(right+' / '+items.length);opts.innerHTML='';
+    K.shuffle([cur.x.a].concat(cur.x.o)).forEach(function(t){opts.append(K.el('button',{class:'opt'+(t.length>9?' long':''),type:'button','data-a':t,text:t,onclick:function(){pick(t,this)}}))});
+    g.after(250,function(){lb.go()})}
+  function pick(t,b){if(locked||!g.alive)return;locked=true;var ok=t===cur.x.a;
+    Array.prototype.forEach.call(opts.children,function(x){x.disabled=true;if(x.getAttribute('data-a')===cur.x.a)x.classList.add('ok');else if(x===b)x.classList.add('no');else x.classList.add('dim')});
+    if(ok){right++;K.sfx('ok');K.buzz(12)}else{K.sfx('no');K.buzz(30)}
+    rows.push({ok:ok,t:cur.x.a,html:'<b>'+K.esc(cur.x.a)+'</b>',s:cur.x.say});
+    g.note(ok,'<span class="h">'+(ok?'맞아요':'정답은 '+K.esc(cur.x.a))+'</span>들린 말: <b>'+K.esc(cur.x.say)+'</b>');g.right(right+' / '+items.length);
+    g.next(i===items.length-1?'See result':'Next').then(function(){i++;if(i>=items.length)return g.done({score:right,max:items.length,rows:rows,rowsTitle:'이번 판의 숫자'});show()})}
+  show();
+ }});
+</script>
+</body></html>

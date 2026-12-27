@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Word Rush · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.rush .wcard{margin:6px 0 16px;padding:34px 18px 30px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.rush .wcard .big{font-size:44px}
+.rush .wcard .hint{font-family:var(--pen);font-size:21px;color:var(--mute);margin-top:8px}
+.rush .combo{position:absolute;right:12px;top:8px;font-family:var(--pen);font-size:30px;line-height:1;color:var(--red);transform:rotate(6deg)}
+.rush .combo.pop{animation:pop .25s}
+.rush .gain{position:absolute;left:50%;top:10px;transform:translateX(-50%);font:800 20px/1 var(--serif);color:var(--green);animation:gain .6s ease-out forwards;pointer-events:none}
+@keyframes gain{from{opacity:1;transform:translate(-50%,6px)}to{opacity:0;transform:translate(-50%,-22px)}}
+.rush .bar i{transition:width .1s linear}
+</style>
+</head><body>
+<script src="kit.js"></script>
+<script>
+var WORDS=[
+ [["believe","믿다"],["increase","늘다, 늘리다"],["result","결과"],["reason","이유"],["cost","비용이 들다"],["learn","배우다"],["hope","바라다"],["spend","(돈·시간을) 쓰다"],["build","(건물을) 짓다"],["pay","(값을) 치르다, 내다"],["consider","곰곰이 생각하다"],["continue","계속하다"],["lose","잃다, 지다"],["cause","~을 일으키다"],["send","보내다"],["return","돌아오다, 돌려주다"],["remember","기억하다"],["require","필요로 하다"],["create","새로 만들어 내다"],["develop","발전시키다, 개발하다"],["choose","고르다"],["forget","잊다"],["protect","보호하다"],["compare","비교하다"]],
+ [["announce","발표하다, 알리다"],["request","요청하다"],["budget","예산"],["handle","다루다, 처리하다"],["deliver","배달하다, 전달하다"],["appropriate","적절한"],["intend","~할 작정이다"],["respond","대답하다, 반응하다"],["observe","관찰하다"],["responsible","책임이 있는"],["refuse","거절하다"],["complain","불평하다"],["afford","~할 여유가 있다"],["rely","의지하다"],["insist","우기다, 주장하다"],["recover","회복하다"],["hire","고용하다"],["approve","승인하다"],["blame","~의 탓으로 돌리다"],["predict","예측하다"],["guarantee","보장하다"],["postpone","미루다, 연기하다"],["submit","제출하다"],["persuade","설득하다"]],
+ [["mitigate","완화하다"],["exacerbate","악화시키다"],["undermine","약화시키다"],["deter","단념시키다, 못 하게 막다"],["refrain","삼가다"],["allocate","배분하다, 할당하다"],["reconcile","화해시키다, 조화시키다"],["hinder","방해하다"],["bolster","북돋우다, 강화하다"],["entail","수반하다"],["curtail","줄이다, 삭감하다"],["forgo","포기하다, 없이 지내다"],["plausible","그럴듯한"],["redundant","불필요하게 겹치는"],["tangible","손에 잡히는, 실재하는"],["meticulous","꼼꼼한"],["candid","솔직한"],["arbitrary","제멋대로인, 임의의"],["resilient","회복력 있는"],["pragmatic","실용적인"],["ambiguous","애매한"],["feasible","실현 가능한"],["lucrative","돈이 되는"],["concede","(마지못해) 인정하다"]]
+];
+K.game({id:'rush',no:1,name:'Word Rush',ko:'60초 동안 뜻 맞히기',
+ how:['단어를 보고 뜻을 고릅니다','연속으로 맞히면 점수가 2배, 3배로 올라갑니다','틀린 단어는 끝난 뒤에 모아서 보여 줍니다'],
+ start:function(g){
+  var pool=WORDS[g.level], total=+(K.qs.get('secs')||60), left=total, t0=Date.now(), score=0, streak=0, bestStreak=0, right=0, asked=0, miss={}, deck=[], last=null, locked=false;
+  g.stage.classList.add('rush');
+  var wordEl=K.el('div',{class:'big'}), comboEl=K.el('div',{class:'combo','aria-live':'polite'}), card=K.el('div',{class:'card wcard'},comboEl,wordEl,K.el('div',{class:'hint',text:'뜻을 고르세요'})), opts=K.el('div',{class:'opts'});
+  g.stage.append(card,opts);
+  function draw(){
+    if(!deck.length){deck=K.shuffle(pool);if(deck[deck.length-1]===last)deck.reverse()}
+    var cur=deck.pop();last=cur;locked=false;
+    var others=K.pick(pool.filter(function(x){return x!==cur}),3), choices=K.shuffle([cur].concat(others));
+    wordEl.textContent=cur[0];g.peek={answer:cur[1]};opts.innerHTML='';
+    choices.forEach(function(c){var b=K.el('button',{class:'opt',type:'button',text:c[1],onclick:function(){pick(b,c,cur)}});opts.append(b)});
+  }
+  function pick(b,c,cur){
+    if(locked||!g.alive)return;locked=true;asked++;
+    var ok=c===cur;
+    Array.prototype.forEach.call(opts.children,function(x){x.disabled=true;if(x.textContent===cur[1])x.classList.add('ok');else if(x!==b)x.classList.add('dim')});
+    if(ok){streak++;right++;bestStreak=Math.max(bestStreak,streak);var mult=Math.min(5,1+Math.floor((streak-1)/2)),gain=10*mult;score+=gain;
+      card.append(K.el('div',{class:'gain',text:'+'+gain}));g.after(650,function(){var x=card.querySelector('.gain');if(x)x.remove()});
+      comboEl.textContent=mult>1?'×'+mult:'';comboEl.classList.remove('pop');void comboEl.offsetWidth;comboEl.classList.add('pop');
+      if(mult>1&&(streak-1)%2===0)K.sfx('combo',mult);else K.sfx('ok');K.buzz(10);g.right(score);g.after(260,draw);
+    }else{streak=0;comboEl.textContent='';b.classList.add('no');miss[cur[0]]=cur[1];K.sfx('no');K.buzz(30);g.after(950,draw)}
+  }
+  function tick(){
+    left=total-(Date.now()-t0)/1000;g.progress(Math.max(0,left),total);
+    if(left<=0){var rows=Object.keys(miss).map(function(w){return {ok:false,t:w,s:miss[w]}});
+      g.done({score:score,unit:'점',pct:asked?right/asked:0,bestNum:score,best:score+'점',stats:[[asked?Math.round(100*right/asked)+'%':'–','정확도'],[String(bestStreak),'최고 연속']],rows:rows,rowsTitle:'틀린 단어'})}
+  }
+  g.right(0);g.progress(1,1);draw();g.every(100,tick);
+ }});
+</script>
+</body></html>

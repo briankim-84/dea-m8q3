@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Tense Timeline · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.tt .sc{padding:18px;margin:2px 0 12px;text-align:center}
+.tt .sc .sen{font:600 22px/1.35 var(--serif)}
+.tt .ask{font-size:14px;color:#C9D2E0;margin:0 2px 10px}
+.tt .tl{display:block;width:100%;border:0;background:var(--paper);border-radius:10px;padding:8px 10px 6px;cursor:pointer;box-shadow:0 2px 0 var(--edge),0 10px 18px -12px rgba(0,0,0,.7);transition:transform .08s,background .2s;margin-bottom:10px;text-align:left}
+.tt .tl:active{transform:translateY(2px)}
+.tt .tl svg{display:block;width:100%;height:auto}
+.tt .tl small{display:none;font:500 13px/1.4 var(--sans);color:#4A4636;padding:2px 4px 4px}
+.tt .tl.ok{background:#E2F3EA;box-shadow:0 2px 0 #9CCDB5}.tt .tl.no{background:#FBE4DE;box-shadow:0 2px 0 #E3A99B;animation:shake .32s}
+.tt .done .tl small{display:block}.tt .tl[disabled]{pointer-events:none}
+</style>
+</head><body>
+<script src="kit.js"></script>
+<script>
+/* a diagram is a list of marks on a line from 0 to 100, with NOW at 60:
+   ['dot',x,label?] one moment · ['bar',x1,x2] a stretch of time · ['dash',x1,x2] still going on · ['rep',x1,x2] again and again · ['ring',x,label?] a moment with no fixed date */
+var TL=[
+ [['I work at a bank.',[[['rep',14,96]],'늘 반복되는 일, 변하지 않는 사실'],[[['bar',54,66]],'지금 이 순간 하고 있는 일'],[[['dot',26]],'과거에 한 번 있었던 일'],'현재형은 "지금 이 순간"이 아니라 평소에 늘 그런 일을 말해요.'],
+  ["I'm working now.",[[['bar',54,66]],'지금 이 순간 하고 있는 일'],[[['rep',14,96]],'늘 반복되는 일'],[[['dot',26]],'과거에 한 번 있었던 일'],'be + -ing는 지금 하고 있는 중인 일이에요.'],
+  ['I worked yesterday.',[[['dot',40,'yesterday']],'과거의 한 시점에 끝난 일'],[[['bar',54,66]],'지금 하고 있는 일'],[[['dot',82]],'앞으로 할 일'],'과거형은 이미 끝난 일. 지금과는 이어지지 않아요.'],
+  ["I'm going to work tomorrow.",[[['dot',80,'tomorrow']],'앞으로 하려고 정해 둔 일'],[[['dot',40]],'과거에 끝난 일'],[[['rep',14,96]],'늘 반복되는 일'],'be going to는 앞으로 하려고 마음먹은 일이에요.'],
+  ['I was sleeping at midnight.',[[['bar',24,46],['dot',35,'midnight']],'과거의 그 시각에 하고 있던 중'],[[['dot',35,'midnight']],'과거의 그 시각에 시작해서 바로 끝난 일'],[[['bar',54,66]],'지금 하고 있는 일'],'was + -ing는 과거의 어느 때 "하고 있던 중"이라는 뜻이에요.'],
+  ["I'm meeting Tom on Friday.",[[['dot',82,'Friday']],'이미 약속이 잡힌 앞으로의 일'],[[['bar',54,66]],'지금 이 순간 하고 있는 일'],[[['dot',36,'Friday']],'지난 금요일에 있었던 일'],'be + -ing에 앞으로의 때(on Friday)가 붙으면, 이미 잡아 둔 약속을 말해요.']],
+ [["I've lived in Seoul for three years.",[[['bar',22,60]],'3년 전부터 지금까지 계속'],[[['bar',14,44]],'과거에 3년 동안. 지금은 아님'],[[['dot',60]],'지금 이 순간만'],'have + 과거분사 + for는 과거에 시작해서 지금도 이어지는 일이에요.'],
+  ['I lived in Seoul for three years.',[[['bar',14,44]],'과거에 3년 동안. 지금은 아님'],[[['bar',22,60]],'3년 전부터 지금까지 계속'],[[['bar',60,92]],'지금부터 3년 동안'],'과거형 + for는 이미 끝난 기간. 지금은 서울에 살지 않는다는 뜻이 돼요.'],
+  ["I've been to Japan.",[[['ring',30,'?'],['dash',34,60]],'언제인지는 말하지 않는, 지금까지의 경험'],[[['dot',30,'2019']],'날짜가 정해진 과거의 일'],[[['bar',30,60]],'과거부터 지금까지 계속 일본에 있음'],'have been to는 "가 본 적이 있다". 언제 갔는지는 중요하지 않아요.'],
+  ['I was cooking when you called.',[[['bar',20,48],['dot',36,'called']],'요리하던 중에 전화가 옴'],[[['dot',26,'cooked'],['dot',44,'called']],'요리를 끝낸 뒤에 전화가 옴'],[[['bar',30,60]],'그때부터 지금까지 요리 중'],'was + -ing는 길게 이어지던 일, 과거형(called)은 그 사이에 끼어든 일이에요.'],
+  ["I've been waiting for an hour.",[[['bar',38,60],['dash',60,72]],'한 시간 전부터 지금까지, 아직도 기다리는 중'],[[['bar',16,38]],'과거에 한 시간 기다렸고 이미 끝남'],[[['bar',60,84]],'지금부터 한 시간 기다릴 예정'],'have been + -ing는 지금까지 계속해 왔고 아직 끝나지 않은 일이에요.'],
+  ['I used to smoke.',[[['rep',10,40]],'예전에는 늘 했지만 지금은 하지 않음'],[[['rep',14,96]],'예전에도 지금도 늘 함'],[[['dot',30]],'과거에 딱 한 번 했음'],'used to는 예전의 습관. 지금은 그렇지 않다는 뜻이 들어 있어요.']],
+ [['When I arrived, the train had left.',[[['dot',26,'left'],['dot',44,'arrived']],'기차가 먼저 떠났고, 그 뒤에 내가 도착'],[[['dot',26,'arrived'],['dot',44,'left']],'내가 도착한 뒤에 기차가 떠남'],[[['dot',36,'arrived = left']],'도착과 출발이 같은 순간'],'had + 과거분사는 과거의 어느 때보다 더 먼저 일어난 일이에요.'],
+  ['When I arrived, the train left.',[[['dot',26,'arrived'],['dot',44,'left']],'내가 도착하자 기차가 떠남'],[[['dot',26,'left'],['dot',44,'arrived']],'기차가 먼저 떠났고, 그 뒤에 내가 도착'],[[['bar',20,48],['dot',36,'arrived']],'기차가 떠나는 중에 내가 도착'],'과거형 두 개가 나란히 오면 일어난 순서대로예요.'],
+  ['By next June, I will have worked here for ten years.',[[['bar',16,84],['dot',84,'next June']],'과거에 시작해서 내년 6월이면 10년이 됨'],[[['bar',60,84],['dot',84,'next June']],'지금 시작해서 내년 6월까지'],[[['bar',16,60]],'과거에 시작해서 지금 10년이 됨'],'will have + 과거분사는 앞으로의 어느 때까지 쌓인 결과를 말해요.'],
+  ['I had been working there for five years when I quit.',[[['bar',14,42],['dot',42,'quit']],'그만둘 때까지 5년 동안 계속 일했음'],[[['bar',14,60]],'5년 전부터 지금까지 일하고 있음'],[[['dot',20,'quit'],['bar',24,50]],'그만둔 뒤에 5년 동안 일했음'],'had been + -ing는 과거의 어느 때까지 계속 이어지던 일이에요.'],
+  ["This time tomorrow, I'll be flying to Tokyo.",[[['bar',70,92],['dot',81,'this time tomorrow']],'내일 이 시간에는 비행 중일 것'],[[['dot',81,'this time tomorrow']],'내일 이 시간에 출발함'],[[['bar',54,66]],'지금 비행 중'],'will be + -ing는 앞으로의 어느 때 "하고 있는 중"일 일이에요.'],
+  ["I've just finished the report.",[[['dot',56,'just']],'방금 끝났고, 지금 그 결과가 있음'],[[['dot',20]],'오래전에 끝난 일'],[[['bar',36,60],['dash',60,72]],'아직도 쓰고 있는 중'],'have just + 과거분사는 바로 조금 전에 끝난 일이에요.']]
+];
+function tlSvg(marks){var X=function(v){return 12+v*2.76},s='<svg viewBox="0 0 300 62" aria-hidden="true"><line x1="12" y1="38" x2="288" y2="38" stroke="#B9B29C" stroke-width="2" stroke-linecap="round"/><path d="M284 33l6 5-6 5" fill="none" stroke="#B9B29C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'+
+  '<line x1="'+X(60)+'" y1="28" x2="'+X(60)+'" y2="48" stroke="#1A2E4C" stroke-width="2"/><text x="'+X(60)+'" y="59" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1A2E4C" font-family="Pretendard,sans-serif">NOW</text>';
+  marks.forEach(function(m){var a=X(m[1]),b=X(m[2]||0),lab=function(t,x){return t?'<text x="'+Math.max(34,Math.min(266,x))+'" y="17" text-anchor="middle" font-size="10.5" font-weight="600" fill="#8C7426" font-family="Pretendard,sans-serif">'+K.esc(t)+'</text>':''};
+    if(m[0]==='dot')s+='<circle cx="'+a+'" cy="38" r="6.500" fill="#C9A432"/>'+lab(m[2],a);
+    else if(m[0]==='ring')s+='<circle cx="'+a+'" cy="38" r="5.500" fill="#FFFEF8" stroke="#C9A432" stroke-width="3"/>'+lab(m[2],a);
+    else if(m[0]==='bar')s+='<rect x="'+a+'" y="32" width="'+(b-a)+'" height="12" rx="6" fill="#C9A432" opacity=".85"/>';
+    else if(m[0]==='dash')s+='<line x1="'+a+'" y1="38" x2="'+b+'" y2="38" stroke="#C9A432" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 9"/>';
+    else if(m[0]==='rep')for(var v=m[1];v<=m[2]+.1;v+=(m[2]-m[1])/Math.max(3,Math.round((m[2]-m[1])/10)))s+='<circle cx="'+X(v)+'" cy="38" r="4.500" fill="#C9A432"/>'});
+  return s+'</svg>'}
+K.game({id:'timeline',no:16,name:'Tense Timeline',ko:'문장에 맞는 시간 그림 고르기',
+ how:['문장을 읽고 뜻에 맞는 시간 그림을 고릅니다','가운데 NOW가 지금, 왼쪽이 과거, 오른쪽이 앞으로입니다','고른 뒤에 세 그림의 뜻을 모두 알려 줍니다'],
+ start:function(g){
+  var items=K.shuffle(TL[g.level]), i=0, right=0, rows=[];
+  g.stage.classList.add('tt');
+  function show(){var it=items[i],locked=false,opts=K.shuffle([0,1,2]);g.stage.innerHTML='';g.foot.innerHTML='';g.progress(i,items.length);g.right(right+' / '+items.length);g.peek={answer:0};
+    var box=K.el('div',{class:'box'});g.stage.append(K.el('div',{class:'card sc'},K.el('div',{class:'sen',text:it[0]})),K.el('p',{class:'ask',text:'어느 그림이 맞을까요?'}),box);
+    opts.forEach(function(k){var d=it[1+k];box.append(K.el('button',{class:'tl',type:'button','data-k':k,'aria-label':d[1],html:tlSvg(d[0])+'<small>'+K.esc(d[1])+'</small>',onclick:function(){if(locked||!g.alive)return;locked=true;var ok=k===0;
+      Array.prototype.forEach.call(box.children,function(x){x.disabled=true;if(x.getAttribute('data-k')==='0')x.classList.add('ok');else if(x===this)x.classList.add('no')},this);if(!ok)this.classList.add('no');box.classList.add('done');
+      if(ok){right++;K.sfx('ok');K.buzz(12)}else{K.sfx('no');K.buzz(30)}rows.push({ok:ok,t:it[0],s:it[4]});g.right(right+' / '+items.length);
+      g.note(ok,'<span class="h">'+(ok?'맞아요':'다시 볼까요')+'</span>'+K.esc(it[4]));
+      g.next(i===items.length-1?'See result':'Next').then(function(){i++;if(i>=items.length)return g.done({score:right,max:items.length,rows:rows,rowsTitle:'이번 판의 문장'});show()})}}))});
+  }
+  show();
+ }});
+</script>
+</body></html>

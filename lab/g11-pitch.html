@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Pitch Mirror · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.pm .sc{padding:18px 18px 14px;margin-bottom:12px}
+.pm .sc .sen{font:600 23px/1.35 var(--serif)}
+.pm .sc .rule{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;color:#5E5947}
+.pm .sc .rule .ic{width:18px;height:18px;color:var(--gold)}
+.pm .graph{background:rgba(255,255,255,.06);border-radius:12px;padding:10px 10px 6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.pm .graph svg{display:block;width:100%;height:auto}
+.pm .legend{display:flex;gap:16px;justify-content:center;font-size:12.5px;color:#C9D2E0;margin:6px 0 2px}
+.pm .legend i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.pm .ctl{display:flex;align-items:center;justify-content:center;gap:22px;margin:18px 0 6px}
+.pm .recb{width:76px;height:76px;border-radius:50%;border:0;background:var(--paper);color:var(--red);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 0 var(--edge),0 16px 26px -12px rgba(0,0,0,.7);transition:transform .08s}
+.pm .recb:active{transform:translateY(3px)}
+.pm .recb .ic{width:32px;height:32px}
+.pm .recb.on{background:var(--red);color:#fff;box-shadow:0 4px 0 #8E2A18;animation:pulse2 1s ease-in-out infinite}
+@keyframes pulse2{50%{box-shadow:0 4px 0 #8E2A18,0 0 0 10px rgba(210,71,47,.22)}}
+.pm .smps{display:flex;gap:8px;justify-content:center;align-items:center;font-size:12.5px;color:#9FACC2;flex-wrap:wrap}
+.pm .smps button{height:34px;padding:0 12px;border-radius:17px;border:0;background:rgba(255,255,255,.1);color:#DDE4EF;font:600 12.5px/1 var(--sans);cursor:pointer}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+/* pitch tracker: autocorrelation on ~8 kHz audio, 32 ms window, 10 ms hop. Returns Hz per frame (0 = no voice). */
+function pitchTrack(data,sr){
+  var dec=Math.max(1,Math.round(sr/8000)),n=Math.floor(data.length/dec),x=new Float32Array(n),i,j,s;
+  for(i=0;i<n;i++){s=0;for(j=0;j<dec;j++)s+=data[i*dec+j];x[i]=s/dec}
+  var fs=sr/dec,win=Math.round(fs*.032),hop=Math.round(fs*.01),minLag=Math.floor(fs/420),maxLag=Math.ceil(fs/70),fr=[],maxR=0,st,e;
+  for(st=0;st+win+maxLag<n;st+=hop){e=0;for(i=0;i<win;i++)e+=x[st+i]*x[st+i];e=Math.sqrt(e/win);if(e>maxR)maxR=e;fr.push([st,e])}
+  var f=fr.map(function(q){if(q[1]<maxR*.06)return 0;var st=q[0],e0=0,r=new Float32Array(maxLag+1),best=0,lag,c,e1,a,b;for(i=0;i<win;i++)e0+=x[st+i]*x[st+i];
+    for(lag=minLag;lag<=maxLag;lag++){c=0;e1=0;for(i=0;i<win;i++){a=x[st+i];b=x[st+i+lag];c+=a*b;e1+=b*b}r[lag]=c/Math.sqrt(e0*e1+1e-12);if(r[lag]>best)best=r[lag]}
+    if(best<.45)return 0;for(lag=minLag+1;lag<maxLag;lag++)if(r[lag]>=.9*best&&r[lag]>=r[lag-1]&&r[lag]>=r[lag+1])return fs/lag;return 0});
+  var v=f.filter(function(z){return z>0}).sort(function(a,b){return a-b}),med=v.length?v[Math.floor(v.length/2)]:0;
+  f=f.map(function(z){if(!z)return 0;while(z>med*2.3)z/=2;while(z<med/2.3)z*=2;return z});
+  f=f.map(function(z,k){if(!z)return 0;var w=[];for(var d=-2;d<=2;d++)if(f[k+d]>0)w.push(f[k+d]);if(w.length<2)return 0;w.sort(function(a,b){return a-b});return w[Math.floor(w.length/2)]});
+  /* drop lone jumps: a frame more than 4.5 semitones away from its neighbours' middle value is replaced by that value, then lightly smoothed */
+  var g2=f.map(function(z,k){if(!z)return 0;var w=[];for(var d=-7;d<=7;d++)if(f[k+d]>0)w.push(f[k+d]);w.sort(function(a,b){return a-b});var m=w[Math.floor(w.length/2)];return Math.abs(12*Math.log(z/m)/Math.LN2)>4.5?m:z});
+  f=g2.map(function(z,k){if(!z)return 0;var s=0,c=0;for(var d=-1;d<=1;d++)if(g2[k+d]>0){s+=g2[k+d];c++}return s/c});
+  return {f:f,med:med};
+}
+/* contour in semitones around the speaker's own middle pitch, time squeezed to 0..1 */
+function contour(tr){var pts=[],a=-1,b=-1,k;for(k=0;k<tr.f.length;k++)if(tr.f[k]>0){if(a<0)a=k;b=k}
+  if(a<0||b-a<6)return null;for(k=a;k<=b;k++)if(tr.f[k]>0)pts.push([(k-a)/(b-a),12*Math.log(tr.f[k]/tr.med)/Math.LN2]);return pts.length>=8?pts:null}
+/* where the voice goes at the end: compare the last stretch with the stretch just before it */
+function endDir(pts){function med(a){var s=a.map(function(p){return p[1]}).sort(function(x,y){return x-y});return s[Math.floor(s.length/2)]}
+  var tail=pts.filter(function(p){return p[0]>=.82}),pre=pts.filter(function(p){return p[0]>=.5&&p[0]<=.76});if(tail.length<2)tail=pts.slice(-3);if(pre.length<3)pre=pts.slice(0,Math.max(3,Math.floor(pts.length*.6)));
+  var d=med(tail)-med(pre);return {d:d,dir:d>1.2?'rise':d<-1.2?'fall':'flat'}}
+function resample(pts,N){var out=[],j=0;for(var i=0;i<N;i++){var t=i/(N-1);while(j<pts.length-2&&pts[j+1][0]<t)j++;var p=pts[j],q=pts[Math.min(j+1,pts.length-1)],u=q[0]===p[0]?0:(t-p[0])/(q[0]-p[0]);out.push(p[1]+(q[1]-p[1])*Math.max(0,Math.min(1,u)))}return out}
+function similar(a,b){var x=resample(a,40),y=resample(b,40),mx=0,my=0,i,sx=0,sy=0,sxy=0;for(i=0;i<40;i++){mx+=x[i];my+=y[i]}mx/=40;my/=40;for(i=0;i<40;i++){sx+=(x[i]-mx)*(x[i]-mx);sy+=(y[i]-my)*(y[i]-my);sxy+=(x[i]-mx)*(y[i]-my)}return sx&&sy?Math.max(0,sxy/Math.sqrt(sx*sy)):0}
+window.LABPITCH={pitchTrack:pitchTrack,contour:contour,endDir:endDir,similar:similar};
+var DIRKO={rise:'올라갔어요',fall:'내려갔어요',flat:'평평했어요'};
+K.game({id:'pitch',no:11,name:'Pitch Mirror',ko:'억양 곡선을 보고 따라 말하기',audio:'pm',
+ how:['원어민 음성의 높낮이가 금색 선으로 보입니다','따라 말하면 내 목소리가 파란 선으로 겹쳐집니다','문장 끝을 올렸는지 내렸는지 바로 알려 줍니다'],
+ start:function(g){
+  var items=window.LAB.pitch[g.level].map(function(x,k){return {k:k,x:x}}), i=0, right=0, rows=[], cur, model=null, lastOk=null, recorder=null, recT=0, busy=false;
+  g.stage.classList.add('pm');
+  var sen=K.el('div',{class:'sen'}), rule=K.el('div',{class:'rule'}), svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 320 150');svg.setAttribute('role','img');
+  var lb=K.listenBtn(function(){return g.say(g.level+'-'+cur.k,{text:cur.x.t})},'sm'), recb=K.el('button',{class:'recb',type:'button','aria-label':'Record',html:K.icon('mic'),onclick:toggleRec});
+  var smps=K.el('div',{class:'smps'},K.el('span',{text:'마이크 없이 보기'}),K.el('button',{class:'smp',type:'button','data-s':'good',text:'샘플 A',onclick:function(){sample('good')}}),K.el('button',{class:'smp',type:'button','data-s':'bad',text:'샘플 B',onclick:function(){sample('bad')}}));
+  g.stage.append(K.el('div',{class:'card sc'},sen,rule),K.el('div',{class:'graph'},svg,K.el('div',{class:'legend',html:'<span><i style="background:#EBCB62"></i>원어민</span><span><i style="background:#7FB9F0"></i>내 목소리</span>'})),K.el('div',{class:'ctl'},lb,recb),smps);
+  g.onCleanup(function(){if(recorder){try{recorder.stop()}catch(e){}}K.mic.close()});
+  function path(pts,col,w){var d='';pts.forEach(function(p,k){var X=14+p[0]*292,Y=75-Math.max(-9,Math.min(9,p[1]))*7;d+=(k?'L':'M')+X.toFixed(1)+' '+Y.toFixed(1)});
+    var last=pts[pts.length-1],X=14+last[0]*292,Y=75-Math.max(-9,Math.min(9,last[1]))*7;
+    return '<path d="'+d+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"/><circle cx="'+X.toFixed(1)+'" cy="'+Y.toFixed(1)+'" r="5" fill="'+col+'"/>'}
+  function draw(mine){svg.innerHTML='<line x1="14" y1="75" x2="306" y2="75" stroke="rgba(255,255,255,.18)" stroke-dasharray="3 5"/><rect x="262" y="8" width="44" height="134" rx="8" fill="rgba(255,255,255,.05)"/><text x="284" y="24" text-anchor="middle" font-size="10" fill="#9FACC2" font-family="Pretendard,sans-serif">끝</text>'+(model?path(model,'#EBCB62',3.500):'')+(mine?path(mine,'#7FB9F0',3.500):'')}
+  function show(){cur=items[i];model=null;lastOk=null;g.peek={answer:cur.x.dir};g.progress(i,items.length);g.right(right+' / '+items.length);g.foot.innerHTML='';
+    sen.textContent=cur.x.t;rule.innerHTML=K.icon(cur.x.dir==='rise'?'up':'down')+'<span>'+K.esc(cur.x.ko)+'</span>';draw(null);
+    K.clipBuffer('pm',g.level+'-'+cur.k).then(function(b){if(!g.alive||cur!==items[i]||!b)return;model=contour(pitchTrack(b.data,b.sr));draw(null);g.after(200,function(){lb.go()})});
+    g.foot.append(K.el('button',{class:'btn ghost wide skip',type:'button',text:'Skip',onclick:function(){judge(null)}}))}
+  function analyse(data,sr){var pts=contour(pitchTrack(data,sr));if(!pts){K.toast('소리가 잘 안 잡혔어요. 조금 더 크게 말해 보세요');return}
+    var e=endDir(pts),ok=e.dir===cur.x.dir,sim=model?Math.round(similar(model,pts)*100):0;lastOk=ok;draw(pts);K.sfx(ok?'ok':'no');g.foot.innerHTML='';
+    g.note(ok,'<span class="h">끝이 '+DIRKO[e.dir]+(ok?' — 맞아요':'')+'</span>'+(ok?'':'이 문장은 끝을 <b>'+(cur.x.dir==='rise'?'올려요':'내려요')+'</b>. ')+'곡선이 닮은 정도 <b>'+sim+'%</b>');
+    g.foot.append(K.el('div',{class:'btns'},K.el('button',{class:'btn ghost retry',type:'button',text:'Try again',onclick:function(){g.foot.innerHTML='';lastOk=null;draw(null);g.foot.append(K.el('button',{class:'btn ghost wide skip',type:'button',text:'Skip',onclick:function(){judge(null)}}))}}),
+      K.el('button',{class:'btn gold next',type:'button',text:i===items.length-1?'See result':'Next',onclick:function(){judge(ok)}})))}
+  function judge(ok){if(!g.alive)return;K.stopAudio();if(ok)right++;rows.push({ok:ok===true?true:ok===false?false:null,t:cur.x.t,s:cur.x.ko+(ok==null?' (건너뜀)':'')});i++;
+    if(i>=items.length)return g.done({score:right,max:items.length,rows:rows,rowsTitle:'이번 판의 문장'});show()}
+  function sample(kind){if(busy||!g.alive)return;busy=true;K.clipBuffer('pm',g.level+'-'+cur.k+'-'+kind).then(function(b){if(!g.alive)return;g.say(g.level+'-'+cur.k+'-'+kind).then(function(){busy=false});if(b)analyse(b.data,b.sr);else busy=false})}
+  function toggleRec(){if(!g.alive)return;if(recorder){var r=recorder;recorder=null;clearTimeout(recT);recb.classList.remove('on');recb.innerHTML=K.icon('mic');r.stop().then(function(o){if(!g.alive)return;if(!o.buf){K.toast('녹음을 읽지 못했어요. 다시 해 보세요');return}analyse(o.buf.getChannelData(0),o.buf.sampleRate)});return}
+    K.stopAudio();K.mic.open().then(function(){if(!g.alive)return;recorder=K.mic.rec();recb.classList.add('on');recb.innerHTML=K.icon('stop');recT=setTimeout(function(){if(recorder)toggleRec()},K.test?700:5000)},function(){K.toast('마이크를 쓸 수 없어요. 아래 샘플로 볼 수 있어요')})}
+  show();
+ }});
+</script>
+</body></html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Error Hunt · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.eh .sc{padding:22px 16px;margin:4px 0 14px;display:flex;flex-wrap:wrap;gap:6px 5px;justify-content:center}
+.eh .wd{border:0;background:none;font:600 22px/1.3 var(--serif);color:var(--ink);padding:5px 6px;min-width:30px;border-radius:7px;cursor:pointer;transition:background .15s}
+.eh .wd:active{background:#EEE8D6}
+.eh .wd.hit{background:#FBE4DE;color:#8E2A18;text-decoration:line-through;text-decoration-thickness:2px}
+.eh .wd.miss{animation:shake .32s}
+.eh .wd.fix{background:#E2F3EA;color:#14573D;text-decoration:none}
+.eh .wd[disabled]{pointer-events:none}
+.eh .ask{font-size:14px;color:#C9D2E0;margin:0 2px 10px}
+.eh .opt{text-align:center;font-family:var(--serif);font-size:18px}
+</style>
+</head><body>
+<script src="kit.js"></script>
+<script>
+var ERR=[
+ [[['I','am','agree','with','you.'],[1,2],'agree',['am agreeing','do agreeing'],'agree는 그 자체가 동사라서 am이 필요 없어요.'],[['She','go','to','work','by','bus.'],[1,1],'goes',['going','gone'],'주어가 she, he, it이면 현재형 동사에 -s를 붙여요.'],[['I','have','30','years','old.'],[1,1],'am',['has','do'],'나이는 have가 아니라 be 동사로 말해요.'],[['I','went','to','home','early.'],[2,3],'home',['at home','in home'],'home 앞에는 to를 쓰지 않아요. go home, come home.'],
+  [["I'm",'so','boring','today.','I','have','nothing','to','do.'],[2,2],'bored',['bore','boringly'],'내가 느끼는 기분은 -ed(bored), 그런 기분이 들게 하는 것은 -ing(boring).'],[['There','is','many','people','here.'],[1,1],'are',['be','has'],'people은 여럿이라서 There are를 써요.'],[['I',"didn't",'went','there.'],[2,2],'go',['gone','going'],"didn't 뒤에는 동사 원형이 와요."],[['Can','you','explain','me','this','word?'],[2,5],'explain this word to me?',['explain me about this word?','explaining me this word?'],'explain은 "explain + 내용 + to + 사람" 순서로 써요.']],
+ [[["Let's",'discuss','about','the','plan','tomorrow.'],[1,2],'discuss',['discuss on','discuss for'],'discuss 뒤에는 about 없이 바로 내용이 와요.'],[["I'm",'looking','forward','to','meet','you.'],[4,4],'meeting',['met','be met'],'look forward to의 to는 전치사라서 뒤에 -ing가 와요.'],[["I've",'lived','here','since','five','years.'],[3,3],'for',['during','from'],'기간(five years)에는 for, 시작 시점(2020)에는 since를 써요.'],[['Please','send','it','until','Friday.'],[3,3],'by',['to','in'],'"그때까지 끝내다"는 by, "그때까지 계속하다"는 until이에요.'],
+  [['He','suggested','me','to','take','a','taxi.'],[2,4],'that I take',['me taking','to me take'],'suggest는 "suggest that + 주어 + 동사"로 써요. suggest me to ~는 안 써요.'],[['Despite','of','the','rain,','we','went','out.'],[0,1],'Despite',['Despite to','In despite'],'despite 뒤에는 of가 없어요. of가 붙는 것은 in spite of.'],[['I','need','some','informations','about','the','course.'],[3,3],'information',['an information','the informations'],'information은 셀 수 없는 명사라서 -s를 붙이지 않아요.'],[['She','married','with','a','doctor.'],[1,2],'married',['married for','got marry with'],'marry 뒤에는 with 없이 바로 사람이 와요. marry someone.']],
+ [[["I'm",'used','to','work','late.'],[3,3],'working',['worked','be worked'],'be used to(~에 익숙하다) 뒤에는 -ing. "예전에 ~하곤 했다"는 used to + 동사 원형.'],[['If','I','would','have','known,','I','would','have','called','you.'],[2,3],'had',['have','would'],'if절 안에는 would를 쓰지 않고 had + 과거분사를 써요.'],[['The','number','of','applicants','have','increased.'],[4,4],'has',['are','were'],'주어는 the number(하나)라서 has. a number of ~(여럿)일 때는 have.'],[["I'd",'rather','to','stay','home','tonight.'],[2,3],'stay',['staying','stayed'],'would rather 뒤에는 to 없이 동사 원형이 와요.'],
+  [['Hardly','I','had','arrived','when','it','started','to','rain.'],[1,2],'had I',['I have','did I'],'Hardly가 문장 맨 앞에 오면 주어와 had의 자리가 바뀌어요.'],[['He','denied','to','take','the','money.'],[2,3],'taking',['take','to taking'],'deny 뒤에는 to부정사가 아니라 -ing가 와요.'],[["It's",'high','time','we','leave.'],[4,4],'left.',['will leave.','leaving.'],"It's (high) time + 주어 + 과거형. 지금 해야 하는데 아직 안 했다는 뜻이에요."],[["I'm",'considering','to','change','jobs.'],[2,3],'changing',['change','to changing'],'consider 뒤에는 to부정사가 아니라 -ing가 와요.']]
+];
+K.game({id:'errors',no:15,name:'Error Hunt',ko:'틀린 곳을 찾아 고치기',
+ how:['문장에서 틀린 부분을 눌러 찾습니다','그다음 바르게 고친 말을 고릅니다','한국인이 자주 틀리는 문장만 모았습니다'],
+ start:function(g){
+  var items=K.shuffle(ERR[g.level]), i=0, right=0, rows=[];
+  g.stage.classList.add('eh');
+  function show(){var it=items[i],W=it[0],a=it[1][0],b=it[1][1],found=null,phase=1;g.stage.innerHTML='';g.foot.innerHTML='';g.progress(i,items.length);g.right(right+' / '+items.length);
+    g.peek={phase:1,answer:a};
+    var sc=K.el('div',{class:'card sc'}), ask=K.el('p',{class:'ask',text:'틀린 부분을 눌러 보세요'}), opts=K.el('div',{class:'opts'});
+    W.forEach(function(w,k){sc.append(K.el('button',{class:'wd',type:'button','data-k':k,text:w,onclick:function(){tap(k,this)}}))});g.stage.append(ask,sc,opts);
+    function mark(){Array.prototype.forEach.call(sc.children,function(x,k){x.disabled=true;if(k>=a&&k<=b)x.classList.add('hit')})}
+    function tap(k,el){if(phase!==1||!g.alive)return;phase=2;found=k>=a&&k<=b;if(found){K.sfx('ok');K.buzz(12)}else{el.classList.add('miss');K.sfx('no');K.buzz(30)}
+      mark();ask.textContent=found?'잘 찾았어요. 어떻게 고칠까요?':'틀린 곳은 여기예요. 어떻게 고칠까요?';g.peek={phase:2,answer:it[2]};
+      K.shuffle([it[2]].concat(it[3])).forEach(function(t){opts.append(K.el('button',{class:'opt',type:'button','data-a':t,text:t,onclick:function(){fix(t,this)}}))})}
+    function fix(t,el){if(phase!==2||!g.alive)return;phase=3;var okFix=t===it[2],ok=found&&okFix;
+      Array.prototype.forEach.call(opts.children,function(x){x.disabled=true;if(x.getAttribute('data-a')===it[2])x.classList.add('ok');else if(x===el)x.classList.add('no');else x.classList.add('dim')});
+      if(okFix)K.sfx('ok');else K.sfx('no');if(ok)right++;
+      var good=W.slice(0,a).concat([it[2]],W.slice(b+1)).join(' ');
+      Array.prototype.forEach.call(sc.children,function(x,k){if(k===a){x.textContent=it[2];x.className='wd fix'}else if(k>a&&k<=b)x.remove()});
+      rows.push({ok:ok,t:good,html:'<s>'+K.esc(W.join(' '))+'</s><br><b>'+K.esc(good)+'</b>',s:it[4]});g.right(right+' / '+items.length);
+      g.note(ok,'<span class="h">'+(ok?'맞아요':okFix?'고치기는 맞았어요':'이렇게 고쳐요')+'</span><b>'+K.esc(good)+'</b><br>'+K.esc(it[4]));
+      g.next(i===items.length-1?'See result':'Next').then(function(){i++;if(i>=items.length)return g.done({score:right,max:items.length,rows:rows,rowsTitle:'고친 문장'});show()})}
+  }
+  show();
+ }});
+</script>
+</body></html>

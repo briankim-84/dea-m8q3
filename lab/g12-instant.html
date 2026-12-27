@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Instant Switch · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.is .mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:6px 0 10px}
+.is .qc{padding:26px 20px;text-align:center;min-height:210px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.is .qc .kr{font:700 21px/1.45 var(--sans)}
+.is .qc .en{font:600 22px/1.4 var(--serif);color:var(--green);animation:rise .25s}
+.is .qc .tag{font-family:var(--pen);font-size:20px;color:var(--mute)}
+.is .ring{width:92px;height:92px;margin:0 auto;position:relative}
+.is .ring svg{width:92px;height:92px;transform:rotate(-90deg)}
+.is .ring circle{fill:none;stroke-width:7}
+.is .ring .bg{stroke:rgba(255,255,255,.14)}.is .ring .fg{stroke:var(--goldhi);stroke-linecap:round}
+.is .ring b{position:absolute;inset:0;display:grid;place-items:center;font:800 34px/1 var(--serif);color:var(--goldhi)}
+.is .row2{display:flex;align-items:center;justify-content:space-between;min-height:40px;margin:0 2px}
+.is .onset{font-family:var(--pen);font-size:22px;color:var(--goldhi);min-height:24px;text-align:center}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+K.game({id:'instant',no:12,name:'Instant Switch',ko:'한국어를 보고 3초 안에 영어로',audio:'inst',
+ how:['한국어 문장이 나오면 3초 안에 소리 내어 영어로 말합니다','예시 답을 보고 Said it / Not yet 로 스스로 표시합니다','Not yet은 끝에 한 번 더 나옵니다'],
+ start:function(g){
+  var src=window.LAB.instant[g.level], queue=K.shuffle(src.map(function(x,k){return {k:k,ko:x[0],en:x[1],again:false}})), total=queue.length, done=0, said=0, rows=[], cur, t0=0, LIM=K.test?0.25:3, phase='', meter=null, micOn=false, onsets=[], onset=null, raf=0;
+  g.stage.classList.add('is');
+  var kr=K.el('div',{class:'kr'}), en=K.el('div',{class:'en'}), tag=K.el('div',{class:'tag'}), card=K.el('div',{class:'card qc'},tag,kr,en),
+      fg=document.createElementNS('http://www.w3.org/2000/svg','circle'), num=K.el('b'), ring=K.el('div',{class:'ring'}), onsetEl=K.el('div',{class:'onset','aria-live':'polite'}),
+      micBtn=K.el('button',{class:'btn ghost sm micb',type:'button',html:K.icon('mic')+'<span>Time my start: Off</span>',onclick:toggleMic});
+  ring.innerHTML='<svg viewBox="0 0 92 92"><circle class="bg" cx="46" cy="46" r="40"/></svg>';fg.setAttribute('class','fg');fg.setAttribute('cx',46);fg.setAttribute('cy',46);fg.setAttribute('r',40);ring.firstChild.append(fg);ring.append(num);
+  var C=2*Math.PI*40;fg.style.strokeDasharray=C;
+  g.stage.append(K.el('div',{class:'row2'},K.el('span',{class:'chip',text:'소리 내어 말하세요'}),micBtn),K.el('div',{class:'mid'},card,ring,onsetEl));
+  g.onCleanup(function(){cancelAnimationFrame(raf);if(meter)meter.stop();K.mic.close()});
+  function toggleMic(){if(micOn){micOn=false;if(meter){meter.stop();meter=null}K.mic.close();micBtn.lastChild.textContent='Time my start: Off';return}
+    K.mic.open().then(function(){if(!g.alive)return;meter=K.mic.meter();micOn=true;micBtn.lastChild.textContent='Time my start: On'},function(){K.toast('마이크를 쓸 수 없어요. 마이크 없이 진행합니다')})}
+  function ask(){cur=queue.shift();phase='ask';g.peek={phase:'ask'};g.progress(done,total);g.right(said+' / '+total);g.foot.innerHTML='';
+    tag.textContent='영어로';kr.textContent=cur.ko;en.textContent='';onsetEl.textContent='';onset=null;ring.hidden=false;t0=performance.now();
+    g.foot.append(K.el('button',{class:'btn line wide reveal',type:'button',text:'Show answer',onclick:reveal}));tick()}
+  function tick(){if(!g.alive||phase!=='ask')return;var el=(performance.now()-t0)/1000,left=Math.max(0,LIM-el);
+    fg.style.strokeDashoffset=C*(1-left/LIM);num.textContent=Math.ceil(left)||'';
+    if(micOn&&meter&&onset==null&&el>0.15&&meter.level()>0.04){onset=el;onsets.push(el);onsetEl.textContent=el.toFixed(1)+'초 만에 말하기 시작'}
+    if(left<=0)return reveal();raf=requestAnimationFrame(tick)}
+  function reveal(){if(phase!=='ask'||!g.alive)return;phase='rate';g.peek={phase:'rate'};cancelAnimationFrame(raf);ring.hidden=true;tag.textContent='예시 답';en.textContent=cur.en;g.foot.innerHTML='';
+    g.say(g.level+'-'+cur.k,{text:cur.en});
+    g.foot.append(K.el('div',{class:'btns'},K.el('button',{class:'btn line no',type:'button',text:'Not yet',onclick:function(){rate(false)}}),K.el('button',{class:'btn gold yes',type:'button',text:'Said it',onclick:function(){rate(true)}})))}
+  function rate(ok){if(phase!=='rate'||!g.alive)return;phase='';K.stopAudio();K.sfx(ok?'ok':'tap');
+    if(!cur.again){done++;if(ok)said++;rows.push({ok:ok,t:cur.en,s:cur.ko});if(!ok){cur.again=true;queue.push(cur)}}
+    if(queue.length)return ask();
+    var avg=onsets.length?(onsets.reduce(function(a,b){return a+b},0)/onsets.length).toFixed(1)+'초':null;
+    g.done({score:said,max:total,stats:avg?[[avg,'평균 시작 시간']]:[],rows:rows,rowsTitle:'이번 판의 문장'})}
+  ask();
+ }});
+</script>
+</body></html>

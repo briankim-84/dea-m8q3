@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Word Lab · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.wl .tc{padding:18px;margin-bottom:14px}
+.wl .tc .kr{font:700 20px/1.4 var(--sans)}
+.wl .tc .lit{font-family:var(--pen);font-size:23px;color:#8C7426;line-height:1.15;margin-top:6px}
+.wl .asm-line{min-height:64px;justify-content:center;align-content:center;background-image:none;gap:4px}
+.wl .asm-line .ch.in{font:800 20px/1 var(--serif);height:44px;padding:0 12px}
+.wl .asm-tray .ch{font:700 17px/1 var(--serif);height:46px;padding:0 15px}
+.wl .made{font:800 30px/1.1 var(--serif);margin-bottom:4px}
+.wl .src{font-size:12px;color:#8F9BB3;text-align:center;margin-top:auto;padding-top:14px}
+</style>
+</head><body>
+<script src="kit.js"></script>
+<script>
+var LABW=[
+ [{ko:'불행한',p:['un','happy'],w:'unhappy',x:['re','ful'],n:'un-(아닌) + happy(행복한)'},{ko:'다시 쓰다',p:['re','write'],w:'rewrite',x:['un','er'],n:'re-(다시) + write(쓰다)'},{ko:'조심성 있는',p:['care','ful'],w:'careful',x:['less','un'],n:'care(주의) + -ful(가득한)'},{ko:'쓸모없는',p:['use','less'],w:'useless',x:['ful','re'],n:'use(쓸모) + -less(없는). useful은 반대로 "쓸모 있는"'},
+  {ko:'가르치는 사람',p:['teach','er'],w:'teacher',x:['ful','un'],n:'teach(가르치다) + -er(~하는 사람)'},{ko:'잘못 이해하다',p:['mis','understand'],w:'misunderstand',x:['re','less'],n:'mis-(잘못) + understand(이해하다)'},{ko:'친절함',p:['kind','ness'],w:'kindness',x:['ful','er'],n:'kind(친절한) + -ness(~함: 명사로 만들기)'},{ko:'다시 시작하다',p:['re','start'],w:'restart',x:['un','ness'],n:'re-(다시) + start(시작하다)'}],
+ [{ko:'예측할 수 없는',p:['un','predict','able'],w:'unpredictable',x:['re','ment'],n:'un-(아닌) + predict(예측하다) + -able(할 수 있는)'},{ko:'의견이 맞지 않음',p:['dis','agree','ment'],w:'disagreement',x:['un','able'],n:'dis-(반대) + agree(동의하다) + -ment(명사로 만들기)'},{ko:'과대평가하다',p:['over','estimate'],w:'overestimate',x:['under','re'],n:'over-(지나치게) + estimate(어림하다). underestimate는 반대로 "과소평가하다"'},{ko:'국제적인',p:['inter','nation','al'],w:'international',x:['un','ment'],n:'inter-(사이) + nation(나라) + -al(~의)'},
+  {ko:'불가능한',p:['im','possible'],w:'impossible',x:['un','dis'],n:'in-(아닌)이 p 앞에서 im-으로 바뀌어요: impossible, impolite'},{ko:'다시 쓸 수 있는',p:['re','use','able'],w:'reusable',x:['un','less'],n:'re-(다시) + use(쓰다) + -able(할 수 있는). e가 빠져서 reusable'},{ko:'미리 보기',p:['pre','view'],w:'preview',x:['re','inter'],n:'pre-(미리) + view(보다). review는 "다시 보다", interview는 "서로 보다"'},{ko:'무책임한',p:['ir','responsible'],w:'irresponsible',x:['un','in'],n:'in-(아닌)이 r 앞에서 ir-로 바뀌어요: irresponsible, irregular'}],
+ [{ko:'예측하다',lit:'미리 + 말하다',p:['pre','dict'],w:'predict',x:['contra','in'],n:'pre-(미리) + dict(말하다, 라틴어 dicere)'},{ko:'끼어들다, 방해하다',lit:'사이를 + 깨다',p:['inter','rupt'],w:'interrupt',x:['e','dis'],n:'inter-(사이) + rupt(깨다, 라틴어 rumpere). erupt는 "밖으로 터지다", disrupt는 "흩어 깨다"'},{ko:'거절하다',lit:'뒤로 + 던지다',p:['re','ject'],w:'reject',x:['in','pro'],n:'re-(뒤로) + ject(던지다, 라틴어 iacere). inject는 "안으로 던지다", project는 "앞으로 던지다"'},{ko:'주의를 흩뜨리다',lit:'떨어지게 + 끌다',p:['dis','tract'],w:'distract',x:['at','con'],n:'dis-(떨어져) + tract(끌다, 라틴어 trahere). attract는 "쪽으로 끌다"'},
+  {ko:'수출하다',lit:'밖으로 + 나르다',p:['ex','port'],w:'export',x:['im','trans'],n:'ex-(밖으로) + port(나르다, 라틴어 portare). import는 "안으로 나르다"'},{ko:'점검하다',lit:'안을 + 보다',p:['in','spect'],w:'inspect',x:['re','pro'],n:'in-(안으로) + spect(보다, 라틴어 specere). respect는 "다시 돌아보다"에서 "존경하다"'},{ko:'반박하다',lit:'반대로 + 말하다',p:['contra','dict'],w:'contradict',x:['pre','in'],n:'contra-(반대로) + dict(말하다, 라틴어 dicere)'},{ko:'계약, 계약하다',lit:'함께 + 끌다',p:['con','tract'],w:'contract',x:['dis','ex'],n:'con-(함께) + tract(끌다, 라틴어 trahere). 서로 끌어당겨 묶는 것이 계약'}]
+];
+K.game({id:'wordlab',no:14,name:'Word Lab',ko:'조각을 이어 단어 만들기',
+ how:function(lv){return ['뜻을 보고 조각을 순서대로 이어 단어를 만듭니다',['un-, re-, -ful, -less 같은 기본 조각','조각 세 개짜리 단어와 모양이 바뀌는 조각','라틴어 뿌리: dict(말하다), ject(던지다), tract(끌다)'][lv],'조각의 뜻을 알면 처음 보는 단어도 짐작할 수 있어요']},
+ start:function(g){
+  var items=K.shuffle(LABW[g.level]), i=0, right=0, rows=[];
+  g.stage.classList.add('wl');
+  function show(){var it=items[i];g.stage.innerHTML='';g.foot.innerHTML='';g.peek={answer:it.p};g.progress(i,items.length);g.right(right+' / '+items.length);
+    g.stage.append(K.el('div',{class:'card tc'},K.el('div',{class:'kicker',text:'이 뜻의 단어는'}),K.el('div',{class:'kr',text:it.ko}),it.lit?K.el('div',{class:'lit',text:it.lit}):null));
+    K.assemble(g,g.stage,{bank:it.p.concat(it.x),target:it.p,placeholder:'조각을 순서대로',onDone:function(clean){if(clean)right++;rows.push({ok:clean,t:it.w,html:'<b>'+K.esc(it.w)+'</b> — '+K.esc(it.ko),s:it.n});
+      g.right(right+' / '+items.length);g.note(true,'<div class="made">'+K.esc(it.w)+'</div>'+K.esc(it.n));
+      g.next(i===items.length-1?'See result':'Next').then(function(){i++;if(i>=items.length)return g.done({score:right,max:items.length,rows:rows,rowsTitle:'이번 판의 단어'});show()})}});
+    if(g.level===2)g.stage.append(K.el('p',{class:'src',text:'어원 출처: Online Etymology Dictionary'}))}
+  show();
+ }});
+</script>
+</body></html>

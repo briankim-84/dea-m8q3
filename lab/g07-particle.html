@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Particle Compass · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.pc .cardw{flex:1;display:flex;align-items:center;min-height:190px;touch-action:none}
+.pc .pcard{width:100%;padding:26px 20px 22px;text-align:center;transition:transform .28s cubic-bezier(.3,.7,.3,1),opacity .28s;cursor:grab;user-select:none;-webkit-user-select:none}
+.pc .pcard .sen{font:600 21px/1.4 var(--serif)}
+.pc .pcard .sen u{text-decoration:none;display:inline-block;min-width:56px;border-bottom:3px solid var(--gold);color:var(--green);font-weight:800;line-height:1.1}
+.pc .pcard .mean{font-family:var(--pen);font-size:24px;color:#8C7426;margin-top:10px}
+.pc .pcard.bad{animation:shake .32s}
+.pc .pad{display:grid;grid-template-columns:1.12fr 1fr 1.12fr;grid-template-rows:auto auto auto;gap:8px;margin:14px auto 0;max-width:330px;width:100%}
+.pc .dir{height:56px;border:0;border-radius:12px;background:rgba(255,255,255,.1);color:var(--paper);font:800 17px/1 var(--sans);letter-spacing:.5px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.22);transition:background .15s,transform .08s}
+.pc .dir:active{transform:scale(.96)}
+.pc .dir .ic{width:16px;height:16px;opacity:.6}
+.pc .dir span{white-space:nowrap}
+.pc .dir.long{font-size:13.5px;letter-spacing:0;gap:3px}
+.pc .dir.t{grid-column:2;grid-row:1}.pc .dir.l{grid-column:1;grid-row:2}.pc .dir.r{grid-column:3;grid-row:2}.pc .dir.b{grid-column:2;grid-row:3}
+.pc .hub{grid-column:2;grid-row:2;display:grid;place-items:center}
+.pc .hub i{width:10px;height:10px;border-radius:50%;background:var(--goldhi)}
+.pc .dir.ok{background:var(--green);box-shadow:none}.pc .dir.no{background:var(--red);box-shadow:none}
+.pc .dir[disabled]{pointer-events:none}
+</style>
+</head><body>
+<script src="kit.js"></script>
+<script>
+var SETS=[
+ {dirs:['up','on','off','down'],why:{up:'UP은 위로 — 커지다, 일어나다',down:'DOWN은 아래로 — 줄다, 낮아지다',on:'ON은 붙어서 — 켜지다, 몸에 걸치다, 이어지다',off:'OFF는 떨어져서 — 꺼지다, 벗다, 떠나다'},
+  q:[['Can you turn ___ the music? It\'s too loud.','소리를 줄이다','down'],['It\'s dark in here. Turn ___ the light.','켜다','on'],['Please turn ___ your phone during the movie.','끄다','off'],['Turn ___ the volume. I can\'t hear it.','소리를 키우다','up'],['I usually get ___ at seven.','일어나다','up'],['Please sit ___ .','앉다','down'],['Put ___ your coat. It\'s cold outside.','입다','on'],['Take ___ your shoes at the door.','벗다','off'],['Could you pick me ___ at the station?','데리러 오다','up'],['Slow ___ ! You\'re driving too fast.','속도를 줄이다','down'],['Hold ___ a second.','잠깐 기다리다','on'],['The plane takes ___ at nine.','이륙하다','off']]},
+ {dirs:['up','back','out','off'],why:{up:'UP은 끝까지 — 다 해 버리다, 눈앞에 나타나다',out:'OUT은 밖으로 — 드러나다, 다 없어지다',off:'OFF는 떼어 놓다 — 미루다, 취소하다',back:'BACK은 되돌려 — 돌려주다, 다시 하다'},
+  q:[['I gave ___ smoking last year.','끊다, 포기하다','up'],['I need to find ___ what happened.','알아내다','out'],['Let\'s put ___ the meeting until Monday.','미루다','off'],['I\'ll call you ___ in ten minutes.','다시 전화하다','back'],['We ran ___ of milk.','다 떨어지다','out'],['He didn\'t show ___ for the meeting.','나타나다','up'],['Can you fill ___ this form?','작성하다','out'],['She paid me ___ the next day.','돈을 갚다','back'],['They called ___ the game because of rain.','취소하다','off'],['I don\'t know the word. I\'ll look it ___ .','찾아보다','up'],['I can\'t figure ___ this problem.','이해하다, 풀어내다','out'],['This shirt is too small. I\'d like to take it ___ .','반품하다','back']]},
+ {dirs:['up','through','out','off'],why:{up:'UP은 위로 올라와 눈에 띄다 — 꺼내다, 늘다, 따라잡다',out:'OUT은 밖으로 — 드러나다, 빼 버리다, 짚어 내다',off:'OFF는 떨어져 나가다 — 터지다, 내보내다, 다 갚아 끝나다',through:'THROUGH는 처음부터 끝까지 뚫고 — 끝까지 하다, 사이로 빠져 버리다'},
+  q:[['She brought ___ an interesting point.','화제를 꺼내다','up'],['We can\'t rule ___ that possibility.','배제하다','out'],['All that hard work finally paid ___ .','결실을 맺다','off'],['He never follows ___ on his promises.','끝까지 해내다','through'],['It turned ___ that he was right.','~인 것으로 드러나다','out'],['Let me think it ___ before I decide.','곰곰이 따져 보다','through'],['Sales picked ___ in the second quarter.','회복되다, 늘다','up'],['The alarm went ___ at 3 a.m.','울리다','off'],['I need to catch ___ on my emails.','밀린 것을 따라잡다','up'],['They laid ___ two hundred workers.','해고하다','off'],['The deal fell ___ at the last minute.','무산되다','through'],['Can you point ___ the mistakes?','지적하다','out']]}
+];
+K.game({id:'particle',no:7,name:'Particle Compass',ko:'구동사의 짝을 방향으로 고르기',
+ how:['빈칸에 들어갈 말 쪽으로 카드를 밀거나 버튼을 누릅니다','up·out·off가 왜 그런 뜻이 되는지 같이 알려 줍니다','한국어 뜻을 보고 고르세요'],
+ start:function(g){
+  var S=SETS[g.level], items=K.shuffle(S.q).slice(0,10), i=0, right=0, rows=[], locked=false, pos=['t','l','r','b'], ico=['up','left','right','down'], vec={t:[0,-1],l:[-1,0],r:[1,0],b:[0,1]};
+  g.stage.classList.add('pc');
+  var sen=K.el('div',{class:'sen'}), mean=K.el('div',{class:'mean'}), card=K.el('div',{class:'card pcard'},sen,mean), wrap=K.el('div',{class:'cardw'},card), pad=K.el('div',{class:'pad'}), btn={};
+  S.dirs.forEach(function(d,k){btn[d]=K.el('button',{class:'dir '+pos[k]+(d.length>4?' long':''),type:'button','data-d':d,html:K.icon(ico[k])+'<span>'+d.toUpperCase()+'</span>',onclick:function(){choose(d)}});pad.append(btn[d])});
+  pad.append(K.el('div',{class:'hub',html:'<i></i>'}));g.stage.append(wrap,pad);
+  function show(){var q=items[i];locked=false;g.peek={answer:q[2]};g.progress(i,items.length);g.right(right+' / '+items.length);
+    card.style.transition='none';card.style.transform='';card.style.opacity='1';void card.offsetWidth;card.style.transition='';card.classList.remove('bad');
+    sen.innerHTML=K.esc(q[0]).replace('___','<u>&nbsp;</u>');mean.textContent=q[1];S.dirs.forEach(function(d){btn[d].className='dir '+pos[S.dirs.indexOf(d)]+(d.length>4?' long':'');btn[d].disabled=false})}
+  function choose(d){if(locked||!g.alive)return;locked=true;var q=items[i],ok=d===q[2],v=vec[pos[S.dirs.indexOf(q[2])]];
+    S.dirs.forEach(function(x){btn[x].disabled=true});btn[q[2]].classList.add('ok');
+    sen.innerHTML=K.esc(q[0]).replace('___','<u>'+q[2]+'</u>');
+    if(ok){right++;K.sfx('ok');K.buzz(12);card.style.transform='translate('+v[0]*36+'px,'+v[1]*30+'px) rotate('+v[0]*3+'deg)'}
+    else{btn[d].classList.add('no');card.classList.add('bad');K.sfx('no');K.buzz(30)}
+    var full=q[0].replace('___',q[2]).replace(' .','.').replace(' !','!');rows.push({ok:ok,t:full,s:q[1]});
+    g.note(ok,'<span class="h">'+(ok?'맞아요':'정답은 '+q[2])+'</span><b>'+K.esc(full)+'</b><br>'+K.esc(S.why[q[2]]));g.right(right+' / '+items.length);
+    g.next(i===items.length-1?'See result':'Next').then(function(){i++;if(i>=items.length)return g.done({score:right,max:items.length,rows:rows,rowsTitle:'이번 판의 문장'});show()})}
+  var sx=0,sy=0,drag=false;
+  card.addEventListener('pointerdown',function(e){if(locked)return;drag=true;sx=e.clientX;sy=e.clientY;try{card.setPointerCapture(e.pointerId)}catch(x){}card.style.transition='none'});
+  card.addEventListener('pointermove',function(e){if(!drag)return;card.style.transform='translate('+(e.clientX-sx)*.6+'px,'+(e.clientY-sy)*.6+'px)'});
+  function up(e){if(!drag)return;drag=false;card.style.transition='';var dx=e.clientX-sx,dy=e.clientY-sy;card.style.transform='';
+    if(Math.max(Math.abs(dx),Math.abs(dy))<44)return;var p=Math.abs(dx)>Math.abs(dy)?(dx>0?'r':'l'):(dy>0?'b':'t');choose(S.dirs[pos.indexOf(p)])}
+  card.addEventListener('pointerup',up);card.addEventListener('pointercancel',function(){drag=false;card.style.transition='';card.style.transform=''});
+  function key(e){var m={ArrowUp:'t',ArrowLeft:'l',ArrowRight:'r',ArrowDown:'b'}[e.key];if(m&&!locked){e.preventDefault();choose(S.dirs[pos.indexOf(m)])}}
+  document.addEventListener('keydown',key);g.onCleanup(function(){document.removeEventListener('keydown',key)});
+  show();
+ }});
+</script>
+</body></html>

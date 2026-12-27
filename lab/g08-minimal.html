@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Minimal Pairs · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.mp .mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:8px 0 14px}
+.mp .who{text-align:center;height:26px}
+.mp .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mp .w{height:108px;border:0;border-radius:12px;background:var(--paper);color:var(--ink);font:800 30px/1 var(--serif);cursor:pointer;box-shadow:0 3px 0 var(--edge),0 14px 22px -14px rgba(0,0,0,.7);transition:transform .08s,background .2s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.mp .w:active{transform:translateY(2px)}
+.mp .w small{font:600 12px/1 var(--sans);color:var(--mute);display:none}
+.mp .w.ok{background:#E2F3EA;color:#14573D;box-shadow:0 3px 0 #9CCDB5}.mp .w.no{background:#FBE4DE;color:#8E2A18;box-shadow:0 3px 0 #E3A99B;animation:shake .32s}
+.mp .two.done .w small{display:block}
+</style>
+</head><body>
+<script src="kit.js"></script><script src="data.js"></script><script src="audio/index.js"></script>
+<script>
+K.game({id:'minimal',no:8,name:'Minimal Pairs',ko:'한 끗 차이 소리 구별하기',
+ how:function(lv){return ['소리를 듣고 둘 중 어느 단어인지 고릅니다','매번 다른 목소리로 나옵니다','이번 단계: '+window.LAB.mp[lv].map(function(s){return s.c}).join(', ')]},
+ start:function(g){
+  var sets=window.LAB.mp[g.level], sp='mp'+g.level, idx=(window.LAB_AUDIO||{})[sp]||{}, pool=[], rounds=[], i=0, right=0, stat={}, cur, answered;
+  function voices(w){var v=[];for(var k=0;k<8;k++)if(idx[w+'|'+k])v.push(k);return v}
+  sets.forEach(function(s,si){var good=s.pairs.filter(function(p){return voices(p[0]).length>=2&&voices(p[1]).length>=2});stat[si]={n:0,ok:0};K.shuffle(good).slice(0,5).forEach(function(p){pool.push({si:si,p:p})})});
+  rounds=K.shuffle(pool).map(function(r){var w=r.p[K.rand(2)],vs=voices(w);return {si:r.si,p:r.p,w:w,v:vs[K.rand(vs.length)]}});
+  K.loadAudio(sp);g.stage.classList.add('mp');
+  var who=K.el('div',{class:'who'}), two=K.el('div',{class:'two'}), lb=K.listenBtn(function(){return K.play(sp,cur.w+'|'+cur.v,{text:cur.w})});
+  g.stage.append(K.el('div',{class:'mid'},who,lb,two));
+  function hear(w){var vs=voices(w),v=vs.indexOf(cur.v)>=0?cur.v:vs[0];return K.play(sp,w+'|'+v,{text:w})}
+  function show(){cur=rounds[i];answered=false;g.peek={answer:cur.w};g.progress(i,rounds.length);g.right(right+' / '+rounds.length);
+    who.innerHTML='<span class="chip">목소리 '+'ABCDEFGH'[cur.v]+'</span>';two.className='two';two.innerHTML='';
+    cur.p.forEach(function(w){two.append(K.el('button',{class:'w',type:'button','data-w':w,onclick:function(){pick(w,this)}},K.el('span',{text:w}),K.el('small',{text:'눌러서 다시 듣기'})))});
+    g.after(250,function(){lb.go()})}
+  function pick(w,b){if(!g.alive)return;if(answered){K.sfx('tap');hear(w);return}
+    answered=true;var ok=w===cur.w,s=sets[cur.si];stat[cur.si].n++;if(ok){stat[cur.si].ok++;right++;K.sfx('ok');K.buzz(12)}else{K.sfx('no');K.buzz(30)}
+    Array.prototype.forEach.call(two.children,function(x){if(x.getAttribute('data-w')===cur.w)x.classList.add('ok');else if(x===b)x.classList.add('no')});two.classList.add('done');
+    g.note(ok,'<span class="h">'+(ok?'맞아요':'들린 말은 '+K.esc(cur.w))+'</span><b>'+K.esc(s.c)+'</b> — '+K.esc(s.ko));g.right(right+' / '+rounds.length);
+    g.next(i===rounds.length-1?'See result':'Next').then(function(){i++;if(i>=rounds.length)return g.done({score:right,max:rounds.length,rowsTitle:'소리별 결과',rows:sets.map(function(s,si){var t=stat[si];return {ok:t.n?t.ok===t.n:null,t:s.c,html:'<b>'+K.esc(s.c)+'</b> — '+t.ok+' / '+t.n,s:s.ko}})});show()})}
+  show();
+ }});
+</script>
+</body></html>

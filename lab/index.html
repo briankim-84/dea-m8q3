@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>Lab · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.ix .app{max-width:1080px;padding-bottom:60px}
+.ix .hero{padding:26px 4px 8px}
+.ix .hero .pen{font-family:var(--pen);font-size:26px;color:var(--goldhi);line-height:1}
+.ix .hero h1{font:800 64px/1 var(--serif);letter-spacing:-1.5px;margin:4px 0 14px}
+.ix .hero h1 em{font-style:normal;color:var(--goldhi)}
+.ix .hero p{font-size:16px;line-height:1.65;color:#D5DCE8;max-width:640px}
+.ix .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.ix .filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 2px 16px;position:sticky;top:0;z-index:5;padding:10px 0;background:linear-gradient(var(--desk) 70%,rgba(15,27,46,0))}
+.ix .fl{height:36px;padding:0 14px;border-radius:18px;border:0;background:rgba(255,255,255,.1);color:#DDE4EF;font:600 13.5px/1 var(--sans);cursor:pointer}
+.ix .fl[aria-pressed=true]{background:var(--goldhi);color:#1B2A45}
+.ix .grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:660px){.ix .grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.ix .grid{grid-template-columns:1fr 1fr 1fr}}
+.ix .pc{background:var(--paper);color:var(--ink);border-radius:8px;padding:18px 18px 16px 22px;position:relative;box-shadow:0 2px 0 var(--edge),0 16px 28px -18px rgba(0,0,0,.7);display:flex;flex-direction:column;overflow:hidden}
+.ix .pc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--c,var(--gold))}
+.ix .pc .no{font-family:var(--pen);font-size:30px;line-height:1;color:#A8882A;position:absolute;right:16px;top:14px}
+.ix .pc h3{font:800 24px/1.15 var(--serif);letter-spacing:-.3px;margin-right:40px}
+.ix .pc .ko{font-size:14.5px;line-height:1.5;margin-top:4px;color:#3D4A63}
+.ix .pc .chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 12px}
+.ix .pc .chips span{font:600 11.5px/1 var(--sans);padding:6px 8px;border-radius:6px;background:#EEE8D6;color:#5A5444}
+.ix .pc .chips span.t{background:#E2F3EA;color:#14573D}
+.ix .pc .what{font-size:14.5px;line-height:1.6;margin-bottom:12px}
+.ix .pc details{border-top:1px dashed #D5CDB8;padding-top:10px;margin-bottom:14px}
+.ix .pc summary{font:700 13.5px/1.3 var(--sans);cursor:pointer;color:#5A5444;list-style:none;display:flex;align-items:center;gap:6px;min-height:30px}
+.ix .pc summary::-webkit-details-marker{display:none}
+.ix .pc summary::before{content:'+';font:700 16px/1 var(--sans);width:14px}
+.ix .pc details[open] summary::before{content:'–'}
+.ix .pc dl{margin-top:8px;font-size:13.5px;line-height:1.6}
+.ix .pc dt{font-weight:700;margin-top:9px;color:#8C7426}
+.ix .pc dd a{color:var(--sky);text-underline-offset:3px;word-break:break-all}
+.ix .pc .btn{margin-top:auto;align-self:flex-start;height:44px;font-size:15px}
+.ix .sec{margin-top:44px}
+.ix .sec h2{font:800 30px/1.15 var(--serif);margin:0 4px 14px}
+.ix .sec .sheet{padding:22px 22px 20px}
+.ix .sec ol,.ix .sec ul{padding-left:20px;font-size:15px;line-height:1.7}
+.ix .sec li{margin-bottom:8px}
+.ix .sec li b{font-weight:700}
+.ix .sec p{font-size:15px;line-height:1.7;margin-bottom:10px}
+@media (max-width:480px){.ix .hero h1{font-size:52px}}
+</style>
+</head><body>
+<script src="kit.js"></script>
+<script>
+var C={g:['게임','#C9A432'],l:['듣기·발음','#3F7FC4'],s:['말하기','#D2472F'],v:['어휘·문법','#23875F'],r:['읽기','#7A4E8A'],y:['시스템','#1A2E4C']};
+var S={ret:['간격을 둔 인출 연습 메타분석 (Latimier 외 2021)','https://link.springer.com/10.1007/s10648-020-09572-8'],nyt:['뉴욕타임스 게임 2025년 집계 (NBC)','https://www.nbcnewyork.com/entertainment/entertainment-news/hardest-wordle-connections-games-2025/6436464/'],prag:['말투 지도 메타분석 (Yousefi & Nassaji 2019)','https://www.jbe-platform.com/content/journals/10.1075/itl.19012.you']};
+var P=[
+ {f:'g01-rush.html',n:'Word Rush',k:'60초 동안 뜻 맞히기',c:'g',lv:'기초–고급',t:'My Words 개선',what:'My Words 단어를 60초 동안 빠르게 맞히는 게임입니다. 연속으로 맞히면 점수가 배로 올라가고, 틀린 단어만 끝에 모아 보여 줍니다.',why:'떠올려 보는 연습을 간격을 두고 되풀이하면 몰아서 할 때보다 오래 기억한다는 연구가 쌓여 있습니다(연구 29편을 모은 분석에서 효과 크기 0.74).',src:[S.ret],where:"My Words의 '오늘 복습' 옆에 버튼 하나. 학생 트랙 단어를 그대로 씁니다.",see:'한 판 점수, 정확도, 틀린 단어.',need:'서버 변경 없음. 보기로 나오는 다른 뜻들이 서로 헷갈리지 않게 거르는 작업이 필요합니다.'},
+ {f:'g02-connect.html',n:'Connections',k:'16개 단어를 4개씩 묶기',c:'g',lv:'기초–고급',what:'단어 16개를 뜻이 통하는 4개씩 묶습니다. 묶을 때마다 왜 한 묶음인지 설명이 나옵니다.',why:'뉴욕타임스의 같은 방식 퍼즐이 2025년에 16억 번 풀렸습니다. 단어를 뜻으로 묶어 보는 활동은 오래된 어휘 수업 방식이지만, 학습 효과를 따로 확인한 연구는 찾아보지 않았습니다.',src:[S.nyt],where:'Weekly Quiz 옆에 주 1회 퍼즐로.',see:'맞힌 묶음 수, 틀린 횟수.',need:'퍼즐을 매주 한 개씩 손으로 만들어야 합니다. 답이 하나로만 나오는지 검수하는 데 시간이 듭니다.'},
+ {f:'g03-daily.html',n:'Daily Word',k:'오늘의 다섯 글자 단어',c:'g',lv:'기초–고급',what:'하루에 하나, 다섯 글자 단어를 여섯 번 안에 맞힙니다. 맞히면 뜻과 예문이 나옵니다. 같은 단계 학생은 그날 같은 단어를 받습니다.',why:'Wordle은 2025년에 42억 번 풀렸습니다. 철자 위주라 영어 실력을 직접 올리는 힘은 약합니다. 매일 들어오게 하는 장치로 제안합니다.',src:[S.nyt],where:"허브 첫 화면. 수업을 시작할 때 '오늘 몇 번 만에 맞혔어요?'로 말문을 열 수 있습니다.",see:'풀었는지, 몇 번 만에 맞혔는지.',need:'단어 목록만 있으면 됩니다. 서버 변경 없음.'},
+ {f:'g04-pairs.html',n:'Pair Up',k:'표현과 뜻 짝 맞추기',c:'g',lv:'퀴즈 3단계',t:'Weekly Quiz 재활용',what:'카드를 뒤집어 표현과 뜻을 맞춥니다. 실제 Weekly Quiz(W42–W53)에 나왔던 표현을 그대로 넣었습니다.',why:'근거로 삼을 연구는 확인하지 않았습니다. 퀴즈가 끝나면 다시 볼 일이 없던 표현을 한 번 더 보게 하는 쉬운 방법입니다.',src:[],where:"Weekly Quiz를 마친 화면에 '지난 표현 다시 보기'로.",see:'몇 번 만에 다 맞췄는지.',need:'퀴즈 파일을 그대로 읽습니다. 따로 만들 것이 없습니다.'},
+ {f:'g05-stress.html',n:'Stress Tap',k:'가장 세게 읽는 곳 누르기',c:'l',lv:'기초–고급',what:'단어를 듣고 가장 세게 읽는 부분을 누릅니다. career, event, pattern처럼 한국식 발음과 강세가 다른 단어, economy와 economic처럼 강세가 옮겨 가는 단어를 넣었습니다.',why:'강세를 틀리면 원어민도 비원어민도 단어를 알아듣기 어려워진다는 실험이 있습니다(Field 2005). 강세가 틀리면서 모음까지 달라질 때 가장 못 알아듣는다는 후속 연구도 있습니다(Ghosh & Levis 2021).',src:[['Field 2005, TESOL Quarterly','https://zendy.io/title/10.2307/3588487'],['Ghosh & Levis 2021','https://www.frontiersin.org/articles/10.3389/fcomm.2021.628780']],where:'My Words의 발음 단계 앞이나 뒤.',see:'틀린 단어 목록.',need:'정답은 발음 사전(CMU)과 대조했습니다. 음성은 기계로 만든 것이라 적용 전에 한 번 들어 보셔야 합니다.'},
+ {f:'g06-quest.html',n:'Office Quest',k:'말투에 따라 결말이 달라지는 대화',c:'g',lv:'단계 없음 (중급 이상)',t:'Pick & Shadow LEVEL 2',what:'마감을 못 맞춘 상황에서 상사에게 어떻게 말할지 고릅니다. 같은 내용도 말투에 따라 신뢰가 오르내리고 결말이 셋으로 갈립니다.',why:'공손하게 말하는 법은 따로 가르치면 효과가 있고 그 효과가 유지된다는 분석이 있습니다(연구 39편, 중급 학습자에게서 효과가 가장 컸음).',src:[S.prag],where:"Pick & Shadow LEVEL 2. 12/25에 말씀드린 '말투 고르기' 장면을 실제로 만든 모습입니다. 캐릭터는 지금 쓰는 James 그림 그대로입니다.",see:'장면마다 고른 말, 알맞게 고른 횟수.',need:'장면마다 대본(선택 다섯 번과 반응 열다섯 개)과 음성이 필요합니다. 서버 변경 없음.'},
+ {f:'g07-particle.html',n:'Particle Compass',k:'구동사의 짝을 방향으로 고르기',c:'v',lv:'기초–고급',what:'turn ___ the music 같은 빈칸에 들어갈 up, down, out, off를 방향으로 고릅니다. 맞히면 그 말이 왜 그런 뜻이 되는지 한 줄로 알려 줍니다.',why:'up, out 같은 말의 기본 뜻을 먼저 알려 주고 구동사를 가르친 수업이 그냥 외우게 한 수업보다 나았다는 연구들이 있습니다. 모든 구동사에 다 맞는 방법은 아니라는 지적도 있습니다.',src:[['Al-Otaibi 2019','https://jle.hse.ru/article/view/8170']],where:"Expression of the Day의 '왜 이렇게 말할까?'와 같은 결입니다. Weekly Quiz에 나온 구동사 복습으로도 쓸 수 있습니다.",see:'틀린 문장.',need:'문항 작성. 단계마다 12문장을 넣어 두었습니다.'},
+ {f:'g08-minimal.html',n:'Minimal Pairs',k:'한 끗 차이 소리 구별하기',c:'l',lv:'기초–고급',what:'light와 right처럼 소리 하나만 다른 단어를 듣고 고릅니다. 문제마다 목소리가 바뀝니다.',why:'일본인에게 여러 사람 목소리로 r과 l을 구별하는 훈련을 시켰더니 듣기가 좋아졌고, 몇 달 뒤에도 유지됐고, 발음까지 나아졌다는 연구들이 이 방식의 출발점입니다. 목소리가 여럿이어야 더 낫다는 부분은 최근의 큰 재현 연구에서 결과가 엇갈렸습니다.',src:[['Lively 외 1994 (장기 유지)','https://pmc.ncbi.nlm.nih.gov/articles/PMC3518835'],['재현 연구 (Oxford)','https://ora.ox.ac.uk/objects/uuid:6d460df2-e4c8-48bc-b3ff-af4fa5c749f1']],where:"허브에 '소리 훈련' 항목으로. 발음이 약한 학생에게만 열어 줄 수도 있습니다.",see:'소리 종류별 정답 수(L / R 4/5 식).',need:'지금 음성은 기계로 만들고 음성 인식으로만 걸렀습니다. 제가 귀로 들어 본 것이 아니어서, 학생에게 열기 전에 선생님이 직접 들어 보시거나 선생님 목소리로 녹음하는 쪽을 권합니다.'},
+ {f:'g09-numbers.html',n:'Numbers by Ear',k:'숫자·가격·날짜 듣고 고르기',c:'l',lv:'기초–고급',what:'thirteen과 thirty, 가격, 시각, 연도, 백만 단위까지 듣고 맞는 숫자를 고릅니다. 헷갈리기 쉬운 숫자가 보기로 나옵니다.',why:'연구 근거는 따로 확인하지 않았습니다. 회의나 통화에서 숫자를 잘못 듣는 일은 업무 영어에서 늘 나오는 문제라 넣었습니다.',src:[],where:'업무 영어 학생의 Just for you, 또는 공통 항목.',see:'틀린 숫자.',need:'문항과 음성. 숫자는 규칙으로 얼마든지 새로 만들 수 있습니다.'},
+ {f:'g10-rebuild.html',n:'Listen & Rebuild',k:'듣고, 기억으로 다시 조립하기',c:'l',lv:'기초–고급',what:'짧은 이야기를 글 없이 두 번까지 듣고, 조각을 눌러 다시 조립합니다. 윗단계에서는 들리지 않은 조각이 섞여 나옵니다.',why:"들은 글을 다시 만들어 보는 '딕토글로스'는 1990년에 나온 뒤로 교사 연수에서 계속 다뤄지는 방식입니다. 효과를 본 연구도 있고 뚜렷하지 않았던 연구도 있습니다. 12/10에 받아쓰기는 애매하다고 하셨는데, 이쪽은 글자를 받아 적는 대신 내용을 기억해서 문장을 다시 세웁니다.",src:[['딕토글로스 요약 (CARLA)','https://archive.carla.umn.edu/cobaltt/modules/strategies/Dictogloss.pdf'],['수준별 효과 연구','https://pressto.amu.edu.pl/index.php/ssllt/article/view/3950']],where:'L&S Movie, Swipe & Shadow 옆의 듣기 항목.',see:'한 번에 맞춘 문장 수, 틀린 시도 수.',need:'이야기와 음성 제작.'},
+ {f:'g11-pitch.html',n:'Pitch Mirror',k:'억양 곡선을 보고 따라 말하기',c:'s',lv:'기초–고급',what:'원어민 음성의 높낮이가 선으로 보이고, 따라 말하면 내 목소리가 겹쳐 그려집니다. 문장 끝을 올렸는지 내렸는지 바로 알려 줍니다.',why:"높낮이를 눈으로 보여 주며 연습시켰더니 억양이 나아졌다는 연구가 여럿 있고, 차이가 없었던 연구도 있습니다. 10/1에 괜찮다고 하셨던 '억양 그래프'를 실제로 만든 것입니다.",src:[['실시간 높낮이 표시 훈련 연구','https://core.ac.uk/download/84320966.pdf'],['효과가 없었던 연구','https://open.bu.edu/items/abd739eb-7dd7-420d-bb61-48d7e7e8e003']],where:'Pick & Shadow의 따라 말하기, L&S의 쉐도잉에 붙일 수 있습니다.',see:'끝을 맞게 올리고 내린 문장 수.',need:"시연 음성은 기계 음성에 높낮이를 입힌 것입니다. 실제로는 선생님 녹음을 권합니다. 마이크 녹음은 가짜 마이크로만 시험했고 실제 휴대폰에서는 확인하지 못했습니다. 화면의 '샘플 A·B'를 누르면 마이크 없이도 볼 수 있습니다."},
+ {f:'g12-instant.html',n:'Instant Switch',k:'한국어를 보고 3초 안에 영어로',c:'s',lv:'기초–고급',t:'Expression of the Day 복습',what:'한국어 문장을 보고 3초 안에 영어로 말한 뒤, 예시 답을 보고 Said it / Not yet으로 표시합니다. 고급 단계에는 Expression of the Day 표현을 넣었습니다.',why:"일본에서 90만 부 넘게 팔린 '순간 영작' 책들의 방식입니다. 효과를 검증한 연구는 확인하지 못했습니다. 12/10에 1분 말하기는 할 수 있는 학생이 한정적이라고 하셨는데, 이쪽은 한 문장씩이라 기초 학생도 할 수 있습니다.",src:[['순간 영작 시리즈 (森沢洋介)','https://books.rakuten.co.jp/rb/18421031/']],where:'Expression of the Day의 지난 표현 복습. 지금은 지난 표현을 다시 말해 볼 곳이 없습니다.',see:'Said it 개수, 다시 나온 문장.',need:'EOD 데이터를 그대로 씁니다. 마이크로 말하기 시작 시간을 재는 기능은 꺼진 상태가 기본입니다.'},
+ {f:'g13-builder.html',n:'Sentence Builder',k:'도움을 줄여 가며 영작하기',c:'v',lv:'기초–고급',what:'같은 문장을 세 번 만듭니다. 처음엔 큰 조각, 다음엔 단어, 마지막엔 첫 글자만 보고 직접 씁니다.',why:'도움을 조금씩 줄여서 스스로 떠올리게 하는 방식입니다. 1번과 같은 인출 연습 연구에 기대고 있지만, 이 순서 그대로를 검증한 연구를 확인한 것은 아닙니다.',src:[S.ret],where:'Weekly Quiz 표현이나 수업에서 다룬 문장으로.',see:'문장마다 한 번에 맞힌 단계 수.',need:'문장과, 맞는 답으로 쳐 줄 변형(canceled / cancelled 같은 것) 목록.'},
+ {f:'g14-wordlab.html',n:'Word Lab',k:'조각을 이어 단어 만들기',c:'v',lv:'기초–고급',t:"EOD '왜 이렇게 말할까'",what:'un-, -able 같은 조각을 이어 단어를 만듭니다. 고급 단계는 dict(말하다), ject(던지다) 같은 라틴어 뿌리입니다.',why:'단어를 조각으로 나눠 가르치면 어휘가 는다는 분석들이 있습니다(효과 크기 0.34~0.40). 대부분 영어권 학교 학생(유치원~고등학생)을 대상으로 한 연구라 성인에게 그대로 들어맞는지는 조심해서 봐야 합니다.',src:[['Bowers, Kirby & Deacon 2010','https://readingrockets.org/resources/resource-library/effects-morphological-instruction-literacy-skills-systematic-review'],['효과 크기 정리','https://journals.sagepub.com/doi/10.3102/00346543221123816'],['Online Etymology Dictionary','https://www.etymonline.com/index.php?term=predict']],where:"12/24에 말씀하신 '왜 이렇게 쓰는지' 설명과 같은 방향입니다. My Words 고급 트랙에 특히 맞습니다.",see:'틀린 단어.',need:'dict, tract, rupt, ject의 어원은 사전에서 확인했습니다. port와 spect는 널리 알려진 어원이지만 이번에 따로 대조하지는 않았습니다.'},
+ {f:'g15-errors.html',n:'Error Hunt',k:'틀린 곳을 찾아 고치기',c:'v',lv:'기초–고급',what:"문장에서 틀린 곳을 눌러 찾고, 바르게 고친 말을 고릅니다. discuss about, I'm agree처럼 한국인이 자주 틀리는 것만 모았습니다.",why:'연구 근거를 따로 확인하지는 않았습니다. 수업에서 늘 고쳐 주게 되는 유형들입니다.',src:[],where:"LEVEL 3 코치 노트에서 고친 문장을 여기로 모으면, 학생마다 '내가 틀렸던 문장'으로 복습하는 판이 됩니다.",see:'못 찾은 문장.',need:'문항 작성. 코치 노트와 잇는 경우에만 서버 변경이 필요합니다(승인 필요).'},
+ {f:'g16-timeline.html',n:'Tense Timeline',k:'문장에 맞는 시간 그림 고르기',c:'v',lv:'기초–고급',what:"문장을 읽고 그 뜻에 맞는 시간 그림을 고릅니다. I lived와 I've lived의 차이를 그림으로 가려냅니다.",why:'시제를 시간 선으로 그려 설명하는 것은 영어 교사 교육에서 오래 써 온 방법입니다. 연구 근거는 따로 확인하지 않았습니다.',src:[],where:'수업에서 시제를 다룬 주의 복습용.',see:'틀린 문장.',need:'문항 작성. 18문장을 넣어 두었습니다.'},
+ {f:'g17-tone.html',n:'Tone Ladder',k:'같은 말, 공손한 순서로 줄 세우기',c:'v',lv:'기초–고급',what:'같은 뜻의 문장 네 개를 직접적인 말부터 공손한 말까지 줄 세웁니다. 줄마다 누구에게 쓰는 말인지 붙습니다.',why:'6번과 같은 근거입니다.',src:[S.prag],where:'업무 영어 학생. 이메일 표현 복습.',see:'한 번에 맞힌 상황 수.',need:'문항 작성. 12개 상황을 넣어 두었습니다.'},
+ {f:'g18-reader.html',n:'Leveled Reader',k:'같은 이야기를 내 수준으로 읽기',c:'r',lv:'기초–고급',what:'같은 이야기를 세 단계 난이도로 읽습니다. 밑줄 친 단어를 누르면 뜻이 나오고 단어장에 담을 수 있습니다. 읽은 속도와 이해도를 알려 주고, 문장을 따라가며 들을 수도 있습니다.',why:'쉬운 글을 많이 읽게 하면 읽기 실력이 오른다는 분석이 있습니다(연구 49편, 효과는 작거나 중간, 성인과 외국어로 배우는 환경에서 더 컸음). 지금 허브에는 읽기 항목이 없습니다.',src:[['다독 메타분석 (Jeon & Day 2016)','https://scholarspace.manoa.hawaii.edu/items/b52a5591-ec04-4026-816f-434361a4e899']],where:"새 항목 'Read'. 담은 단어는 My Words로 보낼 수 있습니다.",see:'읽은 속도, 맞힌 질문 수, 담은 단어.',need:'글 한 편을 세 단계로 따로 써야 해서, 20개 중 만드는 품이 가장 많이 듭니다.'},
+ {f:'g19-deck.html',n:'Expression Deck',k:'잊을 때쯤 다시 나오는 표현 복습',c:'y',lv:'퀴즈 3단계',t:'Weekly Quiz 복습 덱',what:'지난 Weekly Quiz 표현이 3일, 7일, 14일 뒤에 다시 나옵니다. 위쪽 달력에 카드마다 다시 나올 날이 점으로 찍힙니다.',why:"10/29에 방식을 설명해 달라고 하셨던 '퀴즈 표현 복습 덱'입니다. 간격은 My Words와 같게 맞췄습니다. 근거는 1번과 같습니다.",src:[S.ret],where:'Weekly Quiz 아래. 새로 만드는 내용 없이, 이미 나간 표현이 자동으로 쌓입니다.',see:'오늘 복습한 카드 수, Not yet으로 남은 표현.',need:'서버 변경 없음. 지금 진도를 저장하는 방식 그대로 쓸 수 있습니다.'},
+ {f:'g20-league.html',n:'League & Streak',k:'연속 기록과 주간 순위',c:'y',lv:'전체',what:'허브에서 뭔가를 할 때마다 XP가 쌓이고, 연속 기록과 주간 순위가 보입니다. 다른 프로토타입을 하고 오면 이 화면의 숫자가 실제로 바뀝니다.',why:'Duolingo는 7일 연속 기록을 만든 사용자가 연속 기록이 없는 사용자보다 다음 날에도 계속할 가능성이 2.4배 높다고 밝혔습니다. 10/29에 해 보기로 하신 주간 순위판을 넓힌 모습입니다.',src:[['Duolingo 블로그','https://blog.duolingo.com/improving-the-streak']],where:"허브의 '오늘의 나' 카드.",see:'학생별 연속 일수와 주간 XP.',need:'순위를 모으려면 서버에 저장 칸이 하나 더 필요합니다(Cloudflare 변경, 승인 필요). 실명 대신 별명을 쓰고, 순위에서 빠질 수 있게 하는 안입니다.'}
+];
+(function(){
+ document.body.classList.add('lab','ix');
+ var grid=K.el('div',{class:'grid'}), cur='all', filters=K.el('div',{class:'filters',role:'group','aria-label':'분류'});
+ function card(p,i){var c=C[p.c];
+  return K.el('article',{class:'pc','data-c':p.c,'data-t':p.t?'1':'',style:'--c:'+c[1]},K.el('div',{class:'no',text:('0'+(i+1)).slice(-2)}),K.el('h3',{text:p.n}),K.el('p',{class:'ko',text:p.k}),
+   K.el('div',{class:'chips'},K.el('span',{text:c[0]}),K.el('span',{text:p.lv}),p.t?K.el('span',{class:'t',text:p.t}):null),K.el('p',{class:'what',text:p.what}),
+   K.el('details',null,K.el('summary',{text:'근거와 붙이는 방법'}),K.el('dl',null,K.el('dt',{text:'근거'}),K.el('dd',null,p.why,p.src.length?K.el('div',null,p.src.map(function(s,k){return [k?' · ':'',K.el('a',{href:s[1],target:'_blank',rel:'noopener',text:s[0]})]}).reduce(function(a,b){return a.concat(b)},[])):null),
+     K.el('dt',{text:'허브 어디에'}),K.el('dd',{text:p.where}),K.el('dt',{text:'선생님 화면에 보이는 것'}),K.el('dd',{text:p.see}),K.el('dt',{text:'만들 때 필요한 것'}),K.el('dd',{text:p.need}))),
+   K.el('a',{class:'btn gold',href:p.f,text:'Play'}))}
+ function draw(){grid.innerHTML='';P.forEach(function(p,i){if(cur==='all'||(cur==='t'?p.t:p.c===cur))grid.append(card(p,i))});Array.prototype.forEach.call(filters.children,function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-f')===cur))})}
+ [['all','전체 20']].concat(Object.keys(C).map(function(k){return [k,C[k][0]+' '+P.filter(function(p){return p.c===k}).length]}),[['t','기존 기능과 이어지는 것 '+P.filter(function(p){return p.t}).length]]).forEach(function(f){filters.append(K.el('button',{class:'fl',type:'button','data-f':f[0],text:f[1],onclick:function(){cur=f[0];draw()}}))});
+ var hero=K.el('header',{class:'hero'},K.el('div',{class:'pen',text:'Do English with Brian'}),K.el('h1',{html:'Lab <em>20</em>'}),
+   K.el('p',{text:'허브에 붙일 수 있는 것 스무 가지를 실제로 돌아가게 만들었습니다. 눌러서 해 보시고 마음에 드는 것만 골라 주세요. 전부 예시 내용으로만 움직이고, 서버와 학생 기록은 건드리지 않습니다.'}),
+   K.el('div',{class:'links'},K.el('a',{class:'btn ghost sm',href:'teacher.html',text:'선생님 확인 화면 예시'}),K.el('a',{class:'btn ghost sm',href:'g20-league.html',text:'연속 기록과 순위'})));
+ function sec(title,node){return K.el('section',{class:'sec'},K.el('h2',{text:title}),K.el('div',{class:'sheet'},node))}
+ var order=K.el('ol',null,
+   K.el('li',{html:'<b>19 Expression Deck, 1 Word Rush, 12 Instant Switch</b> — 이미 있는 퀴즈 표현, 단어, Expression of the Day를 다시 쓰는 것들이라 새로 만들 내용이 적고 서버를 건드리지 않습니다.'}),
+   K.el('li',{html:'<b>6 Office Quest</b> — 지금 진행 중인 Pick & Shadow 개편의 LEVEL 2에 해당합니다.'}),
+   K.el('li',{html:'<b>20 League & Streak</b> — 위의 것들이 붙어서 쌓을 점수가 생긴 다음에 의미가 있습니다. 서버 변경이 필요합니다.'}),
+   K.el('li',{html:'나머지는 학생에 따라 고르는 쪽입니다. 발음이 약한 학생에게는 5·8, 업무 영어 학생에게는 9·17, 고급 학생에게는 2·14가 맞습니다.'}));
+ var fixes=K.el('ul',null,
+   K.el('li',{html:'<b>My Words 단어 음성</b> — 지금은 기기에 들어 있는 음성으로 읽어서 기기마다 다르게 들리고, 12/4 아이폰 사례처럼 안 나오는 경우가 있었습니다. 이번처럼 미리 만든 음성 파일로 바꾸면 어느 기기에서나 같은 소리가 납니다.'}),
+   K.el('li',{html:'<b>Weekly Quiz</b> — 그 주가 지나면 표현을 다시 볼 곳이 없습니다. 4번과 19번이 그 자리를 채웁니다.'}),
+   K.el('li',{html:'<b>Expression of the Day</b> — 지난 표현을 다시 말해 볼 곳이 없습니다. 12번이 그 자리입니다.'}),
+   K.el('li',{html:'<b>Pick & Shadow</b> — LEVEL 2는 6번 방식, LEVEL 3은 지금 만들고 있는 코치 방식으로 이어집니다.'}),
+   K.el('li',{html:'<b>진도 확인 화면</b> — 게임 기록이 붙으면 학생별로 무엇을 틀렸는지가 모입니다. 위의 선생님 확인 화면 예시가 그 모습입니다.'}));
+ var limits=K.el('ul',null,
+   K.el('li',{text:'자동 시험은 컴퓨터의 크롬으로만 돌렸습니다. 실제 아이폰과 안드로이드에서는 확인하지 못했습니다.'}),
+   K.el('li',{text:'음성은 기계로 만들었고, 제가 귀로 들어 볼 수 없어서 음성 인식으로 글자와 대조하는 방식으로만 검사했습니다.'}),
+   K.el('li',{text:'마이크를 쓰는 11번과 12번은 가짜 마이크로만 시험했습니다.'}),
+   K.el('li',{text:'연구 근거를 확인하지 않은 항목은 각 카드에 그렇게 적어 두었습니다.'}));
+ document.body.append(K.el('div',{class:'app'},hero,filters,grid,sec('먼저 붙이면 좋은 순서',order),sec('지금 있는 기능에서 고칠 점',fixes),sec('확인하지 못한 것',limits)));
+ draw();
+})();
+</script>
+</body></html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F1B2E">
+<title>League & Streak · DEWB Lab</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.lg .hero{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 12px}
+.lg .tile{padding:16px}
+.lg .tile .n{font:800 40px/1 var(--serif);font-variant-numeric:lining-nums;display:flex;align-items:center;gap:6px}
+.lg .tile .n .ic{width:30px;height:30px;color:var(--red)}
+.lg .tile .l{font-size:12.5px;color:var(--mute);margin-top:6px}
+.lg .wk{display:flex;gap:5px;margin-top:10px}
+.lg .wk i{flex:1;height:22px;border-radius:6px;background:#EEE8D6;font:600 10px/22px var(--sans);font-style:normal;text-align:center;color:#8A8470}
+.lg .wk i.on{background:var(--goldhi);color:#1B2A45}.lg .wk i.td{box-shadow:inset 0 0 0 2px var(--navy)}
+.lg h2{font:600 19px/1.2 var(--serif);margin:18px 2px 8px}
+.lg .q{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.07);border-radius:10px;padding:11px 12px;margin-bottom:6px;font-size:14.5px}
+.lg .q .bx{width:22px;height:22px;border-radius:6px;border:2px solid rgba(255,255,255,.4);display:grid;place-items:center;flex:none}
+.lg .q.ok .bx{background:var(--green);border-color:var(--green)}.lg .q .bx .ic{width:15px;height:15px;display:none}.lg .q.ok .bx .ic{display:block}
+.lg .q.ok span{color:#9FACC2;text-decoration:line-through}
+.lg .tb{padding:6px 14px}
+.lg .r{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed #D5CDB8;font-size:15px;transition:background .3s}
+.lg .r:last-child{border-bottom:0}
+.lg .r .k{width:22px;font:800 16px/1 var(--serif);text-align:center;color:var(--mute)}
+.lg .r .nm{flex:1;font-weight:600}.lg .r .xp{font:600 15px/1 var(--serif);font-variant-numeric:lining-nums}
+.lg .r.me{background:#FBF0C4;margin:0 -14px;padding:10px 14px;border-radius:8px;border-bottom-color:transparent}.lg .r.me .k{color:var(--ink)}
+.lg .r.up .k{color:var(--green)}
+.lg .zone{font:700 11.5px/1 var(--sans);color:var(--green);padding:8px 0 4px;border-bottom:1px dashed #9CCDB5}
+.lg .ft{font-size:12.5px;line-height:1.5;color:#9FACC2;margin:14px 2px 0}
+</style>
+</head><body>
+<script src="kit.js"></script>
+<script>
+(function(){
+ document.body.classList.add('lab');
+ var RIV=[['Blue Otter',412],['Quiet Fox',365],['Lucky Finch',298],['Slow Panda',251],['Night Owl',203],['Tiny Whale',148],['Brave Koala',96],['Happy Bear',40]];
+ var LISTEN={minimal:1,numbers:1,stress:1,rebuild:1,pitch:1};
+ var main=K.el('main',{class:'main lg'}), app=K.el('div',{class:'app'},K.el('header',{class:'top'},K.el('a',{class:'ib',href:'index.html','aria-label':'Back to Lab',html:K.icon('back')}),K.el('h1',{text:'League & Streak'})),main);
+ document.body.append(app);
+ function weekStart(t){var d=new Date(t+9*3600e3);var day=(d.getUTCDay()+6)%7;return Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()-day)-9*3600e3}
+ function draw(flash){
+  var log=K.store.get('lab:log',[]), now=K.now(), ws=weekStart(now), today=K.day(now), days={}, weekXp=0, todays=[];
+  log.forEach(function(e){days[K.day(e.t)]=1;if(e.t>=ws)weekXp+=(e.xp||0);if(K.day(e.t)===today)todays.push(e)});
+  var demo=K.store.get('lab:demo:xp',0)|0, mine=weekXp+demo, streak=0, t=now;if(demo)days[today]=1;
+  while(days[K.day(t)]){streak++;t-=864e5}
+  var distinct={};todays.forEach(function(e){distinct[e.id]=1});
+  var Q=[['아무거나 한 판 하기',todays.length>=1||demo>0],['듣기·발음에서 80% 이상 받기',todays.some(function(e){return LISTEN[e.id]&&e.pct>=80})],['서로 다른 것 세 가지 하기',Object.keys(distinct).length>=3]];
+  var rows=RIV.map(function(r){return {n:r[0],xp:r[1]}}).concat([{n:'나',xp:mine,me:true}]).sort(function(a,b){return b.xp-a.xp||(a.me?-1:1)}), rank=rows.findIndex(function(r){return r.me})+1;
+  main.innerHTML='';
+  var wk=K.el('div',{class:'wk'});['월','화','수','목','금','토','일'].forEach(function(l,k){var dt=K.day(ws+k*864e5);wk.append(K.el('i',{class:(days[dt]?'on':'')+(dt===today?' td':''),text:l}))});
+  main.append(K.el('div',{class:'hero'},K.el('div',{class:'card tile'},K.el('div',{class:'n streak',html:K.icon('flame')+'<span>'+streak+'</span>'}),K.el('div',{class:'l',text:'일 연속'}),wk),
+    K.el('div',{class:'card tile'},K.el('div',{class:'n myxp',text:String(mine)}),K.el('div',{class:'l',text:'이번 주 XP'}),K.el('div',{class:'l rank',html:'현재 <b>'+rank+'위</b> / '+rows.length+'명'}))),
+   K.el('h2',{text:"Today's quests"}),K.el('div',{class:'qs'},Q.map(function(q){return K.el('div',{class:'q'+(q[1]?' ok':'')},K.el('div',{class:'bx',html:K.icon('check')}),K.el('span',{text:q[0]}))})),
+   K.el('h2',{text:'Silver League'}));
+  var tb=K.el('div',{class:'card tb'});rows.forEach(function(r,k){if(k===0)tb.append(K.el('div',{class:'zone',text:'위에서 3명은 다음 주 Gold League로'}));
+    tb.append(K.el('div',{class:'r'+(r.me?' me':'')+(k<3?' up':''),'data-me':r.me?'1':null},K.el('span',{class:'k',text:String(k+1)}),K.el('span',{class:'nm',text:r.n}),K.el('span',{class:'xp',text:r.xp+' XP'})))});
+  main.append(K.el('div',null,tb,K.el('div',{class:'btns',style:'margin-top:14px'},K.el('a',{class:'btn gold',href:'index.html',text:'Play a game'}),K.el('button',{class:'btn ghost demo',type:'button',text:'+25 XP (demo)',onclick:function(){K.ac();K.store.set('lab:demo:xp',demo+25);K.sfx('combo',3);draw(true)}})),
+   demo?K.el('button',{class:'btn ghost sm wide reset',type:'button',style:'margin-top:10px',text:'Reset demo XP',onclick:function(){K.store.del('lab:demo:xp');K.sfx('tap');draw()}}):null,
+   K.el('p',{class:'ft',text:'예시 화면입니다. 다른 프로토타입을 하면 XP와 연속 기록이 여기에 반영됩니다. 순위표의 이름은 가상의 별명이고, 실제로 만들 때도 실명 대신 별명을 쓰는 안입니다.'})));
+  if(flash){var me=tb.querySelector('.me');if(me)me.animate([{transform:'scale(1.04)'},{transform:'scale(1)'}],{duration:350})}
+ }
+ draw();
+})();
+</script>
+</body></html>
