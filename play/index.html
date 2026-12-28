@@ -555,8 +555,11 @@ var IDX_STATE='load',CUR=null,PAST=[],WEEKS={};     /* 세트 목록: load · ok
 var SETS={},NOTE='';
 function loadSet(w){if(!SETS[w])SETS[w]=getJSON('sets/'+w+'.json?t='+Date.now()).catch(function(e){delete SETS[w];throw e});return SETS[w]}
 
-/* Word Rush에 쓸 단어: 이번 주 새 단어. 이번 주 단어가 없으면(쉬는 학생) 가장 최근에 받은 주의 단어 */
-var WORDS=[],OPENW=[],POOL_THIS=true;
+/* Word Rush에 쓸 단어: 지난주에 받은 단어. 이번 주 단어는 My Words로 먼저 배우고, 다음 주에 여기로 온다.
+   지난주 단어가 없으면 그 전에 받은 가장 최근 주의 단어, 단어를 이번 주에 처음 받았으면 이번 주 단어.
+   POOL: 'last' 지난주 · 'this' 이번 주(처음 받은 학생) · '' 그 밖 */
+var WORDS=[],OPENW=[],POOL='',NEWW={};
+var LASTWK=(function(){var d=now();d.setDate(d.getDate()-7);return isoWeek(d)})();
 function cloze(w){
   var ex=String(w.ex||''),W=String(w.w||''),e=W.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),tries=[e,e+"(?:s|es|d|ed|ing|'s)"];
   if(/e$/i.test(W))tries.push(e.slice(0,-1)+'(?:ed|ing)');
@@ -572,14 +575,18 @@ function cloze(w){
 function mk(w){return {w:String(w.w),ko:String(w.ko||''),cz:cloze(w)}}
 function buildPool(){
   var ws=(TRACK&&Array.isArray(TRACK.words)?TRACK.words:[]).filter(function(x){return x&&x.w&&x.ko});
-  var open=ws.filter(function(x){return !x.wk||x.wk<=WK}),mine=open.filter(function(x){return x.wk===WK});
-  POOL_THIS=mine.length>0;
-  if(!mine.length){var last='';open.forEach(function(x){if(x.wk&&x.wk>last)last=x.wk});mine=last?open.filter(function(x){return x.wk===last}):open}
-  if(mine.length<4){mine=open;POOL_THIS=false}
-  var seen={};OPENW=open;
+  var open=ws.filter(function(x){return !x.wk||x.wk<=WK}),last='';
+  open.forEach(function(x){if(x.wk&&x.wk<WK&&x.wk>last)last=x.wk});
+  var mine=last?open.filter(function(x){return x.wk===last}):[],past=mine.length>=4;
+  POOL=past&&last===LASTWK?'last':'';
+  if(!past){mine=open.filter(function(x){return x.wk===WK});POOL='this'}
+  if(mine.length<4){mine=open;POOL=''}
+  var seen={};OPENW=open;NEWW={};
+  if(past)open.forEach(function(x){if(x.wk===WK)NEWW[x.w]=1});          /* 이번 주에 새로 받은 단어: 다음 주부터 나온다 */
   WORDS=mine.filter(function(x){if(seen[x.w])return false;seen[x.w]=1;return true}).map(mk);
 }
 function rushReady(){return TRACK_STATE==='ok'&&WORDS.length>=4}
+function poolWord(){return POOL==='last'?'지난주 ':POOL==='this'?'이번 주 ':''}
 
 /* ───── 화면 오가기: #rush · #errors · #rebuild (지난 주 세트는 #errors-2026-W52) ───── */
 var OPEN=null,viaMenu=false,gM=$('#gM'),mw=$('#mw');
@@ -641,7 +648,7 @@ function renderMenu(){
   else if(TRACK_STATE==='err')box.appendChild(row('1','Word Rush','단어를 불러오지 못했습니다','',null,true));
   else if(!rushReady())box.appendChild(row('1','Word Rush','내 단어 레벨을 보내 주시면 열립니다','',[lockIcon()],true));
   else{var w=r['wr:'+WK],bs=w&&+w.s||0;
-    box.appendChild(row('1','Word Rush',(POOL_THIS?'이번 주 ':'')+'내 단어로 60초','#rush',bs?[el('span','p',bs+'점'),el('em',null,'이번 주 최고')]:[el('em',null,'아직 없음')]))}
+    box.appendChild(row('1','Word Rush',poolWord()+'내 단어로 60초','#rush',bs?[el('span','p',bs+'점'),el('em',null,'이번 주 최고')]:[el('em',null,'아직 없음')]))}
   /* 2·3. 이번 주 세트 */
   var games=[['2','Error Hunt','틀린 곳을 찾아서 고치기','errors','eh'],['3','Listen & Rebuild','듣고 기억으로 다시 맞추기','rebuild','lr']];
   games.forEach(function(g){
@@ -663,7 +670,7 @@ function renderMenu(){
 
 /* ───── Word Rush ───── */
 var Rush=(function(){
-  var KINDS=['ko','en','cz','au'],ALL=[],BANK=[];
+  var KINDS=['ko','en','cz','au'],ALL=[],BANK=[],HOLD=[];
   var ticks=[];
   (function(){var g=$('#ticks');for(var i=0;i<60;i++){var l=document.createElementNS(NS,'line'),mj=i%5===0;l.setAttribute('y1',mj?-35.5:-38);l.setAttribute('y2',-43);l.setAttribute('transform','rotate('+i*6+')');l.setAttribute('class','t on'+(mj?' mj':''));g.appendChild(l);ticks.push(l)}})();
   function ticksFrom(k){for(var i=0;i<60;i++)ticks[i].classList.toggle('on',i>=k)}
@@ -679,15 +686,17 @@ var Rush=(function(){
   function loadBank(){
     var b=rec()['wr:bank'],names=b&&Array.isArray(b.w)?b.w:[],by={};
     WORDS.forEach(function(w){by[w.w]=w});
-    var extra=[];BANK=[];
+    var extra=[];BANK=[];HOLD=[];
     names.forEach(function(n){
-      if(BANK.indexOf(n)>=0)return;
+      if(BANK.indexOf(n)>=0||HOLD.indexOf(n)>=0)return;
       if(by[n]){BANK.push(n);return}
+      if(NEWW[n]){HOLD.push(n);return}                  /* 이번 주 단어로 틀려 둔 것: 다음 주에 먼저 나온다 */
       for(var i=0;i<OPENW.length;i++)if(OPENW[i].w===n){var o=mk(OPENW[i]);by[n]=o;extra.push(o);BANK.push(n);return}
     });
+    if(BANK.length>12){BANK=BANK.slice(-12);extra=extra.filter(function(o){return BANK.indexOf(o.w)>=0})}
     ALL=WORDS.concat(extra);
   }
-  function saveBank(){put('wr:bank',function(){return {w:BANK.slice()}})}
+  function saveBank(){put('wr:bank',function(){return {w:HOLD.concat(BANK)}})}
   function bankCount(){loadBank();return BANK.length}
   function view(v){
     gw.dataset.view=v;gw.classList.remove('counting');
@@ -696,7 +705,7 @@ var Rush=(function(){
     if(v==='intro'){
       loadBank();ticksUpTo(60);tabOn(-1);timeEl.textContent=secs();
       var wb=weekBest(),d=wkRec().d||{},names=['월','화','수','목','금','토','일'],box=$('#week'),today=dow()-1;
-      $('#wr-sub').textContent='60초 동안 '+(POOL_THIS?'이번 주 ':'')+'내 단어 '+WORDS.length+'개';
+      $('#wr-sub').textContent='60초 동안 '+poolWord()+'내 단어 '+WORDS.length+'개';
       $('#l1').textContent='이번 주 최고';$('#v1').innerHTML=wb?wb+'<small>점</small>':'<small>아직 없음</small>';
       $('#l2').textContent=BANK.length?'되찾을 단어':'';$('#v2').innerHTML=BANK.length?BANK.length+'<small>개</small>':'';
       box.textContent='';
@@ -869,7 +878,7 @@ var Rush=(function(){
   });
   window.addEventListener('resize',function(){var w=q.querySelector('.word');if(G&&!G.over&&w)fitW(w)});
   return {open:open,close:close,bankCount:bankCount,
-    _left:function(n){if(G)G.left=n},_state:function(){return G},_all:function(){return ALL},_bank:function(){return BANK.slice()}};
+    _left:function(n){if(G)G.left=n},_state:function(){return G},_all:function(){return ALL},_bank:function(){return BANK.slice()},_hold:function(){return HOLD.slice()}};
 })();
 
 /* ───── Error Hunt · Listen & Rebuild 공통: 화면 틀 ───── */
@@ -1089,7 +1098,7 @@ Promise.all([pTrack,pIdx]).then(function(){if(parseHash())route();else renderMen
 /* 다른 기기에서 한 기록이 서버에서 내려오면 화면만 다시 그린다 (새로 고침 없이) */
 try{if(window.DEWBSync&&DEWBSync.ready)DEWBSync.ready.then(function(){if(!OPEN)renderMenu()})}catch(e){}
 window.addEventListener('pageshow',function(e){if(e.persisted&&!OPEN)renderMenu()});
-window.__play={snd:function(){return {on:SND,st:ac?ac.state:'',ch:!!CH,ios:isIOS(),sess:SESS,front:FRONT}},rec:rec,key:KEY,wk:WK,sid:SID,rush:Rush,err:Err,reb:Reb,state:function(){return {track:TRACK_STATE,idx:IDX_STATE,cur:CUR,past:PAST,words:WORDS.length,pool:POOL_THIS,open:OPEN===Rush?'rush':OPEN===Err?'errors':OPEN===Reb?'rebuild':''}}};
+window.__play={snd:function(){return {on:SND,st:ac?ac.state:'',ch:!!CH,ios:isIOS(),sess:SESS,front:FRONT}},rec:rec,key:KEY,wk:WK,sid:SID,rush:Rush,err:Err,reb:Reb,state:function(){return {track:TRACK_STATE,idx:IDX_STATE,cur:CUR,past:PAST,words:WORDS.length,pool:POOL,poolwk:(TRACK&&WORDS.length&&(function(){var w=WORDS[0].w,x=(TRACK.words||[]).filter(function(y){return y&&y.w===w})[0];return x?x.wk||'':''})())||'',open:OPEN===Rush?'rush':OPEN===Err?'errors':OPEN===Reb?'rebuild':''}}};
 })();
 </script>
 </body>
