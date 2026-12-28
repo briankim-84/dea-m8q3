@@ -69,7 +69,7 @@
   .pbar button.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold-l);font-weight:700;}
   .prow{background:#fff;border:1.5px solid var(--line);border-radius:10px;margin-bottom:7px;overflow:hidden;}
   .prow.red{border-color:#E3A9A3;background:#FFF6F5;}
-  .phead,.pcols{display:grid;grid-template-columns:92px 104px 178px 118px 138px 150px minmax(0,1fr);gap:10px;}
+  .phead,.pcols{display:grid;grid-template-columns:minmax(92px,1fr) minmax(96px,1fr) 172px minmax(100px,1fr) minmax(104px,1fr) minmax(118px,1.4fr) minmax(100px,1.2fr) minmax(92px,1fr);gap:8px;}
   .phead{align-items:center;padding:10px 12px;cursor:pointer;font-size:13px;line-height:1.45;}
   .pcols{padding:0 13px 6px;font-size:11.5px;font-weight:700;color:var(--mute);}
   .phead .nm{font-size:15px;font-weight:800;}
@@ -87,6 +87,7 @@
   .lvs{display:flex;gap:4px;flex-wrap:wrap;}
   .lvs span{font-size:12px;border-radius:5px;padding:2px 6px;background:var(--soft);color:var(--mute);white-space:nowrap;}
   .lvs span.d{background:#E9F5EF;color:var(--ok);font-weight:700;}
+  .lvs span.w{white-space:normal;}
   .pdet{border-top:1px dashed var(--line);padding:12px 14px 14px;background:#FFFDF6;font-size:13px;line-height:1.6;}
   .pdet h3{font-size:12px;letter-spacing:1px;color:var(--gold);margin:16px 0 6px;} .pdet h3:first-child{margin-top:0;}
   .pdet .ans{background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:6px;}
@@ -114,7 +115,7 @@
   .linklist a.new{border-color:var(--gold);box-shadow:inset 4px 0 0 var(--gold);}
   .linklist a .nw{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:1px 9px;margin-left:6px;background:#FFF3C4;color:#5C4700;vertical-align:1px;}
   .pnote{font-size:12px;color:var(--mute);margin-top:12px;line-height:1.7;}
-  @media (max-width:1020px){
+  @media (max-width:1040px){
     .pcols{display:none;}
     .phead{grid-template-columns:1fr 1fr;gap:8px 12px;}
     .phead > div:first-child{grid-column:1/-1;}
@@ -330,6 +331,10 @@ function newsOf(x, rec, b){
   const wq=pj(rec,"dewb:wq:"+f)||{};
   Object.keys(wq).sort().forEach(wk=>["warmup","intermediate","challenge"].forEach(lv=>{ const q=(wq[wk]||{})[lv];
     if(q && (+q.t||0)>t0) out.push(`Quiz ${wk===THIS_WEEK?"":wk.slice(5)+" "}${LVN[lv]} ${q.s}/${q.n||5}`); }));
+  const play=x.play||{};
+  Object.keys(play).sort().forEach(k=>{ const r=play[k]; if(!r || !((+r.t||0)>t0)) return; let m;
+    if((m=k.match(/^wr:(\d{4}-W\d\d)$/)) && r.c) out.push(`Word Rush ${m[1]===THIS_WEEK?"":m[1].slice(5)+" "}${+r.s||0}점`);
+    else if((m=k.match(/^(eh|lr):(\d{4}-W\d\d):(warmup|intermediate|challenge)$/)) && r.n) out.push(`${m[1]==="eh"?"Error Hunt":"Listen & Rebuild"} ${m[2]===THIS_WEEK?"":m[2].slice(5)+" "}${LVN[m[3]]} ${+r.s||0}/${r.n}`); });
   if(x.words && b.w!=null && x.words.all>b.w) out.push(`단어 +${x.words.all-b.w}`);
   const lv=x.liveOld?0:x.lives.filter(l=>(+l.at||0)>t0).length; if(lv) out.push(`실전 대화 +${lv}`);
   if(b.sc!=null && x.sceneN>b.sc) out.push(`Pick & Shadow +${x.sceneN-b.sc}`);
@@ -458,7 +463,7 @@ function calc(st, rec, tracks, today, wdays){
     d14:Array.from({length:14},(_,i)=>{ const d=new Date((dnum(today)-13+i)*86400000).toISOString().slice(0,10); return {d, n:cnt(d,"v"), act:actDays.includes(d)}; }),
     words, quiz, scenes, sceneN:scenes.reduce((a,x)=>a+x[1],0), lives, liveWk, liveOld,
     ls:[range(wdays,"ls"),range(d30,"ls")], ss:[range(wdays,"ss"),range(d30,"ss")], tools,
-    eod:pj(rec,"dewb:eod:"+f), cnt, ldays:Object.keys(D) };
+    eod:pj(rec,"dewb:eod:"+f), play:pj(rec,"dewb:qprog:play:"+f)||{}, cnt, ldays:Object.keys(D) };
 }
 
 function lastTxt(x){
@@ -477,6 +482,12 @@ const LVN={warmup:"A",intermediate:"B",challenge:"C"};
 function quizCells(x){
   return `<div class="lvs">${["warmup","intermediate","challenge"].map(lv=>{
     const q=x.quiz[lv]; return q?`<span class="d">${LVN[lv]} ${q.s}/5</span>`:`<span>${LVN[lv]} –</span>`; }).join("")}</div>`;
+}
+/* Games: Word Rush는 이번 주 최고점, Error Hunt·Listen & Rebuild는 이번 주 세트의 레벨별 최고 */
+function gamesCell(x){
+  const p=x.play||{}, wr=p["wr:"+WEEK];
+  const lv=(pre,n)=>{ const a=["warmup","intermediate","challenge"].map(k=>{ const r=p[pre+":"+WEEK+":"+k]; return r&&r.n?`${LVN[k]} ${+r.s||0}/${r.n}`:""; }).filter(Boolean); return a.length?`<span class="d w">${n} ${a.join(" · ")}</span>`:`<span>${n} –</span>`; };
+  return `<div class="lvs">${wr&&wr.c?`<span class="d">Rush ${+wr.s||0}</span>`:`<span>Rush –</span>`}${lv("eh","Error")}${lv("lr","Rebuild")}</div>`;
 }
 function wordsCell(x){
   if(!x.words) return `<span class="muted">트랙 없음</span>`;
@@ -533,6 +544,19 @@ function detail(x){
     h+= x.words.left.length ? `<div class="small" style="margin-bottom:4px">아직 안 끝낸 단어</div><div class="chips">${x.words.left.map(w=>`<span>${esc(w)}</span>`).join("")}</div>`
                             : `<div class="muted">이번 주 단어를 모두 끝냈어요.</div>`;
   }
+  /* Games */
+  { const p=x.play||{}, ks=Object.keys(p);
+    const wrs=ks.filter(k=>/^wr:\d{4}-W\d\d$/.test(k)&&p[k]&&p[k].c).sort().reverse();
+    const sets=ks.filter(k=>/^(eh|lr):\d{4}-W\d\d:/.test(k)&&p[k]&&p[k].n).sort().reverse();
+    h+=`<h3>GAMES</h3>`;
+    if(!wrs.length&&!sets.length) h+=`<div class="muted">게임 기록이 아직 없어요.</div>`;
+    else{
+      if(wrs.length) h+=`<div class="small" style="margin-bottom:4px">Word Rush — 주별 최고점 · 판수</div><div class="chips" style="margin-bottom:8px">${wrs.slice(0,8).map(k=>`<span>${k.slice(8)} <b>${+p[k].s||0}점</b> · ${+p[k].c}판</span>`).join("")}</div>`;
+      [["eh","Error Hunt"],["lr","Listen &amp; Rebuild"]].forEach(([pre,name])=>{ const mine=sets.filter(k=>k.startsWith(pre+":")); if(!mine.length) return;
+        h+=`<div class="small" style="margin-bottom:4px">${name} — 세트 주 · 레벨 · 최고 · 판수</div><div class="chips" style="margin-bottom:8px">${mine.slice(0,12).map(k=>{ const a=k.split(":"); return `<span>${a[1].slice(5)} ${LVN[a[2]]||esc(a[2])} <b>${+p[k].s||0}/${+p[k].n}</b> · ${+p[k].c||1}판</span>`; }).join("")}</div>`; });
+      const bank=p["wr:bank"]&&Array.isArray(p["wr:bank"].w)?p["wr:bank"].w:[];
+      if(bank.length) h+=`<div class="small" style="margin-bottom:4px">Word Rush에서 틀려서 다음 판에 먼저 나올 단어</div><div class="chips">${bank.map(w=>`<span>${esc(w)}</span>`).join("")}</div>`;
+    } }
   /* 실전 대화 */
   h+=`<h3>AI 실전 대화 · Pick &amp; Shadow</h3>`;
   h+=`<div class="small" style="margin-bottom:4px">Pick &amp; Shadow — 캐릭터별로 끝낸 장면</div><div class="chips" style="margin-bottom:8px">${x.scenes.map(([n,c])=>`<span>${n} <b>${c}/10</b></span>`).join("")}</div>`;
@@ -579,7 +603,7 @@ async function renderProgress(){
     <button data-s="gap" class="${PSORT==="gap"?"on":""}">오래 안 온 순</button>
     <button id="reload">새로 고침</button>
     <button id="allseen" ${nNew?"":"disabled"}>모두 확인</button></div>
-    <div class="pcols"><div>학생</div><div>마지막 접속</div><div>하루 접속 횟수 (${md(wdays[0])}~${md(wdays[6])})</div><div>My Words</div><div>Weekly Quiz</div><div>AI 실전 대화</div><div>L&amp;S · S&amp;S</div></div>`;
+    <div class="pcols"><div>학생</div><div>마지막 접속</div><div>하루 접속 횟수 (${md(wdays[0])}~${md(wdays[6])})</div><div>My Words</div><div>Weekly Quiz</div><div>Games</div><div>AI 실전 대화</div><div>L&amp;S · S&amp;S</div></div>`;
   h+=rows.map(x=>`<div class="prow ${x.red?"red":""} ${x.news.length?"new":""} ${x.news.length&&x.op?"op":""}" data-f="${esc(x.f)}">
     <div class="phead">
       <div><span class="nm">${esc(x.name)}</span>${x.news.length&&!x.op?`<i class="ndot"></i>`:""}</div>
@@ -587,6 +611,7 @@ async function renderProgress(){
       <div>${weekCells(x,today)}</div>
       <div><span class="lab">My Words</span>${wordsCell(x)}</div>
       <div>${quizCells(x)}</div>
+      <div>${gamesCell(x)}</div>
       <div>${talkCell(x)}</div>
       <div>${toolCell(x)}</div>
     </div>
@@ -595,6 +620,7 @@ async function renderProgress(){
   </div>`).join("");
   h+=`<div class="pnote">· '새 활동'은 그 학생 줄을 마지막으로 열어 본 뒤에 학생이 한 것이에요. 줄을 열면 '확인함'으로 바뀌고, 다음에 들어오면 사라져요.<br>
     · 학생 줄을 누르면 Challenge에 쓴 답, 틀린 문제, 실전 대화 진행, 날짜별 접속 횟수가 펼쳐져요.<br>
+    · Games 칸의 Rush는 이번 주 Word Rush 최고점, Error·Rebuild는 이번 주 세트에서 끝낸 레벨과 최고 기록이에요. 지난 주 세트와 판수는 줄을 펼치면 나와요.<br>
     · 하루 접속 횟수, 퀴즈에 쓴 답, L&amp;S Movie · Swipe &amp; Shadow 횟수(허브에서 그 버튼을 누른 횟수)는 이 기능을 올린 날부터 쌓여요. 그 전 날짜는 활동한 흔적(●)과 점수만 보여요.<br>
     · 마지막 접속이 7일 넘은 학생과 기록이 없는 학생은 빨간색이에요. '기록 없음'은 11월 중순(기록 백업을 넣은 때)부터 퀴즈·단어·Pick &amp; Shadow를 한 기록이 없는 학생이에요. 그동안은 허브만 열어 본 건 남지 않았고, 이 기능을 올린 뒤부터는 허브만 열어도 접속으로 셉니다.<br>
     · '다음 접속부터 기록'은 예전에 Brian 기기로 허브를 열어 봐서 기록이 섞인 학생이에요. 학생이 다음에 들어올 때부터 정확히 셉니다.</div>`;
