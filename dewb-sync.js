@@ -6,6 +6,12 @@
  *  v2: 학생별 접속 기록(30분 넘게 쉬었다 오면 새 접속 1회)과 허브 버튼 사용 횟수(dewb:log:폴더),
  *      실전 대화 기록(dewb:livelog:폴더)을 함께 남긴다. 퀴즈 기록(dewb:wq:폴더)은 weekly에서 남긴다.
  */
+/* 아이폰: Games 화면은 소리를 '재생'으로 알려 두는데, 이 설정은 탭에 남아서 그대로 두면 다른 화면의 마이크(녹음)가 막힌다.
+ * Games가 아닌 화면은 열릴 때, 그리고 뒤로 가기로 돌아올 때 기본값으로 돌려 둔다. (2026-12-28) */
+(function(){
+  function reset(){ try{ var a=navigator.audioSession; if(a && a.type!=='auto' && !/\/play\/(index\.html)?$/.test(location.pathname)) a.type='auto'; }catch(e){} }
+  reset(); try{ window.addEventListener('pageshow', reset); }catch(e){}
+})();
 (function(){
   'use strict';
   if (window.DEWBSync) return;

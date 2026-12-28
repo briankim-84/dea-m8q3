@@ -476,9 +476,10 @@ function chStart(){                                     /* 누른 순간에만 �
   if(!CH){var c=document.createElement('audio');c.setAttribute('x-webkit-airplay','deny');c.controls=false;c.disableRemotePlayback=true;c.preload='auto';c.loop=true;c.src=SILENCE;try{c.load()}catch(e){}CH=c}
   if(CH.paused){var me=CH,p=null;try{p=me.play()}catch(e){}if(p&&p.then)p.then(function(){},function(){if(CH===me)chStop()})}
 }
+function sess(want){if(want!==SESS){SESS=want;try{if(navigator.audioSession)navigator.audioSession.type=want}catch(e){}}}
 function soundPath(tap){
   if(tap)FRONT=true;                                    /* 눌렀다는 것은 화면이 앞에 있다는 뜻 */
-  var want=SND?'playback':'auto';if(want!==SESS){SESS=want;try{if(navigator.audioSession)navigator.audioSession.type=want}catch(e){}}
+  sess(SND&&FRONT?'playback':'auto');                   /* 이 화면이 앞에 있고 소리가 켜져 있을 때만 '재생'으로 알린다 */
   if(mayRun()){if(tap)chStart();if(tap||ac)ctx()}
   else{chStop();if(SND)rest();else setTimeout(rest,260)}   /* 소리를 끈 경우에는 줄어드는 소리가 끝난 뒤에 멈춘다 */
 }
@@ -487,6 +488,9 @@ function rest(){if(!mayRun()&&ac&&ac.state==='running'){try{var p=ac.suspend();i
 document.addEventListener('visibilitychange',function(){seeFront();soundPath(false)},true);
 ['focus','blur'].forEach(function(n){window.addEventListener(n,function(e){if(!e||e.target===window){seeFront();soundPath(false)}},true)});
 window.addEventListener('pageshow',function(){seeFront();soundPath(false)});
+/* 이 화면을 떠날 때는 반드시 기본값으로 돌려 둔다. '재생'은 탭에 남는 설정이라, 안 돌려 두면
+   같은 탭에서 여는 다른 화면(Expression of the Day 녹음, My Words 발음, Talk with AI)에서 아이폰 마이크가 막힌다 */
+window.addEventListener('pagehide',function(){FRONT=false;chStop();sess('auto')});
 function bell(f,vol,when,dur){
   var a=audio();if(!a)return;var t=a.currentTime+(when||0);
   [[1,1],[2.76,.3],[5.4,.1]].forEach(function(p){
@@ -1057,8 +1061,10 @@ var Reb=(function(){
     if(bad<0){
       line.classList.add('ok');sOk(S.si);buzz(12);if(S.tries===0)S.first++;
       Array.prototype.forEach.call(tray.children,function(b,i){if(S.bank[i].x){b.disabled=false;b.classList.add('out');b.style.pointerEvents='none'}});
-      againB.disabled=true;sayClip(S.si);
-      setTimeout(function(){if(me!==run||!S)return;S.si++;if(S.si<S.N)build();else end()},T().fast?60:1500);
+      againB.disabled=true;
+      var go=function(){if(me!==run||!S)return;S.si++;if(S.si<S.N)build();else end()};
+      if(audio()&&buf()&&!T().fast)sayClip(S.si).then(function(){setTimeout(go,350)});   /* 맞힌 문장을 끝까지 읽어 준 뒤에 넘어간다 */
+      else{sayClip(S.si);setTimeout(go,T().fast?60:1500)}                              /* 소리가 안 나는 경우(꺼 둠)는 전과 같이 1.5초 */
       return;
     }
     S.tries++;S.wrong++;stats();sNo();buzz(30);
