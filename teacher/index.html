@@ -335,6 +335,7 @@ function newsOf(x, rec, b){
   Object.keys(play).sort().forEach(k=>{ const r=play[k]; if(!r || !((+r.t||0)>t0)) return; let m;
     if((m=k.match(/^wr:(\d{4}-W\d\d)$/)) && r.c) out.push(`Word Rush ${m[1]===THIS_WEEK?"":m[1].slice(5)+" "}${+r.s||0}점`);
     else if((m=k.match(new RegExp("^("+GRE+"):(\\d{4}-W\\d\\d):(warmup|intermediate|challenge)$"))) && r.n) out.push(`${GNAME[m[1]]} ${m[2]===THIS_WEEK?"":m[2].slice(5)+" "}${LVN[m[3]]} ${+r.s||0}/${r.n}`);
+    else if((m=k.match(new RegExp("^("+WDG.join("|")+"):(\\d{4}-W\\d\\d)$"))) && r.n) out.push(`${GNAME[m[1]]} ${m[2]===THIS_WEEK?"":m[2].slice(5)+" "}${+r.s||0}/${r.n}`);
     else if((m=k.match(/^oq:(\d{4}-W\d\d)$/)) && r.n) out.push(`Office Quest ${m[1]===THIS_WEEK?"":m[1].slice(5)+" "}${+r.s||0}/${r.n}`); });
   if(x.words && b.w!=null && x.words.all>b.w) out.push(`단어 +${x.words.all-b.w}`);
   const lv=x.liveOld?0:x.lives.filter(l=>(+l.at||0)>t0).length; if(lv) out.push(`실전 대화 +${lv}`);
@@ -480,17 +481,18 @@ function weekCells(x, today){
   }).join("")}</div>`;
 }
 const LVN={warmup:"A",intermediate:"B",challenge:"C"};
-/* Games: 레벨이 있는 여덟 게임 (기록 이름 앞머리 → 이름). Word Rush(wr)와 Office Quest(oq)는 레벨이 없다 */
-const GNAME={mu:"Match Up",fg:"Four Groups",is:"Instant Switch",eh:"Error Hunt",lr:"Listen & Rebuild",tl:"Tone Ladder",st:"Stress Tap",pm:"Pitch Mirror"}, GSHORT={mu:"Match",fg:"Groups",is:"Switch",eh:"Error",lr:"Rebuild",tl:"Tone",st:"Stress",pm:"Pitch"}, GORDER=["mu","fg","is","eh","lr","tl","st","pm"], GRE=GORDER.join("|");
+/* Games (기록 이름 앞머리 → 이름). 레벨이 있는 다섯 게임: LVG. 지난주 내 단어로 하는 세 게임(WDG)과 Word Rush(wr)·Office Quest(oq)는 레벨이 없다 */
+const GNAME={mu:"Match Up",fg:"Four Groups",is:"Instant Switch",eh:"Error Hunt",lr:"Listen & Rebuild",tl:"Tone Ladder",st:"Stress Tap",pm:"Pitch Mirror"}, GSHORT={mu:"Match",fg:"Groups",is:"Switch",eh:"Error",lr:"Rebuild",tl:"Tone",st:"Stress",pm:"Pitch"}, GORDER=["mu","fg","is","eh","lr","tl","st","pm"], GRE=GORDER.join("|"), WDG=["eh","lr","st"], LVG=GORDER.filter(k=>WDG.indexOf(k)<0);
 function quizCells(x){
   return `<div class="lvs">${["warmup","intermediate","challenge"].map(lv=>{
     const q=x.quiz[lv]; return q?`<span class="d">${LVN[lv]} ${q.s}/5</span>`:`<span>${LVN[lv]} –</span>`; }).join("")}</div>`;
 }
-/* Games 칸: Rush = 이번 주 Word Rush 최고점 · 레벨 = 여덟 게임에서 이번 주에 끝낸 레벨 수 · Quest = Office Quest 최고. 아래 작은 글씨는 게임별로 끝낸 레벨 */
+/* Games 칸: Rush = 이번 주 Word Rush 최고점 · 레벨 = 다섯 게임에서 이번 주에 끝낸 레벨 수 · Quest = Office Quest 최고. 아래 작은 글씨는 단어 게임 세 개의 최고 점수와 게임별로 끝낸 레벨 */
 function gamesCell(x){
   const p=x.play||{}, wr=p["wr:"+WEEK], oq=p["oq:"+WEEK], names=[]; let lv=0;
-  GORDER.forEach(pre=>{ const a=["warmup","intermediate","challenge"].filter(k=>{ const r=p[pre+":"+WEEK+":"+k]; return r&&r.n; }); lv+=a.length; if(a.length) names.push(`${GSHORT[pre]} ${a.map(k=>LVN[k]).join("")}`); });
-  return `<div class="lvs">${wr&&wr.c?`<span class="d">Rush ${+wr.s||0}</span>`:`<span>Rush –</span>`}${lv?`<span class="d">레벨 ${lv}/${GORDER.length*3}</span>`:`<span>레벨 –</span>`}${oq&&oq.n?`<span class="d">Quest ${+oq.s||0}/${oq.n}</span>`:`<span>Quest –</span>`}</div>${names.length?`<div class="small" style="margin-top:4px">${names.join(" · ")}</div>`:""}`;
+  WDG.forEach(pre=>{ const r=p[pre+":"+WEEK]; if(r&&r.n) names.push(`${GSHORT[pre]} ${+r.s||0}/${r.n}`); });
+  LVG.forEach(pre=>{ const a=["warmup","intermediate","challenge"].filter(k=>{ const r=p[pre+":"+WEEK+":"+k]; return r&&r.n; }); lv+=a.length; if(a.length) names.push(`${GSHORT[pre]} ${a.map(k=>LVN[k]).join("")}`); });
+  return `<div class="lvs">${wr&&wr.c?`<span class="d">Rush ${+wr.s||0}</span>`:`<span>Rush –</span>`}${lv?`<span class="d">레벨 ${lv}/${LVG.length*3}</span>`:`<span>레벨 –</span>`}${oq&&oq.n?`<span class="d">Quest ${+oq.s||0}/${oq.n}</span>`:`<span>Quest –</span>`}</div>${names.length?`<div class="small" style="margin-top:4px">${names.join(" · ")}</div>`:""}`;
 }
 function wordsCell(x){
   if(!x.words) return `<span class="muted">트랙 없음</span>`;
@@ -550,14 +552,14 @@ function detail(x){
   /* Games */
   { const p=x.play||{}, ks=Object.keys(p);
     const wrs=ks.filter(k=>/^wr:\d{4}-W\d\d$/.test(k)&&p[k]&&p[k].c).sort().reverse();
-    const sets=ks.filter(k=>new RegExp("^("+GRE+"):\\d{4}-W\\d\\d:").test(k)&&p[k]&&p[k].n).sort().reverse();
+    const sets=ks.filter(k=>new RegExp("^("+GRE+"):\\d{4}-W\\d\\d(:|$)").test(k)&&p[k]&&p[k].n).sort().reverse();
     const oqs=ks.filter(k=>/^oq:\d{4}-W\d\d$/.test(k)&&p[k]&&p[k].n).sort().reverse(), mmss=n=>Math.floor(n/60)+":"+("0"+Math.round(n%60)).slice(-2);
     h+=`<h3>GAMES</h3>`;
     if(!wrs.length&&!sets.length&&!oqs.length) h+=`<div class="muted">게임 기록이 아직 없어요.</div>`;
     else{
       if(wrs.length) h+=`<div class="small" style="margin-bottom:4px">Word Rush — 주별 최고점 · 판수</div><div class="chips" style="margin-bottom:8px">${wrs.slice(0,8).map(k=>`<span>${k.slice(8)} <b>${+p[k].s||0}점</b> · ${+p[k].c}판</span>`).join("")}</div>`;
       GORDER.forEach(pre=>{ const mine=sets.filter(k=>k.startsWith(pre+":")); if(!mine.length) return;
-        h+=`<div class="small" style="margin-bottom:4px">${esc(GNAME[pre])} — ${pre==="mu"||pre==="is"?"주":"세트 주"} · 레벨 · 최고${pre==="mu"?" · 가장 빠른 시간":""} · 판수</div><div class="chips" style="margin-bottom:8px">${mine.slice(0,12).map(k=>{ const a=k.split(":"); return `<span>${a[1].slice(5)} ${LVN[a[2]]||esc(a[2])} <b>${+p[k].s||0}/${+p[k].n}</b>${pre==="mu"&&p[k].sec?" · "+mmss(+p[k].sec):""} · ${+p[k].c||1}판</span>`; }).join("")}</div>`; });
+        h+=`<div class="small" style="margin-bottom:4px">${esc(GNAME[pre])} — ${WDG.indexOf(pre)>=0?"주":(pre==="mu"||pre==="is"?"주":"세트 주")+" · 레벨"} · 최고${pre==="mu"?" · 가장 빠른 시간":""} · 판수</div><div class="chips" style="margin-bottom:8px">${mine.slice(0,12).map(k=>{ const a=k.split(":"); return `<span>${a[1].slice(5)} ${a[2]?(LVN[a[2]]||esc(a[2]))+" ":""}<b>${+p[k].s||0}/${+p[k].n}</b>${pre==="mu"&&p[k].sec?" · "+mmss(+p[k].sec):""} · ${+p[k].c||1}판</span>`; }).join("")}</div>`; });
       if(oqs.length) h+=`<div class="small" style="margin-bottom:4px">Office Quest — 세트 주 · 알맞은 말투로 답한 횟수(최고) · 판수</div><div class="chips" style="margin-bottom:8px">${oqs.slice(0,8).map(k=>`<span>${k.slice(8)} <b>${+p[k].s||0}/${+p[k].n}</b> · ${+p[k].c||1}판</span>`).join("")}</div>`;
       const bank=p["wr:bank"]&&Array.isArray(p["wr:bank"].w)?p["wr:bank"].w:[];
       if(bank.length) h+=`<div class="small" style="margin-bottom:4px">Word Rush에서 틀려서 다음 판에 먼저 나올 단어</div><div class="chips">${bank.map(w=>`<span>${esc(w)}</span>`).join("")}</div>`;
@@ -625,7 +627,7 @@ async function renderProgress(){
   </div>`).join("");
   h+=`<div class="pnote">· '새 활동'은 그 학생 줄을 마지막으로 열어 본 뒤에 학생이 한 것이에요. 줄을 열면 '확인함'으로 바뀌고, 다음에 들어오면 사라져요.<br>
     · 학생 줄을 누르면 Challenge에 쓴 답, 틀린 문제, 실전 대화 진행, 날짜별 접속 횟수가 펼쳐져요.<br>
-    · Games 칸의 Rush는 이번 주 Word Rush 최고점, 레벨은 레벨이 있는 여덟 게임에서 이번 주에 끝낸 레벨 수(24개 중), Quest는 Office Quest 최고 기록이에요. 아래 작은 글씨는 게임별로 끝낸 레벨(A·B·C)이고, 점수·판수·지난 주 기록은 줄을 펼치면 나와요.<br>
+    · Games 칸의 Rush는 이번 주 Word Rush 최고점, 레벨은 레벨이 있는 다섯 게임에서 이번 주에 끝낸 레벨 수(15개 중), Quest는 Office Quest 최고 기록이에요. 아래 작은 글씨는 지난주 단어로 하는 세 게임(Error·Rebuild·Stress)의 최고 점수와 게임별로 끝낸 레벨(A·B·C)이고, 점수·판수·지난 주 기록은 줄을 펼치면 나와요.<br>
     · 하루 접속 횟수, 퀴즈에 쓴 답, L&amp;S Movie · Swipe &amp; Shadow 횟수(허브에서 그 버튼을 누른 횟수)는 이 기능을 올린 날부터 쌓여요. 그 전 날짜는 활동한 흔적(●)과 점수만 보여요.<br>
     · 마지막 접속이 7일 넘은 학생과 기록이 없는 학생은 빨간색이에요. '기록 없음'은 11월 중순(기록 백업을 넣은 때)부터 퀴즈·단어·Pick &amp; Shadow를 한 기록이 없는 학생이에요. 그동안은 허브만 열어 본 건 남지 않았고, 이 기능을 올린 뒤부터는 허브만 열어도 접속으로 셉니다.<br>
     · '다음 접속부터 기록'은 예전에 Brian 기기로 허브를 열어 봐서 기록이 섞인 학생이에요. 학생이 다음에 들어올 때부터 정확히 셉니다.</div>`;

@@ -398,6 +398,13 @@ background:linear-gradient(90deg,transparent 43px,#EDBBBB 43px 44px,transparent 
 
 #gM .gw[data-view=past] .pg{min-height:calc(var(--ln)*12);max-height:calc(var(--ln)*12)}
 
+/* 지난 주: 카드 한 줄 */
+.bg.r1{grid-template-rows:minmax(0,1fr);max-height:calc((100vw - 52px)*1.36/3);margin-bottom:0}
+@media (min-width:431px){.bg.r1{max-height:165px}}
+.bg.r1+.afoot{margin:16px 0 auto}
+/* 결과 문장: 공책 줄에 맞춘다 */
+#gL .full p,#gL .full p.ko{padding-top:0;position:relative;top:calc(var(--ln)*.14)}
+
 
 /* Games 화면 */
 a.ib{text-decoration:none}
@@ -559,13 +566,13 @@ a.mi:active{background:rgba(26,46,76,.05)}
 <div class="hero">
 <div data-h="intro"><div class="name">Error Hunt</div><div class="sub" data-a="sub"></div></div>
 <div data-h="play" hidden><div class="ask" data-a="ask"></div></div>
-<div data-h="res" hidden><div class="big" data-a="big"></div><div class="sub">틀린 곳을 찾아서 바르게 고친 문장</div></div>
+<div data-h="res" hidden><div class="big" data-a="big"></div><div class="sub">틀린 곳을 한 번에 찾은 문장</div></div>
 </div>
 <div class="book">
-<div class="tabs" aria-hidden="true"><span>찾기</span><span>고치기</span></div>
+<div class="tabs" aria-hidden="true"><span>찾기</span><span>확인</span></div>
 <div class="paper">
 <div class="pg" data-p="intro">
-<p class="pen">틀린 곳을 찾아서 고칩니다</p>
+<p class="pen">틀린 곳을 찾습니다</p>
 <div class="lv" data-a="lv" role="group" aria-label="레벨"></div>
 <button class="btn" data-a="go" type="button">시작</button>
 </div>
@@ -599,21 +606,16 @@ a.mi:active{background:rgba(26,46,76,.05)}
 </div>
 <div class="hero">
 <div data-h="intro"><div class="name">Listen &amp; Rebuild</div><div class="sub" data-a="sub"></div></div>
-<div data-h="listen" hidden><button class="hear xl" data-a="play" type="button" aria-label="이야기 듣기"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5L8 5.5Z"/></svg></button><div class="bars" data-a="bars"></div><div class="cap" data-a="cap"></div></div>
 <div data-h="build" hidden><div class="line" data-a="line"></div></div>
 <div data-h="res" hidden><div class="big" data-a="big"></div><div class="sub">한 번에 맞춘 문장</div></div>
 </div>
 <div class="book">
-<div class="tabs" aria-hidden="true"><span>듣기</span><span>맞추기</span><span>전체 글</span></div>
+<div class="tabs" aria-hidden="true"><span>맞추기</span><span>확인</span></div>
 <div class="paper">
 <div class="pg" data-p="intro">
-<p class="pen">글 없이 듣고, 조각으로 다시 맞춥니다</p>
+<p class="pen">듣고, 낱말을 순서대로 맞춥니다</p>
 <div class="lv" data-a="lv" role="group" aria-label="레벨"></div>
 <button class="btn" data-a="go" type="button">시작</button>
-</div>
-<div class="pg" data-p="listen" hidden>
-<p class="pen" data-a="title"></p>
-<button class="btn" data-a="build" type="button" disabled>맞추기 시작</button>
 </div>
 <div class="pg" data-p="build" hidden><div class="tray" data-a="tray"></div><div class="eafter rafter" data-a="after" hidden><p class="why" data-a="ko"></p><button class="btn" data-a="next" type="button">다음</button></div></div>
 <div class="pg res" data-p="res" hidden>
@@ -661,7 +663,7 @@ var G2=[
   {id:'gMU',h:'match',c:0,n:'Match Up',d:'표현과 뜻 빨리 짝짓기',pen:'표현과 뜻을 짝짓습니다',tabs:['1판','2판','3판'],res:'틀리지 않고 한 번에 맞춘 짝',k:'mu'},
   {id:'gFG',h:'groups',c:0,n:'Four Groups',d:'단어 16개를 4개씩 묶기',pen:'통하는 단어끼리 묶습니다',tabs:['고르기','풀이'],res:'찾은 묶음',k:'fg',set:1},
   {id:'gTL',h:'tone',c:1,n:'Tone Ladder',d:'공손한 순서로 줄 세우기',pen:'직접적인 말부터 공손한 말까지',tabs:['순서','확인'],res:'한 번에 맞힌 상황',k:'tl',set:1},
-  {id:'gST',h:'stress',c:2,n:'Stress Tap',d:'듣고 강세 자리 누르기',pen:'세게 읽는 곳을 찾습니다',tabs:['듣기','확인'],res:'맞힌 단어',k:'st',set:1},
+  {id:'gST',h:'stress',c:2,n:'Stress Tap',d:'듣고 강세 자리 누르기',pen:'세게 읽는 곳을 찾습니다',tabs:['듣기','확인'],res:'맞힌 단어',k:'st',wd:1},
   {id:'gPM',h:'pitch',c:2,n:'Pitch Mirror',d:'억양 선을 보고 따라 말하기',pen:'높낮이를 따라 말합니다',tabs:['듣기','말하기'],res:'끝 억양을 맞춘 문장',k:'pm',set:1},
   {id:'gIS',h:'switch',c:0,n:'Instant Switch',d:'우리말을 보고 3초 안에 영어로',pen:'보자마자 영어로 말합니다',tabs:['말하기','확인'],res:'바로 말한 표현',k:'is'},
   {id:'gOQ',h:'quest',c:1,n:'Office Quest',d:'말투에 따라 결말이 달라지는 대화',pen:'상사의 말에 어떻게 답할까요',tabs:['대화','확인'],res:'알맞은 말투로 답한 횟수',k:'oq',set:1,nolv:1}
@@ -740,14 +742,13 @@ function menuRender(box,rows,past){
   var go=(MGO||MFLIP)&&TRACK_STATE!=='load'&&IDX_STATE!=='load';if(go){MGO=false;MFLIP=false;alt.classList.add('go')}
   if(past&&PAST[0])renderPast(alt,PAST[0]);else renderBento(alt,list);
 }
-/* 지난 주: 바로 앞 세트 하나. 세트로 하는 게임만 있다 (Word Rush·Match Up·Instant Switch는 그 주 단어·퀴즈로 하는 게임이라 지난 판이 없다) */
-var MFLIP=false,PSET=null,PGAMES=[['groups','fg','fg',0],['errors','eh','err',1],['rebuild','lr','rb',1],['tone','tl','tl',1],['quest','oq','oq',1],['stress','st','st',2],['pitch','pm','pm',2]];
-var PNAME={errors:['Error Hunt','틀린 곳을 찾아서 고치기'],rebuild:['Listen & Rebuild','듣고 기억으로 다시 맞추기']};
+/* 지난 주: 바로 앞 세트 하나. 세트로 하는 게임만 있다 (나머지는 그 주 단어·퀴즈로 하는 게임이라 지난 판이 없다) */
+var MFLIP=false,PSET=null,PGAMES=[['groups','fg','fg',0],['tone','tl','tl',1],['quest','oq','oq',1],['pitch','pm','pm',2]];
 function pastList(x){
   var r=rec(),set=PSET&&PSET.week===x.w?PSET:null,out=[];
   PGAMES.forEach(function(p){
     if(set&&!set[p[2]])return;                                   /* 그 세트에 없는 게임은 안 보인다 */
-    var d=G2BY[p[0]],nm=d?[d.n,d.d]:PNAME[p[0]],g={id:p[0],c:p[3],name:nm[0],desc:nm[1],href:'#'+p[0]+'-'+x.w,off:false,lv:null,score:''};
+    var d=G2BY[p[0]],nm=[d.n,d.d],g={id:p[0],c:p[3],name:nm[0],desc:nm[1],href:'#'+p[0]+'-'+x.w,off:false,lv:null,score:''};
     if(d&&d.nolv){var b=best(p[1]+':'+x.w);g.score=b?b.s+' / '+b.n:''}
     else g.lv=LVK.map(function(k){var v=r[p[1]+':'+x.w+':'+k];return !!(v&&v.n)});
     g.n=g.lv?3:1;g.k=g.lv?g.lv.filter(Boolean).length:(g.score?1:0);g.full=g.k===g.n;
@@ -762,9 +763,9 @@ function renderPast(alt,x){
     var t=el('span','bft');t.appendChild(el('i',null,top.full?'다시 하기':top.k?'이어서 하기':'아직 안 한 게임'));t.appendChild(el('b',null,top.name));t.appendChild(el('small',null,top.desc));f.appendChild(t);
     var go=el('span','bfp');go.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5v11l9-5.5-9-5.5Z"/></svg>';f.appendChild(go);alt.appendChild(f);
   }
-  var grid=el('div','bg'+(list.length<=7?' r2':''));
+  var grid=el('div','bg'+(list.length<=4?' r1':list.length<=7?' r2':''));
   list.forEach(function(g){if(g===top)return;var a=gLink(g,'bt');a.style.setProperty('--i',String(nth++));a.innerHTML='<span class="bte">'+emb(g.id)+'</span>';a.appendChild(gPips(g));a.appendChild(el('b',null,g.name));a.appendChild(el('small',null,MCATN[g.c]));grid.appendChild(a)});
-  alt.appendChild(grid);altFoot(alt,'Word Rush, Match Up, Instant Switch는 이번 주에만 있습니다');
+  alt.appendChild(grid);altFoot(alt,'나머지 게임은 이번 주에만 있습니다');
 }
 
 function renderBento(alt,list){
@@ -915,7 +916,7 @@ function paintSnd(){
 }
 soundPath(false);
 Array.prototype.forEach.call(document.querySelectorAll('[data-snd]'),function(b){
-  b.addEventListener('click',function(){SND=!SND;pref('snd',SND?'1':'0');paintSnd();soundPath(true);if(SND)sOk(0);else{hushSpeech();muters.forEach(function(f){f()})}Music.refresh()});
+  b.addEventListener('click',function(){SND=!SND;pref('snd',SND?'1':'0');paintSnd();soundPath(true);if(SND)sOk(0);else{hushSpeech();muters.forEach(function(f){f()})}Music.refresh();if(OPEN&&OPEN.sound)OPEN.sound()});
 });
 
 /* ───── 배경 음악: 화면을 처음 누른 뒤에만 켜지고, 소리 버튼으로 같이 꺼진다 ─────
@@ -997,7 +998,7 @@ function loadSet(w){if(!SETS[w])SETS[w]=getJSON('sets/'+w+'.json?t='+Date.now())
 /* Word Rush에 쓸 단어: 지난주에 받은 단어. 이번 주 단어는 My Words로 먼저 배우고, 다음 주에 여기로 온다.
    지난주 단어가 없으면 그 전에 받은 가장 최근 주의 단어, 단어를 이번 주에 처음 받았으면 이번 주 단어.
    POOL: 'last' 지난주 · 'this' 이번 주(처음 받은 학생) · '' 그 밖 */
-var WORDS=[],OPENW=[],POOL='',NEWW={};
+var WORDS=[],MINE=[],OPENW=[],POOL='',NEWW={};
 var LASTWK=(function(){var d=now();d.setDate(d.getDate()-7);return isoWeek(d)})();
 function cloze(w){
   var ex=String(w.ex||''),W=String(w.w||''),e=W.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),tries=[e,e+"(?:s|es|d|ed|ing|'s)"];
@@ -1022,7 +1023,7 @@ function buildPool(){
   if(mine.length<4){mine=open;POOL=''}
   var seen={};OPENW=open;NEWW={};
   if(past)open.forEach(function(x){if(x.wk===WK)NEWW[x.w]=1});          /* 이번 주에 새로 받은 단어: 다음 주부터 나온다 */
-  WORDS=mine.filter(function(x){if(seen[x.w])return false;seen[x.w]=1;return true}).map(mk);
+  MINE=mine.filter(function(x){if(seen[x.w])return false;seen[x.w]=1;return true});WORDS=MINE.map(mk);
 }
 function rushReady(){return TRACK_STATE==='ok'&&WORDS.length>=4}
 function poolWord(){return POOL==='last'?'지난주 ':POOL==='this'?'이번 주 ':''}
@@ -1042,21 +1043,15 @@ function route(){
     if(!rushReady()){clearHash();showMenu();return}
     gM.hidden=true;OPEN=Rush;Rush.open();return;
   }
+  var ws=r.g==='errors'?Err:r.g==='rebuild'?Reb:null;
+  if((ws||(G2BY[r.g]&&G2BY[r.g].wd))&&!rushReady()){clearHash();showMenu();return}          /* 단어 트랙이 없으면 Word Rush처럼 안 열린다 */
+  if(ws){var h3=location.hash;wordSet().then(function(set){if(location.hash!==h3||OPEN)return;gM.hidden=true;OPEN=ws;ws.open(set)});return}
   if(G2BY[r.g]){
     var d2=G2BY[r.g],h2=location.hash;
     d2.load(r.w).then(function(set){if(location.hash!==h2||OPEN)return;gM.hidden=true;OPEN=d2.mod;d2.mod.open(set)})
       .catch(function(){if(location.hash!==h2)return;NOTE=d2.fail||'불러오지 못했습니다. 잠시 뒤에 다시 눌러 주세요';viaMenu=false;clearHash();showMenu()});
     return;
   }
-  var w=r.w||(CUR&&CUR.w)||'',game=r.g==='errors'?Err:Reb,h=location.hash;
-  if(!w||!WEEKS[w]){clearHash();showMenu();return}
-  loadSet(w).then(function(set){
-    if(location.hash!==h||OPEN)return;
-    gM.hidden=true;OPEN=game;game.open(set);
-  }).catch(function(){
-    if(location.hash!==h)return;
-    NOTE='세트를 불러오지 못했습니다. 잠시 뒤에 다시 눌러 주세요';viaMenu=false;clearHash();showMenu();
-  });
 }
 window.addEventListener('hashchange',route);
 
@@ -1089,23 +1084,20 @@ function renderMenu(){
   $('#gM .hero .sub').textContent=NOTE||'게임으로 하는 이번 주 복습';
   var nl=nextLine();$('#m-next').hidden=!nl;$('#m-next').textContent=nl;
   var box=$('#m-now');box.textContent='';
-  /* 1. Word Rush */
-  if(TRACK_STATE==='load')box.appendChild(row('1','Word Rush','불러오는 중입니다','',null,true));
-  else if(TRACK_STATE==='err')box.appendChild(row('1','Word Rush','단어를 불러오지 못했습니다','',null,true));
-  else if(!rushReady())box.appendChild(row('1','Word Rush','내 단어 레벨을 보내 주시면 열립니다','',[lockIcon()],true));
-  else{var w=r['wr:'+WK],bs=w&&+w.s||0;
-    box.appendChild(row('1','Word Rush',poolWord()+'내 단어로 60초','#rush',bs?[el('span','p',bs+'점'),el('em',null,'이번 주 최고')]:[el('em',null,'아직 없음')]))}
-  /* 2·3. 이번 주 세트 */
-  var games=[['2','Error Hunt','틀린 곳을 찾아서 고치기','errors','eh'],['3','Listen & Rebuild','듣고 기억으로 다시 맞추기','rebuild','lr']];
-  games.forEach(function(g){
-    if(IDX_STATE==='load')box.appendChild(row(g[0],g[1],'불러오는 중입니다','',null,true));
-    else if(IDX_STATE==='err')box.appendChild(row(g[0],g[1],'세트를 불러오지 못했습니다','',null,true));
-    else if(!CUR)box.appendChild(row(g[0],g[1],'준비 중입니다','',null,true));
-    else box.appendChild(row(g[0],g[1],g[2],'#'+g[3],[dots(g[4],CUR.w,r),el('em',null,CUR.w===WK?'이번 주 세트':CUR.label+' 세트')]));
-  });
+  /* 1~3. 지난주 내 단어로 하는 게임. 단어 트랙이 없으면 잠긴다 */
+  var w=r['wr:'+WK],bs=w&&+w.s||0,pw=poolWord()+'내 단어',wrow=function(n,name,desc,href,right){
+    if(TRACK_STATE==='load')return row(n,name,'불러오는 중입니다','',null,true);
+    if(TRACK_STATE==='err')return row(n,name,'단어를 불러오지 못했습니다','',null,true);
+    if(!rushReady())return row(n,name,'내 단어 레벨을 보내 주시면 열립니다','',[lockIcon()],true);
+    return row(n,name,desc,href,right||[el('em',null,'아직 없음')]);
+  },score=function(k){var b=best(k+':'+WK);return b?[el('span','p',b.s+' / '+b.n)]:null};
+  box.appendChild(wrow('1','Word Rush',pw+'로 60초','#rush',bs?[el('span','p',bs+'점'),el('em',null,'이번 주 최고')]:null));
+  box.appendChild(wrow('2','Error Hunt',pw+'로 틀린 곳 찾기','#errors',score('eh')));
+  box.appendChild(wrow('3','Listen & Rebuild',pw+' 문장 듣고 맞추기','#rebuild',score('lr')));
   /* 4~. 새 게임 */
   G2.forEach(function(d,i){
-    if(d.set&&IDX_STATE==='load')box.appendChild(row(String(4+i),d.n,'불러오는 중입니다','',null,true));
+    if(d.wd)box.appendChild(wrow(String(4+i),d.n,pw+'로 강세 찾기','#'+d.h,score(d.k)));
+    else if(d.set&&IDX_STATE==='load')box.appendChild(row(String(4+i),d.n,'불러오는 중입니다','',null,true));
     else if(d.set&&IDX_STATE==='err')box.appendChild(row(String(4+i),d.n,'세트를 불러오지 못했습니다','',null,true));
     else if(d.set&&!CUR)box.appendChild(row(String(4+i),d.n,'준비 중입니다','',null,true));
     else if(d.nolv){var bq=best(d.k+':'+CUR.w);box.appendChild(row(String(4+i),d.n,d.d,'#'+d.h,bq?[el('span','p',bq.s+' / '+bq.n)]:[el('em',null,'아직 없음')]))}
@@ -1120,8 +1112,6 @@ function renderMenu(){
   if(!PAST.length)pb.appendChild(el('p','fine',IDX_STATE==='load'?'불러오는 중입니다':'지난 주 세트가 아직 없습니다'));
   PAST.forEach(function(x){
     pb.appendChild(el('p','wkh',x.label));
-    pb.appendChild(row('','Error Hunt','','#errors-'+x.w,[dots('eh',x.w,r)],false,true));
-    pb.appendChild(row('','Listen & Rebuild','','#rebuild-'+x.w,[dots('lr',x.w,r)],false,true));
   });
   if(PAST.length)pb.appendChild(el('p','fine','Word Rush는 그 주 단어로만 합니다'));
 }
@@ -1368,61 +1358,108 @@ function shell(id,name){
   return o;
 }
 
-/* ───── Error Hunt ───── */
+/* ───── 지난주 내 단어로 하는 게임의 문항 뽑기 (Error Hunt) ─────
+   My Words의 고르기 문제에는 맞는 문장 하나와 틀린 문장 셋이 있다. 그중 '한 군데만 틀린 문장'을 골라 쓴다.
+   빠진 낱말은 누를 자리가 없어서 쓰지 않는다. 군더더기가 끼어든 문장은 옆 낱말까지 묶어 한 자리로 본다. */
+function nrm(t){return String(t).toLowerCase().replace(/[’]/g,"'").replace(/^["'(]+|[.,!?;:"')]+$/g,'')}
+function ehCut(good,bad){                             /* → {a,b,fix} (bad에서 틀린 자리 a~b, 바른 말) 또는 null */
+  var G=good.trim().split(/\s+/),B=bad.trim().split(/\s+/),p=0,s=0;
+  while(p<G.length&&p<B.length&&nrm(G[p])===nrm(B[p]))p++;
+  while(s<G.length-p&&s<B.length-p&&nrm(G[G.length-1-s])===nrm(B[B.length-1-s]))s++;
+  var g1=G.length-s,b1=B.length-s;
+  if(p>=b1&&p>=g1)return null;
+  if(b1<=p)return null;                              /* 낱말이 빠진 문장 */
+  if(g1<=p){if(b1<B.length){b1++;g1++}else if(p>0)p--;else return null}   /* 군더더기: 옆 낱말까지 */
+  if(b1-p>2||g1-p>2)return null;
+  return {t:B,a:p,b:b1-1,fix:G.slice(p,g1).join(' '),G:G,g1:g1};
+}
+function stemOf(w){w=nrm(String(w).split(/\s+/).filter(function(x){return x.length>2})[0]||w);return w.length>6?w.slice(0,w.length-2):w.length>4?w.slice(0,w.length-1):w}
+var AUX={is:1,are:1,was:1,were:1,has:1,have:1,"isn't":1,"aren't":1,"wasn't":1,"weren't":1};
+function ehItems(w,no){                               /* 단어 하나에서 쓸 수 있는 문항들: 틀린 자리가 그 단어나 바로 옆인 것만 (풀이가 그 단어 설명이라서) */
+  var m=w&&w.mcq,ans=+w.ans||0,out=[];if(!Array.isArray(m)||typeof m[ans]!=='string')return out;
+  var st=stemOf(w.w),verb=/다(?=$|[\s,;(])/.test(String(w.ko||''));
+  m.forEach(function(o,i){
+    if(i===ans||typeof o!=='string'||(no&&no[o]))return;var c=ehCut(m[ans],o);if(!c)return;
+    var bad=c.t.slice(c.a,c.b+1).map(nrm),fx=c.G.slice(c.a,c.g1).map(nrm),has=function(x){return nrm(x).indexOf(st)>=0};
+    if(bad.length===1&&fx.length===1&&fx[0].indexOf("'")>0&&fx[0].split("'")[0]===bad[0])return;      /* I → I'm: 어느 쪽을 눌러도 말이 돼서 애매하다 */
+    var inn=c.t.slice(c.a,c.b+1).concat(c.G.slice(c.a,c.g1)).some(has),nb=[c.t[c.a-1],c.t[c.b+1]].some(function(x){return x&&has(x)});
+    if(!inn&&!nb)return;
+    var one=bad.length===1&&fx.length===1,swap=bad.slice().sort().join(' ')===fx.slice().sort().join(' ');
+    /* 수 일치가 틀린 문장은 주어를 눌러도 맞은 것으로 본다 (My wipers is → wipers를 고쳐도 되니까) */
+    var agr=one&&c.a>0&&((AUX[bad[0]]&&AUX[fx[0]])||(verb&&inn&&(bad[0]===fx[0]+'s'||fx[0]===bad[0]+'s'||bad[0]===fx[0]+'es'||fx[0]===bad[0]+'es')));
+    out.push({w:w,i:i,t:c.t,a:c.a,b:c.b,fix:c.fix,good:m[ans],agr:!!agr,sc:(one?4:swap?0:2)+(inn?1:0)});
+  });
+  return out;
+}
+function ehBest(w,no){var a=ehItems(w,no),mx=-1;a.forEach(function(x){if(x.sc>mx)mx=x.sc});a=a.filter(function(x){return x.sc===mx});return a.length?a[Math.floor(Math.random()*a.length)]:null}
+
+/* ───── 지난주 내 단어로 하는 게임들 (Error Hunt · Listen & Rebuild · Stress Tap) ─────
+   단어 묶음은 Word Rush와 같다 (MINE: 지난주에 받은 단어). words.json에는 강세 자료(st)와 쓰지 않을 문장(no)이 있다.
+   레벨은 없다. 학생의 단어 트랙이 곧 수준이고, 기록은 주마다 하나 (eh·lr·st:{주}) */
+var WX=null,WXP=null;
+function loadWX(){
+  if(WX)return Promise.resolve(WX);
+  if(!WXP)WXP=getJSON('words.json?t='+Date.now()).then(function(j){
+    var st={},no={};String(j.st||'').split(' ').forEach(function(x){var m=/^([a-z-]+):(\d+)$/.exec(x);if(m)st[m[1].replace(/-/g,'')]=[m[1].split('-'),+m[2]]});
+    (Array.isArray(j.no)?j.no:[]).forEach(function(s){no[s]=1});return WX={st:st,no:no};
+  }).catch(function(e){WXP=null;throw e});
+  return WXP;
+}
+function wordSet(){return loadWX().catch(function(){return null}).then(function(){return {week:WK,label:''}})}      /* 강세 자료가 안 와도 나머지 두 게임은 된다 */
+function strSet(){return loadWX().then(function(){return {week:WK,label:''}})}
+/* n개 고르기: 이번 주에 아직 안 나온 단어부터. 한 바퀴 다 돌면 처음부터 */
+function deal(g,list,n){
+  var k='deal:'+g+':'+(SID||'guest'),p=String(pref(k)||'').split('\n'),seen=p[0]===WK?p.slice(1):[],id=function(x){return x.w.w};
+  var fresh=shuffle(list.filter(function(x){return seen.indexOf(id(x))<0})),old=shuffle(list.filter(function(x){return seen.indexOf(id(x))>=0}));
+  var out=fresh.slice(0,n);if(out.length<n){out=out.concat(old.slice(0,n-out.length));seen=[]}
+  pref(k,[WK].concat(seen,out.map(id)).join('\n'));return shuffle(out);
+}
+function wsub(n,unit){return poolWord()+'내 단어로 '+unit+' '+n+'개'}
+
+/* ───── Error Hunt: 문장에서 틀린 곳 찾기 ─────
+   My Words 고르기 문제의 틀린 문장 가운데 한 군데만 틀린 것을 쓴다. 찾으면 바로 고친 문장과 단어 설명이 나온다 */
 var Err=(function(){
-  var o=shell('gE','eh'),A=o.A,sn=A('sn'),opts=A('opts'),aft=A('after'),ask=A('ask'),S=null;
-  function items(){var e=o.set&&o.set.err;return e&&Array.isArray(e[LVK[o.lv]])?e[LVK[o.lv]]:[]}
-  function key(){return 'eh:'+o.set.week+':'+LVK[o.lv]}
+  var o=shell('gE','eh'),A=o.A,sn=A('sn'),gap=A('opts'),aft=A('after'),ask=A('ask'),S=null,N=8;
+  A('lv').hidden=true;               /* gap: 풀이가 나올 자리를 미리 비워 둬서, 눌렀을 때 문장이 튀지 않게 */
+  function items(){return MINE.map(function(w){return ehBest(w,WX&&WX.no)}).filter(Boolean)}
+  function key(){return 'eh:'+WK}
   function say(t){ask.textContent=t;ask.classList.remove('in');void ask.offsetWidth;ask.classList.add('in')}
   o.intro=function(){
     S=null;o.view('intro');o.tab(-1);Music.scene('calm',.8);Music.preload('hunt');
-    var n=items().length,b=best(key());
-    A('sub').textContent=o.set.label+', 문장 '+n+'개';
+    var n=Math.min(items().length,N),b=best(key());
+    A('sub').textContent=wsub(n,'문장');
     o.slots('문장',n+'개',b?'최고':'',b?b.s+' / '+b.n:'');A('go').disabled=!n;
   };
   o.stop=function(){S=null};
-  function start(){if(!items().length)return;ctx();Music.scene('hunt',.7);S={k:key(),items:shuffle(items().slice()),i:0,right:0,rows:[],phase:0,found:false,it:null};o.view('play');show()}
+  function start(){var its=deal('eh',items(),N);if(!its.length)return;ctx();Music.scene('hunt',.7);S={k:key(),items:its,i:0,right:0,run:0,rows:[],phase:0,it:null};o.view('play');show()}
+  function slots(){o.slots('문장',(S.i+1)+' / '+S.items.length,'맞힘',S.right)}
   function show(){
-    var it=S.items[S.i];S.it=it;S.phase=1;S.found=false;
-    o.slots('문장',(S.i+1)+' / '+S.items.length,'맞힘',S.right);o.tab(0);say('틀린 곳을 찾아 누르세요');
-    sn.textContent='';opts.textContent='';opts.hidden=false;aft.hidden=true;
-    it[0].forEach(function(w,k){var b=el('button','wd',w);b.type='button';b.addEventListener('click',function(){tap(k,b)});sn.appendChild(b)});
+    var it=S.items[S.i];S.it=it;S.phase=1;slots();o.tab(0);say('틀린 곳을 찾아 누르세요');
+    sn.textContent='';gap.hidden=false;aft.hidden=true;
+    it.t.forEach(function(w,k){var b=el('button','wd',w);b.type='button';b.addEventListener('click',function(){tap(k,b)});sn.appendChild(b)});
   }
   function tap(k,e){
     if(!S||S.phase!==1)return;S.phase=2;
-    var it=S.it,a=it[1][0],b=it[1][1];S.found=k>=a&&k<=b;
+    var it=S.it,a=it.a,b=it.b,ok=(k>=a&&k<=b)||(it.agr&&k===a-1),me=S;
     Array.prototype.forEach.call(sn.children,function(x,j){x.disabled=true;if(j>=a&&j<=b)x.classList.add('hit')});
     noise(.14,2600,1.2,.05);
-    if(S.found){sHit(0);buzz(12);fx(o.gw,true)}else{e.classList.add('miss');sMiss();buzz([40,30,40]);fx(o.gw,false)}
-    o.tab(1);say(S.found?'어떻게 고칠까요?':'틀린 곳은 여기예요. 어떻게 고칠까요?');
-    shuffle([it[2]].concat(it[3])).forEach(function(t,i){
-      var r=el('button','opt en');r.type='button';r.dataset.t=t;
-      r.innerHTML='<span class="n">'+(i+1)+'</span><span class="tx"></span><span class="mk"></span>';r.querySelector('.tx').textContent=t;
-      r.addEventListener('click',function(){fix(t,r)});opts.appendChild(r);fitLine(r.querySelector('.tx'),16);
-    });
-  }
-  function fix(t,e){
-    if(!S||S.phase!==2)return;S.phase=3;
-    var it=S.it,a=it[1][0],b=it[1][1],okFix=t===it[2],ok=S.found&&okFix,me=S;
-    Array.prototype.forEach.call(opts.children,function(x){x.disabled=true;if(x===e)x.classList.add(okFix?'ok':'no');else if(x.dataset.t===it[2]){x.classList.add('show');x.querySelector('.mk').innerHTML=CK;fitLine(x.querySelector('.tx'),16)}else x.classList.add('dim')});
-    if(okFix){sHit(ok?3:1);buzz(12);fx(o.gw,true,e);punch(ask,'hit')}else{sMiss();buzz([40,30,40]);fx(o.gw,false)}
-    if(ok)S.right++;
-    var f=el('span','fix',it[2]);sn.children[a].appendChild(f);
+    if(ok){S.right++;S.run++;sHit(S.run);buzz(12);fx(o.gw,true)}else{S.run=0;e.classList.add('miss');sMiss();buzz([40,30,40]);fx(o.gw,false)}
+    var tail=it.fix.replace(/[.,!?;:]+$/,''),f=el('span','fix',tail);sn.children[a].appendChild(f);
     var pr=o.g.querySelector('.paper').getBoundingClientRect(),al=sn.children[a].getBoundingClientRect().left,over=al+f.offsetWidth+6-(pr.right-12);if(over>0)f.style.left=(-over)+'px';
-    S.rows.push({ok:ok,pre:it[0].slice(0,a).join(' '),fix:it[2],post:it[0].slice(b+1).join(' ')});
-    o.slots('문장',(S.i+1)+' / '+S.items.length,'맞힘',S.right);
+    var G=it.good.trim().split(/\s+/),n=it.fix.split(/\s+/).length;
+    S.rows.push({ok:ok,pre:G.slice(0,a).join(' '),fix:it.fix,post:G.slice(a+n).join(' ')});
+    o.tab(1);slots();say(ok?'맞아요':'틀린 곳은 여기예요');if(ok)punch(ask,'hit');
     setTimeout(function(){
-      if(S!==me||S.phase!==3)return;
-      opts.hidden=true;aft.hidden=false;A('why').textContent=it[4];A('next').textContent=S.i===S.items.length-1?'결과 보기':'다음';
-      say(ok?'맞아요':okFix?'고치기는 맞았어요':'이렇게 고쳐요');
-    },T().fast?30:850);
+      if(S!==me||S.phase!==2)return;S.phase=3;
+      gap.hidden=true;aft.hidden=false;A('why').textContent=it.w.note||(it.w.w+': '+it.w.ko);A('next').textContent=S.i===S.items.length-1?'결과 보기':'다음';
+    },T().fast?20:450);
   }
   function next(){if(!S||S.phase!==3)return;S.i++;if(S.i>=S.items.length)end();else show()}
   function end(){
     var right=S.right,n=S.items.length;
     put(S.k,function(x){return {s:Math.max(+x.s||0,right),n:n,c:(+x.c||0)+1}});played();
     o.view('res');o.tab(-1);o.slots('문장',n+'개','맞힘',right);A('big').textContent=right+' / '+n;punch(A('big'),'hit');Music.scene('calm',.8);
-    var nl=nextLine(o.set.week);A('nextset').hidden=!nl;A('nextset').textContent=nl;
+    var nl=nextLine(WK);A('nextset').hidden=!nl;A('nextset').textContent=nl;
     var list=A('list');list.textContent='';list.scrollTop=0;list.appendChild(el('h3',null,'고친 문장'));
     S.rows.forEach(function(r){
       var d=el('div','er'+(r.ok?' ok':'')),p=el('p');
@@ -1433,134 +1470,79 @@ var Err=(function(){
     sEnd();S.phase=9;
   }
   A('go').addEventListener('click',start);A('again').addEventListener('click',start);A('next').addEventListener('click',next);
-  o._state=function(){return S};
+  o._state=function(){return S};o._items=items;
   return o;
 })();
 
-/* ───── Listen & Rebuild ───── */
+/* ───── Listen & Rebuild: 단어 예문을 한 문장씩 듣고, 낱말을 순서대로 맞추기 ─────
+   소리는 기기에 들어 있는 영어 목소리. 목소리가 없는 기기에서는 우리말 뜻을 보고 맞춘다 */
 var Reb=(function(){
-  var o=shell('gL','lr'),A=o.A,bars=A('bars'),line=A('line'),tray=A('tray'),cap=A('cap'),playB=A('play'),againB=A('again1'),aft=A('after');
-  var S=null,BUF={},LOADING={},src=null,run=0;
-  function passage(){var r=o.set&&o.set.rb;return r&&r[LVK[o.lv]]&&Array.isArray(r[LVK[o.lv]].s)?r[LVK[o.lv]]:null}
-  function url(){return o.set&&o.set.audio?'sets/'+o.set.audio+'?v='+(o.set.v||1):''}
-  function buf(){return BUF[url()]||null}
-  function load(){
-    var u=url();if(!u||BUF[u]||LOADING[u])return;var a=ctx();if(!a)return;LOADING[u]=true;
-    fetch(u).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()}).then(function(b){return new Promise(function(res,rej){var p=a.decodeAudioData(b,res,rej);if(p&&p.then)p.then(res,rej)})})
-      .then(function(x){BUF[u]=x}).catch(function(){}).then(function(){LOADING[u]=false;if(S&&S.phase==='listen'&&!S.playing&&!S.listens)cap.textContent=capText()});
-  }
-  function hush(){try{if(src)src.stop()}catch(e){}src=null}
-  muters.push(hush);
-  function sayClip(i){
-    return new Promise(function(res){
-      var a=audio(),b=buf(),t=S&&S.P.au&&S.P.au[i],fast=T().fast;
-      if(!t){res();return}
-      if(a&&b&&!fast){hush();var s=a.createBufferSource(),gn=a.createGain();s.buffer=b;gn.gain.value=1.1;s.connect(gn);gn.connect(out);s.start(a.currentTime+.02,Math.max(0,t[0]-.02),t[1]+.1);src=s}
-      setTimeout(res,fast?40:t[1]*1000+90);
-    });
-  }
-  function wait(ms){return new Promise(function(r){setTimeout(r,T().fast?20:ms)})}
-  function ready(){return SND&&!!buf()}
-  function capText(){return ready()?'두 번까지 들을 수 있어요':SND?'소리를 불러오는 중입니다':'소리가 꺼져 있습니다. 위의 소리 버튼을 켜 주세요'}
-  function key(){return 'lr:'+o.set.week+':'+LVK[o.lv]}
-  o.stop=function(){run++;hush();S=null};
+  var o=shell('gL','lr'),A=o.A,line=A('line'),tray=A('tray'),againB=A('again1'),aft=A('after'),S=null,run=0,N=6;
+  A('lv').hidden=true;A('hintN').textContent='';A('hintT').textContent='다시 듣기';
+  function fit(lo,hi){return MINE.filter(function(w){var n=String(w.ex||'').trim().split(/\s+/).length;return w.exko&&n>=lo&&n<=hi})}
+  function items(){var a=fit(5,9);if(a.length<N)a=fit(4,9);if(a.length<4)a=fit(3,12);return a.map(function(w){return {w:w,t:String(w.ex).trim().split(/\s+/)}})}
+  function key(){return 'lr:'+WK}
+  function hear(){return canHear()||!!T().hear}
+  function say(){if(S&&S.it)speak(S.it.w.ex)}
+  o.stop=function(){run++;hushSpeech();S=null};
   o.intro=function(){
     o.stop();o.view('intro');o.tab(-1);againB.hidden=true;Music.scene('calm',.8);
-    var P=passage(),n=P?P.s.length:0,b=best(key());
-    A('sub').textContent=o.set.label+', 이야기 1편';
-    o.slots('문장',n+'개',b?'최고':'',b?b.s+' / '+b.n:'');A('go').disabled=!n;load();
+    var n=Math.min(items().length,N),b=best(key());
+    A('sub').textContent=wsub(n,'문장');
+    o.slots('문장',n+'개',b?'최고':'',b?b.s+' / '+b.n:'');A('go').disabled=!n;
   };
   function start(){
-    var P=passage();if(!P)return;
-    ctx();load();run++;hush();Music.scene(null);              /* 듣고 맞추는 동안은 음악을 끈다 */
-    S={k:key(),lv:o.lv,P:P,N:P.s.length,hints:0,listens:0,playing:false,si:0,first:0,wrong:0,ans:[],bank:[],tries:0,lock:false,phase:'listen'};
-    o.view('listen');o.tab(0);o.slots('문장',S.N+'개','들은 횟수','0 / 2');againB.hidden=true;
-    A('title').textContent=P.title||'';A('build').disabled=true;playB.disabled=false;playB.classList.remove('on');
-    bars.textContent='';P.s.forEach(function(){bars.appendChild(el('i'))});
-    cap.textContent=capText();
+    var its=deal('lr',items(),N);if(!its.length)return;
+    ctx();run++;Music.scene(null);              /* 듣고 맞추는 동안은 음악을 끈다 */
+    S={k:key(),items:its,N:its.length,i:0,first:0,wrong:0,ans:[],bank:[],tries:0,lock:false,phase:'',it:null,rows:[]};
+    o.view('build');show(true);
   }
-  function playAll(){
-    if(!S||S.playing)return Promise.resolve();
-    var me=run,i=0;S.playing=true;playB.classList.add('on');
-    var paint=function(k,done){Array.prototype.forEach.call(bars.children,function(b,j){b.className=done||j<k?'was':j===k?'on':''})};
-    return (function nx(){
-      if(me!==run||!S)return Promise.resolve();
-      if(i>=S.N){S.playing=false;playB.classList.remove('on');paint(0,true);return Promise.resolve()}
-      var k=i++;paint(k);return sayClip(k).then(function(){return wait(280)}).then(nx);
-    })();
-  }
-  function listen(){
-    if(!S||S.phase!=='listen'||S.playing||S.listens>=2)return;
-    if(!ready()&&!T().fast){load();cap.textContent=SND?'소리를 불러오는 중입니다. 잠시 뒤에 다시 눌러 주세요':'소리가 꺼져 있습니다. 위의 소리 버튼을 켜 주세요';return}
-    var me=run;S.listens++;o.slots('문장',S.N+'개','들은 횟수',S.listens+' / 2');cap.textContent='듣는 중입니다';playB.disabled=true;
-    playAll().then(function(){if(me!==run||!S)return;A('build').disabled=false;playB.disabled=S.listens>=2;cap.textContent=S.listens<2?'한 번 더 들을 수 있어요':'이제 다시 맞춰 보세요'});
-  }
-  function build(){
-    if(!S)return;hush();S.phase='build';S.playing=false;o.view('build');o.tab(1);
-    var s=S.P.s[S.si];S.target=s;S.ans=[];S.tries=0;S.lock=false;
-    S.left=S.lv===0?99:1;againB.hidden=false;againB.disabled=false;againB.classList.remove('nudge');tray.hidden=false;aft.hidden=true;hintPaint();
-    var all=s.map(function(t){return {t:t,x:false}});if(S.P.x&&S.P.x[S.si])all.push({t:S.P.x[S.si],x:true});
-    S.bank=shuffle(all);draw();stats();
-  }
-  function stats(){o.slots('문장',(S.si+1)+' / '+S.N,'틀린 시도',S.wrong)}
-  function hintPaint(){                               /* Warm-up은 몇 번이든, Intermediate·Challenge는 문장마다 한 번 */
-    var free=S.phase!=='build'||S.lv===0;
-    A('hintT').textContent=free?'다시 듣기':'힌트';A('hintN').textContent=free?'':String(Math.max(0,S.left));
-    againB.setAttribute('aria-label',free?'이 문장 다시 듣기':'힌트: 이 문장 한 번 듣기, '+Math.max(0,S.left)+'번 남음');
+  function stats(){o.slots('문장',(S.i+1)+' / '+S.N,'틀린 시도',S.wrong)}
+  function show(now){
+    var it=S.items[S.i],me=run,i=S.i;S.it=it;S.ans=[];S.tries=0;S.lock=false;S.phase='build';o.tab(0);
+    tray.hidden=false;aft.hidden=true;againB.hidden=false;againB.disabled=!hear();againB.classList.remove('nudge');
+    S.bank=shuffle(it.t.map(function(t){return {t:t}}));draw();stats();
+    if(now)say();else setTimeout(function(){if(me===run&&S&&S.i===i&&S.phase==='build')say()},T().fast?10:300);     /* 첫 문장은 누른 순간에 바로 (아이폰) */
   }
   function draw(){
     line.textContent='';tray.textContent='';line.classList.remove('ok');
-    if(!S.ans.length)line.appendChild(el('span','ph','아래 조각을 들은 순서대로 누르세요'));
+    if(!S.ans.length)line.appendChild(el('span','ph',hear()?'들은 순서대로 누르세요':!SND?'소리가 꺼져 있습니다. 위의 소리 버튼을 켜 주세요':S.it.w.exko));
     S.ans.forEach(function(c,k){var b=el('button','ch',c.t);b.type='button';b.addEventListener('click',function(){if(S.lock)return;S.ans.splice(k,1);sTick(.08);draw()});line.appendChild(b)});
     S.bank.forEach(function(c){
       var used=S.ans.indexOf(c)>=0,b=el('button','tc',c.t);b.type='button';b.disabled=used;
-      b.addEventListener('click',function(){if(S.lock||S.ans.length>=S.target.length)return;S.ans.push(c);sTick(.1);bell(587.33*Math.pow(2,SCALE[Math.min(S.ans.length-1,10)]/12),.07,0,.22);draw();if(S.ans.length===S.target.length)check()});
+      b.addEventListener('click',function(){if(S.lock||S.ans.length>=S.it.t.length)return;S.ans.push(c);sTick(.1);bell(587.33*Math.pow(2,SCALE[Math.min(S.ans.length-1,10)]/12),.07,0,.22);draw();if(S.ans.length===S.it.t.length)check()});
       tray.appendChild(b);
     });
     line.style.fontSize='';var hero=line.closest('.hero'),fs=parseFloat(getComputedStyle(line).fontSize);
     while(line.offsetHeight>hero.clientHeight-10&&fs>15){fs-=1;line.style.fontSize=fs+'px'}
   }
   function check(){
-    S.lock=true;var bad=-1,me=run,k;
-    for(k=0;k<S.target.length;k++)if(S.ans[k].t!==S.target[k]){bad=k;break}
+    S.lock=true;var bad=-1,me=run,k,t=S.it.t;
+    for(k=0;k<t.length;k++)if(S.ans[k].t!==t[k]){bad=k;break}
     if(bad<0){
-      line.classList.add('ok');sHit(S.si);buzz(12);fx(o.gw,true);if(S.tries===0)S.first++;
-      Array.prototype.forEach.call(tray.children,function(b,i){if(S.bank[i].x){b.disabled=false;b.classList.add('out');b.style.pointerEvents='none'}});
-      var ko=S.P.ko&&S.P.ko[S.si];
-      if(ko){                                           /* 뜻을 보여 주고 '다음'을 기다린다. 그동안은 몇 번이든 다시 들을 수 있다 */
-        S.phase='read';againB.disabled=false;againB.classList.remove('nudge');hintPaint();
-        setTimeout(function(){if(me!==run||!S||S.phase!=='read')return;tray.hidden=true;aft.hidden=false;A('ko').textContent=ko;A('next').textContent=S.si===S.N-1?'결과 보기':'다음';sayClip(S.si)},T().fast?20:420);
-        return;
-      }
-      againB.disabled=true;
-      var go=function(){if(me!==run||!S)return;S.si++;if(S.si<S.N)build();else end()};
-      if(audio()&&buf()&&!T().fast)sayClip(S.si).then(function(){setTimeout(go,350)});   /* 맞힌 문장을 끝까지 읽어 준 뒤에 넘어간다 */
-      else{sayClip(S.si);setTimeout(go,T().fast?60:1500)}                              /* 소리가 안 나는 경우(꺼 둠)는 전과 같이 1.5초 */
+      line.classList.add('ok');sHit(S.i);buzz(12);fx(o.gw,true);var one=S.tries===0;if(one)S.first++;S.rows.push({ok:one,w:S.it.w});
+      S.phase='read';againB.classList.remove('nudge');o.tab(1);
+      setTimeout(function(){if(me!==run||!S||S.phase!=='read')return;tray.hidden=true;aft.hidden=false;A('ko').textContent=S.it.w.exko;A('next').textContent=S.i===S.N-1?'결과 보기':'다음';say()},T().fast?20:420);
       return;
     }
-    S.tries++;S.wrong++;stats();sMiss();buzz([40,30,40]);fx(o.gw,false);if(S.left>0&&S.lv>0)punch(againB,'nudge');
+    S.tries++;S.wrong++;stats();sMiss();buzz([40,30,40]);fx(o.gw,false);if(hear())punch(againB,'nudge');
     Array.prototype.forEach.call(line.children,function(b,j){if(j>=bad)b.classList.add('no')});
     setTimeout(function(){if(me!==run||!S)return;S.ans=S.ans.slice(0,bad);S.lock=false;draw()},T().fast?40:750);
   }
+  function next(){if(!S||S.phase!=='read')return;hushSpeech();S.i++;if(S.i<S.N)show();else end()}
   function end(){
-    var first=S.first,n=S.N;
+    var first=S.first,n=S.N;run++;
     put(S.k,function(x){return {s:Math.max(+x.s||0,first),n:n,c:(+x.c||0)+1}});played();
-    S.phase='end';o.view('res');o.tab(2);o.slots('문장',n+'개','틀린 시도',S.wrong);A('big').textContent=first+' / '+n;punch(A('big'),'hit');
-    againB.hidden=false;againB.disabled=false;hintPaint();
+    S.phase='end';o.view('res');o.tab(-1);againB.hidden=true;o.slots('문장',n+'개','틀린 시도',S.wrong);A('big').textContent=first+' / '+n;punch(A('big'),'hit');
     var f=A('full');f.textContent='';f.scrollTop=0;
-    S.P.s.forEach(function(s,i){f.appendChild(el('p',null,s.join(' ')));if(S.P.ko&&S.P.ko[i])f.appendChild(el('p','ko',S.P.ko[i]))});
-    var nl=nextLine(o.set.week);A('nextset').hidden=!nl;A('nextset').textContent=nl;
+    S.rows.forEach(function(r){f.appendChild(el('p',null,r.w.ex));f.appendChild(el('p','ko',r.w.exko))});
+    var nl=nextLine(WK);A('nextset').hidden=!nl;A('nextset').textContent=nl;
     sEnd();Music.scene('calm',.7);
   }
-  function next(){if(!S||S.phase!=='read')return;hush();S.si++;if(S.si<S.N)build();else end()}
-  function hearOne(){
-    if(!S)return;
-    if(S.phase==='build'){if(S.left<=0||S.lock)return;S.left--;S.hints++;againB.classList.remove('nudge');hintPaint();if(S.left<=0)againB.disabled=true;sayClip(S.si)}
-    else if(S.phase==='read')sayClip(S.si);
-    else if(S.phase==='end'&&!S.playing){var me=run,i=0;S.playing=true;Music.scene(null);(function nx(){if(me!==run||!S)return;if(i>=S.N){S.playing=false;Music.scene('calm',.7);return}sayClip(i++).then(function(){return wait(280)}).then(nx)})()}
-  }
-  A('go').addEventListener('click',start);A('again').addEventListener('click',start);playB.addEventListener('click',listen);A('build').addEventListener('click',build);againB.addEventListener('click',hearOne);A('next').addEventListener('click',next);
-  o._state=function(){return S};o._ready=ready;
+  A('go').addEventListener('click',start);A('again').addEventListener('click',start);A('next').addEventListener('click',next);
+  againB.addEventListener('click',function(){if(!S||(S.phase!=='build'&&S.phase!=='read'))return;againB.classList.remove('nudge');say()});
+  o.sound=function(){if(S&&S.phase==='build'){againB.disabled=!hear();if(!S.ans.length)draw()}};      /* 소리 버튼을 켜고 끌 때 */
+  o._state=function(){return S};o._items=items;
   return o;
 })();
 
@@ -1866,57 +1848,63 @@ var Switch=(function(){
 })();
 
 /* ───── Stress Tap: 듣고, 가장 세게 읽는 음절 누르기 ─────
-   세트의 st[레벨] = [[단어, [음절…], 강세 자리(0부터), 뜻], …] · stAudio = 음성 파일 · stAt = {단어: [시작 초, 길이 초]} */
+   지난주 내 단어 가운데 강세 자료가 있는 것 (words.json의 st). 8개가 안 되면 그 전에 받은 단어로 채운다. 소리는 기기에 들어 있는 영어 목소리 */
 var Stress=(function(){
-  var o=shell('gST','st'),A=o.A,top=A('top'),stage=A('stage'),aft=A('after'),S=null,N=10;
-  var clips=Clips(function(){return o.set&&o.set.stAudio?'sets/'+o.set.stAudio:''});
-  function items(){var e=o.set&&o.set.st;return e&&Array.isArray(e[LVK[o.lv]])?e[LVK[o.lv]]:[]}
-  function key(){return 'st:'+o.set.week+':'+LVK[o.lv]}
-  function say(){var it=S&&S.it;if(it)clips.play(o.set.stAt&&o.set.stAt[it[0]])}
+  var o=shell('gST','st'),A=o.A,top=A('top'),stage=A('stage'),aft=A('after'),S=null,N=10,MIN=8;
+  A('lv').hidden=true;
+  function items(){
+    var st=WX?WX.st:{},seen={},out=[],add=function(w){var e=st[w.w];if(e&&!seen[w.w]){seen[w.w]=1;out.push({w:w,s:e[0],k:e[1],ko:String(w.ko||'')})}};
+    MINE.forEach(add);
+    if(out.length<MIN)OPENW.filter(function(w){return !NEWW[w.w]}).sort(function(a,b){return (b.wk||'')<(a.wk||'')?-1:(b.wk||'')>(a.wk||'')?1:0}).forEach(function(w){if(out.length<MIN)add(w)});
+    return out;
+  }
+  function key(){return 'st:'+WK}
+  function hear(){return canHear()||!!T().hear}
+  function say(){if(S&&S.it)speak(S.it.w.w)}
   o.intro=function(){
-    clips.hush();S=null;o.view('intro');o.tab(-1);Music.scene('calm',.8);clips.load();var n=Math.min(items().length,N),b=best(key());
-    A('sub').textContent=n?(o.set.label?o.set.label+', ':'')+'단어 '+n+'개':'이 세트에는 아직 없습니다';
+    hushSpeech();S=null;o.view('intro');o.tab(-1);Music.scene('calm',.8);var n=Math.min(items().length,N),b=best(key());
+    A('sub').textContent=wsub(n,'단어').replace(/단어로 단어/,'단어');
     o.slots('단어',n+'개',b?'최고':'',b?b.s+' / '+b.n:'');A('go').disabled=!n;
   };
-  o.stop=function(){clips.hush();S=null};
-  function start(){var its=shuffle(items().slice()).slice(0,N);if(!its.length)return;ctx();clips.load();Music.scene(null);S={k:key(),items:its,i:0,right:0,streak:0,rows:[],it:null,done:false};o.view('play');show()}
-  function word(it,mark){var d=el('div','bigw syl');it[1].forEach(function(s,i){if(i)d.appendChild(el('i',null,'·'));d.appendChild(el(mark&&i===it[2]?'b':'span',null,s))});return d}
+  o.stop=function(){hushSpeech();S=null};
+  function start(){var its=deal('st',items(),N);if(!its.length)return;ctx();Music.scene(null);S={k:key(),items:its,i:0,right:0,streak:0,rows:[],it:null,done:false};o.view('play');show(true)}
+  function word(it,mark){var d=el('div','bigw syl');it.s.forEach(function(s,i){if(i)d.appendChild(el('i',null,'·'));d.appendChild(el(mark&&i===it.k?'b':'span',null,s))});return d}
   function hero(mark){
     var it=S.it;top.textContent='';top.appendChild(word(it,mark));
-    var b=mkBtn('spk','',say);b.innerHTML=SPK;b.appendChild(document.createTextNode('다시 듣기'));top.appendChild(b);
-    top.appendChild(el('div','sub',mark?it[3]:!SND?'소리가 꺼져 있습니다. 위의 소리 버튼을 켜 주세요':'가장 세게 읽는 곳을 누르세요'));fitBig(top.firstChild);
+    if(hear()){var b=mkBtn('spk','',say);b.innerHTML=SPK;b.appendChild(document.createTextNode('다시 듣기'));top.appendChild(b)}
+    top.appendChild(el('div','sub',mark?it.ko:!SND?'소리가 꺼져 있습니다. 위의 소리 버튼을 켜 주세요':'가장 세게 읽는 곳을 누르세요'));fitBig(top.firstChild);
   }
-  function show(){
+  function show(now){
     var it=S.items[S.i],me=S,i=S.i;S.it=it;S.done=false;o.tab(0);o.slots('단어',(S.i+1)+' / '+S.items.length,'연속',S.streak);hero(false);aft.hidden=true;
-    var box=el('div','stp');it[1].forEach(function(s,k){var b=mkBtn('','',function(){tap(k)});b.appendChild(el('span','n',String(k+1)));b.appendChild(el('span','s',s));box.appendChild(b)});
+    var box=el('div','stp');it.s.forEach(function(s,k){var b=mkBtn('','',function(){tap(k)});b.appendChild(el('span','n',String(k+1)));b.appendChild(el('span','s',s));box.appendChild(b)});
     stage.textContent='';stage.appendChild(box);stage.scrollTop=0;
-    setTimeout(function(){if(S===me&&S.i===i&&!S.done)say()},T().fast?10:350);
+    if(now)say();else setTimeout(function(){if(S===me&&S.i===i&&!S.done)say()},T().fast?10:300);
   }
   function tap(k){
-    if(!S||S.done)return;var it=S.it,ok=k===it[2];S.done=true;
+    if(!S||S.done)return;var it=S.it,ok=k===it.k;S.done=true;
     if(ok){S.right++;S.streak++;sHit(Math.min(S.streak,10));buzz(12);fx(o.gw,true)}else{S.streak=0;sMiss();buzz([40,30,40]);fx(o.gw,false)}
     S.rows.push({ok:ok,it:it});o.tab(1);o.slots('단어',(S.i+1)+' / '+S.items.length,'연속',S.streak);hero(true);
-    Array.prototype.forEach.call(stage.querySelectorAll('.stp button'),function(b,j){b.disabled=true;if(j===it[2])b.classList.add('ok');else if(j===k)b.classList.add('no')});
-    var me=S,i=S.i,wait=ok?550:1300,go=function(){if(S!==me||S.i!==i)return;S.i++;if(S.i>=S.items.length)end();else show()};
-    setTimeout(function(){
-      if(S!==me||S.i!==i)return;
-      if(audio()&&clips.ready()&&!T().fast)clips.play(o.set.stAt&&o.set.stAt[it[0]]).then(function(){setTimeout(go,wait)});else setTimeout(go,T().fast?40:wait+700);
-    },T().fast?10:400);
+    Array.prototype.forEach.call(stage.querySelectorAll('.stp button'),function(b,j){b.disabled=true;if(j===it.k)b.classList.add('ok');else if(j===k)b.classList.add('no')});
+    var me=S,i=S.i,go=function(){if(S!==me||S.i!==i)return;S.i++;if(S.i>=S.items.length)end();else show()};
+    setTimeout(function(){if(S===me&&S.i===i)say()},T().fast?10:350);
+    setTimeout(go,T().fast?50:ok?1700:2600);
   }
   function end(){
     var right=S.right,n=S.items.length;
     put(S.k,function(x){return {s:Math.max(+x.s||0,right),n:n,c:(+x.c||0)+1}});played();
     o.view('res');o.tab(-1);o.slots('단어',n+'개','맞힘',right);A('big').textContent=right+' / '+n;punch(A('big'),'hit');Music.scene('calm',.8);
-    var nl=nextLine(o.set.week);A('nextset').hidden=!nl;A('nextset').textContent=nl;
+    var nl=nextLine(WK);A('nextset').hidden=!nl;A('nextset').textContent=nl;
     var list=A('list');list.textContent='';list.scrollTop=0;list.appendChild(el('h3',null,'세게 읽는 곳'));
-    S.rows.forEach(function(r){var h=el('b','syl');r.it[1].forEach(function(s,i){if(i)h.appendChild(document.createTextNode('·'));h.appendChild(el(i===r.it[2]?'u':'span',null,s))});list.appendChild(erRow(r.ok,h,[r.it[3]]))});
+    S.rows.forEach(function(r){var h=el('b','syl');r.it.s.forEach(function(s,i){if(i)h.appendChild(document.createTextNode('·'));h.appendChild(el(i===r.it.k?'u':'span',null,s))});list.appendChild(erRow(r.ok,h,[r.it.ko]))});
     sEnd();S.phase=9;
   }
   A('go').addEventListener('click',start);A('again').addEventListener('click',start);
-  o._state=function(){return S};
-  G2BY.stress.mod=o;G2BY.stress.load=setFor;
+  o.sound=function(){if(S&&S.it&&S.phase!==9)hero(S.done)};
+  o._state=function(){return S};o._items=items;
+  G2BY.stress.mod=o;G2BY.stress.load=strSet;
   return o;
 })();
+
 /* ───── Office Quest: 상사의 말에 세 가지 중 하나로 답하고, 말투에 따라 신뢰와 결말이 달라진다 ─────
    세트의 oq = {sit: 상황, who·role: 상대, t: [상대의 말…], ch: [[ ['a'|'b'|'c', 내 말, 신뢰 변화, 풀이] × 3 ] …] (a가 알맞은 말),
                r: [[a·b·c를 골랐을 때 상대의 반응] …], end: [결말 대사 3], endKo: [결말 설명 3], tone: {a,b,c: 말투 이름}}
@@ -2125,7 +2113,7 @@ function fitBig(e){if(!e)return;e.style.fontSize='';var hero=e.closest('.hero'),
 function fitCell(b){var s=b.firstChild;if(!s)return;s.style.fontSize='';var ln=parseFloat(getComputedStyle(s).lineHeight)||30,fs=parseFloat(getComputedStyle(s).fontSize),n=0;while(s.offsetHeight>ln*2.2&&fs>12&&n++<12){fs-=1;s.style.fontSize=fs+'px'}}
 window.__g2=G2BY;window.__g2x={pitchTrack:pitchTrack,contour:contour,endDir:endDir,similar:similar,mic:function(){return !!Mic.stream}};
 
-var pTrack=SID?getJSON('../words/tracks/'+SID+'.json?t='+Date.now()).then(function(t){TRACK=t;buildPool();TRACK_STATE='ok'}).catch(function(e){TRACK_STATE=e&&e.status===404?'none':'err'})
+var pTrack=SID?getJSON('../words/tracks/'+SID+'.json?t='+Date.now()).then(function(t){TRACK=t;buildPool();TRACK_STATE='ok';loadWX().catch(function(){})}).catch(function(e){TRACK_STATE=e&&e.status===404?'none':'err'})
   :Promise.resolve().then(function(){TRACK_STATE='none'});
 var pIdx=getJSON('sets/index.json?t='+Date.now()).then(function(j){
   var all=(j&&Array.isArray(j.weeks)?j.weeks:[]).filter(function(x){return x&&/^\d{4}-W\d\d$/.test(x.w)});all.forEach(function(x){ALLW[x.w]=1});
