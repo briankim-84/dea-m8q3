@@ -349,9 +349,9 @@ background:linear-gradient(90deg,transparent 43px,#EDBBBB 43px 44px,transparent 
 
 /* 이번 주 화면의 틀 (지난 주는 공책 그대로) */
 #m-alt{display:none}
-.gw[data-view=alt] .hero,.gw[data-view=alt] .book,.gw[data-view=alt] .stat{display:none}
-.gw[data-view=alt] .bar .ttl{opacity:0}
-.gw[data-view=alt] #m-alt{display:flex;flex-direction:column;flex:1;min-height:0;padding:0 16px calc(16px + env(safe-area-inset-bottom))}
+.gw[data-view=alt] .hero,.gw[data-view=alt] .book,.gw[data-view=alt] .stat,.gw[data-view=altp] .hero,.gw[data-view=altp] .book,.gw[data-view=altp] .stat{display:none}
+.gw[data-view=alt] .bar .ttl,.gw[data-view=altp] .bar .ttl{opacity:0}
+.gw[data-view=alt] #m-alt,.gw[data-view=altp] #m-alt{display:flex;flex-direction:column;flex:1;min-height:0;padding:0 16px calc(16px + env(safe-area-inset-bottom))}
 .ah{display:flex;align-items:flex-end;justify-content:space-between;flex:none;padding:0 6px;margin:-4px 0 clamp(12px,2.2dvh,22px)}
 .ah h2{margin:0;font:italic 430 clamp(38px,11.5vw,48px)/1 var(--serif);font-variation-settings:'opsz' 144,'SOFT' 50;letter-spacing:-.015em;color:var(--ink)}
 .asub{margin:9px 0 0 2px;font:500 13px/1 var(--sans);color:var(--mute)}
@@ -373,6 +373,11 @@ background:linear-gradient(90deg,transparent 43px,#EDBBBB 43px 44px,transparent 
 .bfp svg{width:20px;height:20px;margin-left:2px;fill:currentColor}
 .bg{flex:1 1 auto;min-height:0;max-height:calc((100vw - 52px)*1.36);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 auto}
 @media (min-width:431px){.bg{max-height:514px}}
+/* 지난 주: 카드 두 줄. 카드 크기는 이번 주 화면과 같게 */
+.bg.r2{grid-template-rows:repeat(2,minmax(0,1fr));max-height:calc(((100vw - 52px)*2.72 - 10px)/3)}
+.bg.r2{margin-bottom:0}
+.bg.r2+.afoot{margin:16px 0 auto}
+@media (min-width:431px){.bg.r2{max-height:339px}}
 .bt{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-width:0;min-height:0;padding:0 11px 12px;border-radius:17px;text-decoration:none;color:var(--ink);
   background:linear-gradient(165deg,rgba(255,255,255,.09),rgba(255,255,255,.018) 58%),#1C3154;box-shadow:inset 0 0 0 1px rgba(244,238,223,.12),inset 0 1px 0 rgba(255,255,255,.11),0 12px 22px -14px rgba(3,8,18,.7);transition:transform .12s}
 .bt:active,.bf:active{transform:scale(.97)}
@@ -716,21 +721,50 @@ function gPips(g){var d=el('span','gp');if(g.lv)g.lv.forEach(function(on){d.appe
 var LOCKS='<svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="10.5" width="13" height="9.5" rx="2.2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>';
 var MGO=true;
 function isAlt(){return true}
-function pastBtn(){var b=mkBtn('pastb','지난 주',function(){setTab(true)});return b}
-function altHead(alt){
-  var h=el('div','ah'),tw=el('div');tw.appendChild(el('h2',null,'Games'));
-  var sub=el('p','asub','이번 주에 한 날 ');sub.appendChild(el('b',null,String(daysNow())));sub.appendChild(document.createTextNode('일'));tw.appendChild(sub);h.appendChild(tw);h.appendChild(pastBtn());alt.appendChild(h);
+function altHead(alt,past){
+  var h=el('div','ah'),tw=el('div');tw.appendChild(el('h2',null,past?'Last Week':'Games'));
+  var sub;if(past)sub=el('p','asub',past.label+' 세트');else{sub=el('p','asub','이번 주에 한 날 ');sub.appendChild(el('b',null,String(daysNow())));sub.appendChild(document.createTextNode('일'))}
+  tw.appendChild(sub);h.appendChild(tw);
+  if(past)h.appendChild(mkBtn('pastb','이번 주',function(){setTab(false)}));          /* 지난 주 세트가 있을 때만 '지난 주' 버튼이 생긴다 */
+  else if(PAST.length)h.appendChild(mkBtn('pastb','지난 주',function(){setTab(true)}));
+  alt.appendChild(h);
 }
-function altFoot(alt){var t=NOTE||nextLine();if(t)alt.appendChild(el('p','afoot'+(NOTE?' note':''),t))}
+function altFoot(alt,txt){var t=txt||NOTE||nextLine();if(t)alt.appendChild(el('p','afoot'+(!txt&&NOTE?' note':''),t))}
 function nextUp(list){var open=list.filter(function(g){return !g.off});return open.filter(function(g){return !g.k})[0]||open.filter(function(g){return !g.full})[0]||open[0]||list[0]}
 function daysNow(){var wk=rec()['wk:'+WK];return wk&&Array.isArray(wk.d)?wk.d.length:0}
 
-function menuRender(box,rows){
+function menuRender(box,rows,past){
   var list=rows.map(gInfo),alt=document.getElementById('m-alt');
   list.sort(function(a,b){return a.c-b.c});
   box.className='pg';box.textContent='';alt.textContent='';alt.className='alt bento';
-  var go=MGO&&TRACK_STATE!=='load'&&IDX_STATE!=='load';if(go){MGO=false;alt.classList.add('go')}
-  renderBento(alt,list);
+  var go=(MGO||MFLIP)&&TRACK_STATE!=='load'&&IDX_STATE!=='load';if(go){MGO=false;MFLIP=false;alt.classList.add('go')}
+  if(past&&PAST[0])renderPast(alt,PAST[0]);else renderBento(alt,list);
+}
+/* 지난 주: 바로 앞 세트 하나. 세트로 하는 게임만 있다 (Word Rush·Match Up·Instant Switch는 그 주 단어·퀴즈로 하는 게임이라 지난 판이 없다) */
+var MFLIP=false,PSET=null,PGAMES=[['groups','fg','fg',0],['errors','eh','err',1],['rebuild','lr','rb',1],['tone','tl','tl',1],['quest','oq','oq',1],['stress','st','st',2],['pitch','pm','pm',2]];
+var PNAME={errors:['Error Hunt','틀린 곳을 찾아서 고치기'],rebuild:['Listen & Rebuild','듣고 기억으로 다시 맞추기']};
+function pastList(x){
+  var r=rec(),set=PSET&&PSET.week===x.w?PSET:null,out=[];
+  PGAMES.forEach(function(p){
+    if(set&&!set[p[2]])return;                                   /* 그 세트에 없는 게임은 안 보인다 */
+    var d=G2BY[p[0]],nm=d?[d.n,d.d]:PNAME[p[0]],g={id:p[0],c:p[3],name:nm[0],desc:nm[1],href:'#'+p[0]+'-'+x.w,off:false,lv:null,score:''};
+    if(d&&d.nolv){var b=best(p[1]+':'+x.w);g.score=b?b.s+' / '+b.n:''}
+    else g.lv=LVK.map(function(k){var v=r[p[1]+':'+x.w+':'+k];return !!(v&&v.n)});
+    g.n=g.lv?3:1;g.k=g.lv?g.lv.filter(Boolean).length:(g.score?1:0);g.full=g.k===g.n;
+    g.say=g.name+', '+(g.lv?(g.k?'레벨 '+g.k+'개 끝냄':'아직 안 함'):(g.score||'아직 안 함'));out.push(g);
+  });
+  return out;
+}
+function renderPast(alt,x){
+  var list=pastList(x),top=nextUp(list),nth=0;altHead(alt,x);
+  if(top){
+    var f=gLink(top,'bf');f.innerHTML='<span class="bfe">'+emb(top.id)+'</span>';
+    var t=el('span','bft');t.appendChild(el('i',null,top.full?'다시 하기':top.k?'이어서 하기':'아직 안 한 게임'));t.appendChild(el('b',null,top.name));t.appendChild(el('small',null,top.desc));f.appendChild(t);
+    var go=el('span','bfp');go.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5v11l9-5.5-9-5.5Z"/></svg>';f.appendChild(go);alt.appendChild(f);
+  }
+  var grid=el('div','bg'+(list.length<=7?' r2':''));
+  list.forEach(function(g){if(g===top)return;var a=gLink(g,'bt');a.style.setProperty('--i',String(nth++));a.innerHTML='<span class="bte">'+emb(g.id)+'</span>';a.appendChild(gPips(g));a.appendChild(el('b',null,g.name));a.appendChild(el('small',null,MCATN[g.c]));grid.appendChild(a)});
+  alt.appendChild(grid);altFoot(alt,'Word Rush, Match Up, Instant Switch는 이번 주에만 있습니다');
 }
 
 function renderBento(alt,list){
@@ -1029,7 +1063,8 @@ window.addEventListener('hashchange',route);
 /* ───── Games 화면 ───── */
 function setTab(past,c){
   if(!past&&c!=null)MTAB=c;
-  mw.dataset.view=past?'past':isAlt()&&!window.__alltabs?'alt':'menu';
+  if(!window.__alltabs){MFLIP=(mw.dataset.view==='altp')!==!!past;mw.dataset.view=past&&PAST.length?'altp':'alt';renderMenu();return}      /* 카드 보드: 이번 주 ↔ 지난 주 */
+  mw.dataset.view=past?'past':'menu';
   Array.prototype.forEach.call(document.querySelectorAll('#gM .tabs button'),function(b){var on=past?b.id==='t-past':b.id!=='t-past'&&+b.getAttribute('data-c')===MTAB;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on))});
   $('#m-now').hidden=past;$('#m-past').hidden=!past;if(past){$('#m-past').scrollTop=0;menuMore()}else{renderMenu();$('#m-now').scrollTop=0;menuMore()}
 }
@@ -1078,7 +1113,7 @@ function renderMenu(){
   });
   /* 첫 화면 디자인에 맞춰 그린다 */
   var rows=Array.prototype.slice.call(box.children);rows.forEach(function(a,i){a._c=MCATS[i];a._id=MIDS[i]});
-  if(!window.__alltabs){if(mw.dataset.view!=='past')mw.dataset.view=isAlt()?'alt':'menu';menuRender(box,rows)}
+  if(!window.__alltabs){var pv=mw.dataset.view==='altp'&&PAST.length>0;mw.dataset.view=pv?'altp':'alt';menuRender(box,rows,pv)}
   requestAnimationFrame(menuMore);
   /* 지난 주 */
   var pb=$('#m-past');pb.textContent='';
@@ -2096,7 +2131,7 @@ var pIdx=getJSON('sets/index.json?t='+Date.now()).then(function(j){
   var all=(j&&Array.isArray(j.weeks)?j.weeks:[]).filter(function(x){return x&&/^\d{4}-W\d\d$/.test(x.w)});all.forEach(function(x){ALLW[x.w]=1});
   var ws=all.filter(function(x){return x.w<=WK}).sort(function(a,b){return a.w<b.w?-1:a.w>b.w?1:0});
   ws.forEach(function(x){WEEKS[x.w]=x;if(!x.label)x.label=x.w});
-  CUR=ws.length?ws[ws.length-1]:null;PAST=ws.slice(0,-1).reverse();IDX_STATE='ok';
+  CUR=ws.length?ws[ws.length-1]:null;PAST=ws.slice(0,-1).reverse();IDX_STATE='ok';if(PAST[0])loadSet(PAST[0].w).then(function(s){PSET=s;if(!OPEN&&mw.dataset.view==='altp')renderMenu()},function(){});
 }).catch(function(){IDX_STATE='err'});
 Promise.all([pTrack,pIdx]).then(function(){if(parseHash())route();else renderMenu()});
 /* 다른 기기에서 한 기록이 서버에서 내려오면 화면만 다시 그린다 (새로 고침 없이) */
