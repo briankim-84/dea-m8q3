@@ -440,18 +440,53 @@ var SND=pref('snd')!=='0',ac=null,out=null,wet=null,muters=[];
 function ctx(){
   try{
     if(!ac){
-      var C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ac=new C();
-      try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+      var C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ac=new C();if(!SND){try{ac.suspend()}catch(e){}}
+      try{ac.onstatechange=function(){if(ac.state!=='running')soundPath(false)}}catch(e){}
       out=ac.createGain();out.gain.value=.9;out.connect(ac.destination);
       var len=Math.floor(ac.sampleRate*1.1),ir=ac.createBuffer(2,len,ac.sampleRate);
       for(var c=0;c<2;c++){var d=ir.getChannelData(c);for(var i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.6)}
       var cv=ac.createConvolver();cv.buffer=ir;wet=ac.createGain();wet.gain.value=.15;wet.connect(cv);cv.connect(ac.destination);
     }
-    if(ac.state==='suspended')ac.resume();
+    if(mayRun()&&ac.state!=='running'&&ac.state!=='closed'){var p=ac.resume();if(p&&p.catch)p.catch(function(){})}
   }catch(e){return null}
   return ac;
 }
 function audio(){return SND?ctx():null}
+/* ───── 아이폰·아이패드 소리 통로 ─────
+   무음 모드인 아이폰에서는 Web Audio 소리가 통째로 안 들린다(영상·음악 소리만 들린다). 그래서
+   ① iOS 17부터: 이 화면의 소리를 '재생'으로 알린다 (navigator.audioSession)
+   ② 그 이전, 앱 안 브라우저: 화면을 누르는 순간 소리 없는 <audio>를 틀어 두어 같은 통로로 보낸다
+   다른 앱에 갔다 와서 끊긴 소리는 화면을 누르는 순간 다시 켠다. 화면을 떠나거나 소리를 끄면 통로를 닫는다
+   (잠금 화면에 재생 표시가 남지 않게, 듣던 음악을 건드리지 않게).
+   ②의 방식과 소리 없는 음원은 unmute.js에서 가져왔다: https://github.com/swevans/unmute
+   MIT License. Copyright (c) 2020 Spencer Evans
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+   The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
+var IOSDEV=(function(){try{var u=navigator.userAgent.toLowerCase();return (u.indexOf('iphone')>=0&&u.indexOf('like iphone')<0)||(u.indexOf('ipad')>=0&&u.indexOf('like ipad')<0)||(u.indexOf('ipod')>=0&&u.indexOf('like ipod')<0)||(u.indexOf('mac os x')>=0&&navigator.maxTouchPoints>0)}catch(e){return false}})();
+function rep(n,s){var e='';while(n-->0)e+=s;return e}
+var SILENCE='data:audio/mpeg;base64,//uQx'+rep(23,'A')+'WGluZwAAAA8AAAACAAACcQCA'+rep(16,'gICA')+rep(66,'/')+'8AAABhTEFNRTMuMTAwA8MAAAAAAAAAABQgJAUHQQAB9AAAAnGMHkkI'+rep(320,'A')+'//sQxAADgnABGiAAQBCqgCRMAAgEAH'+rep(15,'/')+'7+n/9FTuQsQH//////2NG0jWUGlio5gLQTOtIoeR2WX////X4s9Atb/JRVCbBUpeRUq'+rep(18,'/')+'9RUi0f2jn/+xDECgPCjAEQAABN4AAANIAAAAQVTEFNRTMuMTAw'+rep(97,'V')+'Q==';
+var CH=null,SESS='',FRONT=true;
+function isIOS(){return IOSDEV||!!T().ios}
+function seeFront(){try{FRONT=!document.hidden&&(!isIOS()||document.hasFocus())}catch(e){FRONT=true}}   /* 화면을 떠나고 돌아올 때만 다시 본다 */
+function mayRun(){return SND&&(!isIOS()||FRONT)}        /* 아이폰은 화면이 앞에 있을 때만. 다른 기기는 전과 같다 */
+function chStop(){var c=CH;CH=null;if(c){try{c.pause()}catch(e){}try{c.src='about:blank';c.load()}catch(e){}}}
+function chStart(){                                     /* 누른 순간에만 부른다 */
+  if(!isIOS())return;
+  if(!CH){var c=document.createElement('audio');c.setAttribute('x-webkit-airplay','deny');c.controls=false;c.disableRemotePlayback=true;c.preload='auto';c.loop=true;c.src=SILENCE;try{c.load()}catch(e){}CH=c}
+  if(CH.paused){var me=CH,p=null;try{p=me.play()}catch(e){}if(p&&p.then)p.then(function(){},function(){if(CH===me)chStop()})}
+}
+function soundPath(tap){
+  if(tap)FRONT=true;                                    /* 눌렀다는 것은 화면이 앞에 있다는 뜻 */
+  var want=SND?'playback':'auto';if(want!==SESS){SESS=want;try{if(navigator.audioSession)navigator.audioSession.type=want}catch(e){}}
+  if(mayRun()){if(tap)chStart();if(tap||ac)ctx()}
+  else{chStop();if(SND)rest();else setTimeout(rest,260)}   /* 소리를 끈 경우에는 줄어드는 소리가 끝난 뒤에 멈춘다 */
+}
+function rest(){if(!mayRun()&&ac&&ac.state==='running'){try{var p=ac.suspend();if(p&&p.catch)p.catch(function(){})}catch(e){}}}
+['click','contextmenu','auxclick','dblclick','mousedown','mouseup','touchend','keydown','keyup'].forEach(function(n){window.addEventListener(n,function(){soundPath(true)},{capture:true,passive:true})});
+document.addEventListener('visibilitychange',function(){seeFront();soundPath(false)},true);
+['focus','blur'].forEach(function(n){window.addEventListener(n,function(e){if(!e||e.target===window){seeFront();soundPath(false)}},true)});
+window.addEventListener('pageshow',function(){seeFront();soundPath(false)});
 function bell(f,vol,when,dur){
   var a=audio();if(!a)return;var t=a.currentTime+(when||0);
   [[1,1],[2.76,.3],[5.4,.1]].forEach(function(p){
@@ -482,8 +517,9 @@ function paintSnd(){
     b.setAttribute('aria-label',SND?'소리 끄기':'소리 켜기');b.querySelector('.on').style.display=SND?'':'none';b.querySelector('.off').style.display=SND?'none':'';
   });
 }
+soundPath(false);
 Array.prototype.forEach.call(document.querySelectorAll('[data-snd]'),function(b){
-  b.addEventListener('click',function(){SND=!SND;pref('snd',SND?'1':'0');paintSnd();if(SND)sOk(0);else{hushSpeech();muters.forEach(function(f){f()})}});
+  b.addEventListener('click',function(){SND=!SND;pref('snd',SND?'1':'0');paintSnd();soundPath(true);if(SND)sOk(0);else{hushSpeech();muters.forEach(function(f){f()})}});
 });
 
 /* ───── 단어 읽어 주기: 기기에 들어 있는 영어 목소리 (My Words와 같은 방식) ───── */
@@ -1053,7 +1089,7 @@ Promise.all([pTrack,pIdx]).then(function(){if(parseHash())route();else renderMen
 /* 다른 기기에서 한 기록이 서버에서 내려오면 화면만 다시 그린다 (새로 고침 없이) */
 try{if(window.DEWBSync&&DEWBSync.ready)DEWBSync.ready.then(function(){if(!OPEN)renderMenu()})}catch(e){}
 window.addEventListener('pageshow',function(e){if(e.persisted&&!OPEN)renderMenu()});
-window.__play={rec:rec,key:KEY,wk:WK,sid:SID,rush:Rush,err:Err,reb:Reb,state:function(){return {track:TRACK_STATE,idx:IDX_STATE,cur:CUR,past:PAST,words:WORDS.length,pool:POOL_THIS,open:OPEN===Rush?'rush':OPEN===Err?'errors':OPEN===Reb?'rebuild':''}}};
+window.__play={snd:function(){return {on:SND,st:ac?ac.state:'',ch:!!CH,ios:isIOS(),sess:SESS,front:FRONT}},rec:rec,key:KEY,wk:WK,sid:SID,rush:Rush,err:Err,reb:Reb,state:function(){return {track:TRACK_STATE,idx:IDX_STATE,cur:CUR,past:PAST,words:WORDS.length,pool:POOL_THIS,open:OPEN===Rush?'rush':OPEN===Err?'errors':OPEN===Reb?'rebuild':''}}};
 })();
 </script>
 </body>
