@@ -50,7 +50,7 @@
 const USER="briankim-84", REPO="dea-m8q3", FOLDER="wan-h6k2";
 
 function labelOf(n){
-  let s=n.replace(/\.pdf$/i,"")
+  let s=n.replace(/(_Notes\.html|\.pdf)$/i,"")
          .replace(/^[A-Za-z]+_/, "")
          .replace(/_v[fF]?\d*$/,"")
          .replace(/_for[_ ]*[A-Za-z]+/gi,"")
@@ -58,6 +58,7 @@ function labelOf(n){
          .replace(/_/g," ").replace(/\s+/g," ").trim();
   return s || n;
 }
+function isNote(f,all){ return /_Notes\.html$/i.test(f) || (/\.pdf$/i.test(f) && !all.includes(f.replace(/\.pdf$/i,"_Notes.html"))); }
 function kindOf(n){ return "수업자료"; }
 function sortKey(n){
   /* 1순위: 날짜 (2026-08-17, 20260817, 2026_08_17 등) */
@@ -71,7 +72,7 @@ function sortKey(n){
 }
 function render(files){
   const items=files
-    .filter(f=>/\.pdf$/i.test(f))
+    .filter(f=>isNote(f,files))
     .sort((a,b)=>sortKey(b)-sortKey(a));
   if(!items.length){
     document.getElementById("list").innerHTML=
@@ -92,7 +93,7 @@ async function load(){
       if(r.ok){ const d=await r.json(); files=d.filter(x=>x.type==="file").map(x=>x.name); }
       else if(r.status===404){ files=[]; }        /* 폴더 없음 = 아직 자료 없음 */
       if(files!==null) try{ localStorage.setItem("dewb:seen:"+FOLDER+":notes",
-        JSON.stringify(files.filter(f=>/\.pdf$/i.test(f)).sort())); }catch(e){}
+        JSON.stringify(files.filter(f=>isNote(f,files)).sort())); }catch(e){}
     }catch(e){}
   }
   if(files===null){

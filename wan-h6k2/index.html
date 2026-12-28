@@ -163,7 +163,7 @@
     const r=await fetch("https://api.github.com/repos/briankim-84/dea-m8q3/contents/"+FOLDER,{cache:"no-store"});
     if(!r.ok) return;
     const files=(await r.json()).filter(x=>x.type==="file").map(x=>x.name);
-    const notes=files.filter(f=>/\.pdf$/i.test(f)).sort();
+    const notes=files.filter(f=>/_Notes\.html$/i.test(f)||(/\.pdf$/i.test(f)&&!files.includes(f.replace(/\.pdf$/i,"_Notes.html")))).sort();
     const el=document.querySelector('a.todo[href="notes.html"]'); if(!el) return;
     const key="dewb:seen:"+FOLDER+":notes", seen=localStorage.getItem(key);
     if(seen===null){ try{localStorage.setItem(key,JSON.stringify(notes));}catch(e){} return; }
