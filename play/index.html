@@ -626,11 +626,11 @@ var Music=(function(){
       var had=!!src;hold(t);if(had){mus.gain.linearRampToValueAtTime(0,t+.18);drop()}
       var s=a.createBufferSource(),at=t+(had?.2:.02);s.buffer=bufs[want.n];s.loop=true;s.loopStart=PRE;s.loopEnd=PRE+TR[want.n].len;s.connect(mus);s.start(at,PRE);
       src=s;cur=want.n;mus.gain.setValueAtTime(0,at);mus.gain.linearRampToValueAtTime(want.v,at+.6);
-    }else{hold(t);mus.gain.linearRampToValueAtTime(want.v,t+.4)}
+    }else{hold(t);mus.gain.linearRampToValueAtTime(want.v,t+(want.q||.4))}
     try{src.playbackRate.cancelScheduledValues(t);src.playbackRate.setValueAtTime(src.playbackRate.value,t);src.playbackRate.linearRampToValueAtTime(want.r,t+1.5)}catch(e){}
   }
   return {
-    scene:function(n,v,r){want={n:n,v:v==null?.8:v,r:r||1};apply()},
+    scene:function(n,v,r,q){want={n:n,v:v==null?.8:v,r:r||1,q:q||.4};apply()},
     start:function(){if(started)return;started=true;apply()},
     refresh:function(){if(!ac||!mus)return;if(!SND){hold(ac.currentTime);mus.gain.linearRampToValueAtTime(0,ac.currentTime+.15);drop()}else apply()},
     preload:function(n){if(started&&SND)load(n)},
@@ -871,9 +871,13 @@ var Rush=(function(){
   }
   function count(n){
     if(!G)return;
-    if(n===0){gw.classList.remove('counting');G.phase='run';Music.scene('rush',.75);draw();return}
+    if(n===0){gw.classList.remove('counting');G.phase='run';G.mv='0.75/1';Music.scene('rush',.75);draw();return}
     q.className='q';q.innerHTML='<span class="num">'+n+'</span>';sTick(.2);bell(n===1?880:660,.08,0,.3);
     after(620,function(){count(n-1)});
+  }
+  function tune(){                                        /* 듣기 문제에서는 단어 읽는 소리가 묻히지 않게 음악을 낮춘다 */
+    if(!G||G.phase!=='run'||G.paused||G.over)return;var low=G.k==='au'&&!G.lock,v=low?.1:G.hurry?.82:.75,r=G.hurry?1.07:1,key=v+'/'+r;
+    if(key!==G.mv){G.mv=key;Music.scene('rush',v,r,low?.12:.4)}
   }
   function usable(k){
     if(k==='cz'){var p=ALL.filter(function(w){return w.cz});return p.length>=4?p:null}
@@ -895,7 +899,7 @@ var Rush=(function(){
       G.deck=shuffle(pool.filter(function(w){return !inB(w)})).concat(shuffle(pool.filter(inB)));
       var n=G.deck.length;if(n>1&&G.deck[n-1]===G.cur){G.deck[n-1]=G.deck[n-2];G.deck[n-2]=G.cur}
     }
-    var cur=G.deck.pop();G.cur=cur;G.k=k;G.lock=false;G.qt=0;
+    var cur=G.deck.pop();G.cur=cur;G.k=k;G.lock=false;G.qt=0;tune();
     var ch=shuffle([cur].concat(others(cur)));G.ans=ch.indexOf(cur);
     $('#tag').hidden=BANK.indexOf(cur.w)<0;
     q.textContent='';q.className='q';
@@ -918,7 +922,7 @@ var Rush=(function(){
     else if(G.k==='au'){var h=q.querySelector('.heard');if(h){h.textContent=c.w;fitW(h)}}
   }
   function pick(b,i){
-    if(!G||G.lock||G.paused||G.over||G.phase!=='run')return;G.lock=true;G.asked++;
+    if(!G||G.lock||G.paused||G.over||G.phase!=='run')return;G.lock=true;G.asked++;tune();
     var ok=i===G.ans,all=Array.prototype.slice.call(opts.children),cur=G.cur;
     all.forEach(function(x){x.disabled=true});reveal();
     if(ok){
@@ -944,7 +948,7 @@ var Rush=(function(){
     var e=G.total-Math.max(0,G.left),k=Math.floor(e/G.total*60);
     ticksFrom(k);$('#bead').setAttribute('transform','rotate('+(e/G.total*360)+')');
     var s=Math.ceil(Math.max(0,G.left));
-    if(s!==G.sec){G.sec=s;timeEl.textContent=s;var h=s<=10;dial.classList.toggle('hurry',h);if(h&&s>0)sTick();if(h&&!G.hurry){G.hurry=true;Music.scene('rush',.82,1.07)}}
+    if(s!==G.sec){G.sec=s;timeEl.textContent=s;var h=s<=10;dial.classList.toggle('hurry',h);if(h&&s>0)sTick();if(h&&!G.hurry){G.hurry=true;tune()}}
   }
   function loop(t){
     if(!G)return;
@@ -989,7 +993,7 @@ var Rush=(function(){
     (function step(t){var p=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-p,3);tot.textContent=Math.round(score*e);ticksUpTo(Math.round(n*p));if(p<1)requestAnimationFrame(step);else{$('#rec').hidden=!isRec;punch(tot,'hit');if(isRec){punch($('#rec'),'slam');sCombo(3)}else if(score)sHit(4)}})(t0);
     G=null;
   }
-  function pause(on){if(!G||G.over)return;G.paused=on;G.last=performance.now();$('#pause').hidden=!on;if(G.phase==='run')Music.scene('rush',on?.2:(G.hurry?.82:.75),on?1:(G.hurry?1.07:1));if(on){hushSpeech();$('#resume').focus()}}
+  function pause(on){if(!G||G.over)return;G.paused=on;G.last=performance.now();$('#pause').hidden=!on;if(G.phase==='run'){if(on){G.mv='';Music.scene('rush',.2,1)}else{G.mv='';tune()}}if(on){hushSpeech();$('#resume').focus()}}
   function open(){$('#g').hidden=false;view('intro');$('#go').focus({preventScroll:true})}
   function close(){cancelAnimationFrame(raf);G=null;hushSpeech();$('#g').hidden=true}
   $('#go').addEventListener('click',start);
