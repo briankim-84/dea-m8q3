@@ -20,13 +20,15 @@
     font-weight:700;padding:10px 10px 12px;border-radius:0 0 6px 6px;writing-mode:vertical-rl;}
   .back{font-family:'Nanum Pen Script';font-size:19px;color:#B0A78E;text-decoration:none;display:inline-block;margin-bottom:6px;}
   .back:hover{color:var(--gold);}
-  h1{font-family:'Nanum Pen Script';font-size:38px;color:var(--navy);line-height:1.15;margin-bottom:4px;}
+  h1{font-family:'Nanum Pen Script';font-size:clamp(26px,8.2vw,34px);color:var(--navy);line-height:1.15;margin-bottom:4px;}
   h1 u{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px;}
   .sub{font-size:12px;color:#9B937E;margin-bottom:24px;}
   .item{display:flex;align-items:center;gap:12px;text-decoration:none;padding:11px 0 11px 4px;}
   .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);flex-shrink:0;}
   .item .t{font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.35;}
   .item .k{font-size:10.5px;color:#A39A82;background:rgba(201,164,50,.14);border-radius:4px;padding:2px 7px;margin-left:2px;white-space:nowrap;}
+  .item .k.pre{color:#fff;background:var(--gold);font-weight:700;}
+  .item .d{display:block;font-size:11.5px;font-weight:400;color:#9B937E;margin-top:2px;}
   .item .go{margin-left:auto;font-family:'Nanum Pen Script';font-size:18px;color:var(--gold);white-space:nowrap;}
   .empty,.loading{font-family:'Nanum Pen Script';font-size:21px;color:#B0A78E;padding:16px 0;}
   .foot{margin-top:26px;font-family:'Nanum Pen Script';font-size:20px;color:#B0A78E;}
@@ -49,6 +51,15 @@
 <script>
 const USER="briankim-84", REPO="dea-m8q3", FOLDER="jaewon-n5k8";
 
+/* 수업 전 예습 — 새 예습은 맨 앞에 한 줄 추가. 수업 PDF가 올라오면 그 수업 바로 아래로 내려감 */
+const BEFORE=[
+  {cls:4, title:"The 31st and the 1st", when:"1월 3일 수업", url:"before/", key:"dewb:before:jaewon-n5k8:2027-01-03"}
+];
+function beforeRow(b){
+  return `<a class="item" href="${b.url}"><span class="dot"></span>
+    <span class="t">${b.title}<span class="d">${b.when}</span></span>
+    <span class="k pre">예습</span><span class="go">해 보기→</span></a>`;
+}
 function labelOf(n){
   let s=n.replace(/\.pdf$/i,"")
          .replace(/^[A-Za-z]+_/, "")
@@ -73,15 +84,17 @@ function render(files){
   const items=files
     .filter(f=>/\.pdf$/i.test(f))
     .sort((a,b)=>sortKey(b)-sortKey(a));
-  if(!items.length){
+  if(!items.length && !BEFORE.length){
     document.getElementById("list").innerHTML=
       '<div class="empty">아직 올라온 수업 자료가 없어요. 곧 만나요! ✎</div>';
     return;
   }
-  document.getElementById("list").innerHTML=items.map(f=>
+  const rows=items.map(f=>({n:sortKey(f)+.5, h:
     `<a class="item" href="viewer.html?from=notes&f=${encodeURIComponent(f)}">
        <span class="dot"></span><span class="t">${labelOf(f)}</span>
-       <span class="k">${kindOf(f)}</span><span class="go">열기→</span></a>`).join("");
+       <span class="k">${kindOf(f)}</span><span class="go">열기→</span></a>`}))
+    .concat(BEFORE.map(b=>({n:b.cls, h:beforeRow(b)})));
+  document.getElementById("list").innerHTML=rows.sort((a,b)=>b.n-a.n).map(x=>x.h).join("");
 }
 async function load(){
   let files=null;
@@ -96,7 +109,7 @@ async function load(){
     }catch(e){}
   }
   if(files===null){
-    document.getElementById("list").innerHTML=
+    document.getElementById("list").innerHTML=BEFORE.map(beforeRow).join("")+
       '<div class="empty">목록을 불러오지 못했어요. 잠시 후 새로고침 해주세요.</div>';
   } else render(files);
 }

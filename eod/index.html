@@ -46,6 +46,11 @@
   .streak b{display:block;font-family:'Nanum Pen Script';font-size:28px;color:var(--navy);line-height:1;}
   .streak span{font-size:11px;color:var(--mute);}
 
+  .rvw{display:flex;align-items:center;gap:10px;background:linear-gradient(160deg,#2D4D7C,#1A2E4C);border-radius:14px;padding:9px 13px 9px 9px;margin-bottom:14px;text-decoration:none;color:#fff;}
+  .rvw img{flex:none;width:56px;height:56px;display:block;}
+  .rvw div{flex:1;min-width:0;font-size:14.5px;font-weight:700;line-height:1.35;letter-spacing:-.02em;word-break:keep-all;}
+  .rvw small{display:block;font-size:12px;font-weight:500;color:rgba(255,255,255,.72);margin-top:3px;}
+  .rvw b{flex:none;font-size:15px;font-weight:800;color:var(--gold-l);font-variant-numeric:tabular-nums;}
   .card{background:var(--navy);border-radius:14px;padding:22px 18px;text-align:center;margin-bottom:12px;}
   .card .day{font-size:11px;letter-spacing:2px;color:var(--gold-l);font-weight:700;margin-bottom:8px;}
   .card .expr{font-size:25px;font-weight:800;color:#fff;line-height:1.25;}
@@ -113,6 +118,8 @@
   .trow span{color:var(--mute);font-size:12px;flex:none;}
   .trow .ok{color:var(--ok);font-weight:700;} .trow .no{color:var(--no);font-weight:700;}
   .trow .tnew{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.5px;border-radius:999px;padding:1px 7px;margin-left:5px;background:#FFF3C4;color:#5C4700;vertical-align:1px;}
+  .ttalk{font-size:12.5px;color:var(--mute);margin:-2px 0 8px;padding-top:6px;}
+  .ttalk b{color:var(--ok);} .ttalk b.no{color:var(--no);}
   .tdraft{font-size:14.5px;line-height:1.55;color:var(--navy);font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:9px 11px;margin:4px 0 8px;white-space:pre-wrap;}
   .tdraft.wip{font-weight:400;color:var(--mute);border-style:dashed;}
   .tdraft i{display:block;font-style:normal;font-size:11.5px;color:var(--mute);font-weight:400;margin-top:3px;}
@@ -222,6 +229,16 @@ function stats(){
     else break;
   }
   return {done, streak};
+}
+
+/* 지난 표현 대화(talk/): 지난 표현으로 하는 대화 장면. 하루 5장면. 기록은 talk/ 화면이 남기고 여기서는 읽기만 한다 */
+const TKEY="dewb:qprog:eodtalk:"+FOLDER, TPL=["cafe","office","home","restaurant","park","shop"];
+const kstDayOf=ms=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(ms-OPEN_HOUR*3600000));
+function talkCard(){
+  const past=Math.min(todayIdx(), DATA.days.length); if(past<3) return "";      /* 보기에 쓸 표현이 셋은 있어야 시작 */
+  let R={}; if(!DATA.demo) try{ R=JSON.parse(localStorage.getItem(TKEY)||"{}")||{}; }catch(e){}
+  const n=Math.min(5,past), d=Object.keys(R).filter(k=>/^s\d+$/.test(k)&&R[k]&&R[k].t&&kstDayOf(R[k].t)===kstToday()).length;
+  return `<a class="rvw" href="talk/?s=${FOLDER}"><img src="talk/scenes/t_${TPL[dnum(kstToday())%6]}.webp" alt=""><div>지난 표현으로 대화하기<small>${d>=n?"오늘 장면을 다 했어요":`오늘 ${n}장면`}</small></div><b>${Math.min(d,n)} / ${n}</b></a>`;
 }
 
 /* ───── 녹음: 버튼을 누르면 시작, 같은 버튼을 다시 누르면 멈추고 저장 (최대 60초) ───── */
@@ -431,6 +448,7 @@ function view(){
       <div><b>${s.streak}</b><span>일 연속</span></div>
       <div><b>${s.done} / ${n}</b><span>적은 날</span></div>
     </div>
+    ${talkCard()}
     <div class="dots">${dots}</div>
     ${news.length?`<div class="newfb">${news.map(i=>`<button data-i="${i}">💬 New from Brian · Day ${i+1}</button>`).join("")}</div>`:""}
     <div class="card">
@@ -485,11 +503,12 @@ function view(){
 
 /* Brian 확인용: ?view=brian — 서버 기록을 읽기만 함 */
 async function teacherView(){
-  let srv={};
+  let srv={}, tk={};
   try{
     const r=await fetch("https://dewb-talk.khbk0901.workers.dev/sync",{method:"POST",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({op:"get",sid:FOLDER})});
     const j=await r.json(); srv=JSON.parse((j.data||{})[KEY]||"{}")||{};
+    try{ tk=JSON.parse((j.data||{})[TKEY]||"{}")||{}; }catch(e){}
   }catch(e){}
   const t=todayIdx(), n=DATA.days.length;
   let done=0; for(let i=0;i<n;i++) if(srv[i]&&srv[i].done) done++;
@@ -500,7 +519,7 @@ async function teacherView(){
     <a class="back" href="${esc(tback)}">← 진도 체크로</a>
     <div class="eyebrow">Brian 확인용 ✎</div>
     <h1><u>${esc(DATA.student)} · Expression of the Day</u></h1>
-    <div class="sub">${dateOf(0)} 시작 · ${n}일 · 지금까지 ${done}일 적음. 학생이 칸에 적어 둔 문장이에요.</div>
+    <div class="sub">${dateOf(0)} 시작 · ${n}일 · 지금까지 ${done}일 적음. 학생이 칸에 적어 둔 문장이에요.${(()=>{ const k=Object.keys(tk).filter(k=>/^d\d{4}-/.test(k)).sort(); return k.length?`<br>대화 복습 ${k.length}일 · 마지막 ${k[k.length-1].slice(5).split("-").map(Number).join("/")} ${tk[k[k.length-1]].n}장면`:""; })()}</div>
     ${(()=>{
       const row=(d,i)=>{
         const r=srv[i]||{};
@@ -514,7 +533,7 @@ async function teacherView(){
         const reply = (tn&&tn.w==="b") ? `<div class="cmp tcmp" data-i="${i}" data-n="${tn.n}"></div>`
                     : th.length>1 ? `<div class="thend">${tn?"학생 답을 기다리는 중":"왕복 "+TH_MAX+"회 끝"}</div>` : "";
         const nw = SINCE && ((+r.dt||0)>SINCE || (r.done&&(+r.t||0)>SINCE) || (r.au&&(+r.au.t||0)>SINCE) || th.some(m=>m.w==="s"&&m.t>SINCE));
-        return `<div class="trow"><div><b>${i+1}일 차</b>${nw?`<i class="tnew">NEW</i>`:""} · ${dateOf(i)}(${dowOf(i)})${i===t?" · 오늘":""}<br>${esc(d.expr)}</div>${stt}</div>${body}${play}${fb}${msgs}${reply}`;
+        return `<div class="trow"><div><b>${i+1}일 차</b>${nw?`<i class="tnew">NEW</i>`:""} · ${dateOf(i)}(${dowOf(i)})${i===t?" · 오늘":""}<br>${esc(d.expr)}</div>${stt}</div>${(()=>{ const q=tk["s"+i]; return q&&q.c?`<div class="ttalk">대화 복습 ${q.c}번 · ${fmt(q.t)} · ${q.r&&q.w?"<b>한 번에 맞힘</b>":'<b class="no">틀림</b>'}</div>`:""; })()}${body}${play}${fb}${msgs}${reply}`;
       };
       const last=Math.min(t,n-1); let h="";
       if(last<0) return `<div class="sub">아직 시작 전이에요.</div>`;

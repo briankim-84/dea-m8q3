@@ -260,7 +260,7 @@ async function renderEod(){
       const o=rep?eodInfo(rep,s.f):null;
       return `<a class="eodlink ${o&&o.n?"new":""}" data-f="${esc(s.f)}" href="../eod/?s=${esc(s.f)}&view=brian${o&&o.since?"&since="+o.since:""}">${esc(s.n)} · Expression of the Day${
         o&&o.ns?`<b class="nw">새 문장 ${o.ns}</b>`:""}${o&&o.na?`<b class="nw">새 녹음 ${o.na}</b>`:""}${o&&o.nr?`<b class="nw">새 답장 ${o.nr}</b>`:""}<span>${
-        o?`${o.done}일 적음 · 녹음 ${o.au}개${o.last?" · 마지막 "+whenTxt(o.last):""}`:"적은 문장 보기 · 녹음 듣기 · Feedback 보내기"}</span></a>`; }).join("")+`</div>`+
+        o?`${o.done}일 적음 · 녹음 ${o.au}개${o.tk?` · 대화 ${o.tk}장면`:""}${o.last?" · 마지막 "+whenTxt(o.last):""}`:"적은 문장 보기 · 녹음 듣기 · Feedback 보내기"}</span></a>`; }).join("")+`</div>`+
       (rep?`<div class="pnote">· 이름을 누르면 적은 문장 보기 · 녹음 듣기 · Feedback 보내기로 가요.<br>· '새 문장 · 새 녹음 · 새 답장'은 그 학생 것을 마지막으로 열어 본 뒤에 생긴 것이에요.</div>`:"");
     bindEod();
   };
@@ -346,6 +346,7 @@ function newsOf(x, rec, b){
     if(r.au && (+r.au.t||0)>t0) ea++; }
   if(es) out.push(`표현 문장 +${es}`);
   if(ea) out.push(`표현 녹음 +${ea}`);
+  { const q=x.talkR||{}, n=Object.keys(q).filter(k=>/^s\d+$/.test(k)&&q[k]&&(+q[k].t||0)>t0).length; if(n) out.push(`표현 대화 +${n}`); }
   const say=pj(rec,"dewb:say:"+f)||{}; let sn=0; for(const k in say) if(say[k] && (+say[k].t||0)>t0) sn++;
   if(sn) out.push(`${TOOLN.say} +${sn}`);
   NEWTOOLS.forEach(k=>{ let n=b.day?Math.max(0, x.cnt(b.day,k)-(+(b.tc||{})[k]||0)):0;
@@ -363,7 +364,8 @@ function eodInfo(rep,f){
     if(tw>t0) ns++; if(ta>t0) na++; if(tr>t0) nr++;
     last=Math.max(last,tw,ta,tr); }
   if(opened("e:"+f)) ns=na=nr=0;
-  return {done, au, ns, na, nr, n:ns+na+nr, last, since:t0};
+  const q=pj(rep.data[f]||{},"dewb:qprog:eodtalk:"+f)||{}, tk=Object.keys(q).filter(k=>/^d\d{4}-/.test(k)).reduce((a,k)=>a+(+q[k].n||0),0);
+  return {done, au, ns, na, nr, n:ns+na+nr, last, since:t0, tk};
 }
 function bindEod(){
   document.querySelectorAll("a.eodlink").forEach(a=>a.addEventListener("click",()=>{
@@ -465,7 +467,7 @@ function calc(st, rec, tracks, today, wdays){
     d14:Array.from({length:14},(_,i)=>{ const d=new Date((dnum(today)-13+i)*86400000).toISOString().slice(0,10); return {d, n:cnt(d,"v"), act:actDays.includes(d)}; }),
     words, quiz, scenes, sceneN:scenes.reduce((a,x)=>a+x[1],0), lives, liveWk, liveOld,
     ls:[range(wdays,"ls"),range(d30,"ls")], ss:[range(wdays,"ss"),range(d30,"ss")], tools,
-    eod:pj(rec,"dewb:eod:"+f), play:pj(rec,"dewb:qprog:play:"+f)||{}, cnt, ldays:Object.keys(D) };
+    eod:pj(rec,"dewb:eod:"+f), play:pj(rec,"dewb:qprog:play:"+f)||{}, talkR:pj(rec,"dewb:qprog:eodtalk:"+f)||{}, cnt, ldays:Object.keys(D) };
 }
 
 function lastTxt(x){
@@ -579,6 +581,10 @@ function detail(x){
   if(x.eod){ const n=Object.keys(x.eod).filter(k=>x.eod[k]&&x.eod[k].done).length, E=EODS[x.f];
     const ks=Object.keys(x.eod).map(Number).filter(i=>x.eod[i]&&(x.eod[i].done||x.eod[i].draft)).sort((a,b)=>b-a);
     h+=`<h3>EXPRESSION OF THE DAY · ${n}일 적음</h3>`;
+    { const q=x.talkR||{}, ds=Object.keys(q).filter(k=>/^d\d{4}-/.test(k)).sort(), tot=ds.reduce((a,k)=>[a[0]+(+q[k].n||0),a[1]+(+q[k].k||0)],[0,0]);
+      const bad=Object.keys(q).filter(k=>/^s\d+$/.test(k)&&q[k]&&q[k].c&&!(q[k].r&&q[k].w)).map(k=>+k.slice(1)).sort((a,b)=>a-b);
+      if(ds.length) h+=`<div style="margin-bottom:6px">대화 복습 <b>${tot[0]}장면</b> <span class="small">${ds.length}일 · 한 번에 맞힌 것 ${tot[1]} · 마지막 ${md(ds[ds.length-1].slice(1))}</span></div>`;
+      if(bad.length) h+=`<div class="small" style="margin-bottom:4px">대화에서 틀린 표현 (다시 맞히면 빠져요)</div><div class="chips" style="margin-bottom:8px">${bad.map(i=>`<span>${E&&E.days&&E.days[i]?esc(E.days[i].expr):(i+1)+"일 차"}</span>`).join("")}</div>`; }
     h+=ks.slice(0,5).map(i=>`<div class="ans"><div class="qq">${i+1}일 차${E&&E.days&&E.days[i]?" · "+esc(E.days[i].expr):""}</div>
       <div class="typed">${x.eod[i].draft?esc(x.eod[i].draft):`<span class="muted">문장 없이 체크만 함</span>`}${x.eod[i].done?"":` <span class="small">(쓰는 중)</span>`}</div></div>`).join("");
     const es=+((BASE||{})["e:"+x.f]||{}).t||0;

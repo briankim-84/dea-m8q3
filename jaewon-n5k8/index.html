@@ -254,5 +254,17 @@
   }catch(e){}
 })();
 </script>
+<script>
+/* 예습: 두 묶음을 다 하기 전까지 Class Notes에 NEW와 안내 표시 (수업 다음 날부터는 안 나옴) */
+(function(){try{
+  if(new Date()>=new Date(2027,0,4))return;
+  var o=JSON.parse(localStorage.getItem("dewb:before:jaewon-n5k8:2027-01-03")||"null");
+  if(o&&o.done&&o.done[0]&&o.done[1])return;
+  var el=document.querySelector('a.todo[href="notes.html"]'),t=el.querySelector(".t");
+  el.classList.add("fresh2");
+  if(!el.querySelector(".badge"))t.insertAdjacentHTML("beforeend",' <span class="badge">NEW</span>');
+  el.querySelector(".d").textContent="1월 3일 수업 예습이 있어요";
+}catch(e){}})();
+</script>
 </body>
 </html>
