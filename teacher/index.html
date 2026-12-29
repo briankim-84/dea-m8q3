@@ -139,6 +139,7 @@
     <button data-t="quiz" class="on">Weekly Quiz</button>
     <button data-t="words">My Words</button>
     <button data-t="eod">Expression of the Day</button>
+    <button data-t="write">Write Lab</button>
   </div>
   <div id="app"><div class="loading">불러오는 중… ✎</div></div>
 </div></div>
@@ -196,6 +197,7 @@ function render(){
   if(TAB==="progress") return renderProgress();
   if(TAB==="quiz") return renderQuiz();
   if(TAB==="words") return renderWords();
+  if(TAB==="write") return renderWrite();
   renderEod();
 }
 
@@ -268,6 +270,35 @@ async function renderEod(){
   let rep; try{ [rep]=await prep(); }catch(e){ return; }
   if(TAB!=="eod") return;
   draw(rep); tabBadges();
+}
+
+/* ═══════════ Write Lab ═══════════
+   학생 목록은 ../write/students.json, 기록은 dewb:qprog:write:폴더 (c:카드 · s:카드:회차 보낸 글 · f:카드:회차 Feedback) */
+let WRITE=null;
+async function loadWrite(){
+  const list=await getJSON("../write/students.json");
+  WRITE=await Promise.all(Object.keys(list).map(async f=>{
+    const s={f,n:list[f].n,ok:false,cards:0,wait:0,done:0,last:0};
+    try{
+      const r=await fetch(API+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({op:"get",sid:f})});
+      if(!r.ok) throw 0;
+      const d=pj((await r.json()).data||{},"dewb:qprog:write:"+f)||{};
+      Object.keys(d).forEach(k=>{ const m=k.match(/^c:(.+)$/); if(!m||!d[k]||d[k].del) return; s.cards++;
+        let n=0; while(d["s:"+m[1]+":"+(n+1)]) n++; if(!n) return;
+        const fb=d["f:"+m[1]+":"+n]; s.last=Math.max(s.last,+d["s:"+m[1]+":"+n].t||0);
+        if(!fb) s.wait++; else if(fb.ok) s.done++; });
+      s.ok=true;
+    }catch(e){}
+    return s; }));
+  return WRITE;
+}
+async function renderWrite(){
+  const draw=()=>{ $("app").innerHTML=`<div class="linklist">`+(WRITE||[]).map(s=>
+    `<a class="${s.wait?"new":""}" href="../write/?s=${esc(s.f)}&view=brian">${esc(s.n)} · Write Lab${s.wait?`<b class="nw">읽을 글 ${s.wait}</b>`:""}<span>${
+      s.ok?`카드 ${s.cards}장 · 완성 ${s.done}장${s.last?" · 마지막 "+whenTxt(s.last):""}`:"글 보기 · Feedback 보내기"}</span></a>`).join("")+`</div>`; };
+  if(WRITE) draw(); else $("app").innerHTML=`<div class="loading">불러오는 중… ✎</div>`;
+  try{ await loadWrite(); }catch(e){ if(TAB==="write"&&!WRITE) $("app").innerHTML=`<div class="none">목록을 불러오지 못했어요.</div>`; return; }
+  tabBadges(); if(TAB==="write") draw();
 }
 
 /* ═══════════ 학생 진도 ═══════════ */
@@ -387,7 +418,14 @@ async function prep(){
   return [rep,tr];
 }
 /* 탭 이름 옆 숫자: 아직 확인하지 않은 새 활동이 있는 학생 수 */
+function tabNum(b,n){
+  let el=b.querySelector(".nb");
+  if(!n){ if(el) el.remove(); return; }
+  if(!el){ el=document.createElement("span"); el.className="nb"; b.appendChild(el); }
+  el.textContent=n;
+}
 function tabBadges(){
+  if(WRITE) tabNum(document.querySelector('.tabs button[data-t="write"]'), WRITE.filter(s=>s.wait).length);
   if(!REPORT || BASEFOR!==REPORT || !TRACKS || !ROSTER) return;
   const today=kstDay(Date.now()), wd=weekDates(WEEK);
   let p=0, e=0;
@@ -395,10 +433,8 @@ function tabBadges(){
     if(!opened("p:"+st.f) && newsOf(calc(st,rec,TRACKS,today,wd), rec, BASE["p:"+st.f]).length) p++; });
   (ROSTER.eod||[]).forEach(s=>{ if(eodInfo(REPORT,s.f).n) e++; });
   document.querySelectorAll(".tabs button").forEach(b=>{
-    const n=b.dataset.t==="progress"?p:b.dataset.t==="eod"?e:0; let el=b.querySelector(".nb");
-    if(!n){ if(el) el.remove(); return; }
-    if(!el){ el=document.createElement("span"); el.className="nb"; b.appendChild(el); }
-    el.textContent=n; });
+    if(b.dataset.t==="write") return;
+    tabNum(b, b.dataset.t==="progress"?p:b.dataset.t==="eod"?e:0); });
 }
 function weekDates(wk){
   const [y,w]=wk.split("-W").map(Number), j4=new Date(Date.UTC(y,0,4));
@@ -659,6 +695,7 @@ document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",
 $("prev").addEventListener("click",()=>loadWeek(shift(WEEK,-1)));
 $("next").addEventListener("click",()=>loadWeek(shift(WEEK,1)));
 loadWeek(/^\d{4}-W\d{2}$/.test(P.get("w")||"")?P.get("w"):THIS_WEEK).then(()=>prep()).then(tabBadges).catch(()=>{});
+if(TAB!=="write") loadWrite().then(tabBadges).catch(()=>{});
 window.addEventListener("pageshow",e=>{ if(e.persisted) render(); });      /* 뒤로 돌아왔을 때 표시 다시 그리기 */
 </script>
 </body>
