@@ -1,0 +1,942 @@
+{
+ "generic": [
+  "Give me an example.",
+  "What happened next?",
+  "How did that feel?",
+  "Say that again, but simpler.",
+  "What do you mean by that?",
+  "And then?"
+ ],
+ "topics": [
+  {
+   "id": "book",
+   "t": "This Year, as a Book",
+   "q": "If 2026 were a book, what would you call it? Tell me why.",
+   "a": [
+    "Which chapter would be the longest?",
+    "Who shows up on almost every page?",
+    "How does the last page end?"
+   ],
+   "n": [
+    "Why that title?",
+    "What happens in chapter one?",
+    "Which part would you skip?",
+    "Who should read it?",
+    "Is there a sequel?"
+   ],
+   "p": [
+    {
+     "x": "start out ~ and end up ~",
+     "e": "It started out quiet and ended up being my busiest year."
+    },
+    {
+     "x": "looking back",
+     "e": "Looking back, March was the turning point."
+    },
+    {
+     "x": "if I had to sum it up",
+     "e": "If I had to sum it up, I'd say I finally slowed down."
+    }
+   ]
+  },
+  {
+   "id": "notodo",
+   "t": "The Not-To-Do List",
+   "q": "Everybody makes a to-do list for the new year. What goes on your not-to-do list?",
+   "a": [
+    "Something you keep doing and never enjoy",
+    "Something you only do because people expect it",
+    "What you'd do with the time you get back"
+   ],
+   "n": [
+    "When did that start?",
+    "Who would notice first?",
+    "What makes it hard to stop?",
+    "What would you do instead?",
+    "How long do you think you'd last?"
+   ],
+   "p": [
+    {
+     "x": "cut back on ~",
+     "e": "I want to cut back on saying yes when I mean maybe."
+    },
+    {
+     "x": "catch myself ~ing",
+     "e": "I catch myself checking my phone before I'm even awake."
+    },
+    {
+     "x": "easier said than done",
+     "e": "I should just say no, but that's easier said than done."
+    }
+   ]
+  },
+  {
+   "id": "ten",
+   "t": "Ten Early or Ten Late",
+   "q": "Some people show up ten minutes early. Some people live ten minutes late. Which one are you, and what does it say about you?",
+   "a": [
+    "The closest you've ever cut it",
+    "What you do with the extra ten minutes",
+    "How you feel about the other kind of person"
+   ],
+   "n": [
+    "Always, or only with some people?",
+    "Who taught you that?",
+    "How long do you wait before you leave?",
+    "What was your worst one?",
+    "Would you change if you could?"
+   ],
+   "p": [
+    {
+     "x": "cut it close",
+     "e": "I cut it so close that the doors shut right behind me."
+    },
+    {
+     "x": "I'd rather ~ than ~",
+     "e": "I'd rather wait in the cold than walk in late."
+    },
+    {
+     "x": "drive me crazy",
+     "e": "It drives me crazy when nobody texts."
+    }
+   ]
+  },
+  {
+   "id": "uk",
+   "t": "The UK in One Smell",
+   "q": "Pick one smell, one sound and one taste from your time in the UK. Walk me through them.",
+   "a": [
+    "Where you were when you noticed it",
+    "What surprised you at first",
+    "What you'd go back for tomorrow"
+   ],
+   "n": [
+    "What time of day was it?",
+    "Who was with you?",
+    "How would you describe it to someone who's never been?",
+    "What did you miss about Korea?",
+    "Does it still come back to you?"
+   ],
+   "p": [
+    {
+     "x": "I can still picture ~",
+     "e": "I can still picture that kitchen."
+    },
+    {
+     "x": "get used to ~",
+     "e": "It took me months to get used to the quiet."
+    },
+    {
+     "x": "nothing like ~",
+     "e": "It was nothing like what I'd imagined."
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "t": "A Rule That Makes No Sense",
+   "q": "Pick a rule you follow but don't really get. Make a case for getting rid of it.",
+   "a": [
+    "Where the rule came from, as far as you know",
+    "What would happen if everyone dropped it",
+    "The best argument for keeping it"
+   ],
+   "n": [
+    "Who made that rule?",
+    "What's the worst that could happen?",
+    "Have you ever broken it?",
+    "Okay, so why does it still exist?",
+    "What would you put in its place?"
+   ],
+   "p": [
+    {
+     "x": "the way I see it",
+     "e": "The way I see it, nobody's better off because of it."
+    },
+    {
+     "x": "what's the point of ~ing",
+     "e": "What's the point of rushing if we all end up waiting anyway?"
+    },
+    {
+     "x": "get away with ~",
+     "e": "I skipped it once and got away with it."
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "t": "Phone Dead at 9 a.m.",
+   "q": "Your phone dies at nine in the morning and you can't charge it all day. Take me through the day, hour by hour.",
+   "a": [
+    "The first thing that goes wrong",
+    "The part you secretly enjoy",
+    "Who starts to panic before you do"
+   ],
+   "n": [
+    "How do you pay for lunch?",
+    "How do you know what time it is?",
+    "Who's looking for you?",
+    "What do you do on the subway?",
+    "Do you turn it on the second you get home?"
+   ],
+   "p": [
+    {
+     "x": "before I know it",
+     "e": "Before I know it, it's already three o'clock."
+    },
+    {
+     "x": "figure out",
+     "e": "I'd have to figure out the bus by myself."
+    },
+    {
+     "x": "lost without ~",
+     "e": "I'd be lost without a map."
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "t": "A Voice You Can Still Hear",
+   "q": "Think of a teacher you had. What can you still hear them say?",
+   "a": [
+    "What their classroom felt like",
+    "The words they always used",
+    "What you took from them"
+   ],
+   "n": [
+    "What did their face look like when they said it?",
+    "Did you like them back then?",
+    "Do you ever say the same thing?",
+    "What would you tell them now?",
+    "What did everyone else think of them?"
+   ],
+   "p": [
+    {
+     "x": "to this day",
+     "e": "To this day, I can hear her say it."
+    },
+    {
+     "x": "stick with me",
+     "e": "That one line has stuck with me ever since."
+    },
+    {
+     "x": "take me back",
+     "e": "The smell of chalk takes me right back."
+    }
+   ]
+  },
+  {
+   "id": "small",
+   "t": "Small Money, Big Smile",
+   "q": "What's the best thing you've ever bought for under 10,000 won?",
+   "a": [
+    "Where you found it",
+    "What life was like before it",
+    "Who else needs one"
+   ],
+   "n": [
+    "How often do you use it?",
+    "What did you think of it at first?",
+    "What if you lost it?",
+    "Would you pay ten times the price?",
+    "What's the worst cheap thing you've bought?"
+   ],
+   "p": [
+    {
+     "x": "worth every penny",
+     "e": "It was five thousand won and worth every penny."
+    },
+    {
+     "x": "what I'd do without ~",
+     "e": "I don't know what I'd do without it."
+    },
+    {
+     "x": "fall apart",
+     "e": "I've used it so much it's falling apart."
+    }
+   ]
+  },
+  {
+   "id": "sayno",
+   "t": "Saying No to a Friend",
+   "q": "A friend asks for a favor you really don't want to do. How do you say no and stay friends?",
+   "a": [
+    "The last time you said yes and regretted it",
+    "The excuse you'd normally use",
+    "How to be honest without being cold"
+   ],
+   "n": [
+    "What did you actually say?",
+    "Did they get upset?",
+    "Would you text it or say it to their face?",
+    "What if they ask again next month?",
+    "Is it easier to say no to a stranger?"
+   ],
+   "p": [
+    {
+     "x": "I wish I could, but ~",
+     "e": "I wish I could, but this week is just too much."
+    },
+    {
+     "x": "not up for ~",
+     "e": "I'm really not up for a big group right now."
+    },
+    {
+     "x": "make it up to ~",
+     "e": "Let me make it up to you next week."
+    }
+   ]
+  },
+  {
+   "id": "tired",
+   "t": "Two Kinds of Tired",
+   "q": "There's the tired that sleep fixes, and the tired it doesn't. Tell me about both.",
+   "a": [
+    "A day that wore you out in a good way",
+    "What drains you even when you're sitting down",
+    "What actually helps"
+   ],
+   "n": [
+    "When was the last time?",
+    "How can you tell the difference?",
+    "What do people get wrong about it?",
+    "What did you do that night?",
+    "What would you tell a friend who feels like that?"
+   ],
+   "p": [
+    {
+     "x": "worn out",
+     "e": "I was completely worn out, but I didn't mind it."
+    },
+    {
+     "x": "take a lot out of me",
+     "e": "Talking all day takes a lot out of me."
+    },
+    {
+     "x": "could barely ~",
+     "e": "I could barely keep my eyes open on the bus."
+    }
+   ]
+  },
+  {
+   "id": "almost",
+   "t": "The Thing You Almost Did",
+   "q": "Tell me about something you almost did. You were this close, and then you didn't.",
+   "a": [
+    "How close you really got",
+    "What stopped you",
+    "Where you'd be now"
+   ],
+   "n": [
+    "Who knew about it?",
+    "Do you think about it often?",
+    "Was it the right call?",
+    "What would you need to do it now?",
+    "What did you do instead?"
+   ],
+   "p": [
+    {
+     "x": "come close to ~ing",
+     "e": "I came close to quitting twice."
+    },
+    {
+     "x": "talk myself out of ~",
+     "e": "I talked myself out of it in the taxi."
+    },
+    {
+     "x": "who knows",
+     "e": "Who knows, maybe I'd be living by the sea."
+    }
+   ]
+  },
+  {
+   "id": "unpopular",
+   "t": "Unpopular, but I'll Say It",
+   "q": "Everyone loves it and you don't see why. Say it out loud and defend yourself.",
+   "a": [
+    "The thing everyone loves",
+    "When you realized you were alone on this",
+    "The one good thing you can say about it"
+   ],
+   "n": [
+    "Have you really given it a chance?",
+    "What do your friends say?",
+    "What should people love instead?",
+    "So are they all wrong?",
+    "Would you say that to their face?"
+   ],
+   "p": [
+    {
+     "x": "not my thing",
+     "e": "I get why people like it. It's just not my thing."
+    },
+    {
+     "x": "don't get me wrong",
+     "e": "Don't get me wrong, it's not bad."
+    },
+    {
+     "x": "what's the big deal",
+     "e": "I watched the whole thing and thought, what's the big deal?"
+    }
+   ]
+  },
+  {
+   "id": "hour",
+   "t": "One Hour Early",
+   "q": "You finish an hour early and nobody knows. No one is waiting for you. What do you do with it?",
+   "a": [
+    "Where you go first",
+    "What you don't tell anyone",
+    "How the hour ends"
+   ],
+   "n": [
+    "Do you tell anyone?",
+    "What do you order?",
+    "Phone on or off?",
+    "What would feel like a waste?",
+    "What if it happened every day?"
+   ],
+   "p": [
+    {
+     "x": "have ~ all to myself",
+     "e": "I'd have the whole café to myself."
+    },
+    {
+     "x": "feel guilty about ~",
+     "e": "I wouldn't feel guilty about doing nothing."
+    },
+    {
+     "x": "take my time",
+     "e": "For once, I'd take my time."
+    }
+   ]
+  },
+  {
+   "id": "quiet",
+   "t": "The Quiet Kid",
+   "q": "Every class has one. Somebody who barely talks. Tell me what you see that other people miss.",
+   "a": [
+    "How you can tell they're listening",
+    "What finally gets them talking",
+    "Whether you were ever that kid"
+   ],
+   "n": [
+    "What's the first sign?",
+    "What should a teacher never do?",
+    "What changed that day?",
+    "What do the loud ones think?",
+    "Is quiet a problem at all?"
+   ],
+   "p": [
+    {
+     "x": "come out of one's shell",
+     "e": "She came out of her shell little by little."
+    },
+    {
+     "x": "put ~ on the spot",
+     "e": "I try not to put anyone on the spot."
+    },
+    {
+     "x": "open up",
+     "e": "He opened up once we talked about games."
+    }
+   ]
+  },
+  {
+   "id": "oneword",
+   "t": "One Korean Word",
+   "q": "Pick a Korean word that English doesn't have. Don't translate it. Make me feel it.",
+   "a": [
+    "A scene where you'd use it",
+    "What it doesn't mean",
+    "The closest English gets"
+   ],
+   "n": [
+    "Who says it, and to whom?",
+    "What's the face that goes with it?",
+    "Is it a good thing or a bad thing?",
+    "Give me one more situation.",
+    "So what do English speakers do without it?"
+   ],
+   "p": [
+    {
+     "x": "you know when ~?",
+     "e": "You know when you're full but you keep eating anyway?"
+    },
+    {
+     "x": "somewhere between ~ and ~",
+     "e": "It's somewhere between tired and relieved."
+    },
+    {
+     "x": "not so much ~ as ~",
+     "e": "It's not so much sadness as missing something."
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "t": "A Stranger Was Kind",
+   "q": "Tell me about a time a stranger was kind to you. Small is fine.",
+   "a": [
+    "What was going wrong that day",
+    "What they did, step by step",
+    "What you did with it afterwards"
+   ],
+   "n": [
+    "Did you get to thank them?",
+    "What did they look like?",
+    "Why do you think they did it?",
+    "Have you done the same for someone?",
+    "Would you recognize them today?"
+   ],
+   "p": [
+    {
+     "x": "out of nowhere",
+     "e": "Out of nowhere, a woman handed me her umbrella."
+    },
+    {
+     "x": "go out of one's way to ~",
+     "e": "He went out of his way to walk me there."
+    },
+    {
+     "x": "never got to ~",
+     "e": "I never got to thank her."
+    }
+   ]
+  },
+  {
+   "id": "talent",
+   "t": "Talent or Hours",
+   "q": "What matters more in the end, talent or hours? Take a side, then give me a person who proves it.",
+   "a": [
+    "Someone you've seen up close",
+    "Something you got good at slowly",
+    "The best point the other side has"
+   ],
+   "n": [
+    "Is that true for everyone?",
+    "What about music? Or sports?",
+    "How many hours is enough?",
+    "Can you teach talent?",
+    "What came easily to you?"
+   ],
+   "p": [
+    {
+     "x": "it comes down to ~",
+     "e": "In the end it comes down to who keeps showing up."
+    },
+    {
+     "x": "have a knack for ~",
+     "e": "She has a knack for making hard things sound easy."
+    },
+    {
+     "x": "get the hang of ~",
+     "e": "It took me a year to get the hang of it."
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "t": "Tell Me the Whole Story",
+   "q": "Pick a movie, a show or a book. Tell me the whole story as if I'll never see it.",
+   "a": [
+    "Who wants what",
+    "Where it all goes wrong",
+    "The scene you'd never cut"
+   ],
+   "n": [
+    "Wait, who's that again?",
+    "Then what?",
+    "Why didn't they just leave?",
+    "Is there a twist?",
+    "How does it end? Go on, spoil it."
+   ],
+   "p": [
+    {
+     "x": "it turns out ~",
+     "e": "It turns out she knew the whole time."
+    },
+    {
+     "x": "long story short",
+     "e": "Long story short, nobody gets the money."
+    },
+    {
+     "x": "end up ~ing",
+     "e": "They end up driving back the same night."
+    }
+   ]
+  },
+  {
+   "id": "y1926",
+   "t": "Your Job, Explained in 1926",
+   "q": "Someone from 1926 asks what you do for a living. Explain it without a single modern word.",
+   "a": [
+    "What hasn't changed in a hundred years",
+    "What they'd never believe",
+    "What they'd say was better in their time"
+   ],
+   "n": [
+    "They don't know that word. Try again.",
+    "Why would anyone pay for that?",
+    "Who does it if you don't?",
+    "What does a normal evening look like?",
+    "So are you rich?"
+   ],
+   "p": [
+    {
+     "x": "it's kind of like ~",
+     "e": "It's kind of like a small school that opens at night."
+    },
+    {
+     "x": "think of it as ~",
+     "e": "Think of it as practice, not a test."
+    },
+    {
+     "x": "the closest thing to ~",
+     "e": "The closest thing to it is a letter that arrives in a second."
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "t": "Which Place Is Home",
+   "q": "Of all the places you've lived, which one feels most like home? It doesn't have to be the longest one.",
+   "a": [
+    "The first thing you see when you open the door",
+    "The sound you'd recognize anywhere",
+    "What makes a place turn into home"
+   ],
+   "n": [
+    "How long did it take?",
+    "What's still there now?",
+    "What would you take from that place?",
+    "Could you live there again?",
+    "What does home smell like?"
+   ],
+   "p": [
+    {
+     "x": "feel at home",
+     "e": "I felt at home there within a week."
+    },
+    {
+     "x": "there's something about ~",
+     "e": "There's something about that kitchen I can't explain."
+    },
+    {
+     "x": "grow on me",
+     "e": "I hated it at first, but it grew on me."
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "t": "Good Advice You Ignore",
+   "q": "What's a piece of advice you know is right and still don't follow?",
+   "a": [
+    "Who keeps giving it to you",
+    "What you say when they bring it up",
+    "What it would take to finally listen"
+   ],
+   "n": [
+    "So what stops you?",
+    "Have you ever tried?",
+    "Would you give someone else the same advice?",
+    "What happens if you never do?",
+    "Who actually follows it?"
+   ],
+   "p": [
+    {
+     "x": "I've been meaning to ~",
+     "e": "I've been meaning to do it for about three years."
+    },
+    {
+     "x": "one of these days",
+     "e": "One of these days I'm going to surprise everyone."
+    },
+    {
+     "x": "know better than to ~",
+     "e": "I know better than to drink coffee at nine at night."
+    }
+   ]
+  },
+  {
+   "id": "overheard",
+   "t": "Overheard",
+   "q": "Tell me about a conversation you heard by accident. On a bus, in a café, anywhere.",
+   "a": [
+    "Where you were sitting",
+    "What you could and couldn't hear",
+    "What you think happened next"
+   ],
+   "n": [
+    "What did they look like?",
+    "Were they loud or quiet?",
+    "Did they notice you?",
+    "What did you want to say to them?",
+    "How do you think it ended?"
+   ],
+   "p": [
+    {
+     "x": "I couldn't help ~ing",
+     "e": "I couldn't help listening."
+    },
+    {
+     "x": "the next thing I knew",
+     "e": "The next thing I knew, they were both laughing."
+    },
+    {
+     "x": "apparently",
+     "e": "Apparently, they'd been friends for thirty years."
+    }
+   ]
+  },
+  {
+   "id": "kids",
+   "t": "What Kids Know Better",
+   "q": "What are children better at than adults? Pick one thing and prove it.",
+   "a": [
+    "Something you saw a child do",
+    "When we lose it",
+    "How an adult could get it back"
+   ],
+   "n": [
+    "At what age does it go away?",
+    "Whose fault is that?",
+    "What are adults better at?",
+    "When did you last do that?",
+    "What if we all did that at work?"
+   ],
+   "p": [
+    {
+     "x": "see right through ~",
+     "e": "Kids see right through you."
+    },
+    {
+     "x": "grow out of ~",
+     "e": "Most of us grow out of it by ten."
+    },
+    {
+     "x": "tend to ~",
+     "e": "Adults tend to wait until they're sure."
+    }
+   ]
+  },
+  {
+   "id": "coffee",
+   "t": "Coffee with You, Five Years Ago",
+   "q": "You sit down with yourself from five years ago. You have one coffee's worth of time. What do you say?",
+   "a": [
+    "What you notice about them first",
+    "What you tell them to stop worrying about",
+    "What you decide not to mention"
+   ],
+   "n": [
+    "What are they wearing?",
+    "What would they ask you?",
+    "Would they like how it turned out?",
+    "What would you keep to yourself?",
+    "Who pays?"
+   ],
+   "p": [
+    {
+     "x": "if I'd known ~, I would've ~",
+     "e": "If I'd known that, I would've slept more."
+    },
+    {
+     "x": "keep ~ to myself",
+     "e": "There's one thing I'd keep to myself."
+    },
+    {
+     "x": "turn out ~",
+     "e": "It turned out fine, just not the way I planned."
+    }
+   ]
+  },
+  {
+   "id": "nobell",
+   "t": "No Bell",
+   "q": "Imagine a school with no bell. A class ends when it should end. How do you know it's over?",
+   "a": [
+    "A class that should have gone on longer",
+    "A class that should have ended sooner",
+    "What would go wrong in the first week"
+   ],
+   "n": [
+    "Who decides?",
+    "What about lunch?",
+    "Would the kids love it or hate it?",
+    "What does a finished class feel like?",
+    "How long would yours be?"
+   ],
+   "p": [
+    {
+     "x": "drag on",
+     "e": "The last ten minutes dragged on forever."
+    },
+    {
+     "x": "lose track of time",
+     "e": "We completely lost track of time."
+    },
+    {
+     "x": "call it a day",
+     "e": "At some point you have to call it a day."
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "t": "A Good Apology",
+   "q": "What's the difference between an apology that works and one that makes it worse? Give me one of each.",
+   "a": [
+    "The word that ruins it",
+    "An apology you still remember",
+    "When it's better to say nothing"
+   ],
+   "n": [
+    "What was missing?",
+    "Should you explain yourself or not?",
+    "How long is too long to wait?",
+    "Text, call, or face to face?",
+    "What if you're not actually sorry?"
+   ],
+   "p": [
+    {
+     "x": "own up to ~",
+     "e": "He owned up to it before anyone asked."
+    },
+    {
+     "x": "make excuses",
+     "e": "The moment you make excuses, it's over."
+    },
+    {
+     "x": "mean it",
+     "e": "You can tell when someone doesn't mean it."
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "t": "Swap Jobs for a Year",
+   "q": "You have to trade jobs with someone for a year. Who do you pick, and how does day one go?",
+   "a": [
+    "What you'd be surprisingly good at",
+    "What would go wrong before lunch",
+    "What you'd miss about your own job"
+   ],
+   "n": [
+    "What do you wear?",
+    "What's your first mistake?",
+    "Who helps you?",
+    "What would they think of your job?",
+    "Would you go back after the year?"
+   ],
+   "p": [
+    {
+     "x": "be cut out for ~",
+     "e": "I'm not sure I'm cut out for getting up at four."
+    },
+    {
+     "x": "in over my head",
+     "e": "By noon I'd be in way over my head."
+    },
+    {
+     "x": "pick it up",
+     "e": "I think I'd pick it up pretty fast."
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "t": "The Other Side",
+   "q": "Remember a small argument you had. Tell it again, but from the other person's side. Be fair.",
+   "a": [
+    "What they saw when you walked in",
+    "What they were worried about",
+    "The part where they were right"
+   ],
+   "n": [
+    "What were they thinking at that moment?",
+    "What did your face look like?",
+    "What did they want from you?",
+    "So were they right?",
+    "Did you ever tell them?"
+   ],
+   "p": [
+    {
+     "x": "to be fair",
+     "e": "To be fair, I was late."
+    },
+    {
+     "x": "I can see why ~",
+     "e": "I can see why she got upset."
+    },
+    {
+     "x": "from ~'s point of view",
+     "e": "From her point of view, I just disappeared."
+    }
+   ]
+  },
+  {
+   "id": "love",
+   "t": "Do You Have to Love Your Job?",
+   "q": "People say, do what you love. Is that good advice? Tell me what you really think.",
+   "a": [
+    "A day you liked your job the most",
+    "Someone who's happy without loving it",
+    "What you'd say to a twenty-year-old"
+   ],
+   "n": [
+    "What if you're not good at what you love?",
+    "Is 'fine' enough?",
+    "What does the job give you besides money?",
+    "Can you learn to love it?",
+    "What would you do for free?"
+   ],
+   "p": [
+    {
+     "x": "put up with ~",
+     "e": "You put up with a lot when you like the people."
+    },
+    {
+     "x": "at the end of the day",
+     "e": "At the end of the day, it's still work."
+    },
+    {
+     "x": "as long as ~",
+     "e": "As long as I can sleep at night, I'm happy."
+    }
+   ]
+  },
+  {
+   "id": "slow",
+   "t": "What Slows You Down",
+   "q": "What makes you slow down? A place, a person, a habit. Take me there.",
+   "a": [
+    "What you notice when you're not in a hurry",
+    "How your body can tell",
+    "How often it really happens"
+   ],
+   "n": [
+    "When were you last there?",
+    "What's the first thing you hear?",
+    "Who else knows about it?",
+    "What happens if you don't get it for a month?",
+    "Why don't you go more often?"
+   ],
+   "p": [
+    {
+     "x": "let go of ~",
+     "e": "It's where I let go of the whole week."
+    },
+    {
+     "x": "in no hurry",
+     "e": "Everyone there is in no hurry at all."
+    },
+    {
+     "x": "the last thing I want",
+     "e": "The last thing I want there is a phone call."
+    }
+   ]
+  }
+ ]
+}

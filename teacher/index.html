@@ -139,11 +139,12 @@
     <button data-t="quiz" class="on">Weekly Quiz</button>
     <button data-t="words">My Words</button>
     <button data-t="eod">Expression of the Day</button>
-    <button data-t="write">Write Lab</button>
+    <button data-t="write">Just for you</button>
   </div>
   <div id="app"><div class="loading">불러오는 중… ✎</div></div>
 </div></div>
 
+<script src="../shadowbox/core.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -272,11 +273,27 @@ async function renderEod(){
   draw(rep); tabBadges();
 }
 
-/* ═══════════ Write Lab ═══════════
-   학생 목록은 ../write/students.json, 기록은 dewb:qprog:write:폴더 (c:카드 · s:카드:회차 보낸 글 · f:카드:회차 Feedback) */
+/* ═══════════ Just for you: Write Lab · Shadowboxing ═══════════
+   학생 목록은 ../write/students.json, 기록은 dewb:qprog:write:폴더 (c:카드 · s:카드:회차 보낸 글 · f:카드:회차 Feedback)
+   Shadowboxing은 ../shadowbox/students.json, 계산은 ../shadowbox/core.js */
 let WRITE=null;
+async function loadBox(){
+  const list=await getJSON("../shadowbox/students.json"), packs={};
+  return Promise.all(Object.keys(list).filter(f=>f!=="brian-demo").map(async f=>{
+    const s={f,n:list[f].n,box:1,ok:false,wait:0,last:0};
+    try{
+      const pk=list[f].pack, pack=await (packs[pk]=packs[pk]||getJSON("../shadowbox/packs/"+pk+".json"));
+      const r=await fetch(API+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({op:"get",sid:f})});
+      if(!r.ok) throw 0;
+      const d=pj((await r.json()).data||{},"dewb:qprog:box:"+f)||{}, c=BOX.calc(d,pack);
+      s.wait=BOX.stuck(d).filter(w=>!w.a&&!w.c).length; s.done=c.done.length; s.last=Math.max(0,...c.done.map(i=>+d["d:"+i].t||0));
+      s.now=c.cur?`지금 주제: ${c.T[c.cur].t}`:c.next?`다음 주제: ${c.T[c.next].t} (${whenTxt(c.at)}에 열림)`:"나가 있는 주제 없음"; s.ok=true;
+    }catch(e){}
+    return s; }));
+}
 async function loadWrite(){
   const list=await getJSON("../write/students.json");
+  const box=loadBox().catch(()=>[]);
   WRITE=await Promise.all(Object.keys(list).map(async f=>{
     const s={f,n:list[f].n,ok:false,cards:0,wait:0,done:0,last:0};
     try{
@@ -290,10 +307,13 @@ async function loadWrite(){
       s.ok=true;
     }catch(e){}
     return s; }));
+  WRITE=WRITE.concat(await box);
   return WRITE;
 }
 async function renderWrite(){
-  const draw=()=>{ $("app").innerHTML=`<div class="linklist">`+(WRITE||[]).map(s=>
+  const draw=()=>{ $("app").innerHTML=`<div class="linklist">`+(WRITE||[]).map(s=>s.box?
+    `<a class="${s.wait?"new":""}" href="../shadowbox/?s=${esc(s.f)}&view=brian">${esc(s.n)} · Shadowboxing${s.wait?`<b class="nw">막힌 말 ${s.wait}</b>`:""}<span>${
+      s.ok?`${esc(s.now)} · 끝낸 주제 ${s.done}개${s.last?" · 마지막 "+whenTxt(s.last):""}`:"주제 던지기 · 막힌 말 보기"}</span></a>`:
     `<a class="${s.wait?"new":""}" href="../write/?s=${esc(s.f)}&view=brian">${esc(s.n)} · Write Lab${s.wait?`<b class="nw">읽을 글 ${s.wait}</b>`:""}<span>${
       s.ok?`카드 ${s.cards}장 · 완성 ${s.done}장${s.last?" · 마지막 "+whenTxt(s.last):""}`:"글 보기 · Feedback 보내기"}</span></a>`).join("")+`</div>`; };
   if(WRITE) draw(); else $("app").innerHTML=`<div class="loading">불러오는 중… ✎</div>`;
@@ -378,6 +398,8 @@ function newsOf(x, rec, b){
   if(es) out.push(`표현 문장 +${es}`);
   if(ea) out.push(`표현 녹음 +${ea}`);
   { const q=x.talkR||{}, n=Object.keys(q).filter(k=>/^s\d+$/.test(k)&&q[k]&&(+q[k].t||0)>t0).length; if(n) out.push(`표현 대화 +${n}`); }
+  { const q=pj(rec,"dewb:qprog:box:"+f)||{}, ks=Object.keys(q), n=ks.filter(k=>/^d:/.test(k)&&(+q[k].t||0)>t0).length, w=ks.filter(k=>/^w:/.test(k)&&q[k]&&q[k].x&&(+q[k].t||0)>t0).length;
+    if(n) out.push(`Shadowboxing +${n}`); if(w) out.push(`막힌 말 +${w}`); }
   const say=pj(rec,"dewb:say:"+f)||{}; let sn=0; for(const k in say) if(say[k] && (+say[k].t||0)>t0) sn++;
   if(sn) out.push(`${TOOLN.say} +${sn}`);
   NEWTOOLS.forEach(k=>{ let n=b.day?Math.max(0, x.cnt(b.day,k)-(+(b.tc||{})[k]||0)):0;
@@ -451,18 +473,22 @@ async function loadReport(){
   REPORT=await r.json(); REPORT.at=Date.now(); return REPORT;
 }
 
+/* 학생이 아닌 기기: 허브를 점검하면서 남은 접속(2026-12). 접속 횟수와 마지막 접속에서 뺀다 */
+const NOTST=new Set("1ahcd 200nk bf8oj gzm6a i1b1k k3fht t6otm ubg0l 5udft 6bx1u dgm60 vye77 xxyqu 57yj9 8vshr p3ncf 2pfij 7per6 i1v93 n6f7d y5pcl w2bf7 y21yu erpat 082f8 bqumj 1u7lg lt0tw ondyg rr3cm 5bdmw csxta fripp h3gau m2wc2 mhj1f 9yy9j bbrwp cv0i9 ld4z7 u5a06 aljjj 5rd40 qd26u qqktm 0fr1c 8mh1t sozft 45b7t 5pbja a5x7g h4124 p05n7 pd0pc qatfs z1zhn 03apw 8rg7z u58nm".split(" "));
 /* 학생 한 명의 기록을 화면용 값으로 정리 */
 function calc(st, rec, tracks, today, wdays){
   const f=st.f, now=Date.now();
   const log=pj(rec,"dewb:log:"+f)||{}, D=log.d||{};
-  const cnt=(day,field)=>{ const x=D[day]||{}; let n=0; for(const dev in x) n+=(+x[dev][field]||0); return n; };
+  const cnt=(day,field)=>{ const x=D[day]||{}; let n=0; for(const dev in x) if(!NOTST.has(dev)) n+=(+x[dev][field]||0); return n; };
   const range=(days,field)=>days.reduce((a,d)=>a+cnt(d,field),0);
   /* Brian 기기로 여러 학생 허브를 열었던 시절의 기록이 섞인 학생: 학생 구분이 없는 예전 기록(활동한 날·퀴즈 점수·실전 대화)은 쓰지 않는다 */
   const mixed=Object.keys(rec).some(k=>{ const m=k.match(/^dewb:(?:words|talk|eod|phrases|writing):([a-z]+-[a-z0-9]{4})/); return m && m[1]!==f; });
   const actDays=mixed ? [] : (pj(rec,"dewb:days")||[]);
   /* 마지막 접속: 접속 기록이 있으면 그 시각, 없으면 예전 '활동한 날' 기록 */
   let lastDay=null, lastTs=+log.last||0;
-  if(lastTs) lastDay=kstDay(lastTs);
+  if(lastTs){ lastDay=kstDay(lastTs);
+    const mine=Object.keys(D).filter(d=>Object.keys(D[d]).some(v=>!NOTST.has(v))).sort().pop()||null;
+    if(lastDay!==mine || Object.keys(D[mine]).some(v=>NOTST.has(v))){ lastDay=mine; lastTs=0; } }          /* 점검 접속이 섞인 날은 시각 없이 날짜만 */
   const oldMax=actDays.slice().sort().pop()||null;
   if(oldMax && (!lastDay || oldMax>lastDay)){ lastDay=oldMax; lastTs=0; }
   const gap = lastDay ? dnum(today)-dnum(lastDay) : null;
