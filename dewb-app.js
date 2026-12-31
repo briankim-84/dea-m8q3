@@ -13,6 +13,9 @@
   function holiday(){
     try{
       var ymd = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+      if ((ymd >= '2027-01-01' && ymd <= '2027-01-03') || (SID === 'brian-demo' && /[?&]ny=1/.test(location.search))){     /* 새해 인사: newyear/card.js */
+        var ny = document.createElement('script'); ny.src = ROOT + 'newyear/card.js'; document.head.appendChild(ny); return;
+      }
       if (ymd.slice(5) !== '12-25') return;
       if (document.getElementById('dewb-xmas')) return;
       var note = document.querySelector('.note');

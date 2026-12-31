@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>새해 인사 녹음 · Brian</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1A2E4C;--gold:#C9A432;--ink:#F4EEDF;--line:#DCE4EE}
+*{box-sizing:border-box;min-width:0}body{margin:0;padding:16px 12px 60px;background:#CFC9BA;color:var(--navy);font:16px/1.5 Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}a{color:#7E6010}
+.pg{max-width:620px;margin:0 auto;padding:26px 24px 34px;border-radius:4px;background:#FFFEF8;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+h1{font:400 40px/1.15 'Nanum Pen Script',cursive}h1 u{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px}
+.sub{margin-top:10px;color:#5E5A4C}h2{margin:26px 0 4px;font-size:16px;font-weight:800}
+li{display:flex;align-items:center;gap:10px;min-height:62px;border-top:1px solid #E6E1D2}
+li b{flex:1;font-size:17px}li span{color:#6F6A58;font-size:14.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.r{flex:none;min-width:86px;min-height:44px;padding:0 14px;border-radius:12px;background:var(--navy);color:var(--ink);font-weight:700;font-size:15px}
+.r.on{background:#C4553F}.r.re{background:none;color:var(--navy);box-shadow:inset 0 0 0 1.5px #C9C1AC}
+.p{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#F1EBD8}.p svg{width:17px;height:17px;fill:var(--navy)}
+button:disabled{opacity:.35;cursor:default}.all{margin-top:16px;padding:6px 16px;border-radius:14px;background:#FBF3D8}.all li{border:0}.all small{display:block;font-size:13.5px;font-weight:500;color:#6F5B1C}
+details{margin-top:22px}summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);padding:12px 18px;border-radius:12px;background:var(--navy);color:var(--ink);font-weight:700;font-size:15px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="pg"><h1><u>새해 인사 녹음</u></h1><p class="sub">1월 1일부터 3일까지 허브를 열면 새해 카드에서 들려요. 한 사람에 20초까지예요. <a href="../brian-demo/?ny=1">카드 미리 보기</a></p>
+<ul class="all" id="all"></ul><h2>학생마다 따로 <span id="cnt" style="font-weight:500;color:#6F6A58"></span></h2><ul id="now"></ul><details><summary>쉬는 학생</summary><ul id="rest"></ul></details></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script>
+{const API='https://dewb-talk.khbk0901.workers.dev',KEY='dewb:qprog:ny:list',NOW=[["ara-w7c3", "Ara"], ["cof-r4m8", "Cof"], ["sukyung-t7n4", "Diane"], ["frank-p3m9", "Frank"], ["hojun-w5t8", "Hojun"], ["hyunjin-t9f5", "Hyunjin"], ["inyoung-s6h2", "Inyoung"], ["jaewon-n5k8", "Jaewon"], ["jane-r9k5", "Jane"], ["jinsol-c8w5", "Jinsol"], ["june-d4a9", "June"], ["lee-k7x2", "Lee"], ["lisa-g5p7", "Lisa"], ["lucy-t4b8", "Lucy"], ["minkyung-a3g9", "Minkyung"], ["olivia-h4t2", "Olivia"], ["rafael-p6k2", "Rafael"], ["sadie-p4d8", "Sadie"], ["sihyun-b7n4", "Sihyun"], ["soohyun-w4k8", "Soohyun"], ["subin-h7w3", "Subin"], ["sungjin-m2x9", "Sungjin"], ["sunny-e3b4", "Sunny"], ["wan-h6k2", "Wan"], ["yunha-r6p2", "Yunha"], ["zini-q7m2", "Zini"]],REST=[["dahye-h2r9", "Dahye"], ["eunju-m4r8", "Eunju"], ["hong-4zzl", "Hong"], ["howon-t2k9", "Howon"], ["jandi-k8r3", "Jandi"], ["jenny-m6v3", "Jenny"], ["leo-e1t4", "Leo"], ["mailey-v3n7", "Mailey"], ["nayeong-t5q3", "Nayeong"], ["sammy-b3k9", "Sammy"], ["sanghyun-k3m7", "Sanghyun"], ["sungmin-u4a1", "Sungmin"], ["yena-k5r8", "Yena"]];
+const $=i=>document.getElementById(i),PLAY='<svg viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z"/></svg>',STOP='<svg viewBox="0 0 24 24"><path d="M6 6h12v12H6z"/></svg>',mm=s=>'0:'+String(Math.max(1,Math.round(s))).padStart(2,'0');
+let D={},REC=null,PA=null,tm;const toast=t=>{const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(tm);tm=setTimeout(()=>e.hidden=true,2600)};
+const call=async b=>{const r=await fetch(API+'/sync',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});if(!r.ok)throw 0;return r.json()};
+const at=f=>f==='all'?['brian-demo','ny2027-all']:[f,'ny2027'];
+const row=(f,n)=>{const d=D[f],on=REC&&REC.f===f;return `<li data-f="${f}"><b>${n}</b><span>${on?'<i id="sec" style="font-style:normal">0:00</i>':d?mm(d.s):''}</span>${d&&!on?`<button class="p" data-p aria-label="듣기">${PA&&PA.f===f?STOP:PLAY}</button>`:''}<button class="r ${on?'on':d?'re':''}" data-r ${REC&&!on?'disabled':''}>${on?'다 했어요':d?'다시':'녹음'}</button></li>`};
+const draw=()=>{$('all').innerHTML=row('all','모두에게<small>따로 녹음하지 않은 학생에게 들려요</small>');$('now').innerHTML=NOW.map(x=>row(...x)).join('');$('rest').innerHTML=REST.map(x=>row(...x)).join('');$('cnt').textContent=`${NOW.filter(x=>D[x[0]]).length} / ${NOW.length}`};
+const mime=()=>['audio/mp4;codecs=mp4a.40.2','audio/mp4','audio/webm;codecs=opus'].find(t=>MediaRecorder.isTypeSupported(t))||'';
+const halt=()=>{if(PA){PA.a.pause();PA=null}};
+async function start(f){halt();let st;try{st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}})}catch(e){return toast('마이크를 허용해 주세요.')}
+  const t=mime(),r=new MediaRecorder(st,Object.assign({audioBitsPerSecond:64000},t?{mimeType:t}:{})),c=[];REC={f,r,t0:performance.now()};r.ondataavailable=e=>{if(e.data.size)c.push(e.data)};
+  r.onstop=async()=>{const s=(performance.now()-REC.t0)/1000;clearInterval(REC.iv);st.getTracks().forEach(x=>x.stop());REC=null;if(s<1){draw();return toast('너무 짧아요. 다시 눌러 주세요.')}draw();const b=new Blob(c,{type:(r.mimeType||'audio/mp4').split(';')[0]}),[sid,k]=at(f);
+    try{const u=await fetch(`${API}/audio/put?sid=${sid}&k=${k}`,{method:'POST',headers:{'Content-Type':b.type},body:b});if(!u.ok)throw 0;const v={t:Date.now(),s:Math.round(s*10)/10};D[f]=v;await call({op:'put',sid:'brian-demo',data:{[KEY]:JSON.stringify({[f]:v})}});toast('저장했어요.')}catch(e){delete D[f];toast('저장하지 못했어요. 다시 녹음해 주세요.')}draw()};
+  r.start();REC.iv=setInterval(()=>{const s=(performance.now()-REC.t0)/1000,e=$('sec');if(e)e.textContent='0:'+String(Math.floor(s)).padStart(2,'0');if(s>=20&&r.state==='recording')r.stop()},100);draw()}
+async function play(f){const same=PA&&PA.f===f;halt();if(same)return draw();const a=new Audio(),me=PA={f,a};draw();const [sid,k]=at(f);try{const r=await fetch(API+'/audio/get',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sid,k})});if(!r.ok)throw 0;a.src=URL.createObjectURL(await r.blob());if(PA!==me)return;a.onended=()=>{if(PA===me){PA=null;draw()}};await a.play()}catch(e){if(PA===me){PA=null;draw();toast('불러오지 못했어요.')}}}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.closest('li').dataset.f;if('r' in b.dataset){if(REC&&REC.f===f)REC.r.stop();else if(!REC)start(f)}else play(f)});
+draw();call({op:'get',sid:'brian-demo'}).then(j=>{try{D=JSON.parse((j.data||{})[KEY]||'{}')}catch(e){}draw()}).catch(()=>toast('목록을 불러오지 못했어요.'))}
+</script>
+</body>
+</html>
