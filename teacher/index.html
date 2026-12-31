@@ -273,9 +273,9 @@ async function renderEod(){
   draw(rep); tabBadges();
 }
 
-/* ═══════════ Just for you: Write Lab · Shadowboxing ═══════════
+/* ═══════════ Just for you: Write Lab · Shadowboxing · Heavy Lifting · Speaking Test Room ═══════════
    학생 목록은 ../write/students.json, 기록은 dewb:qprog:write:폴더 (c:카드 · s:카드:회차 보낸 글 · f:카드:회차 Feedback)
-   Shadowboxing은 ../shadowbox/students.json, 계산은 ../shadowbox/core.js */
+   Shadowboxing은 ../shadowbox/students.json, 계산은 ../shadowbox/core.js · Heavy Lifting은 ../lift/students.json · Speaking Test Room은 ../testroom/students.json */
 let WRITE=null;
 async function loadBox(){
   const list=await getJSON("../shadowbox/students.json"), packs={};
@@ -291,9 +291,49 @@ async function loadBox(){
     }catch(e){}
     return s; }));
 }
+async function loadLift(){
+  const list=await getJSON("../lift/students.json");
+  return Promise.all(Object.keys(list).filter(f=>f!=="brian-demo").map(async f=>{
+    const s={f,n:list[f].n,lift:1,ok:false,wait:0,c:0,home:0,last:0};
+    try{
+      const r=await fetch(API+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({op:"get",sid:f})});
+      if(!r.ok) throw 0;
+      const d=pj((await r.json()).data||{},"dewb:qprog:lift:"+f)||{};
+      Object.keys(d).forEach(k=>{ if(/^s:/.test(k)&&d[k].p&&d[k].p.length) s.c++; if(/^l:/.test(k)){ s.home+=+d[k].v||0; s.last=Math.max(s.last,+d[k].t||0); } });
+      s.ok=true;
+    }catch(e){}
+    return s; }));
+}
+async function loadTest(){
+  const list=await getJSON("../testroom/students.json");
+  return Promise.all(Object.keys(list).filter(f=>f!=="brian-demo").map(async f=>{
+    const s={f,n:list[f].n,test:1,ok:false,wait:0,c:0,full:0,last:0};
+    try{
+      const r=await fetch(API+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({op:"get",sid:f})});
+      if(!r.ok) throw 0;
+      const d=pj((await r.json()).data||{},"dewb:qprog:test:"+f)||{};
+      Object.keys(d).forEach(k=>{ if(!/^r:/.test(k)||!d[k].a) return; const id=k.slice(2); s.c++; if(d[k].m==="full") s.full++; if(!(d["f:"+id]||{}).x) s.wait++; s.last=Math.max(s.last,parseInt(id,36)||0); });
+      s.ok=true;
+    }catch(e){}
+    return s; }));
+}
+/* Just for you 말하기 활동: ../solo/students.json, 기록은 dewb:qprog:solo:폴더 (r:한 기록 · w:막힌 말) */
+async function loadSolo(){
+  const list=await getJSON("../solo/students.json");
+  return Promise.all(Object.keys(list).filter(f=>f!=="brian-demo").map(async f=>{
+    const s={f,n:list[f].n,solo:1,ok:false,wait:0,c:0,last:0};
+    try{
+      const r=await fetch(API+"/sync",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({op:"get",sid:f})});
+      if(!r.ok) throw 0;
+      const d=pj((await r.json()).data||{},"dewb:qprog:solo:"+f)||{};
+      Object.keys(d).forEach(k=>{ const v=d[k]; if(/^r:/.test(k)){ s.c++; s.last=Math.max(s.last,+v.t||0); } if(/^w:/.test(k)&&v.x&&!v.r) s.wait++; });
+      s.ok=true;
+    }catch(e){}
+    return s; }));
+}
 async function loadWrite(){
   const list=await getJSON("../write/students.json");
-  const box=loadBox().catch(()=>[]);
+  const box=loadBox().catch(()=>[]), lift=loadLift().catch(()=>[]), test=loadTest().catch(()=>[]), solo=loadSolo().catch(()=>[]);
   WRITE=await Promise.all(Object.keys(list).map(async f=>{
     const s={f,n:list[f].n,ok:false,cards:0,wait:0,done:0,last:0};
     try{
@@ -307,11 +347,17 @@ async function loadWrite(){
       s.ok=true;
     }catch(e){}
     return s; }));
-  WRITE=WRITE.concat(await box);
+  WRITE=WRITE.concat(await box, await lift, await test, await solo);
   return WRITE;
 }
 async function renderWrite(){
-  const draw=()=>{ $("app").innerHTML=`<div class="linklist">`+(WRITE||[]).map(s=>s.box?
+  const draw=()=>{ $("app").innerHTML=`<div class="linklist">`+(WRITE||[]).map(s=>s.solo?
+    `<a class="${s.wait?"new":""}" href="../solo/brian.html?s=${esc(s.f)}">${esc(s.n)} · ${{"june-d4a9": "Full Speed, Off the Blocks", "subin-h7w3": "Comeback", "rafael-p6k2": "Order Up", "lucy-t4b8": "Billboard", "lisa-g5p7": "What Are You Pouring?"}[s.f]||"말하기"}${s.wait?`<b class="nw">막힌 말 ${s.wait}</b>`:""}<span>${
+      s.ok&&s.c?`${s.c}번 함${s.last?" · 마지막 "+whenTxt(s.last):""}`:"기록 보기 · 막힌 말에 답하기"}</span></a>`:s.test?
+    `<a class="${s.wait?"new":""}" href="../testroom/?s=${esc(s.f)}&view=brian">${esc(s.n)} · Speaking Test Room${s.wait?`<b class="nw">새 답 ${s.wait}</b>`:""}<span>${
+      s.ok&&s.c?`보낸 답 ${s.c}번${s.full?` · 실전 ${s.full}번`:""}${s.last?" · 마지막 "+whenTxt(s.last):""}`:"답 듣기 · 한마디 보내기"}</span></a>`:s.lift?
+    `<a href="../lift/?s=${esc(s.f)}&view=brian">${esc(s.n)} · Heavy Lifting<span>${
+      s.ok&&s.c?`문장 ${s.c}개 · 집에서 든 횟수 ${s.home}번${s.last?" · 마지막 "+whenTxt(s.last):""}`:"수업에서 열기"}</span></a>`:s.box?
     `<a class="${s.wait?"new":""}" href="../shadowbox/?s=${esc(s.f)}&view=brian">${esc(s.n)} · Shadowboxing${s.wait?`<b class="nw">막힌 말 ${s.wait}</b>`:""}<span>${
       s.ok?`${esc(s.now)} · 끝낸 주제 ${s.done}개${s.last?" · 마지막 "+whenTxt(s.last):""}`:"주제 던지기 · 막힌 말 보기"}</span></a>`:
     `<a class="${s.wait?"new":""}" href="../write/?s=${esc(s.f)}&view=brian">${esc(s.n)} · Write Lab${s.wait?`<b class="nw">읽을 글 ${s.wait}</b>`:""}<span>${
@@ -400,6 +446,8 @@ function newsOf(x, rec, b){
   { const q=x.talkR||{}, n=Object.keys(q).filter(k=>/^s\d+$/.test(k)&&q[k]&&(+q[k].t||0)>t0).length; if(n) out.push(`표현 대화 +${n}`); }
   { const q=pj(rec,"dewb:qprog:box:"+f)||{}, ks=Object.keys(q), n=ks.filter(k=>/^d:/.test(k)&&(+q[k].t||0)>t0).length, w=ks.filter(k=>/^w:/.test(k)&&q[k]&&q[k].x&&(+q[k].t||0)>t0).length;
     if(n) out.push(`Shadowboxing +${n}`); if(w) out.push(`막힌 말 +${w}`); }
+  { const q=pj(rec,"dewb:qprog:lift:"+f)||{}, n=Object.keys(q).filter(k=>/^l:/.test(k)&&(+q[k].t||0)>t0).reduce((a,k)=>a+(+q[k].v||0),0); if(n) out.push(`Heavy Lifting ${n}번`); }
+  { const q=pj(rec,"dewb:qprog:test:"+f)||{}, n=Object.keys(q).filter(k=>/^r:/.test(k)&&q[k].a&&(parseInt(k.slice(2),36)||0)>t0).length; if(n) out.push(`Speaking Test ${n}번`); }
   const say=pj(rec,"dewb:say:"+f)||{}; let sn=0; for(const k in say) if(say[k] && (+say[k].t||0)>t0) sn++;
   if(sn) out.push(`${TOOLN.say} +${sn}`);
   NEWTOOLS.forEach(k=>{ let n=b.day?Math.max(0, x.cnt(b.day,k)-(+(b.tc||{})[k]||0)):0;

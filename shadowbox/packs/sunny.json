@@ -37,6 +37,100 @@
      "x": "if I had to sum it up",
      "e": "If I had to sum it up, I'd say I finally slowed down."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "~ was nonstop",
+      "k": "정신없이 바빴다"
+     },
+     {
+      "x": "I don't know where the time went",
+      "k": "시간이 어떻게 갔는지 모르겠다"
+     }
+    ],
+    [
+     {
+      "x": "I couldn't have done it without ~",
+      "k": "~ 없었으면 못 했을 거다"
+     },
+     {
+      "x": "always there for me",
+      "k": "늘 곁에 있어 준"
+     }
+    ],
+    [
+     {
+      "x": "start out ~ and end up ~",
+      "k": "~로 시작해서 ~로 끝나다"
+     },
+     {
+      "x": "if I had to sum it up",
+      "k": "한마디로 하자면"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it says it all",
+      "k": "그 말 하나면 충분하다"
+     },
+     {
+      "x": "the first word that comes to mind is ~",
+      "k": "제일 먼저 떠오르는 말은 ~다"
+     }
+    ],
+    [
+     {
+      "x": "it all started with ~",
+      "k": "~로 시작됐다"
+     },
+     {
+      "x": "little did I know",
+      "k": "그땐 전혀 몰랐다"
+     }
+    ],
+    [
+     {
+      "x": "I'd skip right over ~",
+      "k": "~는 그냥 건너뛰겠다"
+     },
+     {
+      "x": "I'd rather not go there",
+      "k": "그 얘기는 별로 하고 싶지 않다"
+     }
+    ],
+    [
+     {
+      "x": "anyone who's ever ~",
+      "k": "~해 본 사람이라면 누구나"
+     },
+     {
+      "x": "it's not for everyone",
+      "k": "누구에게나 맞는 건 아니다"
+     }
+    ],
+    [
+     {
+      "x": "to be continued",
+      "k": "다음에 계속"
+     },
+     {
+      "x": "there's more to come",
+      "k": "아직 더 남았다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd go with ~",
+     "k": "~로 하겠다"
+    },
+    {
+     "x": "that's exactly how it felt",
+     "k": "딱 그런 느낌이었다"
+    }
    ]
   },
   {
@@ -67,6 +161,100 @@
     {
      "x": "easier said than done",
      "e": "I should just say no, but that's easier said than done."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "catch myself ~ing",
+      "k": "나도 모르게 ~하고 있다"
+     },
+     {
+      "x": "cut back on ~",
+      "k": "~를 줄이다"
+     }
+    ],
+    [
+     {
+      "x": "feel like I have to ~",
+      "k": "~해야 할 것 같다"
+     },
+     {
+      "x": "easier said than done",
+      "k": "말이 쉽지"
+     }
+    ],
+    [
+     {
+      "x": "finally get around to ~ing",
+      "k": "미뤄 둔 ~를 드디어 하다"
+     },
+     {
+      "x": "have more time for ~",
+      "k": "~할 시간이 더 생기다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it goes way back",
+      "k": "아주 오래됐다"
+     },
+     {
+      "x": "at some point, I just ~",
+      "k": "언제부턴가 그냥 ~"
+     }
+    ],
+    [
+     {
+      "x": "~ would be the first to notice",
+      "k": "~가 제일 먼저 알아챌 거다"
+     },
+     {
+      "x": "nothing gets past ~",
+      "k": "~는 못 속인다"
+     }
+    ],
+    [
+     {
+      "x": "it's a hard habit to break",
+      "k": "고치기 힘든 습관이다"
+     },
+     {
+      "x": "I can't help it",
+      "k": "나도 어쩔 수 없다"
+     }
+    ],
+    [
+     {
+      "x": "make room for ~",
+      "k": "~할 자리를 만들다"
+     },
+     {
+      "x": "I'd put that time into ~",
+      "k": "그 시간을 ~에 쓰겠다"
+     }
+    ],
+    [
+     {
+      "x": "I give it a week",
+      "k": "일주일이면 끝날 거다"
+     },
+     {
+      "x": "stick with it",
+      "k": "꾸준히 계속하다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "at the top of my list is ~",
+     "k": "1순위는 ~다"
+    },
+    {
+     "x": "I'm done with ~",
+     "k": "~는 이제 그만이다"
     }
    ]
   },
@@ -99,6 +287,100 @@
      "x": "drive me crazy",
      "e": "It drives me crazy when nobody texts."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "cut it close",
+      "k": "아슬아슬하게 맞추다"
+     },
+     {
+      "x": "make it just in time",
+      "k": "딱 맞춰 도착하다"
+     }
+    ],
+    [
+     {
+      "x": "kill time",
+      "k": "시간을 때우다"
+     },
+     {
+      "x": "catch my breath",
+      "k": "숨 좀 돌리다"
+     }
+    ],
+    [
+     {
+      "x": "it drives me crazy when ~",
+      "k": "~하면 미치겠다"
+     },
+     {
+      "x": "I'd rather ~ than ~",
+      "k": "~하느니 ~하겠다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it depends on who I'm meeting",
+      "k": "누구를 만나느냐에 따라 다르다"
+     },
+     {
+      "x": "when it comes to ~",
+      "k": "~에 관해서라면"
+     }
+    ],
+    [
+     {
+      "x": "I get that from ~",
+      "k": "그건 ~를 닮았다"
+     },
+     {
+      "x": "it was drilled into me",
+      "k": "귀에 못이 박히게 들었다"
+     }
+    ],
+    [
+     {
+      "x": "~ minutes, tops",
+      "k": "길어야 ~분"
+     },
+     {
+      "x": "run out of patience",
+      "k": "인내심이 바닥나다"
+     }
+    ],
+    [
+     {
+      "x": "I kept ~ waiting",
+      "k": "~를 기다리게 했다"
+     },
+     {
+      "x": "I wanted to disappear",
+      "k": "쥐구멍에라도 숨고 싶었다"
+     }
+    ],
+    [
+     {
+      "x": "old habits die hard",
+      "k": "몸에 밴 버릇은 안 고쳐진다"
+     },
+     {
+      "x": "I'm fine the way I am",
+      "k": "난 지금 이대로 괜찮다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'm the type who ~",
+     "k": "나는 ~하는 편이다"
+    },
+    {
+     "x": "it says a lot about me",
+     "k": "그게 나를 잘 보여 준다"
+    }
    ]
   },
   {
@@ -129,6 +411,100 @@
     {
      "x": "nothing like ~",
      "e": "It was nothing like what I'd imagined."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "I can still picture ~",
+      "k": "~가 아직도 눈에 선하다"
+     },
+     {
+      "x": "it hit me right away",
+      "k": "바로 확 느껴졌다"
+     }
+    ],
+    [
+     {
+      "x": "get used to ~",
+      "k": "~에 익숙해지다"
+     },
+     {
+      "x": "I wasn't expecting ~",
+      "k": "~일 줄은 몰랐다"
+     }
+    ],
+    [
+     {
+      "x": "there's nothing like ~",
+      "k": "~만 한 게 없다"
+     },
+     {
+      "x": "I'd do anything for ~",
+      "k": "~라면 뭐든 하겠다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "first thing in the morning",
+      "k": "아침에 일어나자마자"
+     },
+     {
+      "x": "it was just getting dark",
+      "k": "막 어두워지고 있었다"
+     }
+    ],
+    [
+     {
+      "x": "it was just me and ~",
+      "k": "나랑 ~ 둘뿐이었다"
+     },
+     {
+      "x": "I was on my own",
+      "k": "나 혼자였다"
+     }
+    ],
+    [
+     {
+      "x": "picture this",
+      "k": "상상해 봐"
+     },
+     {
+      "x": "it's hard to put into words",
+      "k": "말로 표현하기 어렵다"
+     }
+    ],
+    [
+     {
+      "x": "I was craving ~",
+      "k": "~가 너무 먹고 싶었다"
+     },
+     {
+      "x": "get homesick",
+      "k": "집이 그리워지다"
+     }
+    ],
+    [
+     {
+      "x": "every now and then",
+      "k": "가끔씩"
+     },
+     {
+      "x": "it brings it all back",
+      "k": "그때가 다 떠오른다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "what comes to mind first is ~",
+     "k": "제일 먼저 떠오르는 건 ~다"
+    },
+    {
+     "x": "it takes me right back",
+     "k": "바로 그때로 돌아간다"
     }
    ]
   },
@@ -161,6 +537,100 @@
      "x": "get away with ~",
      "e": "I skipped it once and got away with it."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "as far as I know",
+      "k": "내가 알기로는"
+     },
+     {
+      "x": "it goes back to ~",
+      "k": "~ 때부터 있던 거다"
+     }
+    ],
+    [
+     {
+      "x": "get away with ~",
+      "k": "~하고도 그냥 넘어가다"
+     },
+     {
+      "x": "nobody would notice",
+      "k": "아무도 모를 거다"
+     }
+    ],
+    [
+     {
+      "x": "the way I see it",
+      "k": "내가 보기엔"
+     },
+     {
+      "x": "I get why ~",
+      "k": "왜 ~인지는 알겠다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "whoever came up with it",
+      "k": "누가 만들었는지 몰라도"
+     },
+     {
+      "x": "it's been around forever",
+      "k": "아주 옛날부터 있었다"
+     }
+    ],
+    [
+     {
+      "x": "it's no big deal",
+      "k": "별일 아니다"
+     },
+     {
+      "x": "it would be chaos",
+      "k": "난장판이 될 거다"
+     }
+    ],
+    [
+     {
+      "x": "guilty as charged",
+      "k": "맞아요, 제가 그랬어요"
+     },
+     {
+      "x": "bend the rules a little",
+      "k": "규칙을 살짝 어기다"
+     }
+    ],
+    [
+     {
+      "x": "that's just how it is",
+      "k": "원래 그런 거다"
+     },
+     {
+      "x": "nobody's bothered to change it",
+      "k": "아무도 굳이 안 바꿨다"
+     }
+    ],
+    [
+     {
+      "x": "do away with ~",
+      "k": "~를 없애다"
+     },
+     {
+      "x": "if it were up to me",
+      "k": "내 마음대로 할 수 있다면"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I've never understood why ~",
+     "k": "왜 ~인지 이해한 적이 없다"
+    },
+    {
+     "x": "get rid of ~",
+     "k": "~를 없애다"
+    }
    ]
   },
   {
@@ -191,6 +661,100 @@
     {
      "x": "lost without ~",
      "e": "I'd be lost without a map."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "be lost without ~",
+      "k": "~ 없으면 아무것도 못 하다"
+     },
+     {
+      "x": "figure out ~",
+      "k": "~를 알아내다"
+     }
+    ],
+    [
+     {
+      "x": "nobody can reach me",
+      "k": "아무도 나한테 연락 못 한다"
+     },
+     {
+      "x": "it's kind of nice",
+      "k": "은근히 좋다"
+     }
+    ],
+    [
+     {
+      "x": "freak out",
+      "k": "기겁하다"
+     },
+     {
+      "x": "before I know it",
+      "k": "어느새"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "I'd have to borrow ~",
+      "k": "~를 빌려야 할 거다"
+     },
+     {
+      "x": "luckily, I still carry ~",
+      "k": "다행히 아직 ~를 들고 다닌다"
+     }
+    ],
+    [
+     {
+      "x": "ask around",
+      "k": "여기저기 물어보다"
+     },
+     {
+      "x": "I'd have to guess",
+      "k": "짐작할 수밖에 없다"
+     }
+    ],
+    [
+     {
+      "x": "blow up my phone",
+      "k": "전화를 계속 걸어 대다"
+     },
+     {
+      "x": "worried sick",
+      "k": "걱정돼서 난리인"
+     }
+    ],
+    [
+     {
+      "x": "people-watch",
+      "k": "사람 구경하다"
+     },
+     {
+      "x": "stare into space",
+      "k": "멍하니 있다"
+     }
+    ],
+    [
+     {
+      "x": "the second I get home",
+      "k": "집에 오자마자"
+     },
+     {
+      "x": "I'd hold off a little",
+      "k": "조금 더 참아 볼 거다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "my day would start with ~",
+     "k": "하루가 ~로 시작될 거다"
+    },
+    {
+     "x": "by noon, I'd ~",
+     "k": "점심때쯤이면 ~할 거다"
     }
    ]
   },
@@ -223,6 +787,100 @@
      "x": "take me back",
      "e": "The smell of chalk takes me right back."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "it takes me back",
+      "k": "그때로 돌아간 것 같다"
+     },
+     {
+      "x": "you could hear a pin drop",
+      "k": "쥐 죽은 듯 조용했다"
+     }
+    ],
+    [
+     {
+      "x": "to this day",
+      "k": "지금까지도"
+     },
+     {
+      "x": "they'd always say ~",
+      "k": "늘 ~라고 하셨다"
+     }
+    ],
+    [
+     {
+      "x": "stick with me",
+      "k": "마음에 남다"
+     },
+     {
+      "x": "made me who I am",
+      "k": "지금의 나를 만들었다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "with a straight face",
+      "k": "정색하고"
+     },
+     {
+      "x": "I can still see ~",
+      "k": "~가 아직도 보이는 듯하다"
+     }
+    ],
+    [
+     {
+      "x": "not at first",
+      "k": "처음엔 아니었다"
+     },
+     {
+      "x": "I couldn't stand ~",
+      "k": "~를 못 견뎠다"
+     }
+    ],
+    [
+     {
+      "x": "I caught myself saying it",
+      "k": "나도 모르게 그 말을 하고 있었다"
+     },
+     {
+      "x": "I sound just like ~",
+      "k": "내 말투가 딱 ~다"
+     }
+    ],
+    [
+     {
+      "x": "you were right all along",
+      "k": "처음부터 그 말이 맞았어요"
+     },
+     {
+      "x": "I never got to thank you",
+      "k": "고맙다는 말을 못 했어요"
+     }
+    ],
+    [
+     {
+      "x": "have a reputation for ~",
+      "k": "~로 소문나 있다"
+     },
+     {
+      "x": "people either loved him or hated him",
+      "k": "좋아하거나 싫어하거나 둘 중 하나였다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I had this teacher who ~",
+     "k": "~하던 선생님이 있었다"
+    },
+    {
+     "x": "I can still hear her saying ~",
+     "k": "~라던 목소리가 아직도 들린다"
+    }
    ]
   },
   {
@@ -253,6 +911,100 @@
     {
      "x": "fall apart",
      "e": "I've used it so much it's falling apart."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "come across ~",
+      "k": "~를 우연히 발견하다"
+     },
+     {
+      "x": "on a whim",
+      "k": "충동적으로"
+     }
+    ],
+    [
+     {
+      "x": "how did I live without ~",
+      "k": "~ 없이 어떻게 살았지"
+     },
+     {
+      "x": "put up with ~",
+      "k": "~를 참고 살다"
+     }
+    ],
+    [
+     {
+      "x": "worth every penny",
+      "k": "돈이 하나도 안 아깝다"
+     },
+     {
+      "x": "I swear by ~",
+      "k": "~는 진짜 최고라고 믿는다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "pretty much every day",
+      "k": "거의 매일"
+     },
+     {
+      "x": "I can't go a day without ~",
+      "k": "~ 없이는 하루도 못 산다"
+     }
+    ],
+    [
+     {
+      "x": "I didn't think much of it",
+      "k": "별로 대단하게 생각 안 했다"
+     },
+     {
+      "x": "I had my doubts",
+      "k": "좀 미심쩍었다"
+     }
+    ],
+    [
+     {
+      "x": "I'd be heartbroken",
+      "k": "정말 속상할 거다"
+     },
+     {
+      "x": "I'd go out and buy another one",
+      "k": "나가서 하나 더 살 거다"
+     }
+    ],
+    [
+     {
+      "x": "no questions asked",
+      "k": "두말 않고"
+     },
+     {
+      "x": "that's where I draw the line",
+      "k": "거기까진 아니다"
+     }
+    ],
+    [
+     {
+      "x": "you get what you pay for",
+      "k": "싼 게 비지떡이다"
+     },
+     {
+      "x": "it broke after ~",
+      "k": "~ 만에 망가졌다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "it only cost me ~",
+     "k": "~밖에 안 들었다"
+    },
+    {
+     "x": "the best money I ever spent",
+     "k": "제일 잘 쓴 돈"
     }
    ]
   },
@@ -285,6 +1037,100 @@
      "x": "make it up to ~",
      "e": "Let me make it up to you next week."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "I should've said no",
+      "k": "거절할 걸 그랬다"
+     },
+     {
+      "x": "get stuck with ~",
+      "k": "~를 떠맡다"
+     }
+    ],
+    [
+     {
+      "x": "something came up",
+      "k": "갑자기 일이 생겼다"
+     },
+     {
+      "x": "I'm not up for ~",
+      "k": "~할 기분이 아니다"
+     }
+    ],
+    [
+     {
+      "x": "I wish I could, but ~",
+      "k": "그러고 싶은데 ~"
+     },
+     {
+      "x": "I'll make it up to you",
+      "k": "다음에 꼭 갚을게"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "I told them straight up",
+      "k": "대놓고 말했다"
+     },
+     {
+      "x": "I made up an excuse",
+      "k": "핑계를 지어냈다"
+     }
+    ],
+    [
+     {
+      "x": "take it personally",
+      "k": "기분 나쁘게 받아들이다"
+     },
+     {
+      "x": "they took it well",
+      "k": "생각보다 잘 받아들였다"
+     }
+    ],
+    [
+     {
+      "x": "I'd chicken out",
+      "k": "겁나서 못 할 거다"
+     },
+     {
+      "x": "it's easier over text",
+      "k": "문자로 하는 게 더 쉽다"
+     }
+    ],
+    [
+     {
+      "x": "put my foot down",
+      "k": "단호하게 안 된다고 하다"
+     },
+     {
+      "x": "here we go again",
+      "k": "또 시작이네"
+     }
+    ],
+    [
+     {
+      "x": "I have nothing to lose",
+      "k": "잃을 게 없다"
+     },
+     {
+      "x": "the closer you are, the harder it is",
+      "k": "가까울수록 더 어렵다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd start by saying ~",
+     "k": "먼저 ~라고 말하겠다"
+    },
+    {
+     "x": "let ~ down",
+     "k": "~를 실망시키다"
+    }
    ]
   },
   {
@@ -315,6 +1161,100 @@
     {
      "x": "could barely ~",
      "e": "I could barely keep my eyes open on the bus."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "worn out",
+      "k": "완전히 지친"
+     },
+     {
+      "x": "a good kind of tired",
+      "k": "기분 좋은 피곤함"
+     }
+    ],
+    [
+     {
+      "x": "take a lot out of me",
+      "k": "진이 빠지게 하다"
+     },
+     {
+      "x": "my brain is fried",
+      "k": "머리가 안 돌아간다"
+     }
+    ],
+    [
+     {
+      "x": "recharge",
+      "k": "재충전하다"
+     },
+     {
+      "x": "take my mind off ~",
+      "k": "~를 잠깐 잊게 해 주다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "just the other day",
+      "k": "바로 얼마 전에"
+     },
+     {
+      "x": "it's been one of those weeks",
+      "k": "이번 주가 딱 그랬다"
+     }
+    ],
+    [
+     {
+      "x": "you can just feel it",
+      "k": "그냥 느껴진다"
+     },
+     {
+      "x": "no amount of ~ helps",
+      "k": "아무리 ~해도 소용없다"
+     }
+    ],
+    [
+     {
+      "x": "people assume ~",
+      "k": "사람들은 ~라고 넘겨짚는다"
+     },
+     {
+      "x": "it's not about ~",
+      "k": "~의 문제가 아니다"
+     }
+    ],
+    [
+     {
+      "x": "go straight to bed",
+      "k": "바로 자러 가다"
+     },
+     {
+      "x": "I didn't even ~",
+      "k": "~조차 안 했다"
+     }
+    ],
+    [
+     {
+      "x": "go easy on yourself",
+      "k": "너무 몰아붙이지 마"
+     },
+     {
+      "x": "it's okay to ~",
+      "k": "~해도 괜찮다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "one is ~, the other is ~",
+     "k": "하나는 ~, 다른 하나는 ~다"
+    },
+    {
+     "x": "a good night's sleep",
+     "k": "푹 자는 것"
     }
    ]
   },
@@ -347,6 +1287,100 @@
      "x": "who knows",
      "e": "Who knows, maybe I'd be living by the sea."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "I was this close to ~ing",
+      "k": "~하기 직전까지 갔다"
+     },
+     {
+      "x": "I was all set to ~",
+      "k": "~할 준비가 다 돼 있었다"
+     }
+    ],
+    [
+     {
+      "x": "talk myself out of ~",
+      "k": "~하지 말자고 마음을 돌리다"
+     },
+     {
+      "x": "get cold feet",
+      "k": "막판에 겁이 나다"
+     }
+    ],
+    [
+     {
+      "x": "who knows",
+      "k": "누가 알겠어"
+     },
+     {
+      "x": "things would be different",
+      "k": "지금과는 달랐을 거다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "I didn't tell a soul",
+      "k": "아무한테도 말 안 했다"
+     },
+     {
+      "x": "only ~ knew",
+      "k": "~만 알았다"
+     }
+    ],
+    [
+     {
+      "x": "it crosses my mind",
+      "k": "문득 생각난다"
+     },
+     {
+      "x": "I've made my peace with it",
+      "k": "이제 마음 정리가 됐다"
+     }
+    ],
+    [
+     {
+      "x": "it was for the best",
+      "k": "차라리 잘된 거였다"
+     },
+     {
+      "x": "I have no regrets",
+      "k": "후회 없다"
+     }
+    ],
+    [
+     {
+      "x": "all I'd need is ~",
+      "k": "~만 있으면 된다"
+     },
+     {
+      "x": "it's now or never",
+      "k": "지금 아니면 못 한다"
+     }
+    ],
+    [
+     {
+      "x": "I ended up ~ing",
+      "k": "결국 ~하게 됐다"
+     },
+     {
+      "x": "play it safe",
+      "k": "안전한 쪽을 택하다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I nearly ~",
+     "k": "~할 뻔했다"
+    },
+    {
+     "x": "at the last minute",
+     "k": "막판에"
+    }
    ]
   },
   {
@@ -377,6 +1411,100 @@
     {
      "x": "what's the big deal",
      "e": "I watched the whole thing and thought, what's the big deal?"
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "what's the big deal",
+      "k": "뭐가 그렇게 대단해"
+     },
+     {
+      "x": "everyone raves about ~",
+      "k": "다들 ~가 최고라고 한다"
+     }
+    ],
+    [
+     {
+      "x": "maybe it's just me, but ~",
+      "k": "나만 그런지 몰라도"
+     },
+     {
+      "x": "not my thing",
+      "k": "내 취향이 아니다"
+     }
+    ],
+    [
+     {
+      "x": "don't get me wrong",
+      "k": "오해는 하지 마"
+     },
+     {
+      "x": "I'll give it that",
+      "k": "그건 인정한다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "I gave it a fair shot",
+      "k": "제대로 해 봤다"
+     },
+     {
+      "x": "I really wanted to like it",
+      "k": "정말 좋아해 보려고 했다"
+     }
+    ],
+    [
+     {
+      "x": "they won't let it go",
+      "k": "계속 그 얘기를 한다"
+     },
+     {
+      "x": "they give me a hard time",
+      "k": "나를 엄청 구박한다"
+     }
+    ],
+    [
+     {
+      "x": "~ doesn't get enough credit",
+      "k": "~가 너무 저평가됐다"
+     },
+     {
+      "x": "if you ask me",
+      "k": "내 생각엔"
+     }
+    ],
+    [
+     {
+      "x": "to each their own",
+      "k": "취향은 다 다르니까"
+     },
+     {
+      "x": "I'm not saying ~",
+      "k": "~라는 말은 아니다"
+     }
+    ],
+    [
+     {
+      "x": "I'd think twice",
+      "k": "한 번 더 생각할 거다"
+     },
+     {
+      "x": "I'd sugarcoat it a little",
+      "k": "좀 돌려서 말할 거다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I know everyone loves it, but ~",
+     "k": "다들 좋아하는 건 알지만 ~"
+    },
+    {
+     "x": "I just don't get it",
+     "k": "도무지 이해가 안 된다"
     }
    ]
   },
@@ -409,6 +1537,100 @@
      "x": "take my time",
      "e": "For once, I'd take my time."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "head straight to ~",
+      "k": "~로 곧장 가다"
+     },
+     {
+      "x": "have ~ all to myself",
+      "k": "~를 혼자 다 차지하다"
+     }
+    ],
+    [
+     {
+      "x": "keep it to myself",
+      "k": "나만 알고 있다"
+     },
+     {
+      "x": "feel guilty about ~",
+      "k": "~에 괜히 미안하다"
+     }
+    ],
+    [
+     {
+      "x": "take my time",
+      "k": "천천히 하다"
+     },
+     {
+      "x": "back to reality",
+      "k": "다시 현실로"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "my lips are sealed",
+      "k": "절대 말 안 한다"
+     },
+     {
+      "x": "nobody needs to know",
+      "k": "아무도 알 필요 없다"
+     }
+    ],
+    [
+     {
+      "x": "the usual",
+      "k": "늘 먹던 거"
+     },
+     {
+      "x": "treat myself to ~",
+      "k": "나한테 ~를 선물하다"
+     }
+    ],
+    [
+     {
+      "x": "put it on silent",
+      "k": "무음으로 해 두다"
+     },
+     {
+      "x": "I don't want to be reached",
+      "k": "연락받고 싶지 않다"
+     }
+    ],
+    [
+     {
+      "x": "the last thing I'd want is ~",
+      "k": "제일 싫은 건 ~다"
+     },
+     {
+      "x": "scroll through my phone",
+      "k": "휴대폰만 들여다보다"
+     }
+    ],
+    [
+     {
+      "x": "the novelty would wear off",
+      "k": "금방 시들해질 거다"
+     },
+     {
+      "x": "I could get used to this",
+      "k": "이거 버릇 들겠는데"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "the first thing I'd do is ~",
+     "k": "제일 먼저 ~하겠다"
+    },
+    {
+     "x": "sneak off to ~",
+     "k": "~로 슬쩍 빠져나가다"
+    }
    ]
   },
   {
@@ -439,6 +1661,100 @@
     {
      "x": "open up",
      "e": "He opened up once we talked about games."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "you can tell by ~",
+      "k": "~를 보면 안다"
+     },
+     {
+      "x": "pick up on ~",
+      "k": "~를 알아채다"
+     }
+    ],
+    [
+     {
+      "x": "open up",
+      "k": "마음을 열다"
+     },
+     {
+      "x": "put ~ on the spot",
+      "k": "갑자기 시켜서 당황하게 하다"
+     }
+    ],
+    [
+     {
+      "x": "come out of my shell",
+      "k": "낯가림이 없어지다"
+     },
+     {
+      "x": "keep to myself",
+      "k": "혼자 조용히 지내다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it's the little things",
+      "k": "사소한 데서 보인다"
+     },
+     {
+      "x": "their eyes light up",
+      "k": "눈이 반짝인다"
+     }
+    ],
+    [
+     {
+      "x": "single ~ out",
+      "k": "~만 콕 집어내다"
+     },
+     {
+      "x": "the worst thing you can do is ~",
+      "k": "제일 하면 안 되는 게 ~다"
+     }
+    ],
+    [
+     {
+      "x": "something clicked",
+      "k": "뭔가 딱 통했다"
+     },
+     {
+      "x": "break the ice",
+      "k": "어색함을 깨다"
+     }
+    ],
+    [
+     {
+      "x": "they have no idea",
+      "k": "전혀 모른다"
+     },
+     {
+      "x": "mistake ~ for ~",
+      "k": "~를 ~로 착각하다"
+     }
+    ],
+    [
+     {
+      "x": "there's nothing wrong with ~",
+      "k": "~는 아무 문제 없다"
+     },
+     {
+      "x": "still waters run deep",
+      "k": "말 없는 사람이 속이 깊다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "there's always one kid who ~",
+     "k": "꼭 ~하는 애가 한 명 있다"
+    },
+    {
+     "x": "what people don't see is ~",
+     "k": "사람들이 못 보는 건 ~다"
     }
    ]
   },
@@ -471,6 +1787,100 @@
      "x": "not so much ~ as ~",
      "e": "It's not so much sadness as missing something."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "you know when ~?",
+      "k": "~할 때 있잖아"
+     },
+     {
+      "x": "that's when you say it",
+      "k": "그럴 때 쓰는 말이다"
+     }
+    ],
+    [
+     {
+      "x": "not so much ~ as ~",
+      "k": "~라기보다는 ~"
+     },
+     {
+      "x": "it's not the same as ~",
+      "k": "~와는 다르다"
+     }
+    ],
+    [
+     {
+      "x": "somewhere between ~ and ~",
+      "k": "~와 ~의 중간쯤"
+     },
+     {
+      "x": "it gets lost in translation",
+      "k": "옮기면 그 맛이 안 산다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "you'd say it to ~",
+      "k": "~한테 하는 말이다"
+     },
+     {
+      "x": "older people tend to ~",
+      "k": "어른들은 ~하는 편이다"
+     }
+    ],
+    [
+     {
+      "x": "you say it with a sigh",
+      "k": "한숨 쉬면서 하는 말이다"
+     },
+     {
+      "x": "you can hear it in their voice",
+      "k": "목소리에서 느껴진다"
+     }
+    ],
+    [
+     {
+      "x": "a bit of both",
+      "k": "둘 다 조금씩"
+     },
+     {
+      "x": "it can go either way",
+      "k": "좋을 수도 나쁠 수도 있다"
+     }
+    ],
+    [
+     {
+      "x": "let's say ~",
+      "k": "예를 들어 ~라고 치자"
+     },
+     {
+      "x": "another time you'd hear it is ~",
+      "k": "또 언제 듣냐면 ~"
+     }
+    ],
+    [
+     {
+      "x": "they get by with ~",
+      "k": "~로 대충 때운다"
+     },
+     {
+      "x": "the closest thing is ~",
+      "k": "제일 비슷한 건 ~다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "there's this word, ~",
+     "k": "~라는 말이 있는데"
+    },
+    {
+     "x": "there's no word for it in English",
+     "k": "영어에는 그런 말이 없다"
+    }
    ]
   },
   {
@@ -501,6 +1911,100 @@
     {
      "x": "never got to ~",
      "e": "I never got to thank her."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "one of those days",
+      "k": "뭘 해도 안 되는 날"
+     },
+     {
+      "x": "on top of that",
+      "k": "거기에다가"
+     }
+    ],
+    [
+     {
+      "x": "out of nowhere",
+      "k": "난데없이"
+     },
+     {
+      "x": "go out of their way to ~",
+      "k": "일부러 ~까지 해 주다"
+     }
+    ],
+    [
+     {
+      "x": "never got to ~",
+      "k": "끝내 ~하지 못했다"
+     },
+     {
+      "x": "pay it forward",
+      "k": "받은 만큼 다른 사람에게 베풀다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "I wish I'd ~",
+      "k": "~했으면 좋았을걸"
+     },
+     {
+      "x": "before I could say anything",
+      "k": "뭐라 말하기도 전에"
+     }
+    ],
+    [
+     {
+      "x": "must have been in their ~s",
+      "k": "~대쯤 됐을 거다"
+     },
+     {
+      "x": "all I remember is ~",
+      "k": "기억나는 건 ~뿐이다"
+     }
+    ],
+    [
+     {
+      "x": "they'd probably been there before",
+      "k": "자기도 겪어 봤을 거다"
+     },
+     {
+      "x": "out of the goodness of their heart",
+      "k": "순수하게 착한 마음으로"
+     }
+    ],
+    [
+     {
+      "x": "return the favor",
+      "k": "받은 친절을 갚다"
+     },
+     {
+      "x": "it's the least I could do",
+      "k": "그 정도는 당연하다"
+     }
+    ],
+    [
+     {
+      "x": "I doubt it",
+      "k": "아마 못 알아볼 거다"
+     },
+     {
+      "x": "I'd know that smile anywhere",
+      "k": "그 미소는 어디서든 알아본다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "there was this one time when ~",
+     "k": "~했던 적이 한 번 있다"
+    },
+    {
+     "x": "a complete stranger",
+     "k": "생판 모르는 사람"
     }
    ]
   },
@@ -533,6 +2037,100 @@
      "x": "get the hang of ~",
      "e": "It took me a year to get the hang of it."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "have a knack for ~",
+      "k": "~에 재주가 있다"
+     },
+     {
+      "x": "make it look easy",
+      "k": "쉬워 보이게 하다"
+     }
+    ],
+    [
+     {
+      "x": "get the hang of ~",
+      "k": "~의 감을 잡다"
+     },
+     {
+      "x": "little by little",
+      "k": "조금씩"
+     }
+    ],
+    [
+     {
+      "x": "it comes down to ~",
+      "k": "결국 ~에 달렸다"
+     },
+     {
+      "x": "fair enough, but ~",
+      "k": "그 말도 맞는데 ~"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "there are always exceptions",
+      "k": "예외는 늘 있다"
+     },
+     {
+      "x": "for the most part",
+      "k": "대체로"
+     }
+    ],
+    [
+     {
+      "x": "that's a different story",
+      "k": "그건 얘기가 다르다"
+     },
+     {
+      "x": "the same goes for ~",
+      "k": "~도 마찬가지다"
+     }
+    ],
+    [
+     {
+      "x": "there's no magic number",
+      "k": "딱 정해진 숫자는 없다"
+     },
+     {
+      "x": "it takes as long as it takes",
+      "k": "걸릴 만큼 걸린다"
+     }
+    ],
+    [
+     {
+      "x": "you either have it or you don't",
+      "k": "있거나 없거나 둘 중 하나다"
+     },
+     {
+      "x": "bring out the best in ~",
+      "k": "~의 장점을 끌어내다"
+     }
+    ],
+    [
+     {
+      "x": "it came naturally to me",
+      "k": "저절로 됐다"
+     },
+     {
+      "x": "in no time",
+      "k": "금방"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "if I had to pick, ~",
+     "k": "굳이 고르자면 ~"
+    },
+    {
+     "x": "a perfect example is ~",
+     "k": "딱 맞는 예가 ~다"
+    }
    ]
   },
   {
@@ -563,6 +2161,100 @@
     {
      "x": "end up ~ing",
      "e": "They end up driving back the same night."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "all he wants is ~",
+      "k": "바라는 건 ~뿐이다"
+     },
+     {
+      "x": "be after ~",
+      "k": "~를 노리다"
+     }
+    ],
+    [
+     {
+      "x": "it turns out ~",
+      "k": "알고 보니 ~"
+     },
+     {
+      "x": "things go downhill",
+      "k": "일이 점점 꼬이다"
+     }
+    ],
+    [
+     {
+      "x": "it gave me chills",
+      "k": "소름 돋았다"
+     },
+     {
+      "x": "end up ~ing",
+      "k": "결국 ~하게 되다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "he's the one who ~",
+      "k": "~한 그 사람이다"
+     },
+     {
+      "x": "not to be confused with ~",
+      "k": "~랑 헷갈리면 안 된다"
+     }
+    ],
+    [
+     {
+      "x": "next thing you know",
+      "k": "정신 차려 보면"
+     },
+     {
+      "x": "that's when ~",
+      "k": "바로 그때 ~"
+     }
+    ],
+    [
+     {
+      "x": "there was no way out",
+      "k": "빠져나갈 길이 없었다"
+     },
+     {
+      "x": "in too deep",
+      "k": "너무 깊이 빠진"
+     }
+    ],
+    [
+     {
+      "x": "I did not see that coming",
+      "k": "전혀 예상 못 했다"
+     },
+     {
+      "x": "it turns everything upside down",
+      "k": "모든 걸 뒤집는다"
+     }
+    ],
+    [
+     {
+      "x": "spoiler alert",
+      "k": "스포일러 주의"
+     },
+     {
+      "x": "live happily ever after",
+      "k": "오래오래 행복하게 살다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "it's about ~",
+     "k": "~에 대한 이야기다"
+    },
+    {
+     "x": "it opens with ~",
+     "k": "~로 시작한다"
     }
    ]
   },
@@ -595,6 +2287,100 @@
      "x": "the closest thing to ~",
      "e": "The closest thing to it is a letter that arrives in a second."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "it's kind of like ~",
+      "k": "~ 비슷한 거다"
+     },
+     {
+      "x": "when you think about it",
+      "k": "생각해 보면"
+     }
+    ],
+    [
+     {
+      "x": "believe it or not",
+      "k": "믿기 힘들겠지만"
+     },
+     {
+      "x": "think of it as ~",
+      "k": "~라고 생각하면 된다"
+     }
+    ],
+    [
+     {
+      "x": "back in the day",
+      "k": "예전에는"
+     },
+     {
+      "x": "they'd have a point",
+      "k": "그 말도 일리가 있다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "let me put it another way",
+      "k": "다르게 말해 볼게요"
+     },
+     {
+      "x": "how do I put this",
+      "k": "이걸 어떻게 말하지"
+     }
+    ],
+    [
+     {
+      "x": "it saves people ~",
+      "k": "사람들의 ~를 아껴 준다"
+     },
+     {
+      "x": "you'd be surprised how many ~",
+      "k": "얼마나 많은 ~인지 알면 놀랄 거다"
+     }
+    ],
+    [
+     {
+      "x": "somebody has to do it",
+      "k": "누군가는 해야 한다"
+     },
+     {
+      "x": "fill in for me",
+      "k": "내 일을 대신해 주다"
+     }
+    ],
+    [
+     {
+      "x": "wind down",
+      "k": "하루를 정리하며 쉬다"
+     },
+     {
+      "x": "by the time I get home",
+      "k": "집에 올 때쯤엔"
+     }
+    ],
+    [
+     {
+      "x": "I wish",
+      "k": "그랬으면 좋겠네요"
+     },
+     {
+      "x": "I get by",
+      "k": "먹고살 만은 하다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "what I do is ~",
+     "k": "내가 하는 일은 ~다"
+    },
+    {
+     "x": "people come to me when ~",
+     "k": "사람들은 ~할 때 나를 찾아온다"
+    }
    ]
   },
   {
@@ -625,6 +2411,100 @@
     {
      "x": "grow on me",
      "e": "I hated it at first, but it grew on me."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "the first thing I see is ~",
+      "k": "제일 먼저 보이는 건 ~"
+     },
+     {
+      "x": "it hasn't changed a bit",
+      "k": "하나도 안 변했다"
+     }
+    ],
+    [
+     {
+      "x": "I'd know it anywhere",
+      "k": "어디서든 바로 알아듣는다"
+     },
+     {
+      "x": "there's something about ~",
+      "k": "~에는 뭔가가 있다"
+     }
+    ],
+    [
+     {
+      "x": "feel at home",
+      "k": "내 집처럼 편하다"
+     },
+     {
+      "x": "grow on me",
+      "k": "점점 좋아지다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it didn't happen overnight",
+      "k": "하루아침에 된 건 아니다"
+     },
+     {
+      "x": "it took me a while to ~",
+      "k": "~하는 데 꽤 걸렸다"
+     }
+    ],
+    [
+     {
+      "x": "it's long gone",
+      "k": "없어진 지 오래다"
+     },
+     {
+      "x": "last I heard, ~",
+      "k": "마지막으로 듣기로는 ~"
+     }
+    ],
+    [
+     {
+      "x": "if I could take one thing",
+      "k": "하나만 가져갈 수 있다면"
+     },
+     {
+      "x": "it has sentimental value",
+      "k": "추억이 담긴 물건이다"
+     }
+    ],
+    [
+     {
+      "x": "I could see myself ~ing",
+      "k": "~하는 내 모습이 그려진다"
+     },
+     {
+      "x": "it wouldn't be the same",
+      "k": "예전 같지 않을 거다"
+     }
+    ],
+    [
+     {
+      "x": "it smells like ~",
+      "k": "~ 냄새가 난다"
+     },
+     {
+      "x": "the minute I walk in",
+      "k": "들어서는 순간"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "it has to be ~",
+     "k": "단연 ~다"
+    },
+    {
+     "x": "of all the places I've lived",
+     "k": "살아 본 곳 중에서"
     }
    ]
   },
@@ -657,6 +2537,100 @@
      "x": "know better than to ~",
      "e": "I know better than to drink coffee at nine at night."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "bring it up again",
+      "k": "또 그 얘기를 꺼내다"
+     },
+     {
+      "x": "get on my case",
+      "k": "자꾸 잔소리하다"
+     }
+    ],
+    [
+     {
+      "x": "I've been meaning to ~",
+      "k": "안 그래도 ~하려고 했다"
+     },
+     {
+      "x": "one of these days",
+      "k": "조만간"
+     }
+    ],
+    [
+     {
+      "x": "know better than to ~",
+      "k": "~하면 안 되는 줄은 안다"
+     },
+     {
+      "x": "a wake-up call",
+      "k": "정신이 번쩍 드는 일"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "something always comes up",
+      "k": "늘 무슨 일이 생긴다"
+     },
+     {
+      "x": "I keep putting it off",
+      "k": "자꾸 미룬다"
+     }
+    ],
+    [
+     {
+      "x": "it lasted about ~",
+      "k": "~쯤 갔다"
+     },
+     {
+      "x": "I gave up after ~",
+      "k": "~ 만에 포기했다"
+     }
+    ],
+    [
+     {
+      "x": "do as I say, not as I do",
+      "k": "내 행동 말고 말을 들어라"
+     },
+     {
+      "x": "look who's talking",
+      "k": "누가 할 소리"
+     }
+    ],
+    [
+     {
+      "x": "it'll catch up with me",
+      "k": "언젠가 탈이 날 거다"
+     },
+     {
+      "x": "I'll regret it down the road",
+      "k": "나중에 후회할 거다"
+     }
+    ],
+    [
+     {
+      "x": "hardly anyone",
+      "k": "거의 아무도 없다"
+     },
+     {
+      "x": "I know one person who ~",
+      "k": "~하는 사람을 한 명 안다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "everyone keeps telling me to ~",
+     "k": "다들 나한테 ~하라고 한다"
+    },
+    {
+     "x": "I know I should, but ~",
+     "k": "그래야 하는 건 알지만 ~"
+    }
    ]
   },
   {
@@ -687,6 +2661,100 @@
     {
      "x": "apparently",
      "e": "Apparently, they'd been friends for thirty years."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "right behind me",
+      "k": "바로 내 뒤에서"
+     },
+     {
+      "x": "mind my own business",
+      "k": "내 할 일만 하다"
+     }
+    ],
+    [
+     {
+      "x": "I couldn't help ~ing",
+      "k": "나도 모르게 ~하게 됐다"
+     },
+     {
+      "x": "bits and pieces",
+      "k": "드문드문"
+     }
+    ],
+    [
+     {
+      "x": "apparently",
+      "k": "듣자 하니"
+     },
+     {
+      "x": "my guess is ~",
+      "k": "내 짐작으로는"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "from what I could see",
+      "k": "내가 본 바로는"
+     },
+     {
+      "x": "dressed like ~",
+      "k": "~처럼 차려입은"
+     }
+    ],
+    [
+     {
+      "x": "you couldn't miss it",
+      "k": "안 들릴 수가 없었다"
+     },
+     {
+      "x": "keep their voices down",
+      "k": "목소리를 낮추다"
+     }
+    ],
+    [
+     {
+      "x": "I pretended to ~",
+      "k": "~하는 척했다"
+     },
+     {
+      "x": "make eye contact",
+      "k": "눈이 마주치다"
+     }
+    ],
+    [
+     {
+      "x": "I was dying to say ~",
+      "k": "~라고 말하고 싶어 죽는 줄 알았다"
+     },
+     {
+      "x": "bite my tongue",
+      "k": "하고 싶은 말을 참다"
+     }
+    ],
+    [
+     {
+      "x": "I bet ~",
+      "k": "분명 ~일 거다"
+     },
+     {
+      "x": "work things out",
+      "k": "잘 풀다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I was on my way to ~ when ~",
+     "k": "~ 가는 길이었는데 ~"
+    },
+    {
+     "x": "I overheard ~",
+     "k": "~를 우연히 들었다"
     }
    ]
   },
@@ -719,6 +2787,100 @@
      "x": "tend to ~",
      "e": "Adults tend to wait until they're sure."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "without a second thought",
+      "k": "망설임 없이"
+     },
+     {
+      "x": "see right through ~",
+      "k": "~를 바로 꿰뚫어 보다"
+     }
+    ],
+    [
+     {
+      "x": "grow out of ~",
+      "k": "크면서 ~를 안 하게 되다"
+     },
+     {
+      "x": "somewhere along the way",
+      "k": "어느 순간부터"
+     }
+    ],
+    [
+     {
+      "x": "stop overthinking",
+      "k": "생각을 너무 많이 하지 않다"
+     },
+     {
+      "x": "it wouldn't hurt to ~",
+      "k": "~해서 나쁠 건 없다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "by the time you're ~",
+      "k": "~살쯤 되면"
+     },
+     {
+      "x": "it fades away",
+      "k": "서서히 사라진다"
+     }
+    ],
+    [
+     {
+      "x": "I blame ~",
+      "k": "~ 탓이라고 본다"
+     },
+     {
+      "x": "it's nobody's fault",
+      "k": "누구 탓도 아니다"
+     }
+    ],
+    [
+     {
+      "x": "it comes with age",
+      "k": "나이가 들면 생긴다"
+     },
+     {
+      "x": "adults are better at ~",
+      "k": "~는 어른이 더 잘한다"
+     }
+    ],
+    [
+     {
+      "x": "I can't even remember",
+      "k": "기억도 안 난다"
+     },
+     {
+      "x": "it's been ages",
+      "k": "정말 오래됐다"
+     }
+    ],
+    [
+     {
+      "x": "nothing would get done",
+      "k": "일이 하나도 안 될 거다"
+     },
+     {
+      "x": "it'd be a breath of fresh air",
+      "k": "분위기가 확 살아날 거다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "kids are so good at ~",
+     "k": "아이들은 ~를 정말 잘한다"
+    },
+    {
+     "x": "we could learn a thing or two from them",
+     "k": "우리가 배울 점이 있다"
+    }
    ]
   },
   {
@@ -749,6 +2911,100 @@
     {
      "x": "turn out ~",
      "e": "It turned out fine, just not the way I planned."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "in such a hurry",
+      "k": "뭐가 그리 급한지"
+     },
+     {
+      "x": "if only you knew",
+      "k": "네가 알기만 하면"
+     }
+    ],
+    [
+     {
+      "x": "it all turns out fine",
+      "k": "결국 다 잘된다"
+     },
+     {
+      "x": "it's not the end of the world",
+      "k": "세상 끝난 거 아니다"
+     }
+    ],
+    [
+     {
+      "x": "keep ~ to myself",
+      "k": "~를 말하지 않고 두다"
+     },
+     {
+      "x": "you'll see",
+      "k": "두고 보면 안다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "I can't believe I wore ~",
+      "k": "~를 입었다니 믿기지 않는다"
+     },
+     {
+      "x": "everyone was wearing ~ back then",
+      "k": "그때는 다들 ~를 입었다"
+     }
+    ],
+    [
+     {
+      "x": "the first thing they'd ask is ~",
+      "k": "제일 먼저 ~를 물어볼 거다"
+     },
+     {
+      "x": "did it work out?",
+      "k": "잘 풀렸어?"
+     }
+    ],
+    [
+     {
+      "x": "they'd be in for a surprise",
+      "k": "깜짝 놀랄 거다"
+     },
+     {
+      "x": "not what they had in mind",
+      "k": "생각했던 거랑은 다르다"
+     }
+    ],
+    [
+     {
+      "x": "I'd leave that part out",
+      "k": "그 얘기는 뺄 거다"
+     },
+     {
+      "x": "some things are better left unsaid",
+      "k": "말 안 하는 게 나은 것도 있다"
+     }
+    ],
+    [
+     {
+      "x": "it's on me",
+      "k": "내가 낸다"
+     },
+     {
+      "x": "split the bill",
+      "k": "나눠 내다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd sit down and say ~",
+     "k": "앉아서 ~라고 말하겠다"
+    },
+    {
+     "x": "you have no idea what's coming",
+     "k": "앞으로 무슨 일이 생길지 상상도 못 할 거다"
     }
    ]
   },
@@ -781,6 +3037,100 @@
      "x": "call it a day",
      "e": "At some point you have to call it a day."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "lose track of time",
+      "k": "시간 가는 줄 모르다"
+     },
+     {
+      "x": "be really into ~",
+      "k": "~에 푹 빠져 있다"
+     }
+    ],
+    [
+     {
+      "x": "drag on",
+      "k": "질질 끌다"
+     },
+     {
+      "x": "keep checking the time",
+      "k": "자꾸 시간을 보다"
+     }
+    ],
+    [
+     {
+      "x": "call it a day",
+      "k": "오늘은 여기까지 하다"
+     },
+     {
+      "x": "all over the place",
+      "k": "엉망진창인"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "leave it up to ~",
+      "k": "~한테 맡기다"
+     },
+     {
+      "x": "have the final say",
+      "k": "최종 결정권이 있다"
+     }
+    ],
+    [
+     {
+      "x": "lunch can't wait",
+      "k": "점심은 못 미룬다"
+     },
+     {
+      "x": "first come, first served",
+      "k": "먼저 온 사람부터"
+     }
+    ],
+    [
+     {
+      "x": "they'd love it at first, but ~",
+      "k": "처음엔 좋아하겠지만 ~"
+     },
+     {
+      "x": "take advantage of it",
+      "k": "그걸 이용해 먹다"
+     }
+    ],
+    [
+     {
+      "x": "it all falls into place",
+      "k": "모든 게 딱 맞아떨어진다"
+     },
+     {
+      "x": "you can feel it in the room",
+      "k": "교실 분위기로 느껴진다"
+     }
+    ],
+    [
+     {
+      "x": "somewhere around ~ minutes",
+      "k": "~분 언저리"
+     },
+     {
+      "x": "it depends on the day",
+      "k": "그날그날 다르다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "you can just tell",
+     "k": "그냥 보면 안다"
+    },
+    {
+     "x": "when everyone's had enough",
+     "k": "다들 할 만큼 했을 때"
+    }
    ]
   },
   {
@@ -811,6 +3161,100 @@
     {
      "x": "mean it",
      "e": "You can tell when someone doesn't mean it."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "make excuses",
+      "k": "변명하다"
+     },
+     {
+      "x": "that doesn't count",
+      "k": "그건 사과로 안 친다"
+     }
+    ],
+    [
+     {
+      "x": "mean it",
+      "k": "진심이다"
+     },
+     {
+      "x": "own up to ~",
+      "k": "~를 인정하다"
+     }
+    ],
+    [
+     {
+      "x": "give them some space",
+      "k": "혼자 있을 시간을 주다"
+     },
+     {
+      "x": "make it worse",
+      "k": "더 나빠지게 하다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it felt empty",
+      "k": "빈말처럼 느껴졌다"
+     },
+     {
+      "x": "they never said ~",
+      "k": "~라는 말이 없었다"
+     }
+    ],
+    [
+     {
+      "x": "it sounds like an excuse",
+      "k": "변명처럼 들린다"
+     },
+     {
+      "x": "keep it short",
+      "k": "짧게 하다"
+     }
+    ],
+    [
+     {
+      "x": "the longer you wait, the harder it gets",
+      "k": "미룰수록 더 어려워진다"
+     },
+     {
+      "x": "better late than never",
+      "k": "늦어도 안 하는 것보단 낫다"
+     }
+    ],
+    [
+     {
+      "x": "it has to be face to face",
+      "k": "꼭 얼굴 보고 해야 한다"
+     },
+     {
+      "x": "a text doesn't cut it",
+      "k": "문자로는 안 된다"
+     }
+    ],
+    [
+     {
+      "x": "go through the motions",
+      "k": "건성으로 하다"
+     },
+     {
+      "x": "clear the air",
+      "k": "오해를 풀다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "a real apology starts with ~",
+     "k": "진짜 사과는 ~로 시작한다"
+    },
+    {
+     "x": "I'm sorry you feel that way",
+     "k": "기분 상했다면 미안해 (안 먹히는 사과)"
     }
    ]
   },
@@ -843,6 +3287,100 @@
      "x": "pick it up",
      "e": "I think I'd pick it up pretty fast."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "be cut out for ~",
+      "k": "~가 적성에 맞다"
+     },
+     {
+      "x": "pick it up quickly",
+      "k": "금방 배우다"
+     }
+    ],
+    [
+     {
+      "x": "in over my head",
+      "k": "감당이 안 되는"
+     },
+     {
+      "x": "mess up ~",
+      "k": "~를 망치다"
+     }
+    ],
+    [
+     {
+      "x": "take ~ for granted",
+      "k": "~를 당연하게 여기다"
+     },
+     {
+      "x": "I never thought I'd miss ~",
+      "k": "~가 그리울 줄 몰랐다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "trade ~ for ~",
+      "k": "~를 ~로 바꾸다"
+     },
+     {
+      "x": "I'd look ridiculous in ~",
+      "k": "~ 입으면 웃길 거다"
+     }
+    ],
+    [
+     {
+      "x": "it's only a matter of time before ~",
+      "k": "~하는 건 시간문제다"
+     },
+     {
+      "x": "I'd forget to ~",
+      "k": "~하는 걸 까먹을 거다"
+     }
+    ],
+    [
+     {
+      "x": "show me the ropes",
+      "k": "일을 가르쳐 주다"
+     },
+     {
+      "x": "take me under their wing",
+      "k": "나를 챙겨 주다"
+     }
+    ],
+    [
+     {
+      "x": "they wouldn't last a day",
+      "k": "하루도 못 버틸 거다"
+     },
+     {
+      "x": "it's harder than it looks",
+      "k": "보기보다 어렵다"
+     }
+    ],
+    [
+     {
+      "x": "in a heartbeat",
+      "k": "두말없이 바로"
+     },
+     {
+      "x": "part of me would want to stay",
+      "k": "한편으로는 남고 싶을 거다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd trade places with ~",
+     "k": "~와 자리를 바꾸겠다"
+    },
+    {
+     "x": "on day one",
+     "k": "첫날에"
+    }
    ]
   },
   {
@@ -873,6 +3411,100 @@
     {
      "x": "from ~'s point of view",
      "e": "From her point of view, I just disappeared."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "from her point of view",
+      "k": "그 사람 입장에서는"
+     },
+     {
+      "x": "it must have looked like ~",
+      "k": "~처럼 보였을 거다"
+     }
+    ],
+    [
+     {
+      "x": "I can see why ~",
+      "k": "왜 ~인지 알겠다"
+     },
+     {
+      "x": "what was really going on",
+      "k": "실제로는 무슨 일이었는지"
+     }
+    ],
+    [
+     {
+      "x": "to be fair",
+      "k": "공평하게 말하면"
+     },
+     {
+      "x": "have a point",
+      "k": "일리가 있다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it didn't even occur to me",
+      "k": "나는 그런 생각도 못 했다"
+     },
+     {
+      "x": "she probably thought ~",
+      "k": "아마 ~라고 생각했을 거다"
+     }
+    ],
+    [
+     {
+      "x": "it was written all over my face",
+      "k": "얼굴에 다 쓰여 있었다"
+     },
+     {
+      "x": "I must have looked ~",
+      "k": "내가 ~해 보였을 거다"
+     }
+    ],
+    [
+     {
+      "x": "all they wanted was ~",
+      "k": "바란 건 ~뿐이었다"
+     },
+     {
+      "x": "a little more ~",
+      "k": "조금만 더 ~"
+     }
+    ],
+    [
+     {
+      "x": "I hate to admit it, but ~",
+      "k": "인정하기 싫지만 ~"
+     },
+     {
+      "x": "it takes two to argue",
+      "k": "싸움은 혼자 못 한다"
+     }
+    ],
+    [
+     {
+      "x": "it never came up",
+      "k": "그 얘기가 나온 적이 없다"
+     },
+     {
+      "x": "I still owe them an apology",
+      "k": "아직 사과를 못 했다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "the way she tells it, ~",
+     "k": "그 사람 말로는 ~"
+    },
+    {
+     "x": "it started over ~",
+     "k": "~ 때문에 시작됐다"
     }
    ]
   },
@@ -905,6 +3537,100 @@
      "x": "as long as ~",
      "e": "As long as I can sleep at night, I'm happy."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "it makes it all worth it",
+      "k": "그거 하나로 다 보람 있다"
+     },
+     {
+      "x": "go by so fast",
+      "k": "금방 지나가다"
+     }
+    ],
+    [
+     {
+      "x": "pay the bills",
+      "k": "먹고살게 해 주다"
+     },
+     {
+      "x": "leave work at work",
+      "k": "퇴근하면 일 생각을 안 하다"
+     }
+    ],
+    [
+     {
+      "x": "at the end of the day",
+      "k": "결국은"
+     },
+     {
+      "x": "as long as ~",
+      "k": "~하기만 하면"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "there's a difference between ~ and ~",
+      "k": "~랑 ~는 다르다"
+     },
+     {
+      "x": "keep it as a hobby",
+      "k": "취미로 두다"
+     }
+    ],
+    [
+     {
+      "x": "I can live with that",
+      "k": "그 정도면 괜찮다"
+     },
+     {
+      "x": "settle for ~",
+      "k": "~로 만족하다"
+     }
+    ],
+    [
+     {
+      "x": "a sense of ~",
+      "k": "~라는 느낌"
+     },
+     {
+      "x": "it gets me out of bed",
+      "k": "아침에 일어날 이유가 된다"
+     }
+    ],
+    [
+     {
+      "x": "it grows on you",
+      "k": "하다 보면 좋아진다"
+     },
+     {
+      "x": "you can't force it",
+      "k": "억지로는 안 된다"
+     }
+    ],
+    [
+     {
+      "x": "I'd do it for nothing",
+      "k": "돈 안 받고도 하겠다"
+     },
+     {
+      "x": "don't tell my boss, but ~",
+      "k": "사장님한테는 비밀인데 ~"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "it sounds nice, but ~",
+     "k": "듣기엔 좋지만 ~"
+    },
+    {
+     "x": "not everyone gets to ~",
+     "k": "누구나 ~할 수 있는 건 아니다"
+    }
    ]
   },
   {
@@ -936,7 +3662,163 @@
      "x": "the last thing I want",
      "e": "The last thing I want there is a phone call."
     }
+   ],
+   "c": [
+    [
+     {
+      "x": "in no hurry",
+      "k": "급할 것 없는"
+     },
+     {
+      "x": "take it all in",
+      "k": "하나하나 눈에 담다"
+     }
+    ],
+    [
+     {
+      "x": "my shoulders drop",
+      "k": "어깨에 힘이 풀린다"
+     },
+     {
+      "x": "let go of ~",
+      "k": "~를 내려놓다"
+     }
+    ],
+    [
+     {
+      "x": "once in a while",
+      "k": "가끔"
+     },
+     {
+      "x": "not as often as I'd like",
+      "k": "마음만큼 자주는 아니다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it's been a while",
+      "k": "꽤 됐다"
+     },
+     {
+      "x": "the last time I went was ~",
+      "k": "마지막으로 간 건 ~다"
+     }
+    ],
+    [
+     {
+      "x": "all you can hear is ~",
+      "k": "들리는 건 ~뿐이다"
+     },
+     {
+      "x": "it's dead quiet",
+      "k": "쥐 죽은 듯 조용하다"
+     }
+    ],
+    [
+     {
+      "x": "it's my little secret",
+      "k": "나만 아는 곳이다"
+     },
+     {
+      "x": "word gets around",
+      "k": "소문이 난다"
+     }
+    ],
+    [
+     {
+      "x": "I get cranky",
+      "k": "예민해진다"
+     },
+     {
+      "x": "I start to lose it",
+      "k": "슬슬 못 참겠다"
+     }
+    ],
+    [
+     {
+      "x": "life gets in the way",
+      "k": "사는 게 바빠서 못 한다"
+     },
+     {
+      "x": "I really should ~ more often",
+      "k": "정말 더 자주 ~해야 하는데"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "it makes me slow down",
+     "k": "나를 천천히 가게 만든다"
+    },
+    {
+     "x": "whenever I'm at ~",
+     "k": "~에 있을 때면"
+    }
    ]
   }
+ ],
+ "gc": [
+  [
+   {
+    "x": "for example, ~",
+    "k": "예를 들면 ~"
+   },
+   {
+    "x": "take ~, for instance",
+    "k": "~만 봐도 그렇다"
+   }
+  ],
+  [
+   {
+    "x": "after that, ~",
+    "k": "그다음에 ~"
+   },
+   {
+    "x": "all of a sudden",
+    "k": "갑자기"
+   }
+  ],
+  [
+   {
+    "x": "I felt kind of ~",
+    "k": "좀 ~했다"
+   },
+   {
+    "x": "it was such a relief",
+    "k": "정말 마음이 놓였다"
+   }
+  ],
+  [
+   {
+    "x": "in other words",
+    "k": "다시 말해서"
+   },
+   {
+    "x": "basically, ~",
+    "k": "간단히 말하면 ~"
+   }
+  ],
+  [
+   {
+    "x": "what I mean is ~",
+    "k": "내 말은 ~라는 거다"
+   },
+   {
+    "x": "it's not that ~, it's just ~",
+    "k": "~인 게 아니라 그냥 ~다"
+   }
+  ],
+  [
+   {
+    "x": "in the end",
+    "k": "결국"
+   },
+   {
+    "x": "sooner or later",
+    "k": "언젠가는"
+   }
+  ]
  ]
 }

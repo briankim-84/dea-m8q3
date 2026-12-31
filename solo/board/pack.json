@@ -1,0 +1,214 @@
+{
+ "ads": [
+  {
+   "id": "sun",
+   "nm": "Rain? What rain?",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#15857F\"/><path d=\"M70 214l-13 40M150 250l-13 40M238 206l-13 40M330 196l-13 40M420 206l-13 40M505 190l-13 40M545 262l-13 40M36 300l-13 40M110 330l-13 40M196 300l-13 40M60 402l-13 40M24 470l-13 40M524 120l-13 40M470 60l-13 40M548 34l-13 40\" stroke=\"#BDEBE3\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/><g transform=\"translate(330 470) rotate(-10) scale(.98)\"><path d=\"M-250 0A250 250 0 0 1 250 0Z\" fill=\"#FFC928\"/><path d=\"M-250 0A250 250 0 0 1 0 -250A150 250 0 0 0 -150 0ZM-50 0A60 250 0 0 1 0 -250A60 250 0 0 1 50 0Z\" fill=\"#F2A81D\"/><path d=\"M-250 0q50 -44 100 0q50 -44 100 0q50 -44 100 0q50 -44 100 0q50 -44 100 0\" fill=\"#15857F\"/><path d=\"M0 -36V120\" fill=\"none\" stroke=\"#12343B\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M0 -250v-24\" stroke=\"#12343B\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><text x=\"34\" y=\"98\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;font-size:76px;letter-spacing:-3px\" fill=\"#FFF6DF\">Rain?</text><text x=\"34\" y=\"170\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;font-size:76px;letter-spacing:-3px\" fill=\"#FFF6DF\">What rain?</text><text x=\"524\" y=\"506\" text-anchor=\"end\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#FFF6DF\">Pluvo umbrellas</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "Who would you show this ad to?",
+   "ex": [
+    [
+     "The umbrella fills up half the board.",
+     "우산이 간판의 절반을 채워요"
+    ],
+    [
+     "It says the rain can't touch you.",
+     "비가 와도 끄떡없다고 말해요"
+    ],
+    [
+     "It makes a rainy day look fun.",
+     "비 오는 날이 재미있어 보여요"
+    ]
+   ]
+  },
+  {
+   "id": "nod",
+   "nm": "Five more minutes.",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#1E2E78\"/><circle cx=\"452\" cy=\"98\" r=\"44\" fill=\"#FFE7A8\"/><circle cx=\"432\" cy=\"86\" r=\"40\" fill=\"#1E2E78\"/><path d=\"M-20 548V372q0 -56 60 -56h170q46 0 62 34q34 -52 116 -52q92 0 110 66l82 6v178z\" fill=\"#F7F1E6\"/><path d=\"M-20 548V452q150 -46 300 -6t300 -22v124z\" fill=\"#F08A6C\"/><path d=\"M-20 474q150 -46 300 -6t300 -22\" fill=\"none\" stroke=\"#FBB79F\" stroke-width=\"9\"/><path d=\"M288 366q18 14 36 0M352 366q18 14 36 0\" fill=\"none\" stroke=\"#1E2E78\" stroke-width=\"7\" stroke-linecap=\"round\"/><text x=\"36\" y=\"120\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:700;font-size:70px;letter-spacing:-2.5px\" fill=\"#FFF7E6\">Five more</text><text x=\"36\" y=\"190\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:700;font-size:70px;letter-spacing:-2.5px\" fill=\"#FFF7E6\">minutes.</text><text x=\"36\" y=\"238\" style=\"font:600 22px Pretendard,sans-serif\" fill=\"#C6D0FF\">Nod mattresses</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "Where would you put this ad?",
+   "ex": [
+    [
+     "Everybody says that in the morning.",
+     "아침이면 다들 하는 말이에요"
+    ],
+    [
+     "The bed is too good to leave.",
+     "침대가 너무 좋아서 못 일어나는 거예요"
+    ],
+    [
+     "You can tell it's about sleep before you read it.",
+     "읽기 전에 잠 얘기인 걸 알 수 있어요"
+    ]
+   ]
+  },
+  {
+   "id": "hot",
+   "nm": "Still hot.",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#E5402B\"/><path d=\"M196 236q-34 -40 0 -80t0 -80M280 236q-34 -40 0 -80t0 -80M364 236q-34 -40 0 -80t0 -80\" fill=\"none\" stroke=\"#FFD9B8\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M60 288H500q-8 150 -120 190H180Q68 438 60 288Z\" fill=\"#FFF4E0\"/><path d=\"M60 288H500q-2 26 -7 46H67q-5 -20 -7 -46Z\" fill=\"#23315A\"/><rect x=\"190\" y=\"476\" width=\"180\" height=\"22\" rx=\"8\" fill=\"#23315A\"/><path d=\"M330 292L540 128M356 292L556 158\" stroke=\"#7A2A12\" stroke-width=\"12\" stroke-linecap=\"round\"/><text x=\"280\" y=\"424\" text-anchor=\"middle\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;font-size:74px;letter-spacing:-2px\" fill=\"#E5402B\">Still hot.</text><text x=\"34\" y=\"50\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#FFE9D0\">Runbowl, to your door</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "What time of day should people see this?",
+   "ex": [
+    [
+     "The steam says it just got here.",
+     "김이 나니까 방금 도착한 것 같아요"
+    ],
+    [
+     "Two words tell you how fast they are.",
+     "두 마디로 배달이 빠르다는 걸 말해요"
+    ],
+    [
+     "I want to order noodles right now.",
+     "당장 국수를 시키고 싶어져요"
+    ]
+   ]
+  },
+  {
+   "id": "coffee",
+   "nm": "Monday called.",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#F6D9B8\"/><path d=\"M118 262H430c0 120 -44 206 -156 206S118 382 118 262Z\" fill=\"#B4432B\"/><path d=\"M426 288c60 -8 84 28 74 70s-54 58 -98 46\" fill=\"none\" stroke=\"#B4432B\" stroke-width=\"26\" stroke-linecap=\"round\"/><ellipse cx=\"274\" cy=\"262\" rx=\"156\" ry=\"26\" fill=\"#8F2F1D\"/><ellipse cx=\"274\" cy=\"264\" rx=\"136\" ry=\"18\" fill=\"#3A1A10\"/><path d=\"M80 486q194 40 388 0q-14 34 -194 34T80 486Z\" fill=\"#8F2F1D\"/><g transform=\"translate(40 0)\"><path d=\"M276 252c0 -26 46 -20 46 -44s-50 -14 -50 -38s54 -14 54 -38s-46 -14 -40 -36c6 -24 60 -18 96 -18\" fill=\"none\" stroke=\"#2A1510\" stroke-width=\"13\" stroke-linecap=\"round\"/><g transform=\"translate(446 74) rotate(24)\"><rect x=\"-62\" y=\"-19\" width=\"124\" height=\"25\" rx=\"12\" fill=\"#2A1510\"/><rect x=\"-70\" y=\"-10\" width=\"42\" height=\"42\" rx=\"13\" fill=\"#2A1510\"/><rect x=\"28\" y=\"-10\" width=\"42\" height=\"42\" rx=\"13\" fill=\"#2A1510\"/></g></g><text x=\"32\" y=\"98\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:72px\" fill=\"#2A1510\">Monday</text><text x=\"32\" y=\"164\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:72px\" fill=\"#2A1510\">called.</text><text x=\"34\" y=\"204\" text-anchor=\"start\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#2A1510\">Halden coffee</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "Would this ad work in Korea?",
+   "ex": [
+    [
+     "Everybody hates Monday mornings.",
+     "월요일 아침은 다들 싫어해요"
+    ],
+    [
+     "The steam looks like a phone cord.",
+     "김이 전화선처럼 생겼어요"
+    ],
+    [
+     "It says coffee gets you through Monday.",
+     "커피가 월요일을 버티게 해 준다고 말해요"
+    ]
+   ]
+  },
+  {
+   "id": "shoe",
+   "nm": "Late? Good.",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#F2603E\"/><path d=\"M20 300H118M8 346H96M30 392H112\" stroke=\"#FFD2B8\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M322 322L236 404L176 392\" fill=\"none\" stroke=\"#22304F\" stroke-width=\"28\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M340 328L404 402L390 470\" fill=\"none\" stroke=\"#22304F\" stroke-width=\"28\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M188 372l-8 44q-4 12 -18 10l-62 -26q-14 -8 -2 -20q24 -4 40 -22z\" fill=\"#FFF3DE\"/><path d=\"M96 398l66 30q14 4 20 -8l2 -8\" fill=\"none\" stroke=\"#FFC533\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M368 454h46q10 20 44 24q26 4 26 22H372q-10 0 -10 -12z\" fill=\"#FFF3DE\"/><path d=\"M364 504H484\" stroke=\"#FFC533\" stroke-width=\"11\" stroke-linecap=\"round\"/><g transform=\"rotate(8 330 246)\"><circle cx=\"330\" cy=\"246\" r=\"124\" fill=\"#22304F\"/><circle cx=\"330\" cy=\"246\" r=\"106\" fill=\"#FFF3DE\"/><path d=\"M426.0 246.0L412.0 246.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M413.1 294.0L401.0 287.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M378.0 329.1L371.0 317.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M330.0 342.0L330.0 328.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M282.0 329.1L289.0 317.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M246.9 294.0L259.0 287.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M234.0 246.0L248.0 246.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M246.9 198.0L259.0 205.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M282.0 162.9L289.0 175.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M330.0 150.0L330.0 164.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M378.0 162.9L371.0 175.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M413.1 198.0L401.0 205.0\" stroke=\"#22304F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M330 246L330 178M330 246L382 262\" stroke=\"#F2603E\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"246\" r=\"11\" fill=\"#22304F\"/></g><text x=\"32\" y=\"92\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:78px\" fill=\"#FFF3DE\">Late?</text><text x=\"300\" y=\"92\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:78px\" fill=\"#22304F\">Good.</text><text x=\"32\" y=\"498\" text-anchor=\"start\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#FFF3DE\">Skitt running shoes</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "Who is this ad for?",
+   "ex": [
+    [
+     "The clock has legs, and it's running.",
+     "시계에 다리가 달려서 뛰고 있어요"
+    ],
+    [
+     "Being late is a good excuse to run.",
+     "늦으면 뛸 핑계가 생겨요"
+    ],
+    [
+     "It turns a problem into a joke.",
+     "문제를 농담으로 바꿔요"
+    ]
+   ]
+  },
+  {
+   "id": "hush",
+   "nm": "Say that again?",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#6B4BC2\"/><path d=\"M36 226l44 22\" stroke=\"#F7C948\" stroke-width=\"13\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M22 296h50\" stroke=\"#F7C948\" stroke-width=\"13\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M34 370l44 -20\" stroke=\"#F7C948\" stroke-width=\"13\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M524 226l-44 22\" stroke=\"#F7C948\" stroke-width=\"13\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M538 296h-50\" stroke=\"#F7C948\" stroke-width=\"13\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M526 370l-44 -20\" stroke=\"#F7C948\" stroke-width=\"13\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M120 528q14 -104 160 -104t160 104z\" fill=\"#FFF1E0\"/><rect x=\"238\" y=\"386\" width=\"84\" height=\"70\" rx=\"30\" fill=\"#E9A07C\"/><circle cx=\"280\" cy=\"306\" r=\"112\" fill=\"#F6B690\"/><path d=\"M168 300q-4 -118 112 -120t112 120q-40 -16 -56 -58q-76 44 -168 58z\" fill=\"#2B1B52\"/><path d=\"M226 322q14 14 28 0M306 322q14 14 28 0\" stroke=\"#2B1B52\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M252 362q28 22 56 0\" stroke=\"#2B1B52\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M150 300a130 134 0 0 1 260 0\" fill=\"none\" stroke=\"#FFF1E0\" stroke-width=\"24\"/><rect x=\"126\" y=\"272\" width=\"56\" height=\"94\" rx=\"26\" fill=\"#F2603E\"/><rect x=\"378\" y=\"272\" width=\"56\" height=\"94\" rx=\"26\" fill=\"#F2603E\"/><text x=\"280\" y=\"96\" text-anchor=\"middle\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:66px\" fill=\"#FFF1E0\">Say that again?</text><text x=\"280\" y=\"512\" text-anchor=\"middle\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#2B1B52\">Hushet headphones</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "Where would you put this ad?",
+   "ex": [
+    [
+     "She can't hear a thing.",
+     "주변 소리가 하나도 안 들려요"
+    ],
+    [
+     "She looks so calm with all that noise around her.",
+     "시끄러운데 혼자 편안해 보여요"
+    ],
+    [
+     "The headline is what you say with headphones on.",
+     "헤드폰 끼고 있을 때 하는 말이 제목이에요"
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nm": "No battery needed.",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#FFE9C9\"/><rect x=\"60\" y=\"232\" width=\"396\" height=\"216\" rx=\"30\" fill=\"none\" stroke=\"#1F3A5F\" stroke-width=\"18\"/><rect x=\"466\" y=\"296\" width=\"30\" height=\"88\" rx=\"12\" fill=\"#1F3A5F\"/><g transform=\"translate(86 262) rotate(0 0 164)\"><rect x=\"0\" y=\"0\" width=\"50\" height=\"164\" rx=\"5\" fill=\"#D9472B\"/><rect x=\"0\" y=\"24\" width=\"50\" height=\"9\" fill=\"#FFE9C9\"/><rect x=\"0\" y=\"130\" width=\"50\" height=\"9\" fill=\"#FFE9C9\"/></g><g transform=\"translate(140 278) rotate(0 0 148)\"><rect x=\"0\" y=\"0\" width=\"40\" height=\"148\" rx=\"5\" fill=\"#1F3A5F\"/><rect x=\"0\" y=\"24\" width=\"40\" height=\"9\" fill=\"#F2B632\"/><rect x=\"0\" y=\"114\" width=\"40\" height=\"9\" fill=\"#F2B632\"/></g><g transform=\"translate(184 256) rotate(0 0 170)\"><rect x=\"0\" y=\"0\" width=\"58\" height=\"170\" rx=\"5\" fill=\"#F2B632\"/><rect x=\"0\" y=\"24\" width=\"58\" height=\"9\" fill=\"#1F3A5F\"/><rect x=\"0\" y=\"136\" width=\"58\" height=\"9\" fill=\"#1F3A5F\"/></g><g transform=\"translate(246 272) rotate(0 0 154)\"><rect x=\"0\" y=\"0\" width=\"44\" height=\"154\" rx=\"5\" fill=\"#2E8C7A\"/><rect x=\"0\" y=\"24\" width=\"44\" height=\"9\" fill=\"#FFE9C9\"/><rect x=\"0\" y=\"120\" width=\"44\" height=\"9\" fill=\"#FFE9C9\"/></g><g transform=\"translate(294 260) rotate(0 0 166)\"><rect x=\"0\" y=\"0\" width=\"52\" height=\"166\" rx=\"5\" fill=\"#D9472B\"/><rect x=\"0\" y=\"24\" width=\"52\" height=\"9\" fill=\"#F2B632\"/><rect x=\"0\" y=\"132\" width=\"52\" height=\"9\" fill=\"#F2B632\"/></g><g transform=\"translate(350 280) rotate(0 0 146)\"><rect x=\"0\" y=\"0\" width=\"38\" height=\"146\" rx=\"5\" fill=\"#1F3A5F\"/><rect x=\"0\" y=\"24\" width=\"38\" height=\"9\" fill=\"#FFE9C9\"/><rect x=\"0\" y=\"112\" width=\"38\" height=\"9\" fill=\"#FFE9C9\"/></g><g transform=\"translate(392 264) rotate(6 0 162)\"><rect x=\"0\" y=\"0\" width=\"40\" height=\"162\" rx=\"5\" fill=\"#2E8C7A\"/><rect x=\"0\" y=\"24\" width=\"40\" height=\"9\" fill=\"#F2B632\"/><rect x=\"0\" y=\"128\" width=\"40\" height=\"9\" fill=\"#F2B632\"/></g><text x=\"34\" y=\"96\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:74px\" fill=\"#1F3A5F\">No battery</text><text x=\"34\" y=\"166\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:74px\" fill=\"#1F3A5F\">needed.</text><text x=\"60\" y=\"500\" text-anchor=\"start\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#1F3A5F\">Marlow Street Books</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "What would you change?",
+   "ex": [
+    [
+     "The battery is full of books.",
+     "배터리가 책으로 가득 차 있어요"
+    ],
+    [
+     "A book never runs out of power.",
+     "책은 방전될 일이 없어요"
+    ],
+    [
+     "It makes fun of our phones a little.",
+     "휴대폰을 살짝 놀려요"
+    ]
+   ]
+  },
+  {
+   "id": "smile",
+   "nm": "Smile at strangers.",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#8FD9C4\"/><circle cx=\"150\" cy=\"206\" r=\"24\" fill=\"#123B3A\"/><circle cx=\"410\" cy=\"206\" r=\"24\" fill=\"#123B3A\"/><path d=\"M54 270H506Q498 486 280 486T54 270Z\" fill=\"#B3262E\"/><path d=\"M150 452q130 -74 260 0q-52 34 -130 34t-130 -34z\" fill=\"#F0808A\"/><path d=\"M66 270H494q-2 34 -12 62Q280 366 78 332q-10 -28 -12 -62Z\" fill=\"#FFFFFF\"/><path d=\"M126 272V338\" stroke=\"#CFE9E1\" stroke-width=\"6\"/><path d=\"M186 272V344\" stroke=\"#CFE9E1\" stroke-width=\"6\"/><path d=\"M248 272V348\" stroke=\"#CFE9E1\" stroke-width=\"6\"/><path d=\"M312 272V348\" stroke=\"#CFE9E1\" stroke-width=\"6\"/><path d=\"M374 272V344\" stroke=\"#CFE9E1\" stroke-width=\"6\"/><path d=\"M434 272V338\" stroke=\"#CFE9E1\" stroke-width=\"6\"/><text x=\"280\" y=\"84\" text-anchor=\"middle\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:74px\" fill=\"#123B3A\">Smile at</text><text x=\"280\" y=\"152\" text-anchor=\"middle\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:74px\" fill=\"#123B3A\">strangers.</text><text x=\"280\" y=\"516\" text-anchor=\"middle\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#123B3A\">Minto toothpaste</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "Give me another headline.",
+   "ex": [
+    [
+     "The smile takes up the whole board.",
+     "웃는 입이 간판을 꽉 채워요"
+    ],
+    [
+     "It's hard not to smile back.",
+     "보면 따라 웃게 돼요"
+    ],
+    [
+     "It sells a good mood more than toothpaste.",
+     "치약보다 좋은 기분을 팔아요"
+    ]
+   ]
+  },
+  {
+   "id": "rail",
+   "nm": "Breakfast here. Lunch by the sea.",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#FFB26B\"/><circle cx=\"392\" cy=\"262\" r=\"62\" fill=\"#FFF0C9\"/><path d=\"M0 262H560V330H0Z\" fill=\"#2F86A6\"/><path d=\"M330 278h124M352 296h80M372 312h42\" stroke=\"#FFF0C9\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 322q140 -22 280 0t280 0V528H0Z\" fill=\"#F7D9A0\"/><path d=\"M250 338H310\" stroke=\"#7A4A2B\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M246 352H314\" stroke=\"#7A4A2B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M240 369H320\" stroke=\"#7A4A2B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M233 389H327\" stroke=\"#7A4A2B\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M224 413H336\" stroke=\"#7A4A2B\" stroke-width=\"12\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#33415C\" stroke-linecap=\"round\"><path d=\"M262 326L232 430M298 326L328 430M274 326L266 430M286 326L294 430\" stroke-width=\"9\"/></g><path d=\"M226 428h108q-2 40 -36 48l4 60h-44l4 -60q-34 -8 -36 -48z\" fill=\"#33415C\"/><text x=\"32\" y=\"86\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:58px\" fill=\"#33251C\">Breakfast here.</text><text x=\"32\" y=\"148\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:58px\" fill=\"#33251C\">Lunch by the sea.</text><text x=\"32\" y=\"506\" text-anchor=\"start\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#33251C\">Dori Rail</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "When should this ad go up?",
+   "ex": [
+    [
+     "The fork turns into train tracks.",
+     "포크가 기찻길로 이어져요"
+    ],
+    [
+     "It makes the trip sound so easy.",
+     "여행이 아주 쉬워 보여요"
+    ],
+    [
+     "You could be at the beach by lunch.",
+     "점심때면 바닷가에 있을 수 있어요"
+    ]
+   ]
+  },
+  {
+   "id": "plant",
+   "nm": "It won't talk back.",
+   "art": "<svg viewBox=\"0 0 560 528\"><rect width=\"560\" height=\"528\" fill=\"#F7B7C3\"/><path d=\"M120 360H330l-24 142q-3 14 -18 14H162q-15 0 -18 -14z\" fill=\"#C4502E\"/><rect x=\"104\" y=\"336\" width=\"242\" height=\"42\" rx=\"10\" fill=\"#DB6A3F\"/><g transform=\"translate(225 344) rotate(-62)\"><path d=\"M0 0Q-42 -62 0 -138Q42 -62 0 0Z\" fill=\"#2F8060\"/><path d=\"M0 -6V-112\" stroke=\"#1F5B45\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(225 344) rotate(58)\"><path d=\"M0 0Q-42 -61 0 -136Q42 -61 0 0Z\" fill=\"#2F8060\"/><path d=\"M0 -6V-110\" stroke=\"#1F5B45\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(225 344) rotate(-32)\"><path d=\"M0 0Q-46 -72 0 -160Q46 -72 0 0Z\" fill=\"#3B9A73\"/><path d=\"M0 -6V-134\" stroke=\"#1F5B45\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(225 344) rotate(30)\"><path d=\"M0 0Q-46 -70 0 -156Q46 -70 0 0Z\" fill=\"#3B9A73\"/><path d=\"M0 -6V-130\" stroke=\"#1F5B45\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(225 344) rotate(-2)\"><path d=\"M0 0Q-46 -76 0 -168Q46 -76 0 0Z\" fill=\"#4DB389\"/><path d=\"M0 -6V-142\" stroke=\"#1F5B45\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><path d=\"M360 176h140q26 0 26 26v64q0 26 -26 26h-74l-44 40l6 -40h-28q-26 0 -26 -26v-64q0 -26 26 -26z\" fill=\"#FFFFFF\"/><circle cx=\"194\" cy=\"432\" r=\"9\" fill=\"#3B1710\"/><circle cx=\"258\" cy=\"432\" r=\"9\" fill=\"#3B1710\"/><path d=\"M214 456q12 10 24 0\" stroke=\"#3B1710\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/><text x=\"32\" y=\"92\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:68px\" fill=\"#5A1B2C\">It won't talk</text><text x=\"32\" y=\"156\" text-anchor=\"start\" style=\"font-family:'Fraunces Variable',Georgia,serif;font-weight:800;letter-spacing:-.035em;font-size:68px\" fill=\"#5A1B2C\">back.</text><text x=\"528\" y=\"506\" text-anchor=\"end\" style=\"font:700 22px Pretendard,sans-serif\" fill=\"#5A1B2C\">Potsy plants</text></svg>",
+   "ask": "What is this ad selling, and what's the idea?",
+   "ask2": "Who would you show this ad to?",
+   "ex": [
+    [
+     "The speech bubble is empty on purpose.",
+     "말풍선을 일부러 비워 뒀어요"
+    ],
+    [
+     "It's for people who are tired of talking.",
+     "말하는 데 지친 사람들한테 하는 광고예요"
+    ],
+    [
+     "A plant sounds like the perfect roommate.",
+     "식물이 딱 좋은 룸메이트 같아요"
+    ]
+   ]
+  }
+ ]
+}

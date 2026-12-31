@@ -1,0 +1,1204 @@
+{
+ "items": [
+  {
+   "id": "c00",
+   "u": "mika_id",
+   "c": "hi from indonesia",
+   "ko": "인도네시아에서 인사해요",
+   "a": [
+    {
+     "x": "Hi, Indonesia! Welcome!",
+     "m": "인도네시아, 어서 와요"
+    },
+    {
+     "x": "Thanks for stopping by.",
+     "m": "들러 줘서 고마워요"
+    },
+    {
+     "x": "What time is it there?",
+     "m": "거기는 지금 몇 시예요?"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "u": "rin.ph",
+   "c": "how old are you?",
+   "ko": "몇 살이에요?",
+   "a": [
+    {
+     "x": "A lady never tells.",
+     "m": "그런 건 안 알려 주죠"
+    },
+    {
+     "x": "Age is just a number.",
+     "m": "나이는 숫자일 뿐이에요"
+    },
+    {
+     "x": "Take a guess.",
+     "m": "한번 맞혀 보세요"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "u": "bagas",
+   "c": "are you korean or japanese?",
+   "ko": "한국 사람이에요, 일본 사람이에요?",
+   "a": [
+    {
+     "x": "I'm Korean!",
+     "m": "한국 사람이에요"
+    },
+    {
+     "x": "Korean, but I speak Japanese.",
+     "m": "한국인인데 일본어도 해요"
+    },
+    {
+     "x": "What do you think?",
+     "m": "어느 쪽 같아요?"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "u": "joy.mnl",
+   "c": "first time here!",
+   "ko": "처음 왔어요!",
+   "a": [
+    {
+     "x": "Welcome! Stay a while.",
+     "m": "어서 와요, 놀다 가요"
+    },
+    {
+     "x": "Nice to meet you!",
+     "m": "만나서 반가워요"
+    },
+    {
+     "x": "You picked a good day.",
+     "m": "날 잘 잡았네요"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "u": "kaito",
+   "c": "you look tired",
+   "ko": "피곤해 보여요",
+   "a": [
+    {
+     "x": "It's been a long day.",
+     "m": "오늘 하루가 길었어요"
+    },
+    {
+     "x": "This is just my face.",
+     "m": "원래 이렇게 생겼어요"
+    },
+    {
+     "x": "I need coffee.",
+     "m": "커피가 필요해요"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "u": "dewi_88",
+   "c": "your english is so good",
+   "ko": "영어 정말 잘하네요",
+   "a": [
+    {
+     "x": "Thanks! I'm still learning.",
+     "m": "고마워요, 아직 배우는 중이에요"
+    },
+    {
+     "x": "You just made my day.",
+     "m": "덕분에 기분 최고예요"
+    },
+    {
+     "x": "Please tell my teacher.",
+     "m": "우리 선생님한테 말해 주세요"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "u": "nico",
+   "c": "why so quiet?",
+   "ko": "왜 이렇게 조용해요?",
+   "a": [
+    {
+     "x": "I'm reading your comments.",
+     "m": "댓글 읽고 있어요"
+    },
+    {
+     "x": "Ask me something!",
+     "m": "뭐든 물어봐요"
+    },
+    {
+     "x": "Give me a second.",
+     "m": "잠깐만요"
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "u": "sari.jkt",
+   "c": "sing something!",
+   "ko": "노래 하나 해 줘요!",
+   "a": [
+    {
+     "x": "Maybe next time.",
+     "m": "다음에요"
+    },
+    {
+     "x": "You don't want that.",
+     "m": "후회할걸요"
+    },
+    {
+     "x": "You go first!",
+     "m": "먼저 불러 보세요"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "u": "leo_dvo",
+   "c": "are you single?",
+   "ko": "남자친구 없어요?",
+   "a": [
+    {
+     "x": "That's a secret.",
+     "m": "비밀이에요"
+    },
+    {
+     "x": "Why? Are you?",
+     "m": "왜요, 그쪽은요?"
+    },
+    {
+     "x": "Next question!",
+     "m": "다음 질문!"
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "u": "ana.r",
+   "c": "don't go yet!",
+   "ko": "아직 가지 마요!",
+   "a": [
+    {
+     "x": "Just five more minutes!",
+     "m": "딱 5분만 더 할게요"
+    },
+    {
+     "x": "I'll be back tomorrow.",
+     "m": "내일 또 올게요"
+    },
+    {
+     "x": "You're going to make me cry.",
+     "m": "저 울겠어요"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "u": "tom.cebu",
+   "c": "where are you from?",
+   "ko": "어디 사람이에요?",
+   "a": [
+    {
+     "x": "I'm from Korea.",
+     "m": "한국에서 왔어요"
+    },
+    {
+     "x": "Guess where!",
+     "m": "어디게요?"
+    },
+    {
+     "x": "Korea! How about you?",
+     "m": "한국이요, 그쪽은요?"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "u": "yuki",
+   "c": "can i bring my friends?",
+   "ko": "친구들 데려와도 돼요?",
+   "a": [
+    {
+     "x": "The more, the better!",
+     "m": "많을수록 좋죠"
+    },
+    {
+     "x": "Only the funny ones.",
+     "m": "웃긴 친구만요"
+    },
+    {
+     "x": "Bring everybody!",
+     "m": "다 데려와요"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "u": "putri",
+   "c": "do you remember me?",
+   "ko": "저 기억해요?",
+   "a": [
+    {
+     "x": "Of course I do!",
+     "m": "당연하죠"
+    },
+    {
+     "x": "How could I forget?",
+     "m": "어떻게 잊어요"
+    },
+    {
+     "x": "Remind me!",
+     "m": "누구였더라, 알려 줘요"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "u": "jay.p",
+   "c": "speak japanese please",
+   "ko": "일본어로 말해 줘요",
+   "a": [
+    {
+     "x": "Sure! What should I say?",
+     "m": "좋아요, 뭐라고 할까요?"
+    },
+    {
+     "x": "That's my thing.",
+     "m": "그건 제 전문이죠"
+    },
+    {
+     "x": "Only if you understand it.",
+     "m": "알아들으시면요"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "u": "hana_t",
+   "c": "what are you eating?",
+   "ko": "뭐 먹어요?",
+   "a": [
+    {
+     "x": "It's my dinner.",
+     "m": "제 저녁이에요"
+    },
+    {
+     "x": "You want some?",
+     "m": "좀 드릴까요?"
+    },
+    {
+     "x": "Guess what it is.",
+     "m": "뭔지 맞혀 보세요"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "u": "ella",
+   "c": "i miss you",
+   "ko": "보고 싶었어요",
+   "a": [
+    {
+     "x": "Aw, I missed you too.",
+     "m": "저도 보고 싶었어요"
+    },
+    {
+     "x": "I'm right here!",
+     "m": "저 여기 있어요"
+    },
+    {
+     "x": "Then come more often.",
+     "m": "그럼 더 자주 와요"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "u": "mei.ling",
+   "c": "you look different today",
+   "ko": "오늘 달라 보여요",
+   "a": [
+    {
+     "x": "Good different?",
+     "m": "좋은 쪽으로요?"
+    },
+    {
+     "x": "It's the lighting.",
+     "m": "조명 덕분이에요"
+    },
+    {
+     "x": "I changed my hair.",
+     "m": "머리를 바꿨어요"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "u": "andi_r",
+   "c": "say hi to my friend rio",
+   "ko": "제 친구 리오한테 인사해 줘요",
+   "a": [
+    {
+     "x": "Hi, Rio! Nice to meet you.",
+     "m": "리오, 만나서 반가워요"
+    },
+    {
+     "x": "Rio, where are you?",
+     "m": "리오, 어디 있어요?"
+    },
+    {
+     "x": "Rio, your friend is nice.",
+     "m": "리오, 친구가 착하네요"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "u": "carlo.ph",
+   "c": "this is boring",
+   "ko": "재미없어요",
+   "a": [
+    {
+     "x": "Give me five minutes.",
+     "m": "5분만 줘 봐요"
+    },
+    {
+     "x": "Then tell me a joke.",
+     "m": "그럼 웃긴 얘기 해 주세요"
+    },
+    {
+     "x": "Ouch. That hurts.",
+     "m": "아야, 상처받았어요"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "u": "lia",
+   "c": "marry me",
+   "ko": "저랑 결혼해요",
+   "a": [
+    {
+     "x": "Get in line!",
+     "m": "줄 서세요"
+    },
+    {
+     "x": "Buy me dinner first.",
+     "m": "밥부터 사세요"
+    },
+    {
+     "x": "I don't even know your name.",
+     "m": "이름도 모르는데요"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "u": "nam.vn",
+   "c": "you sound like my mom lol",
+   "ko": "우리 엄마 말투 같아요 ㅋㅋ",
+   "a": [
+    {
+     "x": "I'll take that as a compliment.",
+     "m": "칭찬으로 들을게요"
+    },
+    {
+     "x": "Then go to bed!",
+     "m": "그럼 얼른 자요"
+    },
+    {
+     "x": "I get that a lot.",
+     "m": "그 말 많이 들어요"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "u": "aya_k",
+   "c": "where do you live?",
+   "ko": "어디 살아요?",
+   "a": [
+    {
+     "x": "In my room.",
+     "m": "제 방이요"
+    },
+    {
+     "x": "I don't share that here.",
+     "m": "그건 여기서 말 안 해요"
+    },
+    {
+     "x": "Somewhere in Korea!",
+     "m": "한국 어딘가요"
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "u": "budi",
+   "c": "what's your number?",
+   "ko": "번호가 뭐예요?",
+   "a": [
+    {
+     "x": "Sorry, I don't give that out.",
+     "m": "미안하지만 안 알려 드려요"
+    },
+    {
+     "x": "You can find me here.",
+     "m": "여기로 오면 만나요"
+    },
+    {
+     "x": "Nice try!",
+     "m": "시도는 좋았어요"
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "u": "grace.t",
+   "c": "are you real?",
+   "ko": "진짜 사람이에요?",
+   "a": [
+    {
+     "x": "Last time I checked.",
+     "m": "아마도요"
+    },
+    {
+     "x": "Nope, I'm a robot.",
+     "m": "아뇨, 로봇이에요"
+    },
+    {
+     "x": "Do I look fake?",
+     "m": "가짜 같아요?"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "u": "kenji",
+   "c": "can you see my comment?",
+   "ko": "제 댓글 보여요?",
+   "a": [
+    {
+     "x": "I see you!",
+     "m": "보여요!"
+    },
+    {
+     "x": "Loud and clear.",
+     "m": "아주 잘 보여요"
+    },
+    {
+     "x": "Sorry, I missed it. Say it again?",
+     "m": "놓쳤어요, 다시 써 줄래요?"
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "u": "nadia.id",
+   "c": "when is your next live?",
+   "ko": "다음 라이브 언제예요?",
+   "a": [
+    {
+     "x": "Tomorrow, same time.",
+     "m": "내일 같은 시간이요"
+    },
+    {
+     "x": "Follow me and you'll know.",
+     "m": "팔로우하면 알 수 있어요"
+    },
+    {
+     "x": "Whenever I'm not lazy.",
+     "m": "안 게으른 날이요"
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "u": "paolo",
+   "c": "what do you do for work?",
+   "ko": "무슨 일 해요?",
+   "a": [
+    {
+     "x": "This is my work!",
+     "m": "이게 제 일이에요"
+    },
+    {
+     "x": "A little bit of everything.",
+     "m": "이것저것 해요"
+    },
+    {
+     "x": "I talk to you guys.",
+     "m": "여러분이랑 얘기하는 일이요"
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "u": "sora.jp",
+   "c": "i can't sleep",
+   "ko": "잠이 안 와요",
+   "a": [
+    {
+     "x": "Me neither. Let's talk.",
+     "m": "저도요, 얘기해요"
+    },
+    {
+     "x": "Count some sheep.",
+     "m": "양을 세 보세요"
+    },
+    {
+     "x": "Put your phone down!",
+     "m": "휴대폰 내려놔요"
+    }
+   ]
+  },
+  {
+   "id": "c28",
+   "u": "tina.my",
+   "c": "i had a bad day",
+   "ko": "오늘 힘들었어요",
+   "a": [
+    {
+     "x": "I'm sorry. Want to talk about it?",
+     "m": "속상했겠다, 얘기할래요?"
+    },
+    {
+     "x": "Tomorrow will be better.",
+     "m": "내일은 나을 거예요"
+    },
+    {
+     "x": "You're in the right place.",
+     "m": "잘 왔어요"
+    }
+   ]
+  },
+  {
+   "id": "c29",
+   "u": "rico",
+   "c": "today is my birthday",
+   "ko": "오늘 제 생일이에요",
+   "a": [
+    {
+     "x": "Happy birthday!",
+     "m": "생일 축하해요!"
+    },
+    {
+     "x": "Did you eat cake?",
+     "m": "케이크 먹었어요?"
+    },
+    {
+     "x": "Everybody, say happy birthday!",
+     "m": "다들 축하해 주세요"
+    }
+   ]
+  },
+  {
+   "id": "c30",
+   "u": "mika_id",
+   "c": "you're so pretty",
+   "ko": "정말 예뻐요",
+   "a": [
+    {
+     "x": "Aw, thank you.",
+     "m": "고마워요"
+    },
+    {
+     "x": "Say that again?",
+     "m": "한 번 더 말해 줄래요?"
+    },
+    {
+     "x": "You're too kind.",
+     "m": "과찬이에요"
+    }
+   ]
+  },
+  {
+   "id": "c31",
+   "u": "rin.ph",
+   "c": "your voice is so calm",
+   "ko": "목소리가 편안해요",
+   "a": [
+    {
+     "x": "That's so sweet.",
+     "m": "말 예쁘게 하시네요"
+    },
+    {
+     "x": "Are you falling asleep?",
+     "m": "졸려요?"
+    },
+    {
+     "x": "Good, stay with me.",
+     "m": "좋네요, 계속 있어요"
+    }
+   ]
+  },
+  {
+   "id": "c32",
+   "u": "bagas",
+   "c": "where did you learn japanese?",
+   "ko": "일본어 어디서 배웠어요?",
+   "a": [
+    {
+     "x": "From anime, really.",
+     "m": "사실 애니로요"
+    },
+    {
+     "x": "I studied it in college.",
+     "m": "대학에서 전공했어요"
+    },
+    {
+     "x": "It started with cartoons.",
+     "m": "만화로 시작했어요"
+    }
+   ]
+  },
+  {
+   "id": "c33",
+   "u": "joy.mnl",
+   "c": "what's your favorite anime?",
+   "ko": "제일 좋아하는 애니가 뭐예요?",
+   "a": [
+    {
+     "x": "I can't pick just one.",
+     "m": "하나만 못 고르겠어요"
+    },
+    {
+     "x": "That's a hard question.",
+     "m": "어려운 질문이네요"
+    },
+    {
+     "x": "You tell me yours first.",
+     "m": "먼저 말해 줘요"
+    }
+   ]
+  },
+  {
+   "id": "c34",
+   "u": "kaito",
+   "c": "do you like spicy food?",
+   "ko": "매운 거 좋아해요?",
+   "a": [
+    {
+     "x": "I'm Korean. Of course!",
+     "m": "한국인인데 당연하죠"
+    },
+    {
+     "x": "A little bit.",
+     "m": "조금요"
+    },
+    {
+     "x": "It makes me cry.",
+     "m": "먹으면 울어요"
+    }
+   ]
+  },
+  {
+   "id": "c35",
+   "u": "dewi_88",
+   "c": "recommend me a k-drama",
+   "ko": "한국 드라마 추천해 줘요",
+   "a": [
+    {
+     "x": "What kind do you like?",
+     "m": "어떤 거 좋아해요?"
+    },
+    {
+     "x": "I watch more anime.",
+     "m": "저는 애니를 더 봐요"
+    },
+    {
+     "x": "Ask the chat!",
+     "m": "채팅에 물어봐요"
+    }
+   ]
+  },
+  {
+   "id": "c36",
+   "u": "nico",
+   "c": "teach me korean",
+   "ko": "한국어 가르쳐 줘요",
+   "a": [
+    {
+     "x": "Okay! Lesson one is free.",
+     "m": "좋아요, 첫 수업은 무료예요"
+    },
+    {
+     "x": "What do you want to say?",
+     "m": "무슨 말을 하고 싶어요?"
+    },
+    {
+     "x": "One word a day!",
+     "m": "하루에 한 마디씩요"
+    }
+   ]
+  },
+  {
+   "id": "c37",
+   "u": "sari.jkt",
+   "c": "how do you say i love you in korean?",
+   "ko": "한국어로 사랑해가 뭐예요?",
+   "a": [
+    {
+     "x": "Easy. Repeat after me!",
+     "m": "쉬워요, 따라 해 보세요"
+    },
+    {
+     "x": "Who is it for?",
+     "m": "누구한테 하려고요?"
+    },
+    {
+     "x": "Say it to your mom first.",
+     "m": "엄마한테 먼저 하세요"
+    }
+   ]
+  },
+  {
+   "id": "c38",
+   "u": "leo_dvo",
+   "c": "the sound is bad",
+   "ko": "소리가 안 좋아요",
+   "a": [
+    {
+     "x": "Is it better now?",
+     "m": "지금은 나아요?"
+    },
+    {
+     "x": "Sorry, let me check.",
+     "m": "미안해요, 볼게요"
+    },
+    {
+     "x": "Can everyone hear me?",
+     "m": "다들 들려요?"
+    }
+   ]
+  },
+  {
+   "id": "c39",
+   "u": "ana.r",
+   "c": "your screen is frozen",
+   "ko": "화면이 멈췄어요",
+   "a": [
+    {
+     "x": "Am I back?",
+     "m": "이제 나와요?"
+    },
+    {
+     "x": "I'm just sitting still.",
+     "m": "그냥 가만히 있었어요"
+    },
+    {
+     "x": "Give me one minute.",
+     "m": "1분만요"
+    }
+   ]
+  },
+  {
+   "id": "c40",
+   "u": "tom.cebu",
+   "c": "can you turn on the light?",
+   "ko": "불 좀 켜 줄래요?",
+   "a": [
+    {
+     "x": "Is it too dark?",
+     "m": "너무 어두워요?"
+    },
+    {
+     "x": "Better?",
+     "m": "나아졌어요?"
+    },
+    {
+     "x": "I like it dark.",
+     "m": "저는 어두운 게 좋아요"
+    }
+   ]
+  },
+  {
+   "id": "c41",
+   "u": "yuki",
+   "c": "talk slower please",
+   "ko": "천천히 말해 줘요",
+   "a": [
+    {
+     "x": "Sorry! Is this okay?",
+     "m": "미안해요, 이 정도면 돼요?"
+    },
+    {
+     "x": "I'll slow down.",
+     "m": "천천히 할게요"
+    },
+    {
+     "x": "My English is fast today!",
+     "m": "오늘 제 영어가 빠르네요"
+    }
+   ]
+  },
+  {
+   "id": "c42",
+   "u": "putri",
+   "c": "i don't understand",
+   "ko": "무슨 말인지 모르겠어요",
+   "a": [
+    {
+     "x": "Let me say it again.",
+     "m": "다시 말해 볼게요"
+    },
+    {
+     "x": "Me neither, sometimes.",
+     "m": "저도 가끔 그래요"
+    },
+    {
+     "x": "Which part?",
+     "m": "어느 부분이요?"
+    }
+   ]
+  },
+  {
+   "id": "c43",
+   "u": "jay.p",
+   "c": "why are you laughing?",
+   "ko": "왜 웃어요?",
+   "a": [
+    {
+     "x": "I just read your comment.",
+     "m": "방금 댓글 읽었어요"
+    },
+    {
+     "x": "It's nothing, really.",
+     "m": "아무것도 아니에요"
+    },
+    {
+     "x": "You guys are funny.",
+     "m": "여러분이 웃겨요"
+    }
+   ]
+  },
+  {
+   "id": "c44",
+   "u": "hana_t",
+   "c": "do you have a boyfriend?",
+   "ko": "남자친구 있어요?",
+   "a": [
+    {
+     "x": "I'm not telling.",
+     "m": "안 알려 줄래요"
+    },
+    {
+     "x": "Why does everyone ask that?",
+     "m": "왜 다들 그걸 물어요?"
+    },
+    {
+     "x": "I have you guys.",
+     "m": "여러분이 있잖아요"
+    }
+   ]
+  },
+  {
+   "id": "c45",
+   "u": "ella",
+   "c": "play some music",
+   "ko": "음악 좀 틀어 줘요",
+   "a": [
+    {
+     "x": "What do you want to hear?",
+     "m": "뭐 듣고 싶어요?"
+    },
+    {
+     "x": "Good idea!",
+     "m": "좋은 생각이에요"
+    },
+    {
+     "x": "I'll hum for you.",
+     "m": "흥얼거려 줄게요"
+    }
+   ]
+  },
+  {
+   "id": "c46",
+   "u": "mei.ling",
+   "c": "i'm at work lol",
+   "ko": "저 일하는 중 ㅋㅋ",
+   "a": [
+    {
+     "x": "Get back to work!",
+     "m": "얼른 일해요"
+    },
+    {
+     "x": "I won't tell your boss.",
+     "m": "사장님한테 비밀로 할게요"
+    },
+    {
+     "x": "Hide your phone!",
+     "m": "휴대폰 숨겨요"
+    }
+   ]
+  },
+  {
+   "id": "c47",
+   "u": "andi_r",
+   "c": "gotta go, bye!",
+   "ko": "가야 해요, 안녕!",
+   "a": [
+    {
+     "x": "Bye! Come back soon.",
+     "m": "잘 가요, 또 와요"
+    },
+    {
+     "x": "Thanks for coming.",
+     "m": "와 줘서 고마워요"
+    },
+    {
+     "x": "So soon?",
+     "m": "벌써요?"
+    }
+   ]
+  },
+  {
+   "id": "c48",
+   "u": "carlo.ph",
+   "c": "i'm new to tiktok",
+   "ko": "틱톡 처음이에요",
+   "a": [
+    {
+     "x": "Me too, kind of.",
+     "m": "저도 거의 처음이에요"
+    },
+    {
+     "x": "You'll love it.",
+     "m": "재밌을 거예요"
+    },
+    {
+     "x": "Good place to start!",
+     "m": "시작 잘했네요"
+    }
+   ]
+  },
+  {
+   "id": "c49",
+   "u": "lia",
+   "c": "what are you doing now?",
+   "ko": "지금 뭐 해요?",
+   "a": [
+    {
+     "x": "Talking to you!",
+     "m": "그쪽이랑 얘기하죠"
+    },
+    {
+     "x": "Not much. You?",
+     "m": "별거 안 해요, 그쪽은요?"
+    },
+    {
+     "x": "Just hanging out.",
+     "m": "그냥 놀고 있어요"
+    }
+   ]
+  },
+  {
+   "id": "c50",
+   "u": "nam.vn",
+   "c": "come to the philippines!",
+   "ko": "필리핀으로 와요!",
+   "a": [
+    {
+     "x": "I'd love to!",
+     "m": "정말 가고 싶어요"
+    },
+    {
+     "x": "What should I eat there?",
+     "m": "가면 뭐 먹어야 해요?"
+    },
+    {
+     "x": "Are you paying?",
+     "m": "비행기표 사 줄 거예요?"
+    }
+   ]
+  },
+  {
+   "id": "c51",
+   "u": "aya_k",
+   "c": "is it cold in korea now?",
+   "ko": "한국 지금 추워요?",
+   "a": [
+    {
+     "x": "It's freezing!",
+     "m": "엄청 추워요"
+    },
+    {
+     "x": "I'm wearing two sweaters.",
+     "m": "스웨터를 두 개 입었어요"
+    },
+    {
+     "x": "Send me some sun.",
+     "m": "햇볕 좀 보내 줘요"
+    }
+   ]
+  },
+  {
+   "id": "c52",
+   "u": "budi",
+   "c": "you didn't answer me",
+   "ko": "제 말에 대답 안 했어요",
+   "a": [
+    {
+     "x": "Sorry! Ask me again.",
+     "m": "미안해요, 다시 물어봐요"
+    },
+    {
+     "x": "It goes too fast!",
+     "m": "댓글이 너무 빨라요"
+    },
+    {
+     "x": "I didn't mean to skip you.",
+     "m": "일부러 넘긴 거 아니에요"
+    }
+   ]
+  },
+  {
+   "id": "c53",
+   "u": "grace.t",
+   "c": "i like your nails",
+   "ko": "손톱 예뻐요",
+   "a": [
+    {
+     "x": "Thanks! I did them myself.",
+     "m": "고마워요, 직접 했어요"
+    },
+    {
+     "x": "You noticed!",
+     "m": "알아봤네요"
+    },
+    {
+     "x": "New color. Do you like it?",
+     "m": "새 색이에요, 괜찮아요?"
+    }
+   ]
+  },
+  {
+   "id": "c54",
+   "u": "kenji",
+   "c": "can we be friends?",
+   "ko": "친구 해도 돼요?",
+   "a": [
+    {
+     "x": "We already are!",
+     "m": "이미 친구죠"
+    },
+    {
+     "x": "Sure, stick around.",
+     "m": "그럼요, 자주 와요"
+    },
+    {
+     "x": "Friends come every day.",
+     "m": "친구는 매일 와요"
+    }
+   ]
+  },
+  {
+   "id": "c55",
+   "u": "nadia.id",
+   "c": "tell me a secret",
+   "ko": "비밀 하나 말해 줘요",
+   "a": [
+    {
+     "x": "I'm still in my pajamas.",
+     "m": "저 아직 잠옷이에요"
+    },
+    {
+     "x": "Then it's not a secret.",
+     "m": "그럼 비밀이 아니죠"
+    },
+    {
+     "x": "You first.",
+     "m": "먼저 해 봐요"
+    }
+   ]
+  },
+  {
+   "id": "c56",
+   "u": "paolo",
+   "c": "you're famous now",
+   "ko": "이제 유명하네요",
+   "a": [
+    {
+     "x": "I wish!",
+     "m": "그랬으면 좋겠네요"
+    },
+    {
+     "x": "Because of you guys.",
+     "m": "다 여러분 덕분이에요"
+    },
+    {
+     "x": "Tell my mom.",
+     "m": "우리 엄마한테 말해 줘요"
+    }
+   ]
+  },
+  {
+   "id": "c57",
+   "u": "sora.jp",
+   "c": "why are you awake?",
+   "ko": "왜 안 자요?",
+   "a": [
+    {
+     "x": "I could ask you that.",
+     "m": "그쪽은요?"
+    },
+    {
+     "x": "I'm a night person.",
+     "m": "저는 밤에 강해요"
+    },
+    {
+     "x": "I had too much coffee.",
+     "m": "커피를 너무 마셨어요"
+    }
+   ]
+  },
+  {
+   "id": "c58",
+   "u": "tina.my",
+   "c": "did you eat?",
+   "ko": "밥 먹었어요?",
+   "a": [
+    {
+     "x": "Not yet. Did you?",
+     "m": "아직이요, 그쪽은요?"
+    },
+    {
+     "x": "Twice, actually.",
+     "m": "사실 두 번요"
+    },
+    {
+     "x": "I'm always eating.",
+     "m": "저는 늘 먹고 있어요"
+    }
+   ]
+  },
+  {
+   "id": "c59",
+   "u": "rico",
+   "c": "i learned a new word today",
+   "ko": "오늘 새 단어 배웠어요",
+   "a": [
+    {
+     "x": "Tell me! What is it?",
+     "m": "뭔데요, 알려 줘요"
+    },
+    {
+     "x": "Use it on me.",
+     "m": "저한테 써 봐요"
+    },
+    {
+     "x": "I'm proud of you.",
+     "m": "대단해요"
+    }
+   ]
+  }
+ ]
+}

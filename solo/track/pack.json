@@ -1,0 +1,496 @@
+{
+ "verbs": [
+  {
+   "id": "pain",
+   "ko": "통증을 줄이다",
+   "n": "pain",
+   "v": [
+    "reduce",
+    "relieve"
+   ],
+   "sk": "이 운동은 통증을 줄여 줘요.",
+   "s": "This exercise reduces pain.",
+   "q": "What does this exercise do?",
+   "a": "It reduces pain and makes the ankle feel more stable."
+  },
+  {
+   "id": "recruit",
+   "ko": "참가자를 모집하다",
+   "n": "participants",
+   "v": [
+    "recruit"
+   ],
+   "sk": "참가자 마흔 명을 모집했어요.",
+   "s": "We recruited forty participants.",
+   "q": "How did you find your participants?",
+   "a": "We recruited them through the university and a local clinic."
+  },
+  {
+   "id": "conduct",
+   "ko": "연구를 진행하다",
+   "n": "a study",
+   "v": [
+    "conduct",
+    "do",
+    "run"
+   ],
+   "sk": "작년에 연구를 하나 진행했어요.",
+   "s": "We conducted a study last year.",
+   "q": "When did you do this?",
+   "a": "We conducted the study last spring, over eight weeks."
+  },
+  {
+   "id": "collect",
+   "ko": "데이터를 모으다",
+   "n": "data",
+   "v": [
+    "collect",
+    "gather"
+   ],
+   "sk": "6주 동안 데이터를 모았어요.",
+   "s": "We collected data for six weeks.",
+   "q": "How long did it take?",
+   "a": "We collected data for about six weeks."
+  },
+  {
+   "id": "analyze",
+   "ko": "데이터를 분석하다",
+   "n": "the data",
+   "v": [
+    "analyze"
+   ],
+   "sk": "아직 데이터를 분석하는 중이에요.",
+   "s": "We're still analyzing the data.",
+   "q": "Do you have the results yet?",
+   "a": "Not yet. We're still analyzing the data."
+  },
+  {
+   "id": "support",
+   "ko": "가설을 뒷받침하다",
+   "n": "the hypothesis",
+   "v": [
+    "support"
+   ],
+   "sk": "결과가 가설을 뒷받침해요.",
+   "s": "The results support our hypothesis.",
+   "q": "Were you right?",
+   "a": "Mostly, yes. The results support our hypothesis."
+  },
+  {
+   "id": "measure",
+   "ko": "근력을 재다",
+   "n": "strength",
+   "v": [
+    "measure",
+    "test"
+   ],
+   "sk": "훈련 전후로 근력을 쟀어요.",
+   "s": "We measured strength before and after training.",
+   "q": "What did you look at?",
+   "a": "We measured strength and balance before and after training."
+  },
+  {
+   "id": "improve",
+   "ko": "균형을 좋아지게 하다",
+   "n": "balance",
+   "v": [
+    "improve"
+   ],
+   "sk": "발 근육을 훈련하면 균형이 좋아져요.",
+   "s": "Training the foot muscles improves balance.",
+   "q": "Why train the foot?",
+   "a": "Because it improves balance, and people forget about the foot."
+  },
+  {
+   "id": "stabilize",
+   "ko": "발목을 안정시키다",
+   "n": "the ankle",
+   "v": [
+    "stabilize"
+   ],
+   "sk": "이 근육들이 발목을 안정시켜요.",
+   "s": "These muscles stabilize the ankle.",
+   "q": "What do these small muscles do?",
+   "a": "They stabilize the ankle every time you land."
+  },
+  {
+   "id": "prevent",
+   "ko": "부상을 막다",
+   "n": "injuries",
+   "v": [
+    "prevent",
+    "avoid"
+   ],
+   "sk": "목표는 부상을 막는 거예요.",
+   "s": "The goal is to prevent injuries.",
+   "q": "What's the point of all this?",
+   "a": "The goal is to prevent injuries before they happen."
+  },
+  {
+   "id": "sprain",
+   "ko": "발목을 삐다",
+   "n": "an ankle",
+   "v": [
+    "sprain",
+    "twist"
+   ],
+   "sk": "많은 선수가 발목을 두 번 이상 삐어요.",
+   "s": "Many athletes sprain an ankle more than once.",
+   "q": "How common is it?",
+   "a": "Very common. Many athletes sprain an ankle more than once."
+  },
+  {
+   "id": "strengthen",
+   "ko": "근육을 강하게 하다",
+   "n": "the muscles",
+   "v": [
+    "strengthen"
+   ],
+   "sk": "먼저 발 근육을 강하게 해야 해요.",
+   "s": "You need to strengthen the foot muscles first.",
+   "q": "Where should I start?",
+   "a": "I'd strengthen the foot muscles first."
+  },
+  {
+   "id": "draw",
+   "ko": "결론을 내리다",
+   "n": "a conclusion",
+   "v": [
+    "draw",
+    "reach"
+   ],
+   "sk": "결론을 내리기엔 아직 일러요.",
+   "s": "It's too early to draw a conclusion.",
+   "q": "So does it work?",
+   "a": "It looks good, but it's too early to draw a conclusion."
+  },
+  {
+   "id": "compare",
+   "ko": "두 그룹을 비교하다",
+   "n": "the two groups",
+   "v": [
+    "compare"
+   ],
+   "sk": "8주 뒤에 두 그룹을 비교했어요.",
+   "s": "We compared the two groups after eight weeks.",
+   "q": "How did you check the difference?",
+   "a": "We compared the two groups after eight weeks."
+  },
+  {
+   "id": "show",
+   "ko": "차이를 보이다",
+   "n": "a difference",
+   "v": [
+    "show"
+   ],
+   "sk": "두 그룹은 뚜렷한 차이를 보였어요.",
+   "s": "The two groups showed a clear difference.",
+   "q": "What did you find?",
+   "a": "The two groups showed a clear difference in balance."
+  },
+  {
+   "id": "effect",
+   "ko": "효과가 있다",
+   "n": "an effect",
+   "v": [
+    "have"
+   ],
+   "sk": "훈련은 큰 효과가 있었어요.",
+   "s": "The training had a big effect.",
+   "q": "Did it work?",
+   "a": "Yes, the training had a bigger effect than we expected."
+  },
+  {
+   "id": "role",
+   "ko": "역할을 하다",
+   "n": "a role",
+   "v": [
+    "play"
+   ],
+   "sk": "발은 균형에서 중요한 역할을 해요.",
+   "s": "The foot plays a big role in balance.",
+   "q": "Why does the foot matter?",
+   "a": "It plays a big role in balance, especially on one leg."
+  },
+  {
+   "id": "raise",
+   "ko": "질문을 던지다",
+   "n": "a question",
+   "v": [
+    "raise"
+   ],
+   "sk": "이 결과는 새로운 질문을 던져요.",
+   "s": "This result raises a new question.",
+   "q": "What's next?",
+   "a": "The result raises a new question, so we'll look at that."
+  },
+  {
+   "id": "interpret",
+   "ko": "결과를 해석하다",
+   "n": "the results",
+   "v": [
+    "interpret"
+   ],
+   "sk": "결과를 조심해서 해석해야 해요.",
+   "s": "We have to interpret the results carefully.",
+   "q": "Can we trust this?",
+   "a": "I think so, but we have to interpret the results carefully."
+  },
+  {
+   "id": "present",
+   "ko": "결과를 발표하다",
+   "n": "the results",
+   "v": [
+    "present"
+   ],
+   "sk": "학회에서 결과를 발표했어요.",
+   "s": "I presented the results at a conference.",
+   "q": "Have you shared this anywhere?",
+   "a": "Yes, I presented the results at a conference."
+  },
+  {
+   "id": "submit",
+   "ko": "초록을 제출하다",
+   "n": "an abstract",
+   "v": [
+    "submit"
+   ],
+   "sk": "어제 초록을 제출했어요.",
+   "s": "I submitted an abstract yesterday.",
+   "q": "Are you going to the conference?",
+   "a": "I hope so. I submitted an abstract yesterday."
+  },
+  {
+   "id": "publish",
+   "ko": "논문을 내다",
+   "n": "a paper",
+   "v": [
+    "publish"
+   ],
+   "sk": "내년에 논문을 내고 싶어요.",
+   "s": "I want to publish a paper next year.",
+   "q": "What's your goal for next year?",
+   "a": "I want to publish a paper on foot training."
+  },
+  {
+   "id": "consent",
+   "ko": "동의서에 서명하다",
+   "n": "a consent form",
+   "v": [
+    "sign"
+   ],
+   "sk": "모두 동의서에 서명했어요.",
+   "s": "Everyone signed a consent form.",
+   "q": "What happens on the first day?",
+   "a": "First, everyone signs a consent form."
+  },
+  {
+   "id": "drop",
+   "ko": "연구에서 중도 탈락하다",
+   "n": "of the study",
+   "v": [
+    "drop out"
+   ],
+   "sk": "세 명이 중간에 그만뒀어요.",
+   "s": "Three people dropped out of the study.",
+   "q": "Did everyone finish?",
+   "a": "Almost. Three people dropped out of the study."
+  },
+  {
+   "id": "follow",
+   "ko": "순서를 지키다",
+   "n": "the protocol",
+   "v": [
+    "follow"
+   ],
+   "sk": "모두 같은 순서를 지켰어요.",
+   "s": "Everyone followed the same protocol.",
+   "q": "How did you keep it fair?",
+   "a": "Everyone followed the same protocol."
+  },
+  {
+   "id": "weight",
+   "ko": "체중을 싣다",
+   "n": "weight on it",
+   "v": [
+    "put"
+   ],
+   "sk": "아직 체중을 싣지 마세요.",
+   "s": "Don't put weight on it yet.",
+   "q": "Can I walk on it?",
+   "a": "A little, but don't put too much weight on it yet."
+  },
+  {
+   "id": "lose",
+   "ko": "균형을 잃다",
+   "n": "your balance",
+   "v": [
+    "lose"
+   ],
+   "sk": "눈을 감으면 균형을 잃기 쉬워요.",
+   "s": "It's easy to lose your balance with your eyes closed.",
+   "q": "Why close your eyes?",
+   "a": "Because it's easy to lose your balance that way, so you work harder."
+  },
+  {
+   "id": "recover",
+   "ko": "부상에서 회복하다",
+   "n": "from an injury",
+   "v": [
+    "recover"
+   ],
+   "sk": "부상에서 회복하는 데 시간이 걸려요.",
+   "s": "It takes time to recover from an injury.",
+   "q": "How long will this take?",
+   "a": "It depends. It takes time to recover from an injury."
+  },
+  {
+   "id": "hold",
+   "ko": "자세를 유지하다",
+   "n": "the position",
+   "v": [
+    "hold",
+    "keep"
+   ],
+   "sk": "30초 동안 자세를 유지하세요.",
+   "s": "Hold the position for thirty seconds.",
+   "q": "What do I do now?",
+   "a": "Just hold the position for thirty seconds."
+  },
+  {
+   "id": "lift",
+   "ko": "뒤꿈치를 들다",
+   "n": "your heels",
+   "v": [
+    "lift",
+    "raise"
+   ],
+   "sk": "천천히 뒤꿈치를 드세요.",
+   "s": "Lift your heels slowly.",
+   "q": "How do I do this one?",
+   "a": "Stand tall and lift your heels slowly."
+  },
+  {
+   "id": "land",
+   "ko": "한 발로 착지하다",
+   "n": "on one foot",
+   "v": [
+    "land"
+   ],
+   "sk": "한 발로 착지할 때 많이 다쳐요.",
+   "s": "People often get hurt when they land on one foot.",
+   "q": "When do people get hurt?",
+   "a": "Usually when they land on one foot."
+  },
+  {
+   "id": "activate",
+   "ko": "근육을 쓰게 하다",
+   "n": "the muscle",
+   "v": [
+    "activate"
+   ],
+   "sk": "이 동작은 작은 근육을 쓰게 해요.",
+   "s": "This move activates the small muscles.",
+   "q": "What's this move for?",
+   "a": "It activates the small muscles in your foot."
+  },
+  {
+   "id": "gap",
+   "ko": "빈틈을 메우다",
+   "n": "a gap",
+   "v": [
+    "fill"
+   ],
+   "sk": "우리 연구가 그 빈틈을 메워요.",
+   "s": "Our study fills that gap.",
+   "q": "Hasn't someone done this already?",
+   "a": "Not really. That's the gap we're trying to fill."
+  },
+  {
+   "id": "limit",
+   "ko": "한계가 있다",
+   "n": "some limitations",
+   "v": [
+    "have"
+   ],
+   "sk": "이 연구에는 한계가 있어요.",
+   "s": "This study has some limitations.",
+   "q": "What would you do differently?",
+   "a": "This study has some limitations. I'd recruit more people."
+  },
+  {
+   "id": "evidence",
+   "ko": "근거를 대다",
+   "n": "evidence",
+   "v": [
+    "provide",
+    "give"
+   ],
+   "sk": "더 강한 근거를 대야 해요.",
+   "s": "We need to provide stronger evidence.",
+   "q": "Are you convinced?",
+   "a": "Almost, but we need to provide stronger evidence."
+  },
+  {
+   "id": "record",
+   "ko": "움직임을 기록하다",
+   "n": "the movement",
+   "v": [
+    "record",
+    "track"
+   ],
+   "sk": "카메라 여섯 대로 움직임을 기록했어요.",
+   "s": "We recorded the movement with six cameras.",
+   "q": "What are the cameras for?",
+   "a": "We use them to record the movement from every side."
+  },
+  {
+   "id": "increase",
+   "ko": "부담을 늘리다",
+   "n": "the load",
+   "v": [
+    "increase"
+   ],
+   "sk": "매주 부담을 조금씩 늘렸어요.",
+   "s": "We increased the load every week.",
+   "q": "Did it get harder?",
+   "a": "Yes, we increased the load a little every week."
+  },
+  {
+   "id": "approach",
+   "ko": "다르게 접근하다",
+   "n": "a different approach",
+   "v": [
+    "take"
+   ],
+   "sk": "우리는 다르게 접근했어요.",
+   "s": "We took a different approach.",
+   "q": "What's new about your study?",
+   "a": "We took a different approach. We started from the foot."
+  },
+  {
+   "id": "mistake",
+   "ko": "실수를 하다",
+   "n": "a mistake",
+   "v": [
+    "make"
+   ],
+   "sk": "처음에 실수를 하나 했어요.",
+   "s": "I made a mistake at the beginning.",
+   "q": "Did anything go wrong?",
+   "a": "Yes, I made a mistake at the beginning, but we fixed it."
+  },
+  {
+   "id": "question",
+   "ko": "질문에 답하다",
+   "n": "the question",
+   "v": [
+    "answer"
+   ],
+   "sk": "그 질문에 답해 볼게요.",
+   "s": "Let me try to answer the question.",
+   "q": "Sorry, one more thing. Is this safe for kids?",
+   "a": "That's a good one. Let me try to answer the question."
+  }
+ ]
+}

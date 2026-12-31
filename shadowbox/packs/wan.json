@@ -1,0 +1,1813 @@
+{
+ "generic": [
+  "Says who?",
+  "Give me one real case.",
+  "And if you're wrong?",
+  "So what?",
+  "Say that again in one sentence."
+ ],
+ "topics": [
+  {
+   "id": "team",
+   "t": "Small Team, Big Title",
+   "q": "You can run a small team that gets things done, or take a bigger title with no team. Which one, and why?",
+   "a": [
+    "What do you give up with each one?",
+    "Which one can you undo later?",
+    "Which one would you brag about in five years?"
+   ],
+   "n": [
+    "Your CEO disagrees. Convince her.",
+    "Nobody remembers the small team.",
+    "So the title doesn't matter at all?",
+    "What if the pay is the same?",
+    "Say that again in one sentence."
+   ],
+   "p": [
+    {
+     "x": "be better off ~ing",
+     "e": "I'd be better off running something small that works."
+    },
+    {
+     "x": "call the shots",
+     "e": "With a small team, you still get to call the shots."
+    },
+    {
+     "x": "in the long run",
+     "e": "The title looks better, but in the long run I'd miss the work."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "it comes at a price",
+      "k": "대가가 따른다"
+     },
+     {
+      "x": "miss out on ~",
+      "k": "~를 놓치다"
+     }
+    ],
+    [
+     {
+      "x": "there's no going back",
+      "k": "되돌릴 수 없다"
+     },
+     {
+      "x": "leave the door open",
+      "k": "여지를 남겨 두다"
+     }
+    ],
+    [
+     {
+      "x": "look good on paper",
+      "k": "서류상으로는 좋아 보이다"
+     },
+     {
+      "x": "have something to show for it",
+      "k": "내세울 결과가 남다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "hear me out",
+      "k": "끝까지 들어 보세요"
+     },
+     {
+      "x": "give me ~ months to prove it",
+      "k": "증명할 시간 ~달만 주세요"
+     }
+    ],
+    [
+     {
+      "x": "the results speak for themselves",
+      "k": "결과가 말해 준다"
+     },
+     {
+      "x": "that may be true, but ~",
+      "k": "그럴 수도 있지만 ~"
+     }
+    ],
+    [
+     {
+      "x": "I wouldn't go that far",
+      "k": "그렇게까지는 아니다"
+     },
+     {
+      "x": "it opens doors",
+      "k": "기회를 열어 준다"
+     }
+    ],
+    [
+     {
+      "x": "money aside",
+      "k": "돈은 빼고 보면"
+     },
+     {
+      "x": "that makes it an easy choice",
+      "k": "그럼 고민할 것도 없다"
+     }
+    ],
+    [
+     {
+      "x": "what it comes down to is ~",
+      "k": "결국 ~의 문제다"
+     },
+     {
+      "x": "bottom line, ~",
+      "k": "결론은 ~"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd take ~ any day",
+     "k": "언제든 ~를 고르겠다"
+    },
+    {
+     "x": "for one simple reason",
+     "k": "이유는 하나다"
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "t": "Walk Away",
+   "q": "You've spent six months on a deal. When do you walk away from it?",
+   "a": [
+    "The first sign that something's wrong",
+    "Who has to agree with you",
+    "What it costs to stay one more month"
+   ],
+   "n": [
+    "Six months, gone. Really?",
+    "What if your competitor signs it next week?",
+    "Isn't that just giving up?",
+    "Who takes the blame?",
+    "So what's your rule?"
+   ],
+   "p": [
+    {
+     "x": "cut your losses",
+     "e": "At some point you have to cut your losses."
+    },
+    {
+     "x": "a red flag",
+     "e": "They kept moving the date, and that was a red flag."
+    },
+    {
+     "x": "walk away from ~",
+     "e": "Sometimes the best move is to walk away from the deal."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "something felt off",
+      "k": "뭔가 이상했다"
+     },
+     {
+      "x": "they went quiet on us",
+      "k": "상대 쪽 연락이 뜸해졌다"
+     }
+    ],
+    [
+     {
+      "x": "get ~ on board",
+      "k": "~의 동의를 얻다"
+     },
+     {
+      "x": "sign off on ~",
+      "k": "~를 승인하다"
+     }
+    ],
+    [
+     {
+      "x": "tie up ~",
+      "k": "~를 묶어 두다"
+     },
+     {
+      "x": "throw good money after bad",
+      "k": "밑 빠진 독에 물 붓다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "better six months than a year",
+      "k": "1년보단 6개월이 낫다"
+     },
+     {
+      "x": "it wasn't all for nothing",
+      "k": "헛수고만은 아니었다"
+     }
+    ],
+    [
+     {
+      "x": "good luck to them",
+      "k": "잘해 보라지"
+     },
+     {
+      "x": "it would sting, but ~",
+      "k": "속은 쓰리겠지만 ~"
+     }
+    ],
+    [
+     {
+      "x": "there's a difference between ~ and ~",
+      "k": "~와 ~는 다르다"
+     },
+     {
+      "x": "know when to stop",
+      "k": "멈출 때를 알다"
+     }
+    ],
+    [
+     {
+      "x": "the buck stops with me",
+      "k": "최종 책임은 나한테 있다"
+     },
+     {
+      "x": "that's on me",
+      "k": "그건 내 책임이다"
+     }
+    ],
+    [
+     {
+      "x": "my rule of thumb is ~",
+      "k": "내 기준은 ~다"
+     },
+     {
+      "x": "three strikes and you're out",
+      "k": "세 번이면 끝이다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "the moment ~, I'm out",
+     "k": "~하는 순간 접는다"
+    },
+    {
+     "x": "at a certain point",
+     "k": "어느 시점이 되면"
+    }
+   ]
+  },
+  {
+   "id": "ninety",
+   "t": "The First Ninety Days",
+   "q": "New company, new team. What do you do in your first ninety days, and what do you leave alone?",
+   "a": [
+    "Who you'd talk to first",
+    "One thing you'd change early",
+    "One thing you wouldn't touch"
+   ],
+   "n": [
+    "They want results in month one.",
+    "What if the team doesn't trust you?",
+    "How would you know it's working?",
+    "Everyone says that. What would you really do?",
+    "What would you do on day one?"
+   ],
+   "p": [
+    {
+     "x": "get up to speed",
+     "e": "I'd spend the first month getting up to speed."
+    },
+    {
+     "x": "start from scratch",
+     "e": "I wouldn't start from scratch. I'd fix what's already there."
+    },
+    {
+     "x": "in the first place",
+     "e": "I'd ask why they did it that way in the first place."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "get a feel for ~",
+      "k": "~의 감을 잡다"
+     },
+     {
+      "x": "pick ~'s brain",
+      "k": "~한테 이것저것 물어보다"
+     }
+    ],
+    [
+     {
+      "x": "low-hanging fruit",
+      "k": "손쉽게 고칠 수 있는 것"
+     },
+     {
+      "x": "a quick win",
+      "k": "빨리 낼 수 있는 성과"
+     }
+    ],
+    [
+     {
+      "x": "leave ~ alone",
+      "k": "~는 그대로 두다"
+     },
+     {
+      "x": "if it ain't broke, don't fix it",
+      "k": "잘 돌아가면 건드리지 마라"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "manage expectations",
+      "k": "기대치를 조절하다"
+     },
+     {
+      "x": "I'd start with something small",
+      "k": "작은 것부터 시작하겠다"
+     }
+    ],
+    [
+     {
+      "x": "trust takes time",
+      "k": "신뢰에는 시간이 걸린다"
+     },
+     {
+      "x": "you have to earn it",
+      "k": "노력해서 얻어야 한다"
+     }
+    ],
+    [
+     {
+      "x": "a good sign would be ~",
+      "k": "~면 좋은 신호다"
+     },
+     {
+      "x": "people start coming to me",
+      "k": "사람들이 먼저 찾아오기 시작한다"
+     }
+    ],
+    [
+     {
+      "x": "if I'm being honest",
+      "k": "솔직히 말하면"
+     },
+     {
+      "x": "chances are, I'd ~",
+      "k": "아마 ~할 거다"
+     }
+    ],
+    [
+     {
+      "x": "keep my mouth shut and listen",
+      "k": "입 다물고 듣다"
+     },
+     {
+      "x": "learn everyone's name",
+      "k": "이름부터 다 외우다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd spend the first month ~ing",
+     "k": "첫 달은 ~하면서 보내겠다"
+    },
+    {
+     "x": "before I change anything",
+     "k": "뭔가 바꾸기 전에"
+    }
+   ]
+  },
+  {
+   "id": "fast",
+   "t": "Fast, or Everyone on Board",
+   "q": "When you can't have both speed and agreement, which one do you protect?",
+   "a": [
+    "A time you waited too long",
+    "Who gets upset when you move fast",
+    "What agreement really buys you"
+   ],
+   "n": [
+    "And when it goes wrong?",
+    "People hate finding out last.",
+    "Give me one real case.",
+    "How long is too long?",
+    "What would you tell the person you skipped?"
+   ],
+   "p": [
+    {
+     "x": "on the same page",
+     "e": "It takes longer, but everyone's on the same page."
+    },
+    {
+     "x": "make the call",
+     "e": "Somebody has to make the call."
+    },
+    {
+     "x": "in the loop",
+     "e": "Keep them in the loop even if they don't get a vote."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "in hindsight",
+      "k": "지금 와서 보면"
+     },
+     {
+      "x": "we missed our chance",
+      "k": "기회를 놓쳤다"
+     }
+    ],
+    [
+     {
+      "x": "feel left out",
+      "k": "소외감을 느끼다"
+     },
+     {
+      "x": "step on ~'s toes",
+      "k": "~의 영역을 침범하다"
+     }
+    ],
+    [
+     {
+      "x": "it buys you ~",
+      "k": "~를 벌어 준다"
+     },
+     {
+      "x": "no surprises later",
+      "k": "나중에 놀랄 일이 없다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "fix it on the fly",
+      "k": "하면서 고치다"
+     },
+     {
+      "x": "own it",
+      "k": "책임지고 인정하다"
+     }
+    ],
+    [
+     {
+      "x": "give ~ a heads-up",
+      "k": "~에게 미리 알려 주다"
+     },
+     {
+      "x": "fair point",
+      "k": "일리 있는 말이다"
+     }
+    ],
+    [
+     {
+      "x": "there was this one time when ~",
+      "k": "한번은 ~한 적이 있다"
+     },
+     {
+      "x": "a perfect example is ~",
+      "k": "딱 맞는 예가 ~다"
+     }
+    ],
+    [
+     {
+      "x": "once ~, it's too late",
+      "k": "~하면 이미 늦다"
+     },
+     {
+      "x": "drag our feet",
+      "k": "질질 끌다"
+     }
+    ],
+    [
+     {
+      "x": "it wasn't personal",
+      "k": "개인적인 감정은 없었다"
+     },
+     {
+      "x": "I should've told you sooner",
+      "k": "더 일찍 말했어야 했는데"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "if I can only have one, ~",
+     "k": "하나만 가질 수 있다면 ~"
+    },
+    {
+     "x": "nine times out of ten",
+     "k": "열에 아홉은"
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "t": "Who Gets the Job?",
+   "q": "One candidate knows the industry. The other one learns fast. Who gets the job?",
+   "a": [
+    "What you can teach, and what you can't",
+    "The question you'd ask both of them",
+    "What your team needs this year"
+   ],
+   "n": [
+    "The fast learner quits in a year.",
+    "The expert has seen it all, and that's the problem.",
+    "Your boss picked the other one.",
+    "How would you even know someone learns fast?",
+    "And if you're wrong?"
+   ],
+   "p": [
+    {
+     "x": "get the hang of ~",
+     "e": "She'd get the hang of it in a few months."
+    },
+    {
+     "x": "have what it takes",
+     "e": "He doesn't know the business, but he has what it takes."
+    },
+    {
+     "x": "pay off",
+     "e": "It's a risk, but it usually pays off."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "you can teach ~, but you can't teach ~",
+      "k": "~는 가르쳐도 ~는 못 가르친다"
+     },
+     {
+      "x": "learn on the job",
+      "k": "일하면서 배우다"
+     }
+    ],
+    [
+     {
+      "x": "walk me through ~",
+      "k": "~를 차근차근 설명해 주세요"
+     },
+     {
+      "x": "tell me about a time when ~",
+      "k": "~했던 때를 얘기해 주세요"
+     }
+    ],
+    [
+     {
+      "x": "hit the ground running",
+      "k": "오자마자 바로 일을 해내다"
+     },
+     {
+      "x": "fill the gap",
+      "k": "빈자리를 채우다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "that's a risk I'd take",
+      "k": "그 정도 위험은 감수하겠다"
+     },
+     {
+      "x": "it happens",
+      "k": "그럴 수 있다"
+     }
+    ],
+    [
+     {
+      "x": "set in their ways",
+      "k": "자기 방식이 굳은"
+     },
+     {
+      "x": "be open to ~",
+      "k": "~에 열려 있다"
+     }
+    ],
+    [
+     {
+      "x": "agree to disagree",
+      "k": "서로 다르다는 걸 인정하다"
+     },
+     {
+      "x": "make it work",
+      "k": "어떻게든 되게 하다"
+     }
+    ],
+    [
+     {
+      "x": "a track record",
+      "k": "지금까지의 성과"
+     },
+     {
+      "x": "put them to the test",
+      "k": "시험해 보다"
+     }
+    ],
+    [
+     {
+      "x": "it wouldn't be the first time",
+      "k": "처음 있는 일도 아니다"
+     },
+     {
+      "x": "live and learn",
+      "k": "살면서 배우는 거지"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd go with ~",
+     "k": "~로 하겠다"
+    },
+    {
+     "x": "hands down",
+     "k": "두말할 것 없이"
+    }
+   ]
+  },
+  {
+   "id": "meet",
+   "t": "Cancel Half Your Meetings",
+   "q": "You can cancel half of your meetings this week. Which ones go, and what breaks?",
+   "a": [
+    "The meeting nobody would miss",
+    "The one that looks useless but isn't",
+    "What you'd do with the time"
+   ],
+   "n": [
+    "Someone's feelings get hurt.",
+    "Then how do people find out what's going on?",
+    "So why were they there in the first place?",
+    "You'd just fill the time with email.",
+    "Which one do you secretly like?"
+   ],
+   "p": [
+    {
+     "x": "get in the way",
+     "e": "Half of them just get in the way of the work."
+    },
+    {
+     "x": "it's not worth ~ing",
+     "e": "It's not worth meeting every week if nothing changes."
+    },
+    {
+     "x": "more often than not",
+     "e": "More often than not, one message would do."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "it could've been an email",
+      "k": "메일로 끝낼 일이었다"
+     },
+     {
+      "x": "a waste of time",
+      "k": "시간 낭비"
+     }
+    ],
+    [
+     {
+      "x": "there's more to it than that",
+      "k": "그게 다가 아니다"
+     },
+     {
+      "x": "keep everyone connected",
+      "k": "서로 이어 주다"
+     }
+    ],
+    [
+     {
+      "x": "get real work done",
+      "k": "진짜 일을 하다"
+     },
+     {
+      "x": "catch up on ~",
+      "k": "밀린 ~를 하다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "no hard feelings",
+      "k": "서운해하지 말고"
+     },
+     {
+      "x": "they'll get over it",
+      "k": "금방 괜찮아질 거다"
+     }
+    ],
+    [
+     {
+      "x": "keep ~ posted",
+      "k": "~에게 계속 알려 주다"
+     },
+     {
+      "x": "a quick update",
+      "k": "짧은 공유"
+     }
+    ],
+    [
+     {
+      "x": "it made sense at the time",
+      "k": "그때는 필요했다"
+     },
+     {
+      "x": "out of habit",
+      "k": "습관처럼"
+     }
+    ],
+    [
+     {
+      "x": "you got me there",
+      "k": "그건 할 말이 없네"
+     },
+     {
+      "x": "not if I can help it",
+      "k": "내가 그렇게는 안 둔다"
+     }
+    ],
+    [
+     {
+      "x": "don't tell anyone, but ~",
+      "k": "비밀인데 ~"
+     },
+     {
+      "x": "look forward to ~",
+      "k": "~를 기다리다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "the first one to go is ~",
+     "k": "제일 먼저 없앨 건 ~다"
+    },
+    {
+     "x": "fall through the cracks",
+     "k": "챙기는 사람 없이 빠지다"
+    }
+   ]
+  },
+  {
+   "id": "small",
+   "t": "Everybody Knows Everybody",
+   "q": "In a small industry, everybody talks. Does that make people more honest, or more careful?",
+   "a": [
+    "What people say in the room and after it",
+    "A time it helped someone",
+    "What you'd never say out loud"
+   ],
+   "n": [
+    "So nobody says what they think?",
+    "Give me one example. No names.",
+    "What if you hear something about yourself?",
+    "Would you rather work where nobody knows you?",
+    "Careful sounds a lot like dishonest."
+   ],
+   "p": [
+    {
+     "x": "behind someone's back",
+     "e": "People don't lie to you. They just talk behind your back."
+    },
+    {
+     "x": "read between the lines",
+     "e": "You learn to read between the lines."
+    },
+    {
+     "x": "give ~ the benefit of the doubt",
+     "e": "I try to give people the benefit of the doubt."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "in front of ~",
+      "k": "~ 앞에서는"
+     },
+     {
+      "x": "say one thing and do another",
+      "k": "말과 행동이 다르다"
+     }
+    ],
+    [
+     {
+      "x": "put in a good word for ~",
+      "k": "~를 좋게 말해 주다"
+     },
+     {
+      "x": "word of mouth",
+      "k": "입소문"
+     }
+    ],
+    [
+     {
+      "x": "keep my opinion to myself",
+      "k": "내 생각은 속에 담아 두다"
+     },
+     {
+      "x": "it would come back to bite me",
+      "k": "나한테 되돌아올 거다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "not directly",
+      "k": "대놓고는 안 한다"
+     },
+     {
+      "x": "you have to read the room",
+      "k": "분위기를 읽어야 한다"
+     }
+    ],
+    [
+     {
+      "x": "let's just say ~",
+      "k": "그냥 ~라고만 해 두자"
+     },
+     {
+      "x": "a friend of a friend",
+      "k": "아는 사람의 아는 사람"
+     }
+    ],
+    [
+     {
+      "x": "take it with a grain of salt",
+      "k": "걸러서 듣다"
+     },
+     {
+      "x": "set the record straight",
+      "k": "사실을 바로잡다"
+     }
+    ],
+    [
+     {
+      "x": "start with a clean slate",
+      "k": "백지에서 시작하다"
+     },
+     {
+      "x": "there are pros and cons",
+      "k": "장단점이 있다"
+     }
+    ],
+    [
+     {
+      "x": "there's a fine line between ~ and ~",
+      "k": "~와 ~는 한 끗 차이다"
+     },
+     {
+      "x": "choose my words carefully",
+      "k": "말을 가려서 하다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "word gets around",
+     "k": "소문은 돈다"
+    },
+    {
+     "x": "if anything, ~",
+     "k": "오히려 ~"
+    }
+   ]
+  },
+  {
+   "id": "player",
+   "t": "The Great Player",
+   "q": "A great player becomes the manager, and suddenly nobody's happy. Why does that keep happening?",
+   "a": [
+    "What made them great before",
+    "What the team needs from them now",
+    "Who should have said something"
+   ],
+   "n": [
+    "So never promote your best people?",
+    "Some of them turn out great.",
+    "What should they stop doing?",
+    "Who's supposed to tell them?",
+    "What would you do in the first month?"
+   ],
+   "p": [
+    {
+     "x": "let go of ~",
+     "e": "The hard part is letting go of the work you're good at."
+    },
+    {
+     "x": "a natural",
+     "e": "He was a natural at sales, but not at managing people."
+    },
+    {
+     "x": "there's more to it than ~",
+     "e": "There's more to it than being good at the job."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "lead by example",
+      "k": "직접 보여 주며 이끌다"
+     },
+     {
+      "x": "be in their element",
+      "k": "물 만난 고기 같다"
+     }
+    ],
+    [
+     {
+      "x": "have ~'s back",
+      "k": "~를 든든히 받쳐 주다"
+     },
+     {
+      "x": "clear direction",
+      "k": "분명한 방향"
+     }
+    ],
+    [
+     {
+      "x": "speak up",
+      "k": "나서서 말하다"
+     },
+     {
+      "x": "turn a blind eye",
+      "k": "못 본 척하다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "that's not what I'm saying",
+      "k": "그런 말이 아니다"
+     },
+     {
+      "x": "with the right support",
+      "k": "제대로 도와주면"
+     }
+    ],
+    [
+     {
+      "x": "when it works, it really works",
+      "k": "될 때는 정말 잘된다"
+     },
+     {
+      "x": "they're the exception",
+      "k": "그 사람들이 예외다"
+     }
+    ],
+    [
+     {
+      "x": "micromanage",
+      "k": "하나하나 간섭하다"
+     },
+     {
+      "x": "do everything themselves",
+      "k": "뭐든 직접 다 하다"
+     }
+    ],
+    [
+     {
+      "x": "take ~ aside",
+      "k": "~를 따로 부르다"
+     },
+     {
+      "x": "it's not my place to ~",
+      "k": "내가 ~할 자리는 아니다"
+     }
+    ],
+    [
+     {
+      "x": "sit back and watch",
+      "k": "한발 물러나 지켜보다"
+     },
+     {
+      "x": "one-on-ones",
+      "k": "일대일 면담"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "being good at ~ doesn't mean ~",
+     "k": "~를 잘한다고 ~인 건 아니다"
+    },
+    {
+     "x": "a completely different job",
+     "k": "완전히 다른 일"
+    }
+   ]
+  },
+  {
+   "id": "news",
+   "t": "Bad News First",
+   "q": "The deal is dead, and your boss doesn't know yet. How do you tell them, and how soon?",
+   "a": [
+    "Your first sentence",
+    "What you bring with you besides the news",
+    "What you don't say yet"
+   ],
+   "n": [
+    "Why not wait until Friday?",
+    "What if it's your fault?",
+    "They ask why you didn't see it coming.",
+    "First sentence. Go.",
+    "And who tells the team?"
+   ],
+   "p": [
+    {
+     "x": "break the news",
+     "e": "I'd rather break the news myself."
+    },
+    {
+     "x": "take the blame",
+     "e": "I'd take the blame first and explain later."
+    },
+    {
+     "x": "a straight answer",
+     "e": "What they want is a straight answer."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "I have some bad news",
+      "k": "안 좋은 소식이 있어요"
+     },
+     {
+      "x": "there's no easy way to say this",
+      "k": "말하기 쉽지 않지만"
+     }
+    ],
+    [
+     {
+      "x": "come with a plan",
+      "k": "대책을 들고 가다"
+     },
+     {
+      "x": "have a backup",
+      "k": "다른 방법을 준비해 두다"
+     }
+    ],
+    [
+     {
+      "x": "it's too early to say",
+      "k": "아직 말하긴 이르다"
+     },
+     {
+      "x": "save it for later",
+      "k": "나중에 말하려고 남겨 두다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "it only gets worse",
+      "k": "더 나빠지기만 한다"
+     },
+     {
+      "x": "the sooner, the better",
+      "k": "빠를수록 좋다"
+     }
+    ],
+    [
+     {
+      "x": "I dropped the ball",
+      "k": "내가 일을 망쳤다"
+     },
+     {
+      "x": "come clean",
+      "k": "솔직하게 털어놓다"
+     }
+    ],
+    [
+     {
+      "x": "I should've caught it earlier",
+      "k": "더 일찍 알아챘어야 했다"
+     },
+     {
+      "x": "the signs were there",
+      "k": "조짐은 있었다"
+     }
+    ],
+    [
+     {
+      "x": "we lost the deal",
+      "k": "거래가 깨졌습니다"
+     },
+     {
+      "x": "I'll get straight to it",
+      "k": "바로 말씀드릴게요"
+     }
+    ],
+    [
+     {
+      "x": "hear it from me first",
+      "k": "나한테 먼저 듣다"
+     },
+     {
+      "x": "keep everyone's spirits up",
+      "k": "분위기를 살리다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd tell them right away",
+     "k": "바로 말하겠다"
+    },
+    {
+     "x": "the last thing you want is ~",
+     "k": "제일 피해야 할 건 ~다"
+    }
+   ]
+  },
+  {
+   "id": "copy",
+   "t": "Copy It, or Do the Opposite",
+   "q": "A competitor does something really well. Do you copy it, or do the opposite?",
+   "a": [
+    "A time copying worked",
+    "What customers would notice",
+    "What you'd never copy"
+   ],
+   "n": [
+    "Copying is cheaper.",
+    "Your team says it's embarrassing.",
+    "Customers don't care who was first.",
+    "The opposite is just copying backwards.",
+    "So what makes yours better?"
+   ],
+   "p": [
+    {
+     "x": "reinvent the wheel",
+     "e": "There's no need to reinvent the wheel."
+    },
+    {
+     "x": "beat ~ to it",
+     "e": "They just beat us to it."
+    },
+    {
+     "x": "follow suit",
+     "e": "If it works for them, everyone else will follow suit."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "borrow an idea from ~",
+      "k": "~에서 아이디어를 빌리다"
+     },
+     {
+      "x": "it did the trick",
+      "k": "그게 통했다"
+     }
+    ],
+    [
+     {
+      "x": "tell ~ apart",
+      "k": "~를 구별하다"
+     },
+     {
+      "x": "they couldn't care less",
+      "k": "전혀 신경 안 쓴다"
+     }
+    ],
+    [
+     {
+      "x": "it's who we are",
+      "k": "그게 우리다운 거다"
+     },
+     {
+      "x": "cross the line",
+      "k": "선을 넘다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "in the short run",
+      "k": "단기적으로는"
+     },
+     {
+      "x": "you pay for it later",
+      "k": "나중에 대가를 치른다"
+     }
+    ],
+    [
+     {
+      "x": "swallow our pride",
+      "k": "자존심을 접다"
+     },
+     {
+      "x": "there's no shame in ~",
+      "k": "~하는 건 부끄러운 게 아니다"
+     }
+    ],
+    [
+     {
+      "x": "it's about who does it best",
+      "k": "누가 제일 잘하느냐의 문제다"
+     },
+     {
+      "x": "that's exactly my point",
+      "k": "내 말이 바로 그거다"
+     }
+    ],
+    [
+     {
+      "x": "just for the sake of it",
+      "k": "그냥 그러려고"
+     },
+     {
+      "x": "there has to be a reason",
+      "k": "이유가 있어야 한다"
+     }
+    ],
+    [
+     {
+      "x": "what sets us apart is ~",
+      "k": "우리가 다른 점은 ~다"
+     },
+     {
+      "x": "go the extra mile",
+      "k": "한 걸음 더 하다"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "if it works, ~",
+     "k": "효과가 있다면 ~"
+    },
+    {
+     "x": "make it our own",
+     "k": "우리 것으로 만들다"
+    }
+   ]
+  },
+  {
+   "id": "hours",
+   "t": "Talent or Hours",
+   "q": "Drums, golf, negotiating. How much of it is practice, and how much are you born with?",
+   "a": [
+    "Which one took you the longest",
+    "Someone who makes it look easy",
+    "What a good teacher changes"
+   ],
+   "n": [
+    "Some people practice for years and never get better.",
+    "So what's your excuse?",
+    "Can you be too old to start?",
+    "That's what talented people always say.",
+    "Pick a number. What percent?"
+   ],
+   "p": [
+    {
+     "x": "have a knack for ~",
+     "e": "Some people just have a knack for it."
+    },
+    {
+     "x": "make up for ~",
+     "e": "You can make up for talent with hours, up to a point."
+    },
+    {
+     "x": "hold ~ back",
+     "e": "What holds most people back is boredom."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "it took me forever to ~",
+      "k": "~하는 데 한참 걸렸다"
+     },
+     {
+      "x": "I'm still working on it",
+      "k": "아직도 연습 중이다"
+     }
+    ],
+    [
+     {
+      "x": "without breaking a sweat",
+      "k": "힘 하나 안 들이고"
+     },
+     {
+      "x": "second nature",
+      "k": "몸에 밴 것"
+     }
+    ],
+    [
+     {
+      "x": "point out ~",
+      "k": "~를 짚어 주다"
+     },
+     {
+      "x": "get me unstuck",
+      "k": "막힌 데를 풀어 주다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "practice the wrong way",
+      "k": "잘못된 방법으로 연습하다"
+     },
+     {
+      "x": "hit a plateau",
+      "k": "정체기가 오다"
+     }
+    ],
+    [
+     {
+      "x": "I don't have one",
+      "k": "댈 핑계도 없다"
+     },
+     {
+      "x": "if I had more time",
+      "k": "시간만 더 있으면"
+     }
+    ],
+    [
+     {
+      "x": "it's never too late to ~",
+      "k": "~하기에 늦은 때는 없다"
+     },
+     {
+      "x": "my body disagrees",
+      "k": "몸이 안 따라 준다"
+     }
+    ],
+    [
+     {
+      "x": "easy for them to say",
+      "k": "그 사람들이야 쉽게 말하지"
+     },
+     {
+      "x": "take it for granted",
+      "k": "당연하게 여기다"
+     }
+    ],
+    [
+     {
+      "x": "I'd say ~ percent",
+      "k": "~퍼센트쯤이라고 본다"
+     },
+     {
+      "x": "give or take",
+      "k": "대략"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd say it's mostly ~",
+     "k": "대부분은 ~라고 본다"
+    },
+    {
+     "x": "it only gets you so far",
+     "k": "그것만으로는 한계가 있다"
+    }
+   ]
+  },
+  {
+   "id": "ear",
+   "t": "An Ear in the Room",
+   "q": "Would you let AI sit in on a negotiation and whisper in your ear?",
+   "a": [
+    "What it would catch that you'd miss",
+    "What you can read that it can't",
+    "Whether you'd tell the other side"
+   ],
+   "n": [
+    "The other side is already doing it.",
+    "What if it's wrong?",
+    "Isn't that cheating?",
+    "You'd stop trusting yourself.",
+    "So where's the line?"
+   ],
+   "p": [
+    {
+     "x": "draw the line",
+     "e": "That's where I'd draw the line."
+    },
+    {
+     "x": "second thoughts",
+     "e": "I said yes, and then I had second thoughts."
+    },
+    {
+     "x": "the downside",
+     "e": "The downside is that you stop listening to the person."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "pick up on ~",
+      "k": "~를 알아채다"
+     },
+     {
+      "x": "slip by me",
+      "k": "나도 모르게 지나가다"
+     }
+    ],
+    [
+     {
+      "x": "body language",
+      "k": "몸짓과 표정"
+     },
+     {
+      "x": "a gut feeling",
+      "k": "직감"
+     }
+    ],
+    [
+     {
+      "x": "be upfront about ~",
+      "k": "~를 미리 솔직히 말하다"
+     },
+     {
+      "x": "play fair",
+      "k": "공정하게 하다"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "all the more reason to ~",
+      "k": "그러니까 더 ~해야 한다"
+     },
+     {
+      "x": "level the playing field",
+      "k": "조건을 똑같이 맞추다"
+     }
+    ],
+    [
+     {
+      "x": "double-check",
+      "k": "한 번 더 확인하다"
+     },
+     {
+      "x": "trust my own judgment",
+      "k": "내 판단을 믿다"
+     }
+    ],
+    [
+     {
+      "x": "it's no different from ~",
+      "k": "~랑 다를 게 없다"
+     },
+     {
+      "x": "a gray area",
+      "k": "애매한 영역"
+     }
+    ],
+    [
+     {
+      "x": "lean on ~ too much",
+      "k": "~에 너무 기대다"
+     },
+     {
+      "x": "get rusty",
+      "k": "감이 떨어지다"
+     }
+    ],
+    [
+     {
+      "x": "I'm fine with ~, but not ~",
+      "k": "~는 괜찮지만 ~는 안 된다"
+     },
+     {
+      "x": "as far as I'm concerned",
+      "k": "내 입장에서는"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'd be all for it",
+     "k": "나는 대찬성이다"
+    },
+    {
+     "x": "on one condition",
+     "k": "조건이 하나 있다"
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "t": "A Nice No",
+   "q": "Someone you like brings you a bad idea. How do you say no and keep them?",
+   "a": [
+    "What you say first",
+    "What you say if they push",
+    "How to make them come back with another idea"
+   ],
+   "n": [
+    "They ask why not.",
+    "They bring it back next month.",
+    "What if your boss loves it?",
+    "Isn't it kinder to be blunt?",
+    "First sentence. Go."
+   ],
+   "p": [
+    {
+     "x": "shoot ~ down",
+     "e": "I try not to shoot it down in front of everyone."
+    },
+    {
+     "x": "on the fence",
+     "e": "If I'm on the fence, I say so."
+    },
+    {
+     "x": "have a point",
+     "e": "Even when it's a no, I tell them where they have a point."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "I can see you put a lot into this",
+      "k": "정말 공들인 게 보여요"
+     },
+     {
+      "x": "I like where you're going with this",
+      "k": "방향은 좋아요"
+     }
+    ],
+    [
+     {
+      "x": "I hear you, but ~",
+      "k": "무슨 말인지 알겠는데 ~"
+     },
+     {
+      "x": "my answer's still no",
+      "k": "그래도 안 됩니다"
+     }
+    ],
+    [
+     {
+      "x": "run it by me again",
+      "k": "다시 한번 보여 주세요"
+     },
+     {
+      "x": "my door's always open",
+      "k": "언제든 오세요"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "the timing isn't right",
+      "k": "때가 안 맞다"
+     },
+     {
+      "x": "it's not a good fit",
+      "k": "잘 맞지 않는다"
+     }
+    ],
+    [
+     {
+      "x": "you don't give up, do you?",
+      "k": "포기를 모르시네요"
+     },
+     {
+      "x": "what's changed since then?",
+      "k": "그때랑 뭐가 달라졌어요?"
+     }
+    ],
+    [
+     {
+      "x": "play devil's advocate",
+      "k": "일부러 반대편에 서다"
+     },
+     {
+      "x": "go along with ~",
+      "k": "~를 따라가다"
+     }
+    ],
+    [
+     {
+      "x": "there's a nice way to say it",
+      "k": "좋게 말하는 방법이 있다"
+     },
+     {
+      "x": "people remember how you said it",
+      "k": "사람들은 어떻게 말했는지를 기억한다"
+     }
+    ],
+    [
+     {
+      "x": "thanks for bringing this to me",
+      "k": "가져와 줘서 고마워요"
+     },
+     {
+      "x": "here's the thing",
+      "k": "실은 말이죠"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "let them down gently",
+     "k": "기분 상하지 않게 거절하다"
+    },
+    {
+     "x": "it's nothing personal",
+     "k": "개인적인 감정은 없다"
+    }
+   ]
+  },
+  {
+   "id": "elev",
+   "t": "One Elevator, One Minute",
+   "q": "You're in an elevator with the CEO of a company you'd love to work for. What do you say?",
+   "a": [
+    "Who you are, in one line",
+    "One thing you've done",
+    "One question worth her time"
+   ],
+   "n": [
+    "So what do you actually do?",
+    "We already have someone like you.",
+    "What would you change here?",
+    "Why now?",
+    "The doors are open. Last line."
+   ],
+   "p": [
+    {
+     "x": "in a nutshell",
+     "e": "In a nutshell, I find the right partners and make it last."
+    },
+    {
+     "x": "get to the point",
+     "e": "She has one minute, so get to the point."
+    },
+    {
+     "x": "pull ~ off",
+     "e": "Tell her about the one deal nobody thought you'd pull off."
+    }
+   ],
+   "c": [
+    [
+     {
+      "x": "I'm the one who ~",
+      "k": "제가 ~한 사람이에요"
+     },
+     {
+      "x": "what I do is ~",
+      "k": "제가 하는 일은 ~예요"
+     }
+    ],
+    [
+     {
+      "x": "I'm proud of ~",
+      "k": "~가 자랑스러워요"
+     },
+     {
+      "x": "turn ~ around",
+      "k": "안 되던 ~를 살려 내다"
+     }
+    ],
+    [
+     {
+      "x": "I've always wanted to ask ~",
+      "k": "늘 ~를 여쭤보고 싶었어요"
+     },
+     {
+      "x": "what keeps you up at night?",
+      "k": "요즘 제일 고민이 뭐예요?"
+     }
+    ]
+   ],
+   "nc": [
+    [
+     {
+      "x": "in plain English",
+      "k": "쉬운 말로 하면"
+     },
+     {
+      "x": "long story short",
+      "k": "짧게 말하면"
+     }
+    ],
+    [
+     {
+      "x": "I doubt that",
+      "k": "그럴 리가요"
+     },
+     {
+      "x": "what makes me different is ~",
+      "k": "제가 다른 점은 ~예요"
+     }
+    ],
+    [
+     {
+      "x": "if I could change one thing",
+      "k": "하나만 바꿀 수 있다면"
+     },
+     {
+      "x": "with all due respect",
+      "k": "실례지만"
+     }
+    ],
+    [
+     {
+      "x": "the timing couldn't be better",
+      "k": "지금이 딱 좋은 때예요"
+     },
+     {
+      "x": "I'm ready for ~",
+      "k": "~할 준비가 됐어요"
+     }
+    ],
+    [
+     {
+      "x": "let's pick this up later",
+      "k": "나중에 이어서 얘기해요"
+     },
+     {
+      "x": "here's my card",
+      "k": "제 명함이에요"
+     }
+    ]
+   ],
+   "m": [
+    {
+     "x": "I'll be quick",
+     "k": "짧게 말할게요"
+    },
+    {
+     "x": "I've been following ~",
+     "k": "~를 계속 지켜봐 왔다"
+    }
+   ]
+  }
+ ],
+ "gc": [
+  [
+   {
+    "x": "in my experience",
+    "k": "내 경험으로는"
+   },
+   {
+    "x": "I've seen it myself",
+    "k": "내가 직접 봤다"
+   }
+  ],
+  [
+   {
+    "x": "not long ago",
+    "k": "얼마 전에"
+   },
+   {
+    "x": "there was this client who ~",
+    "k": "~한 고객이 있었다"
+   }
+  ],
+  [
+   {
+    "x": "I'd be the first to admit it",
+    "k": "제일 먼저 인정할 거다"
+   },
+   {
+    "x": "I'll take my chances",
+    "k": "한번 걸어 보겠다"
+   }
+  ],
+  [
+   {
+    "x": "that matters because ~",
+    "k": "그게 중요한 이유는 ~다"
+   },
+   {
+    "x": "here's why",
+    "k": "이유는 이거다"
+   }
+  ],
+  [
+   {
+    "x": "simply put",
+    "k": "간단히 말해서"
+   },
+   {
+    "x": "all I'm saying is ~",
+    "k": "내 말은 그냥 ~라는 거다"
+   }
+  ]
+ ]
+}

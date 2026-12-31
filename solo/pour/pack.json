@@ -1,0 +1,166 @@
+{
+ "wines": [
+  [
+   "Pinot Noir",
+   "b00",
+   "#8E2436"
+  ],
+  [
+   "Syrah",
+   "b01",
+   "#4B2A57"
+  ],
+  [
+   "Cabernet",
+   "b02",
+   "#1F2F55"
+  ],
+  [
+   "Riesling",
+   "b03",
+   "#6E8B2E"
+  ],
+  [
+   "Rosé",
+   "b10",
+   "#D9603F"
+  ],
+  [
+   "Chardonnay",
+   "b11",
+   "#C2922E"
+  ],
+  [
+   "Malbec",
+   "b12",
+   "#4A1E2B"
+  ],
+  [
+   "Port",
+   "b13",
+   "#B4512A"
+  ]
+ ],
+ "days": [
+  {
+   "id": "rain",
+   "g": "It's pouring outside. An old friend just showed up, completely soaked.",
+   "tw": "She says she only drinks white these days. Now what?",
+   "me": "What do you pour for yourself on a rainy night?"
+  },
+  {
+   "id": "quit",
+   "g": "He just quit his job today. He's smiling, but he's quiet.",
+   "tw": "He asks for the cheapest bottle you have. What do you say?",
+   "me": "What did you drink the last time you wanted a fresh start?"
+  },
+  {
+   "id": "date",
+   "g": "It's their first date. She knows wine. He's pretending to.",
+   "tw": "He orders the wrong thing with a lot of confidence. Do you say something?",
+   "me": "What's the best first-date wine, and why?"
+  },
+  {
+   "id": "surprise",
+   "g": "A guest says, \"I don't really drink. Surprise me.\"",
+   "tw": "One sip, and she asks for the whole bottle. Why do you think it worked?",
+   "me": "Who would you love to share a bottle with this winter?"
+  },
+  {
+   "id": "tr1",
+   "tr": "아버지가 와인을 좀 아시는데, 너무 뻔한 건 싫어하세요. 선물로 뭐가 좋을까요?",
+   "g": "The sommelier says, \"Sure. Which one, and why?\" Pick for them.",
+   "me": "What's the hardest gift you've ever had to pick?"
+  },
+  {
+   "id": "fight",
+   "g": "Two friends had a fight on the way here. They're both looking at their phones.",
+   "tw": "One of them wants red, the other wants white. One bottle only.",
+   "me": "What makes you go quiet at a table?"
+  },
+  {
+   "id": "spicy",
+   "g": "She ordered the spiciest thing on the menu, and now she can't stop.",
+   "tw": "She says wine never works with spicy food. Prove her wrong.",
+   "me": "What food do you keep going back to, even though it hurts?"
+  },
+  {
+   "id": "boss",
+   "g": "He's having dinner with his new boss tonight. He wants to look relaxed.",
+   "tw": "The boss says, \"You choose. I trust you.\" What does he order?",
+   "me": "Who makes you nervous, even now?"
+  },
+  {
+   "id": "alone",
+   "g": "A woman comes in alone, sits by the window, and asks for one glass.",
+   "tw": "She says, \"Tell me a story about this one.\" What do you tell her?",
+   "me": "When do you like being alone the most?"
+  },
+  {
+   "id": "tr2",
+   "tr": "친구 셋이서 가볍게 마시려고요. 너무 무겁지 않고, 병이 예뻤으면 좋겠어요.",
+   "g": "The sommelier asks, \"What are they eating?\" Make it up, and pick a bottle.",
+   "me": "What do you and your friends always end up talking about?"
+  },
+  {
+   "id": "snow",
+   "g": "The first snow is falling, and everyone at the bar just stopped talking.",
+   "tw": "Someone says, \"This moment needs a wine.\" What's your answer?",
+   "me": "What's a small moment you still remember from last winter?"
+  },
+  {
+   "id": "chef",
+   "g": "The chef finally sits down. It's midnight. He's too tired to talk.",
+   "tw": "He says, \"Anything but wine.\" Do you let him?",
+   "me": "What do you want most at the end of a long day?"
+  },
+  {
+   "id": "kid",
+   "g": "They just had a baby. It's their first night out in four months.",
+   "tw": "They have exactly forty minutes. What do you open?",
+   "me": "What would you do with forty free minutes right now?"
+  },
+  {
+   "id": "ex",
+   "g": "He ordered the bottle he used to drink with his ex.",
+   "tw": "Halfway through, he says, \"It tastes different.\" What do you say?",
+   "me": "Is there a taste that takes you back to someone?"
+  },
+  {
+   "id": "tr3",
+   "tr": "아내가 임신해서 술을 못 마셔요. 둘이 같이 기분을 내고 싶은데 방법이 있을까요?",
+   "g": "The sommelier says, \"I have an idea, but which bottle would you open for him?\" Pick one.",
+   "me": "How do you celebrate without making it a big deal?"
+  },
+  {
+   "id": "birthday",
+   "g": "It's her birthday, and nobody at the table remembered.",
+   "tw": "She laughs and says, \"It's fine.\" It's not fine. What do you bring her?",
+   "me": "What's the best birthday you've had so far?"
+  },
+  {
+   "id": "snob",
+   "g": "A man smells the cork, frowns, and sends the first bottle back.",
+   "tw": "He says, \"I only drink French.\" You pour him something else, blind. What is it?",
+   "me": "What's something people act like they know about?"
+  },
+  {
+   "id": "trip",
+   "g": "They're flying to New Zealand tomorrow and can't stop talking about it.",
+   "tw": "They ask what to drink before they go, not after. Why your pick?",
+   "me": "What do you always do the night before a trip?"
+  },
+  {
+   "id": "last",
+   "g": "It's the last hour of the last night. The bar closes for good tomorrow.",
+   "tw": "There are eight bottles left. Which one do you save for yourself?",
+   "me": "What was hard for you to say goodbye to?"
+  },
+  {
+   "id": "tr4",
+   "tr": "오늘 큰 계약을 따냈어요. 팀이 여덟 명인데, 다들 와인은 잘 몰라요. 분위기 확 살릴 걸로요.",
+   "g": "The sommelier says, \"Eight people, one bottle to start.\" Which one, and why?",
+   "me": "When did your team last really celebrate?"
+  }
+ ]
+}

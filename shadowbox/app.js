@@ -63,7 +63,7 @@ let WL=null;const wake=async on=>{try{if(on){if(!WL&&navigator.wakeLock)WL=await
 /* ───── 무대 ───── */
 const RING='M450 1417A322 90 0 1 1 449.9 1417';
 let S={v:'home'},FY=0;
-function stage(){$('app').innerHTML=`<div id="stage"><div class="scene" id="scene"><div class="far" id="far"><img class="bgi" src="img/bg.webp" alt=""><svg class="floor" viewBox="0 0 900 1950" aria-hidden="true"><path class="gl" id="rgl" d="${RING}" pathLength="100"/><path class="rg" id="rg" d="${RING}" pathLength="100"/></svg><div class="bag" id="bag" data-a="nudge" role="button" tabindex="-1" aria-label="Get a nudge"><img src="img/bag.webp" alt=""></div></div><img class="near" src="img/close.webp" alt=""><div class="cardtx" id="card"></div></div><div class="shade"></div><div class="shade r"></div></div><div id="ui"></div>`}
+function stage(){$('app').innerHTML=`<div id="stage"><div class="scene" id="scene"><div class="far" id="far"><img class="bgi" src="img/bg.webp" alt=""><svg class="floor" viewBox="0 0 900 1950" aria-hidden="true"><path class="gl" id="rgl" d="${RING}" pathLength="100"/><path class="rg" id="rg" d="${RING}" pathLength="100"/></svg><div class="bag" id="bag" data-a="swing"><img src="img/bag.webp" alt=""></div></div><img class="near" src="img/close.webp" alt=""><div class="cardtx" id="card"></div></div><div class="shade"></div><div class="shade r"></div></div><div id="ui"></div>`}
 /* 첫 화면은 카드 아래쪽이 조작 칸에 걸리지 않게, 라운드는 샌드백 끈부터 바닥 금색 원까지 한눈에 들어오게 맞춘다 */
 function fit(){const a=$('app'),sc=$('scene');if(!sc)return;const W=a.clientWidth,H=a.clientHeight,w=Math.max(W,H*900/1950),h=w*1950/900,p=a.querySelector('.panel'),ph=p?p.offsetHeight:200;let y;
   if(S.v==='round'){const z=Math.max(1,Math.min(1.31*W/w,(H-152)/(.5185*h))),yc=H-94-.3185*h*z;y=yc-.5005*h;sc.style.setProperty('--z',z.toFixed(3));const c=$('ck');if(c){c.style.top=(yc+.2725*h*z).toFixed(1)+'px';c.style.setProperty('--k',Math.min(1.25,h*z/1115).toFixed(3))}}
@@ -100,26 +100,44 @@ async function begin(cont){
   S={v:'think',id:S.id,T:S.T,m,i:cont?S.live.r.length:0,r:cont?S.live.r.slice():[],left:THINK,nu:0,vad:VAD(),use:null};
   try{history.pushState({box:1},'')}catch(e){}if(cont)return round();
   $('card').innerHTML=`<div class="from">Think first</div><ul class="ang">${angles(S.T).map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`;
-  ui(top(`<button class="ib" data-a="quit">${I.back}Back</button>`)+`<div class="panel"><div class="think"><b id="ck">1:00</b></div><div class="row" style="margin-top:0"><button class="btn" data-a="ready">I'm ready</button></div><p class="fine">${MIC&&MIC.no&&!window.__boxLevel?'The mic is off. Tap the bag if you get stuck.':`Round 1 is ${WORD[LEN[m].r[0]/60]} minutes.`}</p></div>`);
+  ui(top(`<button class="ib" data-a="quit">${I.back}Back</button>`)+`<div class="panel"><div class="think"><b id="ck">1:00</b></div><div class="row" style="margin-top:0"><button class="btn" data-a="ready">I'm ready</button></div><p class="fine rl"><b>Round 1 · ${mmss(LEN[m].r[0])}</b>${rule(0)}</p></div>`);
   fit();run()}
+const rule=(i,m)=>{const n=steps(S.T).length;return !i?`Answer ${WORD[n]||n} questions, one at a time. Tap Next when you\'re done with one.`:i===1&&cues()?'Same answers, but you only see the phrases.':'Same answers. Nothing on the screen.'};
 const angles=T=>T.a&&T.a.length?T.a:['The first thing that comes to mind','A time it really happened','What you\'d tell a friend about it'];
 const nudges=T=>(T.n&&T.n.length?T.n:[]).concat(PACK.generic||['Why?','Give me an example.','And then?']);
 
 /* ───── 라운드 ───── */
 function round(){
-  const L=LEN[S.m].r;S.v='round';S.len=S.left=L[S.i];{const o=S.vad;S.vad=VAD();if(o)for(const k of ['nf','sm','w','wi','wt','pk'])S.vad[k]=o[k]}S.grace=1.3;S.warn=0;S.nd=null;S.th=S.th||0;S.om=.28;S.paused=false;
+  const L=LEN[S.m].r;S.v='round';S.len=S.left=L[S.i];{const o=S.vad;S.vad=VAD();if(o)for(const k of ['nf','sm','w','wi','wt','pk'])S.vad[k]=o[k]}S.grace=1.3;S.warn=0;S.th=S.th||0;S.om=.28;S.paused=false;
   ui(top(`<button class="ib" data-a="pause">${I.pause}Pause</button>`,`<button class="ib" data-a="mute" aria-label="Sound">${muted()?I.off:I.on}</button>`)+
-   `<div class="hud"><div class="tt">${esc(S.T.t)}</div><div class="pips" role="img" aria-label="Round ${S.i+1} of ${L.length}">${L.map((_,i)=>`<i class="${i<=S.i?'on':''}"></i>`).join('')}</div></div><div class="clock" id="ck" role="timer">${mmss(S.left)}</div><div id="slip"></div>
-    <div class="panel"><div class="row" style="margin:0"><button class="btn2" style="flex:1" data-a="nudge">Nudge me</button><button class="btn2" style="flex:1" data-a="end">End round</button></div></div>`);
-  const m=L[S.i]/60,M=WORD[m][0].toUpperCase()+WORD[m].slice(1)+' minute'+(m>1?'s':'')+'.';
-  slip(!S.i?(db0()&&!window.__boxLevel?'Talk to the bag. Tap it if you get stuck.':'Talk to the bag. Don\'t stop.'):S.i===L.length-1?M+' Only the best parts.':'Same story. '+M);S.nd={at:S.left,talk:0,by:'start'};
+   `<div class="hud"><div class="tt">${esc(S.T.t)}</div><div class="rn">Round ${S.i+1} of ${L.length}</div></div><div class="clock" id="ck" role="timer">${mmss(S.left)}</div><div id="slip"></div>
+    <div class="panel"><div class="row two" id="pb" style="margin:0"></div></div>`);
+  S.cq=0;S.hp=null;S.open=false;paint(1);
   cls(true);fit();bell(1);run()}
 const slip=x=>{$('slip').innerHTML=`<div class="nudge" role="status">${esc(x).split(/(?<=[.?!]) /).map(t=>`<span>${t}</span>`).join(' ')}</div>`};
-const useChip=()=>S.use?`<div class="use"><b>${esc(S.use)}</b></div>`:'';
-function nudge(by){
-  if(S.v!=='round'||S.paused)return;const N=nudges(S.T),x=N[S.nu%N.length];S.nu++;S.nd={at:S.left,talk:S.vad.talk,by};
-  slip(x);if(by==='tap'){S.om+=(S.th>=0?-1:1)*.75;thud()}}
-function unnudge(){const e=$('slip').querySelector('.nudge');S.nd=null;if(e){e.classList.add('out');setTimeout(()=>{if(S.v==='round'&&!S.nd&&$('slip'))$('slip').innerHTML=useChip()},240)}}
+/* 화면은 학생이 눌러야만 바뀐다. 시간이 가거나 말이 끊겼다고 저절로 바뀌지 않는다
+   1라운드: 질문 + 표현 + 뜻   2라운드: 표현만   3라운드: 빈 화면
+   Next = 다음 질문   I'm stuck = 지금 질문은 그대로 두고 도움만(1라운드 되묻기, 2라운드 질문 다시 보기, 3라운드 질문과 표현 꺼내 보기) */
+const cues=()=>S.T.c&&S.T.c.length?S.T.c:null;
+const steps=T=>[{q:T.q,c:T.m||[]}].concat((T.a||[]).map((q,i)=>({q,c:(T.c||[])[i]||[]})));
+const extra=T=>(T.n||[]).map((q,i)=>({q,c:(T.nc||[])[i]||[],x:1}));
+const all=()=>steps(S.T).concat(S.i?[]:extra(S.T)),help=()=>PACK.generic||['Give me an example.','What happened next?','How did that feel?'];
+const hard=()=>S.i>1||S.i===1&&!cues();                     /* 빈 화면으로 하는 라운드 */
+const li=(e,k)=>`<li><b>${esc(e.x)}</b>${k?`<span>${esc(e.k)}</span>`:''}</li>`;
+function paint(fresh){
+  const A=all(),n=steps(S.T).length,d=A[S.cq],R1=!S.i,box=$('slip'),H=S.hp;
+  if(hard()){box.innerHTML=S.open?`<div class="cue" role="status"><i class="no">${S.cq+1} / ${n}</i><p>${esc(d.q)}</p>${d.c.length?`<ul>${d.c.map(e=>li(e)).join('')}</ul>`:''}</div>`:S.use?`<div class="use"><b>${esc(S.use)}</b></div>`:''}
+  else box.innerHTML=`<div class="cue${fresh?'':' still'}${R1||H?'':' only'}" role="status"><i class="no">${d.x?'Extra':S.cq+1+' / '+n}</i>${R1||H?`<p>${esc(d.q)}</p>`:''}<ul>${S.use?`<li class="u"><b>${esc(S.use)}</b></li>`:''}${d.c.map(e=>li(e,R1)).join('')}</ul>${R1&&H?`<div class="hp"><p>${esc(H.q)}</p><ul>${H.c.map(e=>li(e,1)).join('')}</ul></div>`:''}</div>`;
+  const last=S.cq>=A.length-1,core=S.cq===n-1&&A.length>n;
+  $('pb').innerHTML=hard()?`<button class="btn2" data-a="nudge">${S.open?'Hide it':'I\'m stuck'}</button>${S.open?`<button class="btn" data-a="${S.cq>=n-1?'end':'step'}">${S.cq>=n-1?'End round':'Next'}</button>`:`<button class="btn2" data-a="end">End round</button>`}`
+    :`<button class="btn2" data-a="nudge">${S.i&&H?'Hide it':'I\'m stuck'}</button><button class="btn" data-a="${last?'end':'step'}">${last?'End round':core?'One more':'Next'}</button>`}
+function step(){if(S.v!=='round'||S.paused||S.cq>=all().length-1)return;S.cq++;S.hp=null;S.vad.run=0;paint(1)}
+function nudge(){
+  if(S.v!=='round'||S.paused)return;S.vad.run=0;
+  if(hard())S.open=!S.open;
+  else if(S.i)S.hp=S.hp?null:{};
+  else{const G=help(),i=S.nu++%G.length;S.hp={q:G[i],c:(PACK.gc||[])[i]||[]}}
+  paint(hard());const p=$('slip').querySelector('.hp');if(p)p.classList.add('in')}
 function endRound(){
   const used=Math.round(S.len-S.left),v=S.vad,ok=MIC&&!MIC.no||window.__boxLevel;v.pmax=Math.max(v.pmax,v.run);
   S.r.push([used,ok&&v.t>3?+(v.talk/v.t).toFixed(2):null,ok&&v.t>3?+v.pmax.toFixed(1):null]);put('g:'+S.id,{m:S.m,r:S.r});bell(3);S.i++;S.use=null;
@@ -136,10 +154,8 @@ function tick(){
     if(S.left<=0){S.left=0;if(S.v==='think')round();else if(!S.rung){S.rung=1;bell(1);const b=$('go');if(b)b.focus({preventScroll:true})}}return}
   if(S.v!=='round')return;
   S.left-=dt;S.grace-=dt;const v=S.vad;
-  if(S.left<=10&&!S.warn){S.warn=1;S.grace=.8;clap();$('ck').classList.add('low');slip('Ten seconds. Wrap it up.');S.nd={at:S.left,talk:v.talk,by:'end'}}
-  if(db!=null&&S.nd&&S.nd.by!=='end'){if(v.talk-S.nd.talk>2.4&&S.nd.at-S.left>2.6)unnudge();else if(v.run>7&&S.nd.at-S.left>8&&S.left>14)nudge('quiet')}
-  else if(db!=null&&!S.nd&&v.run>5&&S.left>13&&S.grace<=0)nudge('quiet');
-  if(db==null&&S.nd&&S.nd.by!=='end'&&S.nd.at-S.left>9)unnudge();
+  if(S.left<=10&&!S.warn){S.warn=1;S.grace=.8;clap();$('ck').classList.add('low');if(!$('slip').innerHTML)slip('Ten seconds. Wrap it up.')}
+  { const q=db!=null&&v.run>5&&S.left>13&&S.grace<=0,b=$('pb')&&$('pb').querySelector('[data-a=nudge]');if(b&&!!q!==b.classList.contains('hint'))b.classList.toggle('hint',!!q) }   /* 5초 조용하면 단추만 밝아진다 */
   if(v.hit)S.kick=Math.max(S.kick||0,v.hit);
   if(S.left<=0){S.left=0;endRound()}}
 let DT=0;
@@ -163,7 +179,7 @@ function rest(){
   const ph=answered().filter(s=>!s.c).slice(0,2).map(s=>({x:s.a,e:s.x,b:1})).concat(S.T.p||[]).slice(0,3);S.ph=ph;
   ui(top(`<button class="ib" data-a="quit">${I.back}Stop here</button>`)+cornerH('Rest',`<b id="ck">${mmss(REST)}</b>`)+
    `<div class="sheet"><div class="in">${bars(S.r.slice(-1))}${stuckBox()}${ph.length?`<h2>Use one in Round ${S.i+1}</h2>${ph.map((p,i)=>`<button class="ph" data-ph="${i}" aria-pressed="false">${p.b?'<em>From Brian</em>':''}<b>${esc(p.x)}</b><span>${esc(p.e)}</span></button>`).join('')}`:''}</div>
-    <div class="ft"><p class="nx">Same story, ${WORD[df]} minute${df>1?'s':''} less.</p><button class="btn dk" style="width:100%" id="go" data-a="next">Round ${S.i+1} · ${mmss(n)}</button></div></div>`);cls(false);run()}
+    <div class="ft"><p class="nx rl">${rule(S.i)}</p><button class="btn dk" style="width:100%" id="go" data-a="next">Round ${S.i+1} · ${mmss(n)}</button></div></div>`);cls(false);run()}
 function finish(){
   stopRun();wake(0);micOff();const old=D['d:'+S.id];put('d:'+S.id,{t0:old&&old.t0||Date.now(),m:S.m,r:S.r});push();S.v='done';S.t0=S.t0||Date.now()-1000;const c=calc();
   ui(cornerH(`That's ${WORD[S.r.length]} rounds.`)+`<div class="sheet"><div class="in">${bars(S.r,1)}${stuckBox()}</div><div class="ft">${c.next?'<p class="nx">Next topic opens tomorrow at 8 a.m.</p>':''}<div class="row" style="margin:0"><button class="btn dk" data-a="home">Done</button></div></div></div>`);
@@ -188,7 +204,7 @@ async function playVoice(id,b){
 const ACT={
   start(){begin(false)},cont(){begin(true)},ready(){if(S.v==='think')round()},next(){if(S.v==='rest')round()},home(){leave()},quit(){leave()},past(){past()},
   pass(){const id=S.id;put('s:'+id,{});push();home();toast('Okay. Here\'s another one.')},
-  nudge(){nudge('tap')},end(){if(S.v==='round'&&!S.paused)endRound()},
+  nudge(){nudge()},step(){step()},swing(){if(S.v==='round'&&!S.paused){S.om+=(S.th>=0?-1:1)*.75;thud()}},end(){if(S.v==='round'&&!S.paused)endRound()},
   mute(b){dev('boxmute',muted()?0:1);b.innerHTML=muted()?I.off:I.on},
   pause(){if(S.v!=='round'||S.paused)return;S.paused=true;const v=document.createElement('div');v.className='veil';v.id='veil';v.innerHTML='<h2>Paused</h2><button class="btn" data-a="resume">Resume</button><button class="btn2" data-a="again">Start this round again</button><button class="btn2" data-a="quit">Leave</button>';$('ui').appendChild(v);$('ui').classList.add('paused')},
   async resume(){const v=$('veil');if(!v)return;ac();wake(1);if(MIC&&!MIC.no)await micOn();v.remove();$('ui').classList.remove('paused');PT=performance.now();S.grace=.4;S.paused=false},
@@ -264,5 +280,5 @@ const msg=t=>{$('app').hidden=true;$('pg').innerHTML=`<div class="msg">${t}</div
   if(BRIAN)return brian();
   try{if(window.DEWBSync)await window.DEWBSync.ready}catch(e){}
   student();home()})();
-window.__BOX={hear,VAD,get S(){return S},LEN};
+window.__BOX={hear,VAD,paint,get S(){return S},LEN};
 })();

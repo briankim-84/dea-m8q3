@@ -1,0 +1,607 @@
+{
+ "dishes": [
+  {
+   "id": "soup",
+   "dish": "Onion soup",
+   "ko": "양파 수프",
+   "orders": [
+    {
+     "t": 4,
+     "q": "What is this?",
+     "qk": "이게 뭐예요?",
+     "a": [
+      "This is",
+      "onion soup."
+     ],
+     "x": "I am",
+     "ko": "양파 수프예요."
+    },
+    {
+     "t": 2,
+     "q": "What's in it?",
+     "qk": "뭐가 들어가요?",
+     "a": [
+      "It has",
+      "onions, cheese,",
+      "and bread."
+     ],
+     "x": "It is",
+     "ko": "양파, 치즈, 빵이 들어가요."
+    },
+    {
+     "t": 7,
+     "q": "Is it hot?",
+     "qk": "뜨거워요?",
+     "a": [
+      "Yes,",
+      "it's very hot."
+     ],
+     "x": "it's very cold.",
+     "ko": "네, 아주 뜨거워요."
+    },
+    {
+     "t": 1,
+     "q": "Is it good?",
+     "qk": "맛있어요?",
+     "a": [
+      "It's",
+      "my favorite."
+     ],
+     "x": "I'm",
+     "ko": "제가 제일 좋아하는 거예요."
+    },
+    {
+     "t": 5,
+     "q": "What wine goes with it?",
+     "qk": "어떤 와인이 어울려요?",
+     "a": [
+      "I like",
+      "white wine",
+      "with this."
+     ],
+     "x": "I am",
+     "ko": "저는 이거엔 화이트 와인이 좋아요."
+    },
+    {
+     "t": 3,
+     "q": "Can I have more bread?",
+     "qk": "빵 더 주실 수 있어요?",
+     "a": [
+      "Of course.",
+      "One moment, please."
+     ],
+     "x": "Thank you.",
+     "ko": "그럼요. 잠시만요."
+    }
+   ]
+  },
+  {
+   "id": "steak",
+   "dish": "Steak and fries",
+   "ko": "스테이크와 감자튀김",
+   "orders": [
+    {
+     "t": 4,
+     "q": "What is this?",
+     "qk": "이게 뭐예요?",
+     "a": [
+      "This is",
+      "steak and fries."
+     ],
+     "x": "This are",
+     "ko": "스테이크와 감자튀김이에요."
+    },
+    {
+     "t": 2,
+     "q": "What's on top?",
+     "qk": "위에 있는 건 뭐예요?",
+     "a": [
+      "It's",
+      "garlic butter."
+     ],
+     "x": "It has",
+     "ko": "마늘 버터예요."
+    },
+    {
+     "t": 7,
+     "q": "How is the steak cooked?",
+     "qk": "스테이크는 얼마나 익혔어요?",
+     "a": [
+      "It's",
+      "medium rare."
+     ],
+     "x": "I'm",
+     "ko": "미디엄 레어예요."
+    },
+    {
+     "t": 1,
+     "q": "Is it for one person?",
+     "qk": "한 명이 먹는 거예요?",
+     "a": [
+      "Yes,",
+      "it's for one."
+     ],
+     "x": "it's for four.",
+     "ko": "네, 1인분이에요."
+    },
+    {
+     "t": 5,
+     "q": "What wine goes with it?",
+     "qk": "어떤 와인이 어울려요?",
+     "a": [
+      "Red wine",
+      "is the best",
+      "with steak."
+     ],
+     "x": "are",
+     "ko": "스테이크엔 레드 와인이 최고예요."
+    },
+    {
+     "t": 3,
+     "q": "Can I have some salt?",
+     "qk": "소금 좀 주실래요?",
+     "a": [
+      "Sure.",
+      "Here you are."
+     ],
+     "x": "You are welcome.",
+     "ko": "네, 여기 있어요."
+    }
+   ]
+  },
+  {
+   "id": "salad",
+   "dish": "Tomato salad",
+   "ko": "토마토 샐러드",
+   "orders": [
+    {
+     "t": 4,
+     "q": "What is this?",
+     "qk": "이게 뭐예요?",
+     "a": [
+      "This is",
+      "a tomato salad."
+     ],
+     "x": "These are",
+     "ko": "토마토 샐러드예요."
+    },
+    {
+     "t": 2,
+     "q": "What's in it?",
+     "qk": "뭐가 들어가요?",
+     "a": [
+      "It has",
+      "tomatoes, cheese,",
+      "and basil."
+     ],
+     "x": "It is",
+     "ko": "토마토, 치즈, 바질이 들어가요."
+    },
+    {
+     "t": 7,
+     "q": "Is there any meat?",
+     "qk": "고기가 들어가요?",
+     "a": [
+      "No,",
+      "there is",
+      "no meat."
+     ],
+     "x": "there are",
+     "ko": "아니요, 고기는 없어요."
+    },
+    {
+     "t": 1,
+     "q": "Is it fresh?",
+     "qk": "신선해요?",
+     "a": [
+      "Yes,",
+      "I made it",
+      "today."
+     ],
+     "x": "yesterday.",
+     "ko": "네, 오늘 만들었어요."
+    },
+    {
+     "t": 5,
+     "q": "What wine goes with it?",
+     "qk": "어떤 와인이 어울려요?",
+     "a": [
+      "Try",
+      "a light",
+      "white wine."
+     ],
+     "x": "heavy",
+     "ko": "가벼운 화이트 와인을 드셔 보세요."
+    },
+    {
+     "t": 3,
+     "q": "Can we share it?",
+     "qk": "나눠 먹어도 돼요?",
+     "a": [
+      "Yes.",
+      "I'll bring",
+      "two plates."
+     ],
+     "x": "I'll eat",
+     "ko": "네, 접시 두 개 갖다 드릴게요."
+    }
+   ]
+  },
+  {
+   "id": "pasta",
+   "dish": "Tomato pasta",
+   "ko": "토마토 파스타",
+   "orders": [
+    {
+     "t": 4,
+     "q": "What is this?",
+     "qk": "이게 뭐예요?",
+     "a": [
+      "This is",
+      "tomato pasta."
+     ],
+     "x": "I am",
+     "ko": "토마토 파스타예요."
+    },
+    {
+     "t": 2,
+     "q": "What's in the sauce?",
+     "qk": "소스에 뭐가 들어가요?",
+     "a": [
+      "It has",
+      "tomatoes, garlic,",
+      "and olive oil."
+     ],
+     "x": "It is",
+     "ko": "토마토, 마늘, 올리브 오일이 들어가요."
+    },
+    {
+     "t": 7,
+     "q": "Is it spicy?",
+     "qk": "매워요?",
+     "a": [
+      "No,",
+      "it's not spicy."
+     ],
+     "x": "it's very spicy.",
+     "ko": "아니요, 안 매워요."
+    },
+    {
+     "t": 1,
+     "q": "Do you make the pasta here?",
+     "qk": "면을 여기서 만들어요?",
+     "a": [
+      "Yes,",
+      "we make it",
+      "every day."
+     ],
+     "x": "we buy it",
+     "ko": "네, 매일 만들어요."
+    },
+    {
+     "t": 5,
+     "q": "What wine goes with it?",
+     "qk": "어떤 와인이 어울려요?",
+     "a": [
+      "I like",
+      "red wine",
+      "with this."
+     ],
+     "x": "I am",
+     "ko": "저는 이거엔 레드 와인이 좋아요."
+    },
+    {
+     "t": 3,
+     "q": "Can I have more cheese?",
+     "qk": "치즈 더 주실 수 있어요?",
+     "a": [
+      "Of course.",
+      "Say when."
+     ],
+     "x": "Say why.",
+     "ko": "그럼요. 됐으면 말씀하세요."
+    }
+   ]
+  },
+  {
+   "id": "burger",
+   "dish": "Cheeseburger",
+   "ko": "치즈버거",
+   "orders": [
+    {
+     "t": 4,
+     "q": "What is this?",
+     "qk": "이게 뭐예요?",
+     "a": [
+      "This is",
+      "a cheeseburger."
+     ],
+     "x": "These are",
+     "ko": "치즈버거예요."
+    },
+    {
+     "t": 2,
+     "q": "What's in it?",
+     "qk": "뭐가 들어가요?",
+     "a": [
+      "It has",
+      "beef, cheese,",
+      "and tomato."
+     ],
+     "x": "It is",
+     "ko": "소고기, 치즈, 토마토가 들어가요."
+    },
+    {
+     "t": 7,
+     "q": "Is it big?",
+     "qk": "커요?",
+     "a": [
+      "Yes,",
+      "it's really big."
+     ],
+     "x": "it's really small.",
+     "ko": "네, 정말 커요."
+    },
+    {
+     "t": 1,
+     "q": "No onions, please.",
+     "qk": "양파는 빼 주세요.",
+     "a": [
+      "No problem.",
+      "No onions."
+     ],
+     "x": "More onions.",
+     "ko": "네, 양파 뺄게요."
+    },
+    {
+     "t": 5,
+     "q": "What do you drink with it?",
+     "qk": "뭐랑 마셔요?",
+     "a": [
+      "I drink",
+      "cold beer",
+      "with this."
+     ],
+     "x": "hot",
+     "ko": "저는 차가운 맥주랑 마셔요."
+    },
+    {
+     "t": 3,
+     "q": "Can I take it home?",
+     "qk": "포장돼요?",
+     "a": [
+      "Sure.",
+      "I'll get",
+      "a box."
+     ],
+     "x": "a bed.",
+     "ko": "네, 상자 갖다 드릴게요."
+    }
+   ]
+  },
+  {
+   "id": "cheese",
+   "dish": "Cheese plate",
+   "ko": "치즈 플레이트",
+   "orders": [
+    {
+     "t": 4,
+     "q": "What is this?",
+     "qk": "이게 뭐예요?",
+     "a": [
+      "This is",
+      "a cheese plate."
+     ],
+     "x": "I am",
+     "ko": "치즈 플레이트예요."
+    },
+    {
+     "t": 2,
+     "q": "What kinds of cheese?",
+     "qk": "무슨 치즈예요?",
+     "a": [
+      "Brie, blue cheese,",
+      "and cheddar."
+     ],
+     "x": "and butter.",
+     "ko": "브리, 블루치즈, 체다예요."
+    },
+    {
+     "t": 7,
+     "q": "Which one is strong?",
+     "qk": "어떤 게 향이 강해요?",
+     "a": [
+      "The blue one",
+      "is strong."
+     ],
+     "x": "are strong.",
+     "ko": "블루치즈가 강해요."
+    },
+    {
+     "t": 1,
+     "q": "Where do I start?",
+     "qk": "뭐부터 먹어요?",
+     "a": [
+      "Start with",
+      "the soft one."
+     ],
+     "x": "the strong one.",
+     "ko": "부드러운 것부터 드세요."
+    },
+    {
+     "t": 5,
+     "q": "What wine goes with it?",
+     "qk": "어떤 와인이 어울려요?",
+     "a": [
+      "Sweet wine",
+      "is great",
+      "with blue cheese."
+     ],
+     "x": "am",
+     "ko": "블루치즈엔 달콤한 와인이 정말 좋아요."
+    },
+    {
+     "t": 3,
+     "q": "Do you have any crackers?",
+     "qk": "크래커 있어요?",
+     "a": [
+      "Yes.",
+      "I'll bring some."
+     ],
+     "x": "I'll take some.",
+     "ko": "네, 갖다 드릴게요."
+    }
+   ]
+  },
+  {
+   "id": "pancakes",
+   "dish": "Pancakes",
+   "ko": "팬케이크",
+   "orders": [
+    {
+     "t": 4,
+     "q": "What are these?",
+     "qk": "이게 뭐예요?",
+     "a": [
+      "These are",
+      "pancakes."
+     ],
+     "x": "This is",
+     "ko": "팬케이크예요."
+    },
+    {
+     "t": 2,
+     "q": "What's on top?",
+     "qk": "위에 있는 건 뭐예요?",
+     "a": [
+      "It's",
+      "butter and syrup."
+     ],
+     "x": "It has",
+     "ko": "버터랑 시럽이에요."
+    },
+    {
+     "t": 7,
+     "q": "Are they sweet?",
+     "qk": "달아요?",
+     "a": [
+      "Yes,",
+      "they're",
+      "very sweet."
+     ],
+     "x": "it's",
+     "ko": "네, 아주 달아요."
+    },
+    {
+     "t": 1,
+     "q": "How many are there?",
+     "qk": "몇 장이에요?",
+     "a": [
+      "There are",
+      "five."
+     ],
+     "x": "There is",
+     "ko": "다섯 장이에요."
+    },
+    {
+     "t": 5,
+     "q": "What do you drink with them?",
+     "qk": "뭐랑 마셔요?",
+     "a": [
+      "I drink",
+      "hot coffee",
+      "with them."
+     ],
+     "x": "with him.",
+     "ko": "저는 뜨거운 커피랑 마셔요."
+    },
+    {
+     "t": 3,
+     "q": "Can I have more syrup?",
+     "qk": "시럽 더 주실 수 있어요?",
+     "a": [
+      "Sure.",
+      "Here you go."
+     ],
+     "x": "Here I go.",
+     "ko": "네, 여기요."
+    }
+   ]
+  },
+  {
+   "id": "cake",
+   "dish": "Chocolate cake",
+   "ko": "초콜릿 케이크",
+   "orders": [
+    {
+     "t": 4,
+     "q": "What's for dessert?",
+     "qk": "디저트는 뭐예요?",
+     "a": [
+      "We have",
+      "chocolate cake."
+     ],
+     "x": "We are",
+     "ko": "초콜릿 케이크가 있어요."
+    },
+    {
+     "t": 2,
+     "q": "What's in it?",
+     "qk": "뭐가 들어가요?",
+     "a": [
+      "It has",
+      "dark chocolate",
+      "and cream."
+     ],
+     "x": "It is",
+     "ko": "다크 초콜릿이랑 크림이 들어가요."
+    },
+    {
+     "t": 7,
+     "q": "Did you make it?",
+     "qk": "직접 만드셨어요?",
+     "a": [
+      "Yes,",
+      "I made it",
+      "this morning."
+     ],
+     "x": "I make it",
+     "ko": "네, 오늘 아침에 만들었어요."
+    },
+    {
+     "t": 1,
+     "q": "Is it too sweet?",
+     "qk": "너무 달아요?",
+     "a": [
+      "No,",
+      "it's just right."
+     ],
+     "x": "it's too much.",
+     "ko": "아니요, 딱 좋아요."
+    },
+    {
+     "t": 5,
+     "q": "What wine goes with it?",
+     "qk": "어떤 와인이 어울려요?",
+     "a": [
+      "Try it",
+      "with port."
+     ],
+     "x": "with him.",
+     "ko": "포트 와인이랑 드셔 보세요."
+    },
+    {
+     "t": 3,
+     "q": "Can we have two forks?",
+     "qk": "포크 두 개 주실래요?",
+     "a": [
+      "Of course.",
+      "Enjoy!"
+     ],
+     "x": "Goodbye!",
+     "ko": "그럼요. 맛있게 드세요!"
+    }
+   ]
+  }
+ ]
+}
