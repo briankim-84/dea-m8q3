@@ -1460,7 +1460,7 @@ function wordSet(){return loadWX().catch(function(){return null}).then(function(
 function strSet(){return loadWX().then(function(){return {week:WK,label:''}})}
 /* n개 고르기: 이번 주에 아직 안 나온 단어부터. 한 바퀴 다 돌면 처음부터 */
 function deal(g,list,n){
-  var k='deal:'+g+':'+(SID||'guest'),p=String(pref(k)||'').split('\n'),seen=p[0]===WK?p.slice(1):[],id=function(x){return x.w.w};
+  var k='deal:'+g+':'+(SID||'guest'),p=String(pref(k)||'').split('\n'),seen=p[0]===WK||p[0]===LASTWK?p.slice(1):[],id=function(x){return x.w.w};
   var fresh=shuffle(list.filter(function(x){return seen.indexOf(id(x))<0})),old=shuffle(list.filter(function(x){return seen.indexOf(id(x))>=0}));
   var out=fresh.slice(0,n);if(out.length<n){out=out.concat(old.slice(0,n-out.length));seen=[]}
   pref(k,[WK].concat(seen,out.map(id)).join('\n'));return shuffle(out);
@@ -1626,27 +1626,57 @@ function quizPairs(lv,exprOnly){                     /* [{en,ko,ex,w}] 최근 �
   });
   return out;
 }
+/* 월요일마다 통째로 새로: 지난주 퀴즈와, 지난주 내 단어에 딸린 짧은 표현(use). 그 전 주 것은 섞지 않는다.
+   단어 트랙이 없으면(USE가 비면) 예전처럼 지난 여러 주 퀴즈에서 낸다 */
+function exFor(w,en){                                /* 그 표현이 실제로 들어 있는 예문만 보여 준다 */
+  var ks=(String(en).toLowerCase().match(/[a-z]+/g)||[]).filter(function(x){return x.length>2&&['the','and','for','your','someone','something','one'].indexOf(x)<0});
+  var ss=[w.ex,Array.isArray(w.mcq)?w.mcq[w.ans]:''];
+  for(var i=0;i<ss.length;i++){var t=' '+String(ss[i]||'').toLowerCase();if(t.length>1&&ks.length&&ks.every(function(k){return t.indexOf(' '+k.slice(0,Math.max(3,k.length-2)))>=0}))return String(ss[i])}
+  return '';
+}
+function usePairs(){
+  var out=[];
+  MINE.forEach(function(w){(Array.isArray(w.use)?w.use:[]).forEach(function(u){
+    if(!u||typeof u[0]!=='string'||typeof u[1]!=='string')return;
+    var W=String(w.w),has=u[0].toLowerCase().indexOf(W.toLowerCase().slice(0,4))>=0;
+    out.push({en:u[0].trim(),ko:u[1].trim(),ex:exFor(w,u[0]),w:WK,m:W,hint:has?W:''});
+  })});
+  return out;
+}
+function weekPairs(lv,exprOnly){                     /* {q: 지난주 퀴즈, u: 지난주 단어 표현} */
+  var q=quizPairs(lv,exprOnly),u=usePairs();
+  return u.length>=10?{q:q.filter(function(x){return x.w===LASTWK}),u:u}:{q:q,u:[]};
+}
+/* 이번 주에 아직 안 나온 것부터 n개. 한 판에 같은 단어의 표현은 하나만 */
+function dealPairs(g,list,n,out){
+  var k='deal:'+g+':'+(SID||'guest'),p=String(pref(k)||'').split('\n'),seen=p[0]===WK||p[0]===LASTWK?p.slice(1):[],got=[],later=[];
+  var has=function(x){return out.some(function(y){return y.en===x.en||y.ko===x.ko||(x.m&&(y.m===x.m||y.en.toLowerCase()===x.m.toLowerCase()))})};
+  var fresh=shuffle(list.filter(function(x){return seen.indexOf(x.en)<0})),old=shuffle(list.filter(function(x){return seen.indexOf(x.en)>=0}));
+  if(fresh.length<n)seen=[];
+  fresh.concat(old).forEach(function(x){if(got.length<n&&!has(x)){got.push(x);out.push(x)}});
+  pref(k,[WK].concat(seen,got.map(function(x){return x.en})).join('\n'));return got;
+}
 function mmss(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
 function quizSet(){return loadQuiz().then(function(){return {week:WK,label:''}})}
 
 /* ───── Match Up: 표현과 뜻 짝짓기 ───── */
 var MatchUp=(function(){
   var o=shell('gMU','mu'),A=o.A,top=A('top'),stage=A('stage'),S=null,tm=null,ROUNDS=3,PER=5;
-  function pool(){return quizPairs(o.lv)}
+  function pool(){var p=weekPairs(o.lv);return p.q.concat(p.u)}
   function key(){return 'mu:'+WK+':'+LVK[o.lv]}
   function stopTimer(){if(tm){clearInterval(tm);tm=null}}
   function say(big,sub,ko){top.textContent='';top.appendChild(el('div',ko?'ask':'bigw',big));if(sub)top.appendChild(el('div','sub',sub));fitBig(top.firstChild)}
   o.intro=function(){
     stopTimer();S=null;o.view('intro');o.tab(-1);Music.scene('calm',.8);Music.preload('rush');
     var n=Math.floor(Math.min(pool().length,ROUNDS*PER)/PER)*PER,b=best(key());
-    A('sub').textContent=n?'지난 Weekly Quiz에서 '+n+'쌍':'이 레벨은 아직 표현이 모자랍니다';
+    A('sub').textContent=n?(weekPairs(o.lv).u.length?'지난주 퀴즈와 내 단어에서 ':'지난 Weekly Quiz에서 ')+n+'쌍':'이 레벨은 아직 표현이 모자랍니다';
     o.slots('짝',n+'쌍',b?'최고':'',b?b.s+' / '+b.n:'');A('go').disabled=!n;
   };
   o.stop=function(){stopTimer();S=null};
   o.hold=function(on){if(!S||S.phase===9)return;if(on)stopTimer();else{S.last=performance.now();stopTimer();tm=setInterval(tick,200)}};
   function start(){
-    var seen={},list=[];
-    shuffle(pool().slice()).forEach(function(x){if(list.length<ROUNDS*PER&&!seen['e'+x.en]&&!seen['k'+x.ko]){seen['e'+x.en]=seen['k'+x.ko]=1;list.push(x)}});
+    var w=weekPairs(o.lv),list=[],M=ROUNDS*PER;
+    dealPairs('mq'+o.lv,w.q,w.u.length?PER:M,list);if(w.u.length)dealPairs('mu',w.u,M-list.length,list);shuffle(list);
     var rounds=Math.floor(list.length/PER);if(!rounds)return;
     ctx();Music.scene('rush',.6);
     S={k:key(),list:list.slice(0,rounds*PER),rounds:rounds,r:0,clean:0,wrong:0,sec:0,last:performance.now(),rows:[],miss:{},sel:null,left:0,lock:false};
@@ -1853,23 +1883,24 @@ var Groups=(function(){
   return o;
 })();
 
-/* ───── Instant Switch: 우리말을 보고 3초 안에 영어로 (지난 Weekly Quiz 표현) ───── */
+/* ───── Instant Switch: 우리말을 보고 3초 안에 영어로 (지난주 Weekly Quiz 표현과 지난주 내 단어의 표현) ───── */
 var Switch=(function(){
   var o=shell('gIS','is'),A=o.A,top=A('top'),stage=A('stage'),S=null,tm=null,N=10,SEC=3;
-  function pool(){return quizPairs(o.lv,true).filter(function(x){return x.en.indexOf('~')<0&&x.en.length<=44})}
+  function two(){var w=weekPairs(o.lv,true),f=function(x){return x.en.indexOf('~')<0&&x.en.length<=44};return {q:w.q.filter(f),u:w.u.filter(function(x){return f(x)&&x.ko.indexOf('~')<0})}}      /* '~의 특징인'처럼 토막으로 끝나는 것은 말하기에서 뺀다 */
+  function pool(){var p=two();return p.q.concat(p.u)}
   function key(){return 'is:'+WK+':'+LVK[o.lv]}
   function clear(){if(tm){clearTimeout(tm);tm=null}}
   o.intro=function(){
     clear();S=null;o.view('intro');o.tab(-1);Music.scene('calm',.8);var n=Math.min(pool().length,N),b=best(key());
-    A('sub').textContent=n?'지난 Weekly Quiz 표현 '+n+'개':'이 레벨은 아직 표현이 모자랍니다';
+    A('sub').textContent=n?(two().u.length?'지난주 퀴즈와 내 단어에서 ':'지난 Weekly Quiz 표현 ')+n+'개':'이 레벨은 아직 표현이 모자랍니다';
     o.slots('표현',n+'개',b?'최고':'',b?b.s+' / '+b.n:'');A('go').disabled=!n;
   };
   o.stop=function(){clear();S=null};
   o.hold=function(on){if(!S||S.phase===9||S.shown)return;if(on)clear();else ask()};
-  function start(){var items=shuffle(pool().slice()).slice(0,N);if(!items.length)return;ctx();Music.scene('calm',.45);S={k:key(),items:items,i:0,said:0,rows:[],shown:false};o.view('play');A('after').hidden=true;ask()}
+  function start(){var w=two(),items=[];dealPairs('iq'+o.lv,w.q,w.u.length?3:N,items);if(w.u.length)dealPairs('is',w.u,N-items.length,items);shuffle(items);if(!items.length)return;ctx();Music.scene('calm',.45);S={k:key(),items:items,i:0,said:0,rows:[],shown:false};o.view('play');A('after').hidden=true;ask()}
   function ask(){
     var it=S.items[S.i],me=S,i=S.i;S.shown=false;o.tab(0);o.slots('표현',(S.i+1)+' / '+S.items.length,'Said it',S.said);
-    top.textContent='';top.appendChild(el('div','ask',it.ko));var bar=el('div','bar3');bar.appendChild(el('i'));top.appendChild(bar);top.appendChild(el('div','sub',SEC+'초 안에 영어로 말해 보세요'));fitBig(top.firstChild);
+    top.textContent='';top.appendChild(el('div','ask',it.ko));if(it.hint)top.appendChild(el('div','sub','쓸 단어: '+it.hint));var bar=el('div','bar3');bar.appendChild(el('i'));top.appendChild(bar);top.appendChild(el('div','sub',SEC+'초 안에 영어로 말해 보세요'));fitBig(top.firstChild);
     stage.textContent='';stage.appendChild(el('p','penh','소리 내어 말해 보세요'));var d=el('div','gbtns one');d.appendChild(mkBtn('btn gh','답 보기',reveal));stage.appendChild(d);
     clear();tm=setTimeout(function(){if(S===me&&S.i===i)reveal()},T().fast?60:SEC*1000);
   }
