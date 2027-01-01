@@ -1,0 +1,282 @@
+{
+  "week": "2027-W01",
+  "label": "1월 4일 주",
+  "levels": {
+    "warmup": {
+      "cards": [
+        {
+          "expr": "How was your ~?",
+          "ipa": "/haʊ wəz jər/",
+          "ko": "~ 어땠어요?",
+          "ex": "How was your New Year's Day? — It was nice. I slept all day."
+        },
+        {
+          "expr": "📘 단어: serious / responsible",
+          "ipa": [
+            "/ˈsɪriəs/",
+            "/rɪˈspɑːnsəbəl/"
+          ],
+          "ko": "진지한, 심각한 / 책임지는, 책임감 있는",
+          "ex": "Are you serious? → Who's responsible for this? (a serious problem, responsible for)"
+        },
+        {
+          "expr": "It's been a while",
+          "ipa": "/ɪts bɪn ə waɪl/",
+          "ko": "오랜만이에요, 한참 됐네요",
+          "ex": "It's been a while! How have you been?"
+        },
+        {
+          "expr": "📘 단어: mention / assume",
+          "ipa": [
+            "/ˈmɛnʃən/",
+            "/əˈsuːm/"
+          ],
+          "ko": "언급하다 / (확인 없이) ~라고 생각하다",
+          "ex": "He didn't mention it. → I assumed you were busy. (as I mentioned, assume that)"
+        },
+        {
+          "expr": "Nothing special",
+          "ipa": "/ˈnʌθɪŋ ˈspɛʃəl/",
+          "ko": "별거 없어요, 평소랑 똑같아요",
+          "ex": "What did you do on New Year's Day? — Nothing special. I just stayed home."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How ___ your weekend? — It was great, thanks.",
+          "options": [
+            "did",
+            "was",
+            "were",
+            "has"
+          ],
+          "answer": 1,
+          "note": "How was your N? = N 어땠어요? 지난 일을 물을 때 써요."
+        },
+        {
+          "q": "Who's ___ for this project? — I am. What do you need?",
+          "options": [
+            "serious",
+            "mention",
+            "assume",
+            "responsible"
+          ],
+          "answer": 3,
+          "note": "be responsible for N = N을 맡다, N에 책임이 있다."
+        },
+        {
+          "q": "Hi, Jane! It's been a ___ . How have you been?",
+          "options": [
+            "while",
+            "long",
+            "soon",
+            "when"
+          ],
+          "answer": 0,
+          "note": "It's been a while = 오랜만이에요. It's been a long time도 같은 뜻이에요."
+        },
+        {
+          "q": "She didn't ___ the party, so I thought it was canceled.",
+          "options": [
+            "assume",
+            "serious",
+            "mention",
+            "responsible"
+          ],
+          "answer": 2,
+          "note": "mention 뒤에는 about 없이 바로 말한 내용이 와요 (mention the party)."
+        },
+        {
+          "q": "What did you do yesterday? — Nothing ___ . I just watched TV.",
+          "options": [
+            "specially",
+            "special",
+            "specialty",
+            "especially"
+          ],
+          "answer": 1,
+          "note": "Nothing special = 별거 없어요. nothing, something, anything은 형용사가 뒤에 와요."
+        }
+      ]
+    },
+    "intermediate": {
+      "cards": [
+        {
+          "expr": "Get back into the swing of things",
+          "ipa": "/ɡɛt bæk ˈɪntuː ðə swɪŋ əv θɪŋz/",
+          "ko": "(쉬다가) 다시 원래 생활에 적응하다",
+          "ex": "After the holidays, it takes me a few days to get back into the swing of things."
+        },
+        {
+          "expr": "📘 단어: reliable / stable",
+          "ipa": [
+            "/rɪˈlaɪəbəl/",
+            "/ˈsteɪbəl/"
+          ],
+          "ko": "믿을 수 있는 / 안정적인",
+          "ex": "He's the most reliable person on our team. → She's looking for a stable job. (a reliable source, a stable relationship)"
+        },
+        {
+          "expr": "Ease into ~",
+          "ipa": "/iːz ˈɪntuː/",
+          "ko": "~에 서서히 적응하다, 천천히 시작하다",
+          "ex": "I like to ease into the day with a cup of coffee."
+        },
+        {
+          "expr": "📘 단어: genuine / diverse",
+          "ipa": [
+            "/ˈdʒɛnjuɪn/",
+            "/daɪˈvɜːrs/"
+          ],
+          "ko": "진짜의, 진심 어린 / 다양한",
+          "ex": "She has a genuine smile. → Our team is very diverse. (a genuine interest in, diverse backgrounds)"
+        },
+        {
+          "expr": "Stick with it",
+          "ipa": "/stɪk wɪð ɪt/",
+          "ko": "포기하지 않고 꾸준히 하다",
+          "ex": "Learning English takes time. Stick with it!"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "It took me a week to get back into the ___ of things after my vacation.",
+          "options": [
+            "step",
+            "turn",
+            "swing",
+            "move"
+          ],
+          "answer": 2,
+          "note": "get back into the swing of things = 쉬다가 다시 원래 생활에 적응하다."
+        },
+        {
+          "q": "I need a more ___ car. This one breaks down every month.",
+          "options": [
+            "reliable",
+            "diverse",
+            "genuine",
+            "stable"
+          ],
+          "answer": 0,
+          "note": "reliable = 믿고 쓸 수 있는. stable은 직장·가격·관계가 '안정적인'이에요."
+        },
+        {
+          "q": "Don't rush on your first day. Just ___ into it.",
+          "options": [
+            "easy",
+            "soft",
+            "calm",
+            "ease"
+          ],
+          "answer": 3,
+          "note": "ease into N = N에 서서히 적응하다. 여기서 ease는 동사예요."
+        },
+        {
+          "q": "She showed ___ interest in my work. She asked a lot of good questions.",
+          "options": [
+            "stable",
+            "genuine",
+            "reliable",
+            "diverse"
+          ],
+          "answer": 1,
+          "note": "genuine interest = 꾸밈없는 진짜 관심. 부사는 genuinely."
+        },
+        {
+          "q": "The first month is the hardest. Just stick ___ it!",
+          "options": [
+            "with",
+            "for",
+            "from",
+            "of"
+          ],
+          "answer": 0,
+          "note": "stick with it = 힘들어도 포기하지 않고 계속하다."
+        }
+      ]
+    },
+    "challenge": {
+      "cards": [
+        {
+          "expr": "Easier said than done",
+          "ipa": "/ˈiːziər sɛd ðæn dʌn/",
+          "ko": "말이야 쉽지, 말처럼 쉽지 않다",
+          "ex": "Just wake up earlier? That's easier said than done."
+        },
+        {
+          "expr": "📘 단어: momentum / apology",
+          "ipa": [
+            "/moʊˈmɛntəm/",
+            "/əˈpɑːlədʒi/"
+          ],
+          "ko": "(일이 나아가는) 탄력, 기세 / 사과",
+          "ex": "We can't lose momentum now. → I owe you an apology. (gain momentum, accept an apology)"
+        },
+        {
+          "expr": "Make up for lost time",
+          "ipa": "/meɪk ʌp fər lɔːst taɪm/",
+          "ko": "못 한 만큼 몰아서 하다, 잃어버린 시간을 만회하다",
+          "ex": "We hadn't seen each other in years, so we had a lot to talk about. We were making up for lost time."
+        },
+        {
+          "expr": "📘 단어: reluctant / subtle",
+          "ipa": [
+            "/rɪˈlʌktənt/",
+            "/ˈsʌtəl/"
+          ],
+          "ko": "내키지 않아 하는 / 미묘한, 은근한",
+          "ex": "She was reluctant to talk about it. → There's a subtle difference between the two. (reluctant to, a subtle hint)"
+        },
+        {
+          "expr": "Start from scratch",
+          "ipa": "/stɑːrt frəm skrætʃ/",
+          "ko": "맨 처음부터 다시 시작하다",
+          "ex": "I lost the file, so I had to start from scratch."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Get up at five every day? That's easier said ___ .",
+          "hint": "말이야 쉽지 (2단어)",
+          "accept": [
+            "than done"
+          ],
+          "note": "easier said than done = 말하기는 쉬워도 실제로 하기는 어려운."
+        },
+        {
+          "q": "We started slowly, but now the project is gaining ___ .",
+          "hint": "탄력, 기세 (m으로 시작)",
+          "accept": [
+            "momentum"
+          ],
+          "note": "gain momentum = 탄력이 붙다. 반대는 lose momentum."
+        },
+        {
+          "q": "I didn't study all December. Now I have to make up for ___ .",
+          "hint": "잃어버린 시간 (2단어)",
+          "accept": [
+            "lost time"
+          ],
+          "note": "make up for N = N을 만회하다. lost time = 놓쳐 버린 시간."
+        },
+        {
+          "q": "He was ___ to sign the contract without a lawyer.",
+          "hint": "내키지 않아 하는 (r로 시작)",
+          "accept": [
+            "reluctant"
+          ],
+          "note": "be reluctant to 동사 = ~하기를 꺼리다. 부사는 reluctantly."
+        },
+        {
+          "q": "My computer crashed and I lost everything. I had to start from ___ .",
+          "hint": "맨 처음부터 (s로 시작)",
+          "accept": [
+            "scratch"
+          ],
+          "note": "start from scratch = 아무것도 없는 상태에서 처음부터 시작하다."
+        }
+      ]
+    }
+  }
+}

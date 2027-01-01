@@ -4502,6 +4502,506 @@
    "ans": 3,
    "note": "negotiate + 조건 / negotiate with 사람. 명사는 negotiation. negotiable = 협상할 수 있는 (The price is negotiable).",
    "wk": "2026-W53"
+  },
+  {
+   "w": "portfolio",
+   "ko": "포트폴리오, 작품집",
+   "ex": "Bring your portfolio to the interview.",
+   "exko": "면접에 포트폴리오를 가져오세요.",
+   "use": [
+    [
+     "Build a portfolio",
+     "포트폴리오를 만들다"
+    ],
+    [
+     "An investment portfolio",
+     "투자 포트폴리오"
+    ]
+   ],
+   "mcq": [
+    "She's building a portfolio of hers work.",
+    "She's build a portfolio of her work.",
+    "She's building a portfolio of her work.",
+    "She's building a portfolios of her work."
+   ],
+   "ans": 2,
+   "note": "portfolio = 작품 모음집. 투자에서는 가지고 있는 주식·펀드 전체를 말해요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "productivity",
+   "ko": "생산성",
+   "ex": "Working from home improved my productivity.",
+   "exko": "재택근무를 하니까 일의 능률이 올랐어요.",
+   "use": [
+    [
+     "Boost productivity",
+     "생산성을 높이다"
+    ],
+    [
+     "Lost productivity",
+     "떨어진 생산성"
+    ]
+   ],
+   "mcq": [
+    "Short breaks can boosting productivity.",
+    "Short breaks can boost productive.",
+    "Short breaks can boost the productivities.",
+    "Short breaks can boost productivity."
+   ],
+   "ans": 3,
+   "note": "productivity = 같은 시간에 해내는 일의 양. 형용사는 productive (a productive day).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "scholarship",
+   "ko": "장학금",
+   "ex": "She won a full scholarship.",
+   "exko": "그녀는 전액 장학금을 받았어요.",
+   "use": [
+    [
+     "On a scholarship",
+     "장학금을 받고"
+    ],
+    [
+     "Apply for a scholarship",
+     "장학금을 신청하다"
+    ]
+   ],
+   "mcq": [
+    "He went to college in a scholarship.",
+    "He went to college on a scholar.",
+    "He went to college on a scholarships.",
+    "He went to college on a scholarship."
+   ],
+   "ans": 3,
+   "note": "on a scholarship = 장학금을 받으며. win/get a scholarship. scholar는 '학자'예요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "inflation",
+   "ko": "물가 상승, 인플레이션",
+   "ex": "Inflation is hitting everyone hard.",
+   "exko": "물가가 올라서 다들 힘들어요.",
+   "use": [
+    [
+     "High inflation",
+     "높은 물가 상승률"
+    ],
+    [
+     "Keep up with inflation",
+     "물가 상승을 따라가다"
+    ]
+   ],
+   "mcq": [
+    "My salary isn't keeping up with inflation.",
+    "My salary isn't keeping up with inflate.",
+    "My salary isn't keep up with inflation.",
+    "My salary isn't keeping up to inflation."
+   ],
+   "ans": 0,
+   "note": "inflation = 물가가 계속 오르는 것. 동사 inflate는 '부풀리다'. 셀 수 없는 명사예요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "inspection",
+   "ko": "점검, 검사",
+   "ex": "The restaurant passed the inspection.",
+   "exko": "그 식당은 위생 점검을 통과했어요.",
+   "use": [
+    [
+     "A safety inspection",
+     "안전 점검"
+    ],
+    [
+     "On closer inspection",
+     "자세히 살펴보니"
+    ]
+   ],
+   "mcq": [
+    "The building failed on a safety inspection.",
+    "The building failed a safety inspection.",
+    "The building failed a safety inspecting.",
+    "The building failed a safety inspect."
+   ],
+   "ans": 1,
+   "note": "inspection = 문제가 없는지 살피는 점검. 동사는 inspect, 점검하는 사람은 inspector.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "inventory",
+   "ko": "재고, 재고 목록",
+   "ex": "We're running low on inventory.",
+   "exko": "재고가 얼마 안 남았어요.",
+   "use": [
+    [
+     "Take inventory",
+     "재고를 조사하다"
+    ],
+    [
+     "In our inventory",
+     "재고에 있는"
+    ]
+   ],
+   "mcq": [
+    "We take inventorying at the end of the month.",
+    "We take inventory at the end of the month.",
+    "We make inventory at the end of the month.",
+    "We takes inventory at the end of the month."
+   ],
+   "ans": 1,
+   "note": "inventory = 가지고 있는 물건 전체나 그 목록. take inventory = 재고를 조사하다.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "trauma",
+   "ko": "트라우마, 정신적 충격",
+   "ex": "It took her years to get over the trauma.",
+   "exko": "그녀가 그 충격에서 벗어나는 데 몇 년이 걸렸어요.",
+   "use": [
+    [
+     "Childhood trauma",
+     "어린 시절의 트라우마"
+    ],
+    [
+     "Deal with trauma",
+     "트라우마를 다루다"
+    ]
+   ],
+   "mcq": [
+    "Therapy helped him deal with the traumatic.",
+    "Therapy helped him deal of the trauma.",
+    "Therapy helped him dealing with the trauma.",
+    "Therapy helped him deal with the trauma."
+   ],
+   "ans": 3,
+   "note": "trauma = 큰 사건이 남긴 마음의 상처. 병원에서는 '심한 외상'이라는 뜻이에요. 형용사는 traumatic.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "breach",
+   "ko": "위반, 침해",
+   "ex": "That's a breach of contract.",
+   "exko": "그건 계약 위반이에요.",
+   "use": [
+    [
+     "A breach of contract",
+     "계약 위반"
+    ],
+    [
+     "A data breach",
+     "개인정보 유출 사고"
+    ]
+   ],
+   "mcq": [
+    "The company reported a data breach.",
+    "The company reported a data of breach.",
+    "The company reported a data breaches.",
+    "The company reported a data breaching."
+   ],
+   "ans": 0,
+   "note": "breach = 약속·규칙·보안이 깨지는 것. breach of contract = 계약 위반, data breach = 정보 유출.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "companion",
+   "ko": "동반자, 함께하는 친구",
+   "ex": "My dog is my best companion.",
+   "exko": "우리 강아지는 제 가장 좋은 친구예요.",
+   "use": [
+    [
+     "A travel companion",
+     "여행 동반자"
+    ],
+    [
+     "A loyal companion",
+     "충실한 친구"
+    ]
+   ],
+   "mcq": [
+    "He was a great companion travel.",
+    "He was a great travel companion.",
+    "He was a great travel company.",
+    "He was a great travel companions."
+   ],
+   "ans": 1,
+   "note": "companion = 함께 다니거나 곁에 있어 주는 사람·동물. company는 '함께 있음' (I enjoy your company).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "phenomenon",
+   "ko": "현상",
+   "ex": "It's a natural phenomenon.",
+   "exko": "그건 자연 현상이에요.",
+   "use": [
+    [
+     "A natural phenomenon",
+     "자연 현상"
+    ],
+    [
+     "A global phenomenon",
+     "세계적인 현상"
+    ]
+   ],
+   "mcq": [
+    "K-pop has become a globally phenomenon.",
+    "K-pop has become a global phenomenon.",
+    "K-pop has become a global phenomena.",
+    "K-pop has become global a phenomenon."
+   ],
+   "ans": 1,
+   "note": "phenomenon은 단수, 복수형은 phenomena예요. a phenomenon / many phenomena.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "separation",
+   "ko": "분리, 이별",
+   "ex": "The separation was hard on the kids.",
+   "exko": "떨어져 지내는 게 아이들에게 힘들었어요.",
+   "use": [
+    [
+     "Separation anxiety",
+     "분리 불안"
+    ],
+    [
+     "Separation from",
+     "~와 떨어짐"
+    ]
+   ],
+   "mcq": [
+    "My dog has separation anxious.",
+    "My dog have separation anxiety.",
+    "My dog has separation anxiety.",
+    "My dog has separate anxiety."
+   ],
+   "ans": 2,
+   "note": "separation = 떨어져 있는 것, 부부의 별거. 동사·형용사는 separate.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "appreciation",
+   "ko": "감사, 진가를 알아봄",
+   "ex": "I'd like to show my appreciation.",
+   "exko": "감사의 마음을 전하고 싶어요.",
+   "use": [
+    [
+     "Show your appreciation",
+     "감사를 표현하다"
+    ],
+    [
+     "A token of my appreciation",
+     "감사의 작은 표시"
+    ]
+   ],
+   "mcq": [
+    "This is a small token of my appreciation.",
+    "This is a small token of my appreciate.",
+    "This is a small tokens of my appreciation.",
+    "This is a small token of my appreciations."
+   ],
+   "ans": 0,
+   "note": "appreciation = 고마워하는 마음, 가치를 알아보는 눈. 동사는 appreciate.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "pursuit",
+   "ko": "추구, 좇는 것",
+   "ex": "She moved to New York in pursuit of her dream.",
+   "exko": "그녀는 꿈을 좇아 뉴욕으로 갔어요.",
+   "use": [
+    [
+     "In pursuit of",
+     "~을 좇아서"
+    ],
+    [
+     "Leisure pursuits",
+     "여가 활동"
+    ]
+   ],
+   "mcq": [
+    "He left home in pursuit for a better life.",
+    "He left home in pursue of a better life.",
+    "He left home in pursuit of a better life.",
+    "He left home on pursuit of a better life."
+   ],
+   "ans": 2,
+   "note": "in pursuit of = ~을 좇아서. 동사는 pursue (pursue a career). 철자가 달라지는 것에 주의하세요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "bankruptcy",
+   "ko": "파산",
+   "ex": "The company filed for bankruptcy.",
+   "exko": "그 회사는 파산 신청을 했어요.",
+   "use": [
+    [
+     "File for bankruptcy",
+     "파산을 신청하다"
+    ],
+    [
+     "On the verge of bankruptcy",
+     "파산 직전인"
+    ]
+   ],
+   "mcq": [
+    "The airline filed to bankruptcy last year.",
+    "The airline file for bankruptcy last year.",
+    "The airline filed for bankrupt last year.",
+    "The airline filed for bankruptcy last year."
+   ],
+   "ans": 3,
+   "note": "file for bankruptcy = 파산을 신청하다. 형용사는 bankrupt (go bankrupt = 파산하다).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "harmony",
+   "ko": "조화, 화합",
+   "ex": "They live in perfect harmony.",
+   "exko": "그들은 아주 사이좋게 지내요.",
+   "use": [
+    [
+     "In harmony with",
+     "~와 조화롭게"
+    ],
+    [
+     "Sing in harmony",
+     "화음을 넣어 부르다"
+    ]
+   ],
+   "mcq": [
+    "The house was built in harmony with nature.",
+    "The house was built in harmonious with nature.",
+    "The house was built in harmony for nature.",
+    "The house was built on harmony with nature."
+   ],
+   "ans": 0,
+   "note": "in harmony (with) = (~와) 조화롭게. 음악에서는 '화음'. 형용사는 harmonious.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "proportion",
+   "ko": "비율, 크기의 비례",
+   "ex": "A large proportion of our customers are students.",
+   "exko": "저희 고객의 상당수가 학생이에요.",
+   "use": [
+    [
+     "A large proportion of",
+     "~의 상당 부분"
+    ],
+    [
+     "Out of proportion",
+     "지나치게 부풀려진"
+    ]
+   ],
+   "mcq": [
+    "You're blow this out of proportion.",
+    "You're blowing this out of proportional.",
+    "You're blowing this out of proportion.",
+    "You're blowing this out from proportion."
+   ],
+   "ans": 2,
+   "note": "proportion = 전체에서 차지하는 비율. blow ~ out of proportion = 별일 아닌 걸 크게 부풀리다.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "consequence",
+   "ko": "결과, 대가",
+   "ex": "You have to face the consequences.",
+   "exko": "결과에 책임을 져야 해요.",
+   "use": [
+    [
+     "Face the consequences",
+     "결과를 감수하다"
+    ],
+    [
+     "As a consequence",
+     "그 결과로"
+    ]
+   ],
+   "mcq": [
+    "Every choice have consequences.",
+    "Every choices has consequences.",
+    "Every choice has consequences.",
+    "Every choice has consequent."
+   ],
+   "ans": 2,
+   "note": "consequence = 어떤 행동 때문에 따라오는 결과. 주로 좋지 않은 결과에 쓰고, 보통 복수형이에요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "momentum",
+   "ko": "(일이 나아가는) 탄력, 기세",
+   "ex": "We can't lose momentum now.",
+   "exko": "지금 이 기세를 잃으면 안 돼요.",
+   "use": [
+    [
+     "Gain momentum",
+     "탄력이 붙다"
+    ],
+    [
+     "Lose momentum",
+     "기세가 꺾이다"
+    ]
+   ],
+   "mcq": [
+    "The campaign is gaining the momentums.",
+    "The campaign is gaining momentum.",
+    "The campaign is gain momentum.",
+    "The campaign is gaining moment."
+   ],
+   "ans": 1,
+   "note": "momentum = 한번 움직이기 시작한 일에 붙는 탄력. gain/lose/keep momentum. moment(순간)와 달라요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "outlook",
+   "ko": "전망, 시각",
+   "ex": "She has a positive outlook on life.",
+   "exko": "그녀는 삶을 긍정적으로 봐요.",
+   "use": [
+    [
+     "A positive outlook",
+     "긍정적인 시각"
+    ],
+    [
+     "The economic outlook",
+     "경제 전망"
+    ]
+   ],
+   "mcq": [
+    "Travel changed my outlook to life.",
+    "Travel changed my overlook on life.",
+    "Travel changed my outlooks on life.",
+    "Travel changed my outlook on life."
+   ],
+   "ans": 3,
+   "note": "outlook on = ~을 바라보는 시각, outlook for = ~의 앞으로의 전망. overlook은 '못 보고 지나치다'예요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "apology",
+   "ko": "사과",
+   "ex": "I owe you an apology.",
+   "exko": "당신에게 사과할 게 있어요.",
+   "use": [
+    [
+     "Accept an apology",
+     "사과를 받아들이다"
+    ],
+    [
+     "Owe 사람 an apology",
+     "~에게 사과해야 하다"
+    ]
+   ],
+   "mcq": [
+    "Please accept my apologize for the delay.",
+    "Please accept my apology for the delay.",
+    "Please accept me apology for the delay.",
+    "Please accept my apology of the delay."
+   ],
+   "ans": 1,
+   "note": "apology = 사과 (동사는 apologize). apology for + 잘못한 일. 편지에서는 복수로 my apologies라고도 해요.",
+   "wk": "2027-W01"
   }
  ]
 }

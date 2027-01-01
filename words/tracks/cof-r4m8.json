@@ -8502,6 +8502,506 @@
    "ans": 2,
    "note": "suggestion = 제안 (동사는 suggest). make a suggestion = 제안하다. I'm open to suggestions = 의견 주시면 들을게요.",
    "wk": "2026-W53"
+  },
+  {
+   "w": "genuine",
+   "ko": "진짜의, 진심 어린",
+   "ex": "She has a genuine smile.",
+   "exko": "그녀의 미소에는 진심이 담겨 있어요.",
+   "use": [
+    [
+     "Genuine leather",
+     "진짜 가죽"
+    ],
+    [
+     "A genuine interest in",
+     "~에 대한 진심 어린 관심"
+    ]
+   ],
+   "mcq": [
+    "He showed genuine interest on my work.",
+    "He showed genuine interest in my work.",
+    "He showed genuine interesting in my work.",
+    "He showed genuinely interest in my work."
+   ],
+   "ans": 1,
+   "note": "genuine = 가짜가 아닌 진짜의, 꾸미지 않은 진심의. genuinely = 진심으로.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "vital",
+   "ko": "아주 중요한, 필수적인",
+   "ex": "Sleep is vital for your health.",
+   "exko": "잠은 건강에 꼭 필요해요.",
+   "use": [
+    [
+     "Vital for",
+     "~에 꼭 필요한"
+    ],
+    [
+     "Play a vital role",
+     "아주 중요한 역할을 하다"
+    ]
+   ],
+   "mcq": [
+    "Good communication are vital to our success.",
+    "Good communication is vital of our success.",
+    "Good communication is vitally to our success.",
+    "Good communication is vital to our success."
+   ],
+   "ans": 3,
+   "note": "vital = 없으면 안 될 만큼 중요한. vital to / vital for 둘 다 써요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "reliable",
+   "ko": "믿을 수 있는",
+   "ex": "He's the most reliable person on our team.",
+   "exko": "그는 우리 팀에서 가장 믿을 만한 사람이에요.",
+   "use": [
+    [
+     "A reliable source",
+     "믿을 만한 정보원"
+    ],
+    [
+     "Cheap but reliable",
+     "싸지만 믿을 만한"
+    ]
+   ],
+   "mcq": [
+    "We need a most reliable internet connection.",
+    "We need a more rely internet connection.",
+    "We need a more reliable internet connection.",
+    "We need a more reliably internet connection."
+   ],
+   "ans": 2,
+   "note": "reliable = 기대한 대로 늘 제 역할을 하는. 동사는 rely on (~을 믿고 의지하다).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "apparent",
+   "ko": "분명한, 겉으로 보이는",
+   "ex": "It soon became apparent that she was lost.",
+   "exko": "그녀가 길을 잃었다는 게 곧 분명해졌어요.",
+   "use": [
+    [
+     "For no apparent reason",
+     "뚜렷한 이유 없이"
+    ],
+    [
+     "It became apparent that",
+     "~라는 것이 분명해졌다"
+    ]
+   ],
+   "mcq": [
+    "He got angry for no apparent reason.",
+    "He got angry for no apparently reason.",
+    "He got angry for no apparent reasoning.",
+    "He got angry of no apparent reason."
+   ],
+   "ans": 0,
+   "note": "apparent = 보기에 분명한. apparently는 '듣자 하니, 보아하니'라는 뜻으로 대화에 자주 나와요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "instant",
+   "ko": "즉각적인, 즉석의",
+   "ex": "The song was an instant hit.",
+   "exko": "그 노래는 나오자마자 히트했어요.",
+   "use": [
+    [
+     "Instant noodles",
+     "컵라면, 즉석 라면"
+    ],
+    [
+     "An instant hit",
+     "나오자마자 성공한 것"
+    ]
+   ],
+   "mcq": [
+    "The app gives you instantly feedback.",
+    "The app gives you instant feedback.",
+    "The app give you instant feedback.",
+    "The app gives you instant feedbacks."
+   ],
+   "ans": 1,
+   "note": "instant = 기다릴 것 없이 바로 되는. 명사로는 '순간' (in an instant = 순식간에). instantly = 즉시.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "moderate",
+   "ko": "적당한, 중간 정도의",
+   "ex": "Moderate exercise is good for you.",
+   "exko": "적당한 운동은 몸에 좋아요.",
+   "use": [
+    [
+     "Moderate exercise",
+     "적당한 운동"
+    ],
+    [
+     "In moderation",
+     "적당히"
+    ]
+   ],
+   "mcq": [
+    "Cook the onions over moderately heat.",
+    "Cook the onions over moderate heat.",
+    "Cook the onions over moderated heat.",
+    "Cook the onions over moderation heat."
+   ],
+   "ans": 1,
+   "note": "moderate = 지나치지도 모자라지도 않은. in moderation = 적당히 (Everything in moderation).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "peaceful",
+   "ko": "평화로운",
+   "ex": "The park is so peaceful in the morning.",
+   "exko": "아침 공원은 정말 평화로워요.",
+   "use": [
+    [
+     "A peaceful place",
+     "평화로운 곳"
+    ],
+    [
+     "A peaceful protest",
+     "평화 시위"
+    ]
+   ],
+   "mcq": [
+    "We had a peacefully weekend at the lake.",
+    "We had a peaceful weekends at the lake.",
+    "We had a peace weekend at the lake.",
+    "We had a peaceful weekend at the lake."
+   ],
+   "ans": 3,
+   "note": "peaceful = 조용하고 평화로운. 명사는 peace. 장소에도, 시위·해결 방식에도 써요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "bold",
+   "ko": "대담한, 과감한",
+   "ex": "That was a bold decision.",
+   "exko": "과감한 결정이었어요.",
+   "use": [
+    [
+     "A bold move",
+     "과감한 행동"
+    ],
+    [
+     "In bold",
+     "굵은 글씨로"
+    ]
+   ],
+   "mcq": [
+    "Quitting her job was a bold move.",
+    "Quitting her job was a boldly move.",
+    "Quitting her job were a bold move.",
+    "Quitting her job was a boldness move."
+   ],
+   "ans": 0,
+   "note": "bold = 겁내지 않고 과감한. 색이나 무늬가 강렬할 때, 글씨가 굵을 때도 써요 (in bold).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "worthy",
+   "ko": "~할 가치가 있는",
+   "ex": "Her idea is worthy of discussion.",
+   "exko": "그녀의 아이디어는 논의해 볼 만해요.",
+   "use": [
+    [
+     "Worthy of",
+     "~을 받을 만한"
+    ],
+    [
+     "A worthy cause",
+     "뜻깊은 일"
+    ]
+   ],
+   "mcq": [
+    "The project is worth of our support.",
+    "The project is worthy to our support.",
+    "The project is worthy of our support.",
+    "The project is worthy for our support."
+   ],
+   "ans": 2,
+   "note": "be worthy of + 명사 = ~을 받을 만하다. worth는 of 없이 써요 (worth the money, worth trying).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "dependent",
+   "ko": "의존하는, ~에 달려 있는",
+   "ex": "The town is dependent on tourism.",
+   "exko": "그 도시는 관광업에 기대고 있어요.",
+   "use": [
+    [
+     "Dependent on",
+     "~에 의존하는"
+    ],
+    [
+     "Heavily dependent on",
+     "~에 크게 의존하는"
+    ]
+   ],
+   "mcq": [
+    "He's still dependent to his parents.",
+    "He's still depend on his parents.",
+    "He's still dependent on his parents.",
+    "He's still dependent of his parents."
+   ],
+   "ans": 2,
+   "note": "be dependent on = ~에 기대다, ~에 달려 있다. 반대는 independent of.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "spare",
+   "ko": "여분의, 남는",
+   "ex": "Do you have a spare key?",
+   "exko": "여분 열쇠 있어요?",
+   "use": [
+    [
+     "Spare time",
+     "남는 시간"
+    ],
+    [
+     "A spare key",
+     "여분 열쇠"
+    ]
+   ],
+   "mcq": [
+    "What do you do on your spare time?",
+    "What do you do in your spare time?",
+    "What do you do in your sparing time?",
+    "What do you do in your spare times?"
+   ],
+   "ans": 1,
+   "note": "spare = 쓰고 남는, 여분의. 동사로는 '시간·돈을 내주다' (Can you spare a minute?).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "sharp",
+   "ko": "날카로운, 뚜렷한",
+   "ex": "Be careful. That knife is sharp.",
+   "exko": "조심하세요. 그 칼 날카로워요.",
+   "use": [
+    [
+     "A sharp increase",
+     "급격한 증가"
+    ],
+    [
+     "At nine sharp",
+     "아홉 시 정각에"
+    ]
+   ],
+   "mcq": [
+    "The meeting start at nine sharp.",
+    "The meeting starts at nine sharply.",
+    "The meeting starts at nine sharp.",
+    "The meeting starts at sharp nine."
+   ],
+   "ans": 2,
+   "note": "시각 + sharp = 정각. 이때는 sharply라고 하지 않아요. sharp = 날카로운, 똑똑한, (변화가) 급격한.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "stable",
+   "ko": "안정적인",
+   "ex": "Prices have been stable this year.",
+   "exko": "올해는 물가가 안정적이에요.",
+   "use": [
+    [
+     "A stable job",
+     "안정적인 직장"
+    ],
+    [
+     "A stable relationship",
+     "안정된 관계"
+    ]
+   ],
+   "mcq": [
+    "She's looking for a stable job.",
+    "She's looking of a stable job.",
+    "She's looking for a stability job.",
+    "She's looking for a stably job."
+   ],
+   "ans": 0,
+   "note": "stable = 흔들림 없이 안정된. 명사는 stability, 반대는 unstable.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "formal",
+   "ko": "격식을 차린, 공식적인",
+   "ex": "Do I need to wear something formal?",
+   "exko": "격식 있는 옷을 입어야 하나요?",
+   "use": [
+    [
+     "Formal wear",
+     "정장"
+    ],
+    [
+     "A formal complaint",
+     "정식 항의"
+    ]
+   ],
+   "mcq": [
+    "The email sounds too formally.",
+    "The email sounds too formal.",
+    "The email sound too formal.",
+    "The email sounds too formality."
+   ],
+   "ans": 1,
+   "note": "formal = 격식을 차린. 반대는 informal, casual. sound + 형용사라서 formally가 아니에요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "unusual",
+   "ko": "흔치 않은, 특이한",
+   "ex": "It's unusual for him to be late.",
+   "exko": "그가 늦는 건 드문 일이에요.",
+   "use": [
+    [
+     "It's unusual for 사람 to",
+     "~가 ~하는 건 드물다"
+    ],
+    [
+     "Nothing unusual",
+     "특별한 것 없음"
+    ]
+   ],
+   "mcq": [
+    "Did you notice anything unusual?",
+    "Did you notice unusual anything?",
+    "Did you notice anything unusually?",
+    "Did you noticed anything unusual?"
+   ],
+   "ans": 0,
+   "note": "something, anything, nothing은 형용사가 뒤에 와요 (anything unusual). unusually = 평소와 다르게.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "thick",
+   "ko": "두꺼운, 걸쭉한",
+   "ex": "The book is really thick.",
+   "exko": "그 책 정말 두꺼워요.",
+   "use": [
+    [
+     "Thick hair",
+     "숱 많은 머리"
+    ],
+    [
+     "A thick fog",
+     "짙은 안개"
+    ]
+   ],
+   "mcq": [
+    "Cut the bread into thickly slices.",
+    "Cut the bread into thick slice.",
+    "Cut the bread into thickness slices.",
+    "Cut the bread into thick slices."
+   ],
+   "ans": 3,
+   "note": "thick = 두꺼운. 머리숱이 많을 때, 안개가 짙을 때, 소스가 걸쭉할 때도 써요. 명사는 thickness.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "thin",
+   "ko": "얇은, 마른",
+   "ex": "I like thin crust pizza.",
+   "exko": "저는 얇은 도우 피자가 좋아요.",
+   "use": [
+    [
+     "A thin layer",
+     "얇은 막"
+    ],
+    [
+     "Spread thin",
+     "(할 일이 많아) 여력이 없는"
+    ]
+   ],
+   "mcq": [
+    "Spread a thinly layer of butter on the bread.",
+    "Spread a thin layer of butter on the bread.",
+    "Spread a thin layers of butter on the bread.",
+    "Spread a thinness layer of butter on the bread."
+   ],
+   "ans": 1,
+   "note": "thin = 얇은, 숱이 적은, 마른. 사람에게 쓰면 너무 말랐다는 느낌이 될 수 있어서 slim이 더 좋게 들려요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "neutral",
+   "ko": "중립적인",
+   "ex": "I'm trying to stay neutral.",
+   "exko": "저는 중립을 지키려고 해요.",
+   "use": [
+    [
+     "Stay neutral",
+     "중립을 지키다"
+    ],
+    [
+     "Neutral colors",
+     "(베이지·회색 같은) 무난한 색"
+    ]
+   ],
+   "mcq": [
+    "She stayed neutral during the argument.",
+    "She stayed neutral while the argument.",
+    "She stayed neutrally during the argument.",
+    "She stayed neutrality during the argument."
+   ],
+   "ans": 0,
+   "note": "stay + 형용사 = ~한 상태를 지키다. 색에 쓰면 베이지·회색처럼 튀지 않는 색이에요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "diverse",
+   "ko": "다양한",
+   "ex": "Our team is very diverse.",
+   "exko": "우리 팀은 구성이 아주 다양해요.",
+   "use": [
+    [
+     "A diverse group",
+     "다양한 사람들로 이루어진 집단"
+    ],
+    [
+     "Diverse backgrounds",
+     "다양한 배경"
+    ]
+   ],
+   "mcq": [
+    "The students come from diverse backgrounds.",
+    "The students come from diversity backgrounds.",
+    "The students come from diversely backgrounds.",
+    "The students come from diverse background."
+   ],
+   "ans": 0,
+   "note": "diverse = 서로 다른 것들이 섞여 다양한. 명사는 diversity. 뒤에는 보통 복수 명사가 와요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "artificial",
+   "ko": "인공의, 인위적인",
+   "ex": "This juice has no artificial colors.",
+   "exko": "이 주스에는 인공 색소가 없어요.",
+   "use": [
+    [
+     "Artificial intelligence",
+     "인공 지능 (AI)"
+    ],
+    [
+     "Artificial flowers",
+     "조화"
+    ]
+   ],
+   "mcq": [
+    "The flowers on the table are artificial.",
+    "The flowers on the table is artificial.",
+    "The flowers on the table are artificially.",
+    "The flowers on the table are artifice."
+   ],
+   "ans": 0,
+   "note": "artificial = 사람이 만든, 인공의. 웃음이나 말투에 쓰면 '억지로 꾸민'이라는 뜻이에요.",
+   "wk": "2027-W01"
   }
  ]
 }

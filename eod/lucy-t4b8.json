@@ -1,0 +1,654 @@
+{
+ "student": "Lucy",
+ "folder": "lucy-t4b8",
+ "start": "2027-01-03",
+ "days": [
+  {
+   "expr": "I might as well ~",
+   "ipa": "/aɪ maɪt əz wɛl/",
+   "ko": "어차피 ~하는 게 낫겠어요",
+   "point": "더 나은 선택이 없어서 '그럴 바엔 이게 낫다'고 할 때. 뒤에 동사원형.",
+   "ex": [
+    [
+     "The bus isn't coming. I might as well walk.",
+     "버스가 안 오네요. 그냥 걷는 게 낫겠어요."
+    ],
+    [
+     "We're already here. We might as well eat.",
+     "이미 왔으니 그냥 먹고 가죠."
+    ],
+    [
+     "I'm awake anyway, so I might as well start working.",
+     "어차피 깼으니 일이나 시작해야겠어요."
+    ]
+   ],
+   "try": "'어차피 이렇게 된 거' 하고 정한 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I can't help ~ing",
+   "ipa": "/aɪ kænt hɛlp/",
+   "ko": "자꾸 ~하게 돼요",
+   "point": "참으려 해도 저절로 하게 될 때. help 뒤에 ~ing.",
+   "ex": [
+    [
+     "I can't help checking my phone.",
+     "자꾸 휴대폰을 보게 돼요."
+    ],
+    [
+     "She couldn't help laughing.",
+     "그녀는 웃음을 참을 수 없었어요."
+    ],
+    [
+     "I can't help worrying about him.",
+     "그가 자꾸 걱정돼요."
+    ]
+   ],
+   "try": "안 하려 해도 자꾸 하게 되는 것을 말해 보세요."
+  },
+  {
+   "expr": "I'm having a hard time ~ing",
+   "ipa": "/aɪm ˈhævɪŋ ə hɑːrd taɪm/",
+   "ko": "~하느라 애먹고 있어요",
+   "point": "뭔가가 잘 안 돼서 힘들 때. time 뒤에 바로 ~ing.",
+   "ex": [
+    [
+     "I'm having a hard time falling asleep.",
+     "잠드는 게 힘들어요."
+    ],
+    [
+     "He's having a hard time finding a job.",
+     "그는 일자리 구하느라 애먹고 있어요."
+    ],
+    [
+     "I had a hard time understanding his accent.",
+     "그의 억양을 알아듣느라 애먹었어요."
+    ]
+   ],
+   "try": "요즘 잘 안 돼서 애먹는 일을 말해 보세요."
+  },
+  {
+   "expr": "It's not worth ~ing",
+   "ipa": "/ɪts nɑːt wɜːrθ/",
+   "ko": "~할 만한 가치가 없어요",
+   "point": "들이는 시간·돈·노력에 비해 얻는 게 없을 때. worth 뒤에 ~ing.",
+   "ex": [
+    [
+     "It's not worth waiting in line for an hour.",
+     "한 시간 줄 설 만한 가치는 없어요."
+    ],
+    [
+     "It's not worth fixing. Just buy a new one.",
+     "고칠 가치가 없어요. 그냥 새로 사세요."
+    ],
+    [
+     "Is it worth reading?",
+     "읽을 만해요?"
+    ]
+   ],
+   "try": "굳이 할 필요 없다고 생각하는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'd rather ~ than ~",
+   "ipa": "/aɪd ˈræðər ðæn/",
+   "ko": "~하느니 차라리 ~할래요",
+   "point": "둘 중 더 원하는 쪽을 말할 때. rather와 than 뒤에 모두 동사원형.",
+   "ex": [
+    [
+     "I'd rather cook than order again.",
+     "또 시키느니 차라리 요리할래요."
+    ],
+    [
+     "I'd rather stay home than go out in this rain.",
+     "이 비에 나가느니 집에 있을래요."
+    ],
+    [
+     "I'd rather not talk about it.",
+     "그 얘기는 안 하는 게 좋겠어요."
+    ]
+   ],
+   "try": "둘 중 내가 더 하고 싶은 쪽을 말해 보세요."
+  },
+  {
+   "expr": "There's no point in ~ing",
+   "ipa": "/ðɛrz noʊ pɔɪnt ɪn/",
+   "ko": "~해 봤자 소용없어요",
+   "point": "해도 달라질 게 없을 때. in 뒤에 ~ing.",
+   "ex": [
+    [
+     "There's no point in arguing with him.",
+     "그와 다퉈 봤자 소용없어요."
+    ],
+    [
+     "There's no point in waiting any longer.",
+     "더 기다려 봤자 소용없어요."
+    ],
+    [
+     "There's no point in worrying about it now.",
+     "지금 걱정해 봤자 소용없어요."
+    ]
+   ],
+   "try": "해 봤자 소용없다고 느낀 일을 말해 보세요."
+  },
+  {
+   "expr": "I keep ~ing",
+   "ipa": "/aɪ kiːp/",
+   "ko": "자꾸 ~하게 돼요, 계속 ~해요",
+   "point": "같은 일이 반복될 때. keep 뒤에 ~ing.",
+   "ex": [
+    [
+     "I keep forgetting her name.",
+     "그녀 이름을 자꾸 잊어버려요."
+    ],
+    [
+     "He keeps asking the same question.",
+     "그는 같은 질문을 계속 해요."
+    ],
+    [
+     "I keep losing my umbrella.",
+     "우산을 자꾸 잃어버려요."
+    ]
+   ],
+   "try": "요즘 자꾸 반복하는 실수나 습관을 말해 보세요."
+  },
+  {
+   "expr": "I have a feeling (that) ~",
+   "ipa": "/aɪ hæv ə ˈfiːlɪŋ/",
+   "ko": "~일 것 같은 느낌이 들어요",
+   "point": "근거는 없지만 그럴 것 같을 때. 뒤에 문장을 그대로 붙여요.",
+   "ex": [
+    [
+     "I have a feeling it's going to rain.",
+     "비가 올 것 같은 느낌이에요."
+    ],
+    [
+     "I have a feeling she already knows.",
+     "그녀가 이미 아는 것 같아요."
+    ],
+    [
+     "I had a feeling you'd say that.",
+     "그렇게 말할 줄 알았어요."
+    ]
+   ],
+   "try": "왠지 그럴 것 같다고 느끼는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm running out of ~",
+   "ipa": "/aɪm ˈrʌnɪŋ aʊt əv/",
+   "ko": "~이 다 떨어져 가요",
+   "point": "시간, 돈, 물건, 아이디어가 거의 바닥날 때. of 뒤에 명사.",
+   "ex": [
+    [
+     "I'm running out of ideas.",
+     "아이디어가 바닥나고 있어요."
+    ],
+    [
+     "We're running out of time.",
+     "시간이 얼마 안 남았어요."
+    ],
+    [
+     "We ran out of milk.",
+     "우유가 다 떨어졌어요."
+    ]
+   ],
+   "try": "지금 다 떨어져 가는 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm in the middle of ~ing",
+   "ipa": "/aɪm ɪn ðə ˈmɪdl əv/",
+   "ko": "한창 ~하는 중이에요",
+   "point": "뭔가를 하는 도중이라 끊기 어려울 때. of 뒤에 ~ing나 명사.",
+   "ex": [
+    [
+     "I'm in the middle of cooking dinner.",
+     "한창 저녁 하는 중이에요."
+    ],
+    [
+     "Can I call you back? I'm in the middle of a meeting.",
+     "다시 전화해도 될까요? 회의 중이에요."
+    ],
+    [
+     "She left in the middle of the movie.",
+     "그녀는 영화 중간에 나갔어요."
+    ]
+   ],
+   "try": "방해받았을 때 하고 있던 일을 넣어 말해 보세요."
+  },
+  {
+   "expr": "I wish I could ~",
+   "ipa": "/aɪ wɪʃ aɪ kʊd/",
+   "ko": "~할 수 있으면 좋을 텐데요",
+   "point": "지금은 할 수 없어서 아쉬운 일을 말할 때. could 뒤에 동사원형. 정중하게 거절할 때도 써요.",
+   "ex": [
+    [
+     "I wish I could stay longer.",
+     "더 있을 수 있으면 좋을 텐데요."
+    ],
+    [
+     "I wish I could speak Spanish.",
+     "스페인어를 할 줄 알면 좋을 텐데요."
+    ],
+    [
+     "I wish I could, but I have to work.",
+     "그러고 싶은데 일해야 해요."
+    ]
+   ],
+   "try": "지금은 못 하지만 할 수 있으면 좋겠는 일을 말해 보세요."
+  },
+  {
+   "expr": "I should have p.p.",
+   "ipa": "/aɪ ʃʊd hæv/",
+   "ko": "~했어야 했는데요",
+   "point": "지나간 일에 대한 후회. have 뒤에 과거분사(p.p.)를 써요. 말할 때는 should've로 줄이고, 반대는 shouldn't have.",
+   "ex": [
+    [
+     "I should have left earlier.",
+     "더 일찍 나왔어야 했는데요."
+    ],
+    [
+     "I should have brought an umbrella.",
+     "우산을 가져왔어야 했어요."
+    ],
+    [
+     "I shouldn't have said that.",
+     "그 말은 하지 말았어야 했어요."
+    ]
+   ],
+   "try": "'그때 그럴걸' 하고 후회되는 일을 말해 보세요."
+  },
+  {
+   "expr": "I don't feel up to ~ing",
+   "ipa": "/aɪ doʊnt fiːl ʌp tə/",
+   "ko": "~할 기운이 없어요",
+   "point": "몸이나 마음이 따라 주지 않을 때. to 뒤에 ~ing나 명사. I don't feel up to it.도 자주 써요.",
+   "ex": [
+    [
+     "I don't feel up to going out tonight.",
+     "오늘 밤엔 나갈 기운이 없어요."
+    ],
+    [
+     "I'm tired. I don't feel up to cooking.",
+     "피곤해요. 요리할 기운이 없어요."
+    ],
+    [
+     "Do you feel up to a short walk?",
+     "잠깐 걸을 만해요?"
+    ]
+   ],
+   "try": "요즘 할 기운이 안 나는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "It's about time (that) ~",
+   "ipa": "/ɪts əˈbaʊt taɪm/",
+   "ko": "이제 ~할 때가 됐어요",
+   "point": "진작 했어야 하는 일을 이제 할 때라고 말할 때. 뒤 문장의 동사는 과거형으로 써요.",
+   "why": "지금 얘기인데 과거형을 쓰는 건, 아직 일어나지 않은 일이기 때문이에요. 영어는 사실과 다른 일을 말할 때 시제를 과거로 한 칸 물려요. 11일 차 I wish I could ~에서 can 대신 could를 쓴 것과 같은 원리예요.",
+   "ex": [
+    [
+     "It's about time we got a new sofa.",
+     "이제 소파를 바꿀 때가 됐어요."
+    ],
+    [
+     "It's about time you took a break.",
+     "이제 좀 쉴 때가 됐어요."
+    ],
+    [
+     "You finally called. It's about time!",
+     "드디어 전화했네요. 진작 좀 하지!"
+    ]
+   ],
+   "try": "'이제는 할 때가 됐다' 싶은 일을 말해 보세요."
+  },
+  {
+   "expr": "I can't afford to ~",
+   "ipa": "/aɪ kænt əˈfɔːrd tə/",
+   "ko": "~할 여유가 없어요",
+   "point": "돈뿐 아니라 시간이나 상황에 여유가 없을 때도 써요. to 뒤에 동사원형. 명사를 바로 붙여도 돼요.",
+   "why": "afford는 원래 '앞으로 밀고 나가다, 해내다'라는 뜻이었어요. forth(앞으로)와 뿌리가 같아요. 거기서 '해낼 만한 여력이 있다'가 됐고, 그래서 돈뿐 아니라 시간이나 상황에도 써요.",
+   "ex": [
+    [
+     "I can't afford to take a day off this week.",
+     "이번 주엔 하루 쉴 여유가 없어요."
+    ],
+    [
+     "We can't afford to make another mistake.",
+     "또 실수할 여유가 없어요."
+    ],
+    [
+     "I can't afford a new car right now.",
+     "지금은 새 차를 살 형편이 안 돼요."
+    ]
+   ],
+   "try": "지금은 여유가 없어서 못 하는 일을 말해 보세요."
+  },
+  {
+   "expr": "I'm tempted to ~",
+   "ipa": "/aɪm ˈtɛmptɪd tə/",
+   "ko": "~하고 싶은 마음이 굴뚝같아요",
+   "point": "하면 안 되거나 망설여지는데 마음이 자꾸 끌릴 때. to 뒤에 동사원형.",
+   "why": "tempt는 '건드려 보다, 시험하다'라는 뜻의 라틴어에서 왔어요. attempt(시도하다)와 뿌리가 같아요. 내가 유혹하는 게 아니라 유혹을 받는 쪽이라서 I'm tempted로 써요.",
+   "ex": [
+    [
+     "I'm tempted to order dessert.",
+     "디저트를 시키고 싶은 마음이 굴뚝같아요."
+    ],
+    [
+     "I'm tempted to just stay home.",
+     "그냥 집에 있을까 싶어요."
+    ],
+    [
+     "I was tempted to buy it, but I didn't.",
+     "사고 싶었지만 참았어요."
+    ]
+   ],
+   "try": "참고 있지만 자꾸 끌리는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I didn't mean to ~",
+   "ipa": "/aɪ ˈdɪdnt miːn tə/",
+   "ko": "~하려던 건 아니었어요",
+   "point": "일부러 그런 게 아니라고 해명하거나 사과할 때. to 뒤에 동사원형.",
+   "why": "mean에는 옛날부터 '마음먹다, 의도하다'라는 뜻이 있어요. meaning(뜻)도 '말로 전하려고 한 것'이죠. 그래서 didn't mean to ~는 '그럴 마음이 아니었다'가 돼요.",
+   "ex": [
+    [
+     "I didn't mean to interrupt.",
+     "방해하려던 건 아니었어요."
+    ],
+    [
+     "Sorry, I didn't mean to wake you up.",
+     "미안해요, 깨우려던 건 아니었어요."
+    ],
+    [
+     "I didn't mean to hurt your feelings.",
+     "기분 상하게 하려던 건 아니었어요."
+    ]
+   ],
+   "try": "일부러 그런 건 아니었던 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "As long as ~",
+   "ipa": "/əz lɔːŋ əz/",
+   "ko": "~하기만 하면요",
+   "point": "조건 하나만 지켜지면 괜찮다고 할 때. 뒤에 문장을 붙이고, 앞으로의 일이어도 현재형으로 써요.",
+   "why": "글자 그대로는 '~하는 동안'이에요(as long as I live, 내가 사는 동안). '그러는 동안은 괜찮다'라고 생각하면 '~하기만 하면'이 돼요. if처럼 조건을 말하는 자리라서 앞으로의 일도 현재형으로 써요.",
+   "ex": [
+    [
+     "You can borrow it as long as you bring it back.",
+     "돌려주기만 하면 빌려 가도 돼요."
+    ],
+    [
+     "I don't mind as long as it's quiet.",
+     "조용하기만 하면 상관없어요."
+    ],
+    [
+     "As long as you're happy, I'm happy.",
+     "당신이 좋으면 저도 좋아요."
+    ]
+   ],
+   "try": "'이것만 지켜지면 괜찮다' 싶은 조건을 넣어 말해 보세요."
+  },
+  {
+   "expr": "I can't stand ~ing",
+   "ipa": "/aɪ kænt stænd/",
+   "ko": "~하는 걸 못 참겠어요",
+   "point": "정말 싫어서 견디기 힘들 때. stand 뒤에 ~ing나 명사.",
+   "why": "stand에는 '버티고 서 있다'라는 뜻이 있어요. 밀려도 쓰러지지 않고 버티는 거죠. 그래서 can't stand는 '도저히 못 버티겠다'가 돼요. 이 뜻으로는 보통 can't와 함께 써요.",
+   "ex": [
+    [
+     "I can't stand waiting in long lines.",
+     "긴 줄 서는 건 못 참겠어요."
+    ],
+    [
+     "I can't stand the smell of cigarettes.",
+     "담배 냄새는 정말 못 견디겠어요."
+    ],
+    [
+     "She can't stand being late.",
+     "그녀는 늦는 걸 못 참아요."
+    ]
+   ],
+   "try": "정말 못 참겠는 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "It took me (시간) to ~",
+   "ipa": "/ɪt tʊk mi/",
+   "ko": "~하는 데 (시간)이 걸렸어요",
+   "point": "어떤 일을 하는 데 시간이 얼마나 들었는지 말할 때. me 뒤에 시간, to 뒤에 동사원형.",
+   "why": "take는 '가져가다'예요. 그 일이 내 시간을 가져갔다는 말이죠. It은 뒤에 오는 to ~를 미리 대신하는 말이에요. 주어가 길어서 뒤로 보낸 거예요.",
+   "ex": [
+    [
+     "It took me two hours to get here.",
+     "여기 오는 데 두 시간 걸렸어요."
+    ],
+    [
+     "It took me a while to get used to it.",
+     "익숙해지는 데 시간이 좀 걸렸어요."
+    ],
+    [
+     "How long did it take you to finish?",
+     "끝내는 데 얼마나 걸렸어요?"
+    ]
+   ],
+   "try": "생각보다 오래 걸렸던 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I've been meaning to ~",
+   "ipa": "/aɪv bɪn ˈmiːnɪŋ tə/",
+   "ko": "~하려고 계속 생각만 하고 있었어요",
+   "point": "하려고 마음은 먹었는데 아직 못 한 일을 말할 때. to 뒤에 동사원형.",
+   "why": "mean에는 '~할 생각이다'라는 뜻이 있어요. 17일 차 I didn't mean to ~의 mean이죠. have been ~ing는 전부터 지금까지 죽 이어진 일이에요. 그래서 '전부터 죽 할 생각이었다', 곧 아직 못 했다는 말이 돼요.",
+   "ex": [
+    [
+     "I've been meaning to call you.",
+     "전화하려고 계속 생각만 하고 있었어요."
+    ],
+    [
+     "I've been meaning to try that restaurant.",
+     "그 식당에 한번 가 보려고 했었어요."
+    ],
+    [
+     "I've been meaning to ask you something.",
+     "물어보려던 게 있었어요."
+    ]
+   ],
+   "try": "하려고 마음만 먹고 아직 못 한 일을 말해 보세요."
+  },
+  {
+   "expr": "I can't seem to ~",
+   "ipa": "/aɪ kænt siːm tə/",
+   "ko": "아무리 해도 ~가 안 돼요",
+   "point": "애를 써도 잘 안 되는 일을 말할 때. I can't ~보다 부드럽고, 왜 안 되는지 나도 모르겠다는 느낌이 있어요. to 뒤에 동사원형.",
+   "why": "seem은 '~인 것 같다'예요. 뜻으로 보면 I seem unable to ~(못 하는 것 같다)와 같아요. 영어는 not을 문장 앞쪽으로 당겨 말하는 버릇이 있어요. I think he won't come.보다 I don't think he'll come.이 자연스러운 것과 같아요.",
+   "ex": [
+    [
+     "I can't seem to find my keys.",
+     "아무리 찾아도 열쇠가 안 보여요."
+    ],
+    [
+     "I can't seem to fall asleep these days.",
+     "요즘 아무리 해도 잠이 안 와요."
+    ],
+    [
+     "I can't seem to remember his name.",
+     "그 사람 이름이 도무지 생각이 안 나요."
+    ]
+   ],
+   "try": "요즘 아무리 해도 잘 안 되는 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I managed to ~",
+   "ipa": "/aɪ ˈmænɪdʒd tə/",
+   "ko": "어떻게든 ~해냈어요",
+   "point": "어려웠지만 결국 해냈을 때. I could ~는 할 능력이 있었다는 말이고, 실제로 한 번 해낸 일에는 managed to를 써요. to 뒤에 동사원형.",
+   "why": "manage는 이탈리아어 maneggiare에서 왔어요. '손으로 다루다', 특히 '말을 다루다'라는 뜻이었고 뿌리는 라틴어 manus(손)예요. 힘센 말을 손으로 다뤄 내듯, 만만치 않은 일을 어떻게든 해냈다는 느낌이 여기서 나와요. manual(손으로 하는)도 같은 뿌리예요.",
+   "ex": [
+    [
+     "I managed to finish the report on time.",
+     "어떻게든 보고서를 제때 끝냈어요."
+    ],
+    [
+     "We managed to get tickets.",
+     "우리는 어떻게든 표를 구했어요."
+    ],
+    [
+     "How did you manage to stay calm?",
+     "어떻게 침착할 수 있었어요?"
+    ]
+   ],
+   "try": "어려웠지만 결국 해낸 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I happened to ~",
+   "ipa": "/aɪ ˈhæpənd tə/",
+   "ko": "우연히 ~하게 됐어요",
+   "point": "계획 없이 우연히 일어난 일을 말할 때. to 뒤에 동사원형. Do you happen to know ~?는 '혹시 ~ 아세요?'라는 공손한 질문이에요.",
+   "why": "happen은 옛말 hap(우연, 운)에서 왔어요. perhaps(어쩌면), mishap(불운한 사고)에 그 hap이 남아 있어요. happy도 처음에는 '운이 좋은'이라는 뜻이었어요. 그래서 happen to ~는 '운이 그렇게 돼서 ~하다', 곧 '우연히 ~하다'예요.",
+   "ex": [
+    [
+     "I happened to see her at the station.",
+     "역에서 우연히 그녀를 봤어요."
+    ],
+    [
+     "I happened to have an umbrella with me.",
+     "마침 우산을 갖고 있었어요."
+    ],
+    [
+     "Do you happen to know his number?",
+     "혹시 그분 번호 아세요?"
+    ]
+   ],
+   "try": "최근에 우연히 일어난 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I have no choice but to ~",
+   "ipa": "/aɪ hæv noʊ tʃɔɪs bʌt tə/",
+   "ko": "~할 수밖에 없어요",
+   "point": "다른 방법이 없어서 어쩔 수 없이 할 때. to 뒤에 동사원형.",
+   "why": "여기서 but은 '그러나'가 아니라 '~ 말고는'이에요. Nobody but me knows.(나 말고는 아무도 몰라요)의 but이죠. '~하는 것 말고는 고를 게 없다'는 말이라 '~할 수밖에 없다'가 돼요.",
+   "ex": [
+    [
+     "I had no choice but to cancel the trip.",
+     "여행을 취소할 수밖에 없었어요."
+    ],
+    [
+     "We have no choice but to wait.",
+     "기다릴 수밖에 없어요."
+    ],
+    [
+     "She had no choice but to tell the truth.",
+     "그녀는 사실대로 말할 수밖에 없었어요."
+    ]
+   ],
+   "try": "어쩔 수 없이 해야 했던 일을 하나 말해 보세요."
+  },
+  {
+   "expr": "I'm willing to ~",
+   "ipa": "/aɪm ˈwɪlɪŋ tə/",
+   "ko": "~할 마음이 있어요",
+   "point": "필요하면 하겠다고 할 때. 신나서 하고 싶다는 뜻은 아니고, 싫지 않으니 하겠다는 정도예요. to 뒤에 동사원형.",
+   "why": "will에는 '뜻, 의지'라는 뜻이 있어요. against my will(내 뜻과 달리), Where there's a will, there's a way.(뜻이 있는 곳에 길이 있다)의 will이죠. willing은 그 뜻이 있는 상태라서 '할 뜻이 있다'가 돼요.",
+   "ex": [
+    [
+     "I'm willing to help if you need me.",
+     "필요하면 도울 마음이 있어요."
+    ],
+    [
+     "I'm willing to pay more for better quality.",
+     "품질이 더 좋다면 돈을 더 낼 마음이 있어요."
+    ],
+    [
+     "Are you willing to work on weekends?",
+     "주말에도 일할 마음이 있어요?"
+    ]
+   ],
+   "try": "조건만 맞으면 기꺼이 할 수 있는 일을 말해 보세요."
+  },
+  {
+   "expr": "I can tell (that) ~",
+   "ipa": "/aɪ kæn tɛl/",
+   "ko": "~인 게 딱 보여요",
+   "point": "누가 말해 주지 않아도 보거나 들어서 알 수 있을 때. that은 보통 빼고 말해요. 뒤에 문장.",
+   "why": "tell에는 '말하다' 말고 '알아보다, 구별하다'라는 뜻이 있어요. tell the difference(차이를 알아보다), tell time(시계를 볼 줄 알다)의 tell이죠. 그래서 I can tell은 '말할 수 있다'가 아니라 '보면 안다'예요.",
+   "ex": [
+    [
+     "I can tell you're tired.",
+     "피곤한 게 딱 보여요."
+    ],
+    [
+     "I can tell she likes him.",
+     "그녀가 그를 좋아하는 게 보여요."
+    ],
+    [
+     "I could tell something was wrong.",
+     "뭔가 잘못됐다는 걸 알 수 있었어요."
+    ]
+   ],
+   "try": "말하지 않아도 보면 알 수 있는 것을 하나 말해 보세요."
+  },
+  {
+   "expr": "Now that ~",
+   "ipa": "/naʊ ðæt/",
+   "ko": "이제 ~하니까",
+   "point": "상황이 바뀌어서 그 결과로 달라진 일을 말할 때. 뒤에 문장. 전부터 그랬던 이유에는 because를 써요.",
+   "why": "now(지금) 뒤에 that 문장을 붙여서 '~가 된 지금'이라는 말이에요. 시간과 이유를 한꺼번에 말하는 셈이죠. 그래서 새로 생긴 상황에만 써요. 바뀐 게 없으면 now가 어색해져요.",
+   "ex": [
+    [
+     "Now that I live closer, I walk to work.",
+     "이제 가까이 사니까 걸어서 출근해요."
+    ],
+    [
+     "Now that the kids are older, we travel more.",
+     "이제 아이들이 커서 여행을 더 다녀요."
+    ],
+    [
+     "Now that you mention it, he did look tired.",
+     "듣고 보니 그가 피곤해 보이긴 했어요."
+    ]
+   ],
+   "try": "최근에 상황이 바뀌어서 달라진 점을 말해 보세요."
+  },
+  {
+   "expr": "It's no wonder (that) ~",
+   "ipa": "/ɪts noʊ ˈwʌndər/",
+   "ko": "~한 것도 당연해요",
+   "point": "이유를 알고 나니 그럴 만하다고 할 때. that은 보통 빼요. No wonder ~.로 줄여서도 많이 써요.",
+   "why": "wonder는 '궁금해하다'로 많이 쓰지만 '놀라운 일'이라는 뜻도 있어요. the Seven Wonders of the World(세계 7대 불가사의)의 wonder죠. no wonder는 '놀랄 일이 아니다', 곧 '당연하다'예요.",
+   "ex": [
+    [
+     "It's no wonder you're tired. You worked all weekend.",
+     "피곤한 것도 당연해요. 주말 내내 일했잖아요."
+    ],
+    [
+     "No wonder he was late. The traffic was terrible.",
+     "그가 늦은 것도 당연해요. 길이 엄청 막혔거든요."
+    ],
+    [
+     "It's no wonder she got the job.",
+     "그녀가 합격한 것도 당연해요."
+    ]
+   ],
+   "try": "이유를 알고 나니 당연하게 느껴진 일을 말해 보세요."
+  },
+  {
+   "expr": "No matter how ~",
+   "ipa": "/noʊ ˈmætər haʊ/",
+   "ko": "아무리 ~해도",
+   "point": "어떤 조건이든 결과가 안 바뀐다고 할 때. how 뒤에 형용사나 부사를 바로 붙이고 그 뒤에 주어와 동사.",
+   "why": "matter는 '중요하다, 문제가 되다'예요. It doesn't matter.(상관없어요)의 matter죠. no matter how ~는 '얼마나 ~한지는 상관없이'예요. how busy처럼 how와 형용사가 한 덩어리라서 둘을 붙여 말해요.",
+   "ex": [
+    [
+     "No matter how busy I am, I eat breakfast.",
+     "아무리 바빠도 아침은 먹어요."
+    ],
+    [
+     "No matter how hard I try, I can't wake up early.",
+     "아무리 애써도 일찍 못 일어나요."
+    ],
+    [
+     "No matter how late it is, call me.",
+     "아무리 늦어도 전화해요."
+    ]
+   ],
+   "try": "'아무리 ~해도' 꼭 지키는 것이나 안 되는 것을 말해 보세요."
+  }
+ ]
+}

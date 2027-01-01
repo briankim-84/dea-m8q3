@@ -3002,6 +3002,506 @@
    "ans": 0,
    "note": "doubt의 b는 소리 나지 않아요. I doubt it = 아닐 것 같아요. no doubt = 의심할 것 없이, 틀림없이.",
    "wk": "2026-W53"
+  },
+  {
+   "w": "certain",
+   "ko": "확신하는, 어떤",
+   "ex": "Are you certain about that?",
+   "exko": "그거 확실해요?",
+   "use": [
+    [
+     "Certain about",
+     "~에 대해 확신하는"
+    ],
+    [
+     "To a certain extent",
+     "어느 정도까지는"
+    ]
+   ],
+   "mcq": [
+    "I'm certainly that he called me.",
+    "I'm certain of that he called me.",
+    "I'm certain to that he called me.",
+    "I'm certain that he called me."
+   ],
+   "ans": 3,
+   "note": "certain = 확신하는 (sure보다 조금 더 딱딱한 말). 명사 앞에서는 '어떤, 특정한'이라는 뜻이에요 (a certain person).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "original",
+   "ko": "원래의, 독창적인",
+   "ex": "Let's go back to the original plan.",
+   "exko": "원래 계획으로 돌아가요.",
+   "use": [
+    [
+     "The original price",
+     "원래 가격"
+    ],
+    [
+     "An original idea",
+     "독창적인 생각"
+    ]
+   ],
+   "mcq": [
+    "The origin color was blue.",
+    "The original color were blue.",
+    "The original color was blue.",
+    "The originally color was blue."
+   ],
+   "ans": 2,
+   "note": "original = 맨 처음의, 원래의. '남을 따라 하지 않은, 독창적인'이라는 뜻도 있어요. originally = 원래는.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "natural",
+   "ko": "자연스러운, 자연의",
+   "ex": "It's natural to feel nervous.",
+   "exko": "긴장되는 건 당연해요.",
+   "use": [
+    [
+     "Natural light",
+     "자연광"
+    ],
+    [
+     "It's only natural to",
+     "~하는 건 당연하다"
+    ]
+   ],
+   "mcq": [
+    "Your English sounds naturally.",
+    "Your English sounds nature.",
+    "Your English sounds natural.",
+    "Your English sound natural."
+   ],
+   "ans": 2,
+   "note": "sound + 형용사 = ~하게 들리다. 우리말로는 '자연스럽게'지만 naturally가 아니라 natural이에요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "serious",
+   "ko": "진지한, 심각한",
+   "ex": "Are you serious?",
+   "exko": "진심이에요?",
+   "use": [
+    [
+     "A serious problem",
+     "심각한 문제"
+    ],
+    [
+     "Serious about",
+     "~에 진심인"
+    ]
+   ],
+   "mcq": [
+    "She's seriously about learning English.",
+    "She's serious for learning English.",
+    "She's serious about learning English.",
+    "She's serious about learn English."
+   ],
+   "ans": 2,
+   "note": "serious = 진지한, 심각한. be serious about ~ing = ~에 진심이다. Are you serious? = 진짜예요?",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "simple",
+   "ko": "간단한, 단순한",
+   "ex": "The answer is simple.",
+   "exko": "답은 간단해요.",
+   "use": [
+    [
+     "Keep it simple",
+     "단순하게 하다"
+    ],
+    [
+     "A simple question",
+     "간단한 질문"
+    ]
+   ],
+   "mcq": [
+    "Let's keep it simply.",
+    "Let's kept it simple.",
+    "Let's keep it simple.",
+    "Let's keeping it simple."
+   ],
+   "ans": 2,
+   "note": "keep it + 형용사 = 그것을 ~한 상태로 두다. 그래서 simply가 아니라 simple이에요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "entire",
+   "ko": "전체의",
+   "ex": "I spent the entire day at home.",
+   "exko": "하루 종일 집에 있었어요.",
+   "use": [
+    [
+     "The entire day",
+     "하루 종일"
+    ],
+    [
+     "The entire team",
+     "팀 전체"
+    ]
+   ],
+   "mcq": [
+    "She read the entirety book in one day.",
+    "She read entire the book in one day.",
+    "She read the entirely book in one day.",
+    "She read the entire book in one day."
+   ],
+   "ans": 3,
+   "note": "entire = 처음부터 끝까지 통째로. whole과 비슷하고, the entire + 명사 순서로 써요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "specific",
+   "ko": "구체적인, 특정한",
+   "ex": "Can you be more specific?",
+   "exko": "좀 더 구체적으로 말해 줄래요?",
+   "use": [
+    [
+     "A specific reason",
+     "특별한 이유"
+    ],
+    [
+     "Be specific about",
+     "~에 대해 구체적으로 말하다"
+    ]
+   ],
+   "mcq": [
+    "Do you have a specific date on mind?",
+    "Do you have a specifically date in mind?",
+    "Do you has a specific date in mind?",
+    "Do you have a specific date in mind?"
+   ],
+   "ans": 3,
+   "note": "specific = 딱 집어 말할 수 있는, 구체적인. to be specific = 구체적으로 말하면.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "previous",
+   "ko": "이전의",
+   "ex": "I learned a lot at my previous job.",
+   "exko": "전 직장에서 많이 배웠어요.",
+   "use": [
+    [
+     "The previous day",
+     "그 전날"
+    ],
+    [
+     "Previous experience",
+     "이전 경험"
+    ]
+   ],
+   "mcq": [
+    "No previously experience is needed.",
+    "No previous experienced is needed.",
+    "No previous experience is needed.",
+    "No previous experience are needed."
+   ],
+   "ans": 2,
+   "note": "previous = 바로 앞의, 이전의. 명사 앞에 써요. previously = 이전에.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "fair",
+   "ko": "공정한, 공평한",
+   "ex": "That's not fair!",
+   "exko": "그건 불공평해요!",
+   "use": [
+    [
+     "A fair price",
+     "적당한 가격"
+    ],
+    [
+     "To be fair",
+     "공정하게 말하면"
+    ]
+   ],
+   "mcq": [
+    "It's not fair to blaming her.",
+    "It's not fairly to blame her.",
+    "It's not fair to blame her.",
+    "It's not fairness to blame her."
+   ],
+   "ans": 2,
+   "note": "fair = 공정한. It's (not) fair to 동사 = ~하는 건 공평하다(하지 않다). unfair = 불공평한.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "extra",
+   "ko": "추가의, 여분의",
+   "ex": "Do you have an extra pen?",
+   "exko": "남는 펜 있어요?",
+   "use": [
+    [
+     "At no extra cost",
+     "추가 비용 없이"
+    ],
+    [
+     "An extra hour",
+     "한 시간 더"
+    ]
+   ],
+   "mcq": [
+    "Is there an extra charging for delivery?",
+    "Is there an extra charge for delivery?",
+    "Are there an extra charge for delivery?",
+    "Is there a extra charge for delivery?"
+   ],
+   "ans": 1,
+   "note": "extra = 더 있는, 추가의. 모음 소리로 시작해서 an extra예요. extra charge = 추가 요금.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "physical",
+   "ko": "몸의, 신체적인",
+   "ex": "I need more physical activity.",
+   "exko": "몸을 더 움직여야 해요.",
+   "use": [
+    [
+     "Physical exercise",
+     "신체 운동"
+    ],
+    [
+     "A physical copy",
+     "(파일이 아닌) 실물"
+    ]
+   ],
+   "mcq": [
+    "Moving boxes is hard physical works.",
+    "Moving boxes is hard physically work.",
+    "Moving boxes are hard physical work.",
+    "Moving boxes is hard physical work."
+   ],
+   "ans": 3,
+   "note": "physical = 몸의, 눈에 보이는 실물의. 반대로 마음·정신의 것은 mental. 병원에서 받는 건강 검진도 a physical이라고 해요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "active",
+   "ko": "활동적인",
+   "ex": "My dad is still very active.",
+   "exko": "아버지는 아직도 아주 활동적이세요.",
+   "use": [
+    [
+     "Stay active",
+     "꾸준히 몸을 움직이다"
+    ],
+    [
+     "An active lifestyle",
+     "활동적인 생활"
+    ]
+   ],
+   "mcq": [
+    "Walking helps me stay activity.",
+    "Walking helps me stay active.",
+    "Walking help me stay active.",
+    "Walking helps me stay actively."
+   ],
+   "ans": 1,
+   "note": "stay + 형용사 = ~한 상태를 유지하다. active = 활동적인, 명사는 activity.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "independent",
+   "ko": "독립적인",
+   "ex": "She's very independent for her age.",
+   "exko": "그 아이는 나이에 비해 아주 독립적이에요.",
+   "use": [
+    [
+     "Independent of",
+     "~에서 독립한"
+    ],
+    [
+     "An independent bookstore",
+     "독립 서점"
+    ]
+   ],
+   "mcq": [
+    "I want to being financially independent.",
+    "I want to be financial independent.",
+    "I want to be financially independent.",
+    "I want to be financially independence."
+   ],
+   "ans": 2,
+   "note": "independent = 남에게 기대지 않는. 명사는 independence. financially independent = 경제적으로 독립한.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "direct",
+   "ko": "직접적인, 직행의",
+   "ex": "Is there a direct flight to Rome?",
+   "exko": "로마 직항이 있나요?",
+   "use": [
+    [
+     "A direct flight",
+     "직항편"
+    ],
+    [
+     "Be direct with",
+     "~에게 솔직하게 말하다"
+    ]
+   ],
+   "mcq": [
+    "Let me being direct with you.",
+    "Let me be directly with you.",
+    "Let me be direct with you.",
+    "Let me be direction with you."
+   ],
+   "ans": 2,
+   "note": "direct = 돌아가지 않고 바로 가는. 말투에 쓰면 '돌려 말하지 않는'이라는 뜻이에요. directly = 곧바로.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "rich",
+   "ko": "부유한, 풍부한",
+   "ex": "This soup has a rich flavor.",
+   "exko": "이 수프는 맛이 진해요.",
+   "use": [
+    [
+     "Get rich",
+     "부자가 되다"
+    ],
+    [
+     "Rich in",
+     "~이 풍부한"
+    ]
+   ],
+   "mcq": [
+    "Spinach is richly in iron.",
+    "Spinach is rich in iron.",
+    "Spinach is rich of iron.",
+    "Spinach is rich in irons."
+   ],
+   "ans": 1,
+   "note": "rich = 부유한. 맛이 진하거나, 무언가가 많이 들어 있을 때도 써요. rich in ~ = ~이 풍부한.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "sweet",
+   "ko": "달콤한, 다정한",
+   "ex": "That's so sweet of you.",
+   "exko": "정말 다정하시네요.",
+   "use": [
+    [
+     "Have a sweet tooth",
+     "단것을 좋아하다"
+    ],
+    [
+     "Sweet of you",
+     "다정한, 고마운"
+    ]
+   ],
+   "mcq": [
+    "This coffee are too sweet for me.",
+    "This coffee is too sweetness for me.",
+    "This coffee is too sweet for me.",
+    "This coffee is too sweetly for me."
+   ],
+   "ans": 2,
+   "note": "sweet = 달콤한. 사람에게 쓰면 '다정한'. That's sweet of you = 고마워요, 다정하네요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "various",
+   "ko": "여러 가지의",
+   "ex": "We sell various kinds of tea.",
+   "exko": "저희는 여러 종류의 차를 팔아요.",
+   "use": [
+    [
+     "Various kinds of",
+     "여러 종류의"
+    ],
+    [
+     "For various reasons",
+     "여러 가지 이유로"
+    ]
+   ],
+   "mcq": [
+    "He quit for various reason.",
+    "He quit for variously reasons.",
+    "He quit for variety reasons.",
+    "He quit for various reasons."
+   ],
+   "ans": 3,
+   "note": "various = 여러 가지의. 뒤에는 항상 복수 명사가 와요 (various reasons). 명사는 variety.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "complete",
+   "ko": "완전한, 다 끝난",
+   "ex": "The work is almost complete.",
+   "exko": "일이 거의 다 끝났어요.",
+   "use": [
+    [
+     "A complete stranger",
+     "생판 모르는 사람"
+    ],
+    [
+     "A complete waste of time",
+     "완전한 시간 낭비"
+    ]
+   ],
+   "mcq": [
+    "The meeting were a complete waste of time.",
+    "The meeting was a completely waste of time.",
+    "The meeting was a complete wasting of time.",
+    "The meeting was a complete waste of time."
+   ],
+   "ans": 3,
+   "note": "complete = 빠진 것 없이 완전한. 명사(waste) 앞이라서 completely가 아니라 complete예요. '끝내다'라는 동사로도 써요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "responsible",
+   "ko": "책임지는, 책임감 있는",
+   "ex": "Who's responsible for this?",
+   "exko": "이거 누가 담당하세요?",
+   "use": [
+    [
+     "Responsible for",
+     "~을 맡은, ~에 책임이 있는"
+    ],
+    [
+     "A responsible person",
+     "책임감 있는 사람"
+    ]
+   ],
+   "mcq": [
+    "I'm responsible for the budget.",
+    "I'm responsible of the budget.",
+    "I'm responsible to the budget.",
+    "I'm responsibility for the budget."
+   ],
+   "ans": 0,
+   "note": "be responsible for = ~을 맡다, ~에 책임이 있다. 명사는 responsibility.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "famous",
+   "ko": "유명한",
+   "ex": "This town is famous for its bread.",
+   "exko": "이 동네는 빵으로 유명해요.",
+   "use": [
+    [
+     "Famous for",
+     "~으로 유명한"
+    ],
+    [
+     "A famous singer",
+     "유명한 가수"
+    ]
+   ],
+   "mcq": [
+    "Jeonju is fame for its food.",
+    "Jeonju is famous as its food.",
+    "Jeonju is famous for its food.",
+    "Jeonju is famous of its food."
+   ],
+   "ans": 2,
+   "note": "famous for + 유명한 이유 = ~으로 유명한. famous as + 신분 = ~로서 유명한 (famous as a singer).",
+   "wk": "2027-W01"
   }
  ]
 }

@@ -3502,6 +3502,506 @@
    "ans": 1,
    "note": "aftermath = 큰 사고·재난이 지나간 뒤의 상황. in the aftermath of N = N의 여파 속에서.",
    "wk": "2026-W53"
+  },
+  {
+   "w": "reluctant",
+   "ko": "내키지 않아 하는, 망설이는",
+   "ex": "She was reluctant to talk about it.",
+   "exko": "그녀는 그 얘기를 꺼리는 눈치였어요.",
+   "use": [
+    [
+     "Reluctant to",
+     "~하기를 꺼리는"
+    ],
+    [
+     "A reluctant yes",
+     "마지못해 한 승낙"
+    ]
+   ],
+   "mcq": [
+    "He was reluctantly to sign the contract.",
+    "He was reluctant for sign the contract.",
+    "He was reluctant to signing the contract.",
+    "He was reluctant to sign the contract."
+   ],
+   "ans": 3,
+   "note": "be reluctant to 동사 = ~하기를 꺼리다. 부사는 reluctantly(마지못해), 명사는 reluctance.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "vulnerable",
+   "ko": "취약한, 상처받기 쉬운",
+   "ex": "Older people are more vulnerable to the flu.",
+   "exko": "어르신들은 독감에 더 취약해요.",
+   "use": [
+    [
+     "Vulnerable to",
+     "~에 취약한"
+    ],
+    [
+     "Feel vulnerable",
+     "무방비하다고 느끼다"
+    ]
+   ],
+   "mcq": [
+    "The system is vulnerable for attacks.",
+    "The system is vulnerability to attacks.",
+    "The system is vulnerable to attacks.",
+    "The system is vulnerably to attacks."
+   ],
+   "ans": 2,
+   "note": "be vulnerable to = ~에 취약하다. 사람이 약한 속마음을 드러낼 때도 써요 (be vulnerable with someone).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "subtle",
+   "ko": "미묘한, 은근한",
+   "ex": "There's a subtle difference between the two.",
+   "exko": "둘 사이에 미묘한 차이가 있어요.",
+   "use": [
+    [
+     "A subtle difference",
+     "미묘한 차이"
+    ],
+    [
+     "A subtle hint",
+     "은근한 힌트"
+    ]
+   ],
+   "mcq": [
+    "She gave me a subtle hint.",
+    "She gave me a subtly hint.",
+    "She gave me a subtle hints.",
+    "She gave me a subtlety hint."
+   ],
+   "ans": 0,
+   "note": "subtle = 눈에 확 띄지 않고 은근한. b는 소리 내지 않아요. 부사는 subtly.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "fragile",
+   "ko": "깨지기 쉬운, 약한",
+   "ex": "Be careful. It's fragile.",
+   "exko": "조심하세요. 깨지기 쉬워요.",
+   "use": [
+    [
+     "Handle fragile items",
+     "깨지기 쉬운 물건을 다루다"
+    ],
+    [
+     "Fragile health",
+     "약한 건강"
+    ]
+   ],
+   "mcq": [
+    "These glasses are extremely fragile.",
+    "These glasses are extremely fragility.",
+    "These glasses is extremely fragile.",
+    "These glasses are extreme fragile."
+   ],
+   "ans": 0,
+   "note": "fragile = 깨지기 쉬운. 물건뿐 아니라 건강·평화·자존심(a fragile ego)에도 써요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "hostile",
+   "ko": "적대적인",
+   "ex": "He sounded hostile on the phone.",
+   "exko": "전화 목소리가 적대적이었어요.",
+   "use": [
+    [
+     "A hostile environment",
+     "적대적인 환경"
+    ],
+    [
+     "Hostile toward",
+     "~에게 적대적인"
+    ]
+   ],
+   "mcq": [
+    "The crowd was hostile toward the speaker.",
+    "The crowd was hostile on the speaker.",
+    "The crowd was hostilely toward the speaker.",
+    "The crowd was hostility toward the speaker."
+   ],
+   "ans": 0,
+   "note": "hostile = 적대적인. hostile toward/to 사람. 명사는 hostility. 회사를 억지로 사들이는 건 hostile takeover.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "ironic",
+   "ko": "아이러니한, 얄궂은",
+   "ex": "It's ironic that the fire station burned down.",
+   "exko": "소방서가 불에 타다니 아이러니하네요.",
+   "use": [
+    [
+     "It's ironic that",
+     "~라니 아이러니하다"
+    ],
+    [
+     "An ironic twist",
+     "얄궂은 반전"
+    ]
+   ],
+   "mcq": [
+    "It's ironic to the chef can't taste salt.",
+    "It's ironically that the chef can't taste salt.",
+    "It's ironic that the chef can't taste salt.",
+    "It's irony that the chef can't taste salt."
+   ],
+   "ans": 2,
+   "note": "ironic = 기대와 정반대라서 얄궂은. 명사는 irony, 부사 ironically는 '얄궂게도'.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "legitimate",
+   "ko": "정당한, 합법적인",
+   "ex": "That's a legitimate question.",
+   "exko": "그건 충분히 할 만한 질문이에요.",
+   "use": [
+    [
+     "A legitimate reason",
+     "정당한 이유"
+    ],
+    [
+     "A legitimate business",
+     "합법적인 사업체"
+    ]
+   ],
+   "mcq": [
+    "She had a legitimate reason for being late.",
+    "She had a legitimately reason for being late.",
+    "She had a legitimate reason of being late.",
+    "She had a legitimacy reason for being late."
+   ],
+   "ans": 0,
+   "note": "legitimate = 정당한, 법에 맞는. 짧게 줄인 말이 legit이에요. 명사는 legitimacy.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "persistent",
+   "ko": "끈질긴, 계속되는",
+   "ex": "I've had a persistent cough for weeks.",
+   "exko": "몇 주째 기침이 안 떨어져요.",
+   "use": [
+    [
+     "A persistent cough",
+     "계속되는 기침"
+    ],
+    [
+     "Persistent efforts",
+     "끈질긴 노력"
+    ]
+   ],
+   "mcq": [
+    "He's persistently and never gives up.",
+    "He's persistent and never gives up.",
+    "He's persistent and never give up.",
+    "He's persistence and never gives up."
+   ],
+   "ans": 1,
+   "note": "persistent = 포기하지 않는, 좀처럼 사라지지 않는. 동사는 persist, 명사는 persistence.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "prominent",
+   "ko": "유명한, 눈에 띄는",
+   "ex": "She's a prominent lawyer.",
+   "exko": "그녀는 이름난 변호사예요.",
+   "use": [
+    [
+     "A prominent figure",
+     "저명한 인물"
+    ],
+    [
+     "Play a prominent role",
+     "두드러진 역할을 하다"
+    ]
+   ],
+   "mcq": [
+    "He played a prominence role in the project.",
+    "He played a prominently role in the project.",
+    "He played a prominent role in the project.",
+    "He did a prominent role in the project."
+   ],
+   "ans": 2,
+   "note": "prominent = 잘 알려진, 눈에 잘 띄는. play a role = 역할을 하다 (do가 아니라 play).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "rigid",
+   "ko": "뻣뻣한, 융통성 없는",
+   "ex": "The rules are too rigid.",
+   "exko": "규칙이 너무 빡빡해요.",
+   "use": [
+    [
+     "A rigid schedule",
+     "빡빡한 일정"
+    ],
+    [
+     "Rigid rules",
+     "융통성 없는 규칙"
+    ]
+   ],
+   "mcq": [
+    "Our schedule isn't that rigid.",
+    "Our schedule isn't that rigidly.",
+    "Our schedule isn't that rigidity.",
+    "Our schedule aren't that rigid."
+   ],
+   "ans": 0,
+   "note": "rigid = 휘지 않는, 융통성 없는. 반대는 flexible. that은 여기서 '그렇게까지'라는 뜻이에요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "stubborn",
+   "ko": "고집 센",
+   "ex": "My dad is so stubborn.",
+   "exko": "우리 아빠는 고집이 정말 세요.",
+   "use": [
+    [
+     "A stubborn stain",
+     "잘 안 지워지는 얼룩"
+    ],
+    [
+     "Too stubborn to",
+     "고집이 세서 ~하지 않는"
+    ]
+   ],
+   "mcq": [
+    "He's too stubbornly to ask for help.",
+    "He's too stubborn to ask for help.",
+    "He's too stubborn for ask for help.",
+    "He's too stubborn asking for help."
+   ],
+   "ans": 1,
+   "note": "too 형용사 to 동사 = 너무 ~해서 ~하지 못하다. stubborn은 얼룩·감기처럼 안 없어지는 것에도 써요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "substantial",
+   "ko": "상당한",
+   "ex": "We made substantial progress.",
+   "exko": "상당한 진전이 있었어요.",
+   "use": [
+    [
+     "A substantial amount",
+     "상당한 양"
+    ],
+    [
+     "Substantial progress",
+     "상당한 진전"
+    ]
+   ],
+   "mcq": [
+    "They spent a substantial amount of money.",
+    "They spent a substance amount of money.",
+    "They spent a substantially amount of money.",
+    "They spent a substantial amounts of money."
+   ],
+   "ans": 0,
+   "note": "substantial = 양이나 정도가 꽤 큰. 밥이 든든할 때도 써요 (a substantial meal). 부사는 substantially.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "superficial",
+   "ko": "피상적인, 겉만 보는",
+   "ex": "Luckily, the cut was only superficial.",
+   "exko": "다행히 살짝 베인 정도였어요.",
+   "use": [
+    [
+     "A superficial wound",
+     "가벼운 상처"
+    ],
+    [
+     "On a superficial level",
+     "겉으로 보기에는"
+    ]
+   ],
+   "mcq": [
+    "Our conversation was pretty superficially.",
+    "Our conversation were pretty superficial.",
+    "Our conversation was prettily superficial.",
+    "Our conversation was pretty superficial."
+   ],
+   "ans": 3,
+   "note": "superficial = 깊이 들어가지 않고 겉에 머무는. 상처·대화·지식·사람에게 모두 써요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "vague",
+   "ko": "애매한, 막연한",
+   "ex": "His answer was pretty vague.",
+   "exko": "그의 대답은 꽤 애매했어요.",
+   "use": [
+    [
+     "A vague idea",
+     "막연한 생각"
+    ],
+    [
+     "Vague about",
+     "~에 대해 얼버무리는"
+    ]
+   ],
+   "mcq": [
+    "I have a vaguely memory of that day.",
+    "I have a vague memorize of that day.",
+    "I have a vague memory of that day.",
+    "I have vague a memory of that day."
+   ],
+   "ans": 2,
+   "note": "vague = 뚜렷하지 않고 막연한. 부사는 vaguely (I vaguely remember = 어렴풋이 기억나요).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "widespread",
+   "ko": "널리 퍼진",
+   "ex": "The storm caused widespread damage.",
+   "exko": "폭풍으로 곳곳에 피해가 났어요.",
+   "use": [
+    [
+     "Widespread support",
+     "폭넓은 지지"
+    ],
+    [
+     "A widespread belief",
+     "널리 퍼진 믿음"
+    ]
+   ],
+   "mcq": [
+    "The plan have widespread support.",
+    "The plan has widespread supporting.",
+    "The plan has widespread support.",
+    "The plan has widely support."
+   ],
+   "ans": 2,
+   "note": "widespread = 여기저기 널리 퍼진. support가 명사라서 앞에는 형용사 widespread가 와요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "desperate",
+   "ko": "절박한, 간절한",
+   "ex": "I was desperate for a job.",
+   "exko": "일자리가 정말 절실했어요.",
+   "use": [
+    [
+     "Desperate for",
+     "~이 간절한"
+    ],
+    [
+     "Desperate to",
+     "~하고 싶어 못 견디는"
+    ]
+   ],
+   "mcq": [
+    "She was desperate for get home.",
+    "She was desperate to got home.",
+    "She was desperate to get home.",
+    "She was desperately to get home."
+   ],
+   "ans": 2,
+   "note": "desperate for + 명사 / desperate to + 동사 = ~이 간절하다. 부사는 desperately.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "generous",
+   "ko": "후한, 너그러운",
+   "ex": "That's very generous of you.",
+   "exko": "정말 후하시네요.",
+   "use": [
+    [
+     "Generous with",
+     "~을 아끼지 않는"
+    ],
+    [
+     "A generous offer",
+     "후한 제안"
+    ]
+   ],
+   "mcq": [
+    "She's always generous to her time.",
+    "She's always generous with her time.",
+    "She's always generously with her time.",
+    "She's always generosity with her time."
+   ],
+   "ans": 1,
+   "note": "generous with + 시간·돈 = ~을 아끼지 않는, generous to + 사람 = ~에게 너그러운. 명사는 generosity.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "grateful",
+   "ko": "감사하는",
+   "ex": "I'm so grateful for your help.",
+   "exko": "도와주셔서 정말 감사해요.",
+   "use": [
+    [
+     "Grateful for",
+     "~에 감사하는"
+    ],
+    [
+     "I'd be grateful if",
+     "~해 주시면 감사하겠습니다"
+    ]
+   ],
+   "mcq": [
+    "I'm grateful of you for your support.",
+    "I'm grateful to you for your support.",
+    "I'm gratitude to you for your support.",
+    "I'm gratefully to you for your support."
+   ],
+   "ans": 1,
+   "note": "grateful to 사람 for 일 = ~에게 ~을 고마워하다. 철자는 great가 아니라 grate-로 시작해요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "harsh",
+   "ko": "가혹한, 거친",
+   "ex": "Don't be so harsh on yourself.",
+   "exko": "자신한테 너무 모질게 굴지 마세요.",
+   "use": [
+    [
+     "Harsh criticism",
+     "혹독한 비판"
+    ],
+    [
+     "Harsh on",
+     "~에게 가혹한"
+    ]
+   ],
+   "mcq": [
+    "The winters here are harshness.",
+    "The winters here are harsh.",
+    "The winters here is harsh.",
+    "The winters here are harshly."
+   ],
+   "ans": 1,
+   "note": "harsh = 가혹한, 거친. 날씨·말·벌·비판에 모두 써요. be harsh on 사람 = ~에게 심하게 대하다.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "humble",
+   "ko": "겸손한, 소박한",
+   "ex": "He's talented but very humble.",
+   "exko": "그는 재능이 있는데도 아주 겸손해요.",
+   "use": [
+    [
+     "Humble beginnings",
+     "변변치 않은 시작"
+    ],
+    [
+     "In my humble opinion",
+     "제 짧은 생각으로는"
+    ]
+   ],
+   "mcq": [
+    "She stayed humbly after she became famous.",
+    "She stayed humility after she became famous.",
+    "She stayed humble after she became famous.",
+    "She stayed humble after she become famous."
+   ],
+   "ans": 2,
+   "note": "humble = 잘난 체하지 않는, 소박한. stay + 형용사라서 humbly가 아니에요. 명사는 humility.",
+   "wk": "2027-W01"
   }
  ]
 }

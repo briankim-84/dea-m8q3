@@ -7002,6 +7002,506 @@
    "ans": 1,
    "note": "comparison = 비교 (동사는 compare A with/to B). in comparison with N = N과 비교하면.",
    "wk": "2026-W53"
+  },
+  {
+   "w": "develop",
+   "ko": "개발하다, 발달하다",
+   "ex": "She developed a new app.",
+   "exko": "그녀가 새 앱을 개발했어요.",
+   "use": [
+    [
+     "Develop a habit",
+     "습관을 들이다"
+    ],
+    [
+     "Develop skills",
+     "실력을 키우다"
+    ]
+   ],
+   "mcq": [
+    "He developed to a bad habit last year.",
+    "He developed a bad habit last year.",
+    "He was developed a bad habit last year.",
+    "He development a bad habit last year."
+   ],
+   "ans": 1,
+   "note": "develop = 개발하다, 점점 키워 가다. 습관·실력·병에도 써요 (develop a cough). 명사는 development.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "raise",
+   "ko": "올리다, 기르다, (문제를) 꺼내다",
+   "ex": "They raised the price again.",
+   "exko": "가격을 또 올렸어요.",
+   "use": [
+    [
+     "Raise your hand",
+     "손을 들다"
+    ],
+    [
+     "Raise a child",
+     "아이를 키우다"
+    ]
+   ],
+   "mcq": [
+    "Please raise your hand if you have a question.",
+    "Please raising your hand if you have a question.",
+    "Please rise your hand if you have a question.",
+    "Please raises your hand if you have a question."
+   ],
+   "ans": 0,
+   "note": "raise = (무엇을) 올리다. 뒤에 목적어가 와요. rise는 '(스스로) 올라가다'라서 목적어가 없어요 (Prices rose).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "mention",
+   "ko": "언급하다",
+   "ex": "He didn't mention it.",
+   "exko": "그 얘기는 안 하던데요.",
+   "use": [
+    [
+     "Mention it to",
+     "~에게 그 얘기를 하다"
+    ],
+    [
+     "As I mentioned",
+     "말씀드렸듯이"
+    ]
+   ],
+   "mcq": [
+    "Did she mention to the meeting?",
+    "Did she mentioned the meeting?",
+    "Did she mention the meeting?",
+    "Did she mention about the meeting?"
+   ],
+   "ans": 2,
+   "note": "mention 뒤에는 about 없이 바로 말한 내용이 와요. as I mentioned (earlier) = (아까) 말했듯이.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "exist",
+   "ko": "존재하다",
+   "ex": "Do aliens really exist?",
+   "exko": "외계인이 진짜 있을까요?",
+   "use": [
+    [
+     "Exist in",
+     "~에 존재하다"
+    ],
+    [
+     "No longer exist",
+     "더는 존재하지 않다"
+    ]
+   ],
+   "mcq": [
+    "That shop doesn't exists anymore.",
+    "That shop isn't exist anymore.",
+    "That shop doesn't exist anymore.",
+    "That shop doesn't existing anymore."
+   ],
+   "ans": 2,
+   "note": "exist = 존재하다. 동사라서 부정문은 is not이 아니라 doesn't exist예요. 명사는 existence.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "taste",
+   "ko": "맛이 나다, 맛보다",
+   "ex": "This tastes amazing!",
+   "exko": "이거 진짜 맛있어요!",
+   "use": [
+    [
+     "Taste like",
+     "~ 같은 맛이 나다"
+    ],
+    [
+     "Taste good",
+     "맛있다"
+    ]
+   ],
+   "mcq": [
+    "It tastes like chicken.",
+    "It tastes as like chicken.",
+    "It's taste like chicken.",
+    "It tastes likely chicken."
+   ],
+   "ans": 0,
+   "note": "taste + 형용사 = ~한 맛이 나다. taste like + 명사 = ~ 같은 맛이 나다. 명사로는 '맛, 취향'이에요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "exercise",
+   "ko": "운동하다, 운동",
+   "ex": "I exercise three times a week.",
+   "exko": "일주일에 세 번 운동해요.",
+   "use": [
+    [
+     "Exercise regularly",
+     "꾸준히 운동하다"
+    ],
+    [
+     "Get some exercise",
+     "운동을 좀 하다"
+    ]
+   ],
+   "mcq": [
+    "I need to get many exercise.",
+    "I need to get more exercise.",
+    "I need to getting more exercise.",
+    "I need to get more exercising."
+   ],
+   "ans": 1,
+   "note": "exercise = 운동하다. 명사로 '운동'일 때는 셀 수 없어서 some/more exercise. '연습 문제'라는 뜻일 때는 셀 수 있어요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "teach",
+   "ko": "가르치다",
+   "ex": "She teaches math at a high school.",
+   "exko": "그녀는 고등학교에서 수학을 가르쳐요.",
+   "use": [
+    [
+     "Teach 사람 how to",
+     "~에게 ~하는 법을 가르치다"
+    ],
+    [
+     "Teach yourself",
+     "혼자 배우다"
+    ]
+   ],
+   "mcq": [
+    "He taught to me how to drive.",
+    "He teached me how to drive.",
+    "He taught me how drive to.",
+    "He taught me how to drive."
+   ],
+   "ans": 3,
+   "note": "teach - taught - taught. teach 사람 how to 동사 = ~에게 ~하는 법을 가르치다.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "laugh",
+   "ko": "웃다",
+   "ex": "Don't laugh at me!",
+   "exko": "저 비웃지 마세요!",
+   "use": [
+    [
+     "Laugh at",
+     "~을 보고 웃다, 비웃다"
+    ],
+    [
+     "Make 사람 laugh",
+     "~을 웃게 하다"
+    ]
+   ],
+   "mcq": [
+    "That show always makes me laugh.",
+    "That show always makes me laughed.",
+    "That show always makes me to laugh.",
+    "That show always makes me laughing."
+   ],
+   "ans": 0,
+   "note": "laugh = 소리 내어 웃다. make 사람 + 동사원형 = ~을 ~하게 만들다. 그래서 to laugh가 아니라 laugh예요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "maintain",
+   "ko": "유지하다",
+   "ex": "It's hard to maintain a healthy weight.",
+   "exko": "건강한 체중을 유지하기가 어려워요.",
+   "use": [
+    [
+     "Maintain a balance",
+     "균형을 유지하다"
+    ],
+    [
+     "Maintain contact",
+     "연락을 이어 가다"
+    ]
+   ],
+   "mcq": [
+    "We need to maintain good quality.",
+    "We need to maintenance good quality.",
+    "We need to maintain with good quality.",
+    "We need to maintaining good quality."
+   ],
+   "ans": 0,
+   "note": "maintain = 상태를 그대로 유지하다, 잘 관리하다. 명사는 maintenance (점검, 유지 관리).",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "measure",
+   "ko": "재다, 측정하다",
+   "ex": "Can you measure the table?",
+   "exko": "테이블 치수 좀 재 줄래요?",
+   "use": [
+    [
+     "Measure the size",
+     "크기를 재다"
+    ],
+    [
+     "Take measures",
+     "조치를 취하다"
+    ]
+   ],
+   "mcq": [
+    "Let me measures the window first.",
+    "Let me measure the window first.",
+    "Let me measurement the window first.",
+    "Let me measure of the window first."
+   ],
+   "ans": 1,
+   "note": "measure = 길이·크기를 재다. 명사로 '조치'라는 뜻도 있어요 (take measures). 치수는 measurements.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "fill",
+   "ko": "채우다",
+   "ex": "Fill the bottle with water.",
+   "exko": "병에 물을 채우세요.",
+   "use": [
+    [
+     "Fill with",
+     "~으로 채우다"
+    ],
+    [
+     "Fill out a form",
+     "양식을 작성하다"
+    ]
+   ],
+   "mcq": [
+    "She fill the glass with juice yesterday.",
+    "She filled the glass by juice.",
+    "She filled the glass with juice.",
+    "She filled the glass of juice."
+   ],
+   "ans": 2,
+   "note": "fill A with B = A를 B로 채우다. fill out a form = 양식을 작성하다. be full of = ~으로 가득 차 있다.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "smile",
+   "ko": "미소 짓다, 미소",
+   "ex": "She smiled at me.",
+   "exko": "그녀가 저를 보고 웃었어요.",
+   "use": [
+    [
+     "Smile at",
+     "~에게 미소 짓다"
+    ],
+    [
+     "With a smile",
+     "웃으면서"
+    ]
+   ],
+   "mcq": [
+    "The baby was smiled at me.",
+    "The baby smiled me.",
+    "The baby smiled at me.",
+    "The baby smiled to at me."
+   ],
+   "ans": 2,
+   "note": "smile = 소리 없이 웃다, laugh = 소리 내어 웃다. smile at 사람 = ~을 보고 웃다.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "struggle",
+   "ko": "애를 먹다, 고전하다",
+   "ex": "I'm struggling with my homework.",
+   "exko": "숙제 때문에 애먹고 있어요.",
+   "use": [
+    [
+     "Struggle with",
+     "~으로 힘들어하다"
+    ],
+    [
+     "Struggle to",
+     "~하느라 애쓰다"
+    ]
+   ],
+   "mcq": [
+    "He's struggle to find a job.",
+    "He's struggling for find a job.",
+    "He's struggling to find a job.",
+    "He's struggling to finding a job."
+   ],
+   "ans": 2,
+   "note": "struggle with + 명사, struggle to + 동사 = ~하느라 애를 먹다. 명사로 '힘든 싸움'이라는 뜻도 있어요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "fail",
+   "ko": "실패하다, (시험에) 떨어지다",
+   "ex": "I failed my driving test.",
+   "exko": "운전면허 시험에 떨어졌어요.",
+   "use": [
+    [
+     "Fail a test",
+     "시험에 떨어지다"
+    ],
+    [
+     "Fail to",
+     "~하지 못하다"
+    ]
+   ],
+   "mcq": [
+    "She failed the test twice.",
+    "She failed to the test twice.",
+    "She was fail the test twice.",
+    "She failed on the test twice."
+   ],
+   "ans": 0,
+   "note": "fail + 시험 = 시험에 떨어지다 (전치사 없이). fail to 동사 = ~하지 못하다. 명사는 failure.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "seek",
+   "ko": "찾다, 구하다",
+   "ex": "You should seek legal advice.",
+   "exko": "법률 상담을 받아 보셔야 해요.",
+   "use": [
+    [
+     "Seek advice",
+     "조언을 구하다"
+    ],
+    [
+     "Seek help",
+     "도움을 구하다"
+    ]
+   ],
+   "mcq": [
+    "He seeked advice from his boss.",
+    "He sought advices from his boss.",
+    "He sought advice from his boss.",
+    "He sought an advice from his boss."
+   ],
+   "ans": 2,
+   "note": "seek - sought - sought. look for보다 딱딱한 말로, 조언·도움·일자리를 구할 때 써요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "affect",
+   "ko": "영향을 주다",
+   "ex": "Stress affects your sleep.",
+   "exko": "스트레스는 잠에 영향을 줘요.",
+   "use": [
+    [
+     "Affect your health",
+     "건강에 영향을 주다"
+    ],
+    [
+     "Be affected by",
+     "~의 영향을 받다"
+    ]
+   ],
+   "mcq": [
+    "The weather affects to my mood.",
+    "The weather effects my mood.",
+    "The weather affects my mood.",
+    "The weather affect my mood."
+   ],
+   "ans": 2,
+   "note": "affect = 영향을 주다 (동사), effect = 영향 (명사). affect 뒤에는 to 없이 바로 목적어가 와요.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "represent",
+   "ko": "대표하다, 나타내다",
+   "ex": "She represents our company.",
+   "exko": "그녀가 우리 회사를 대표해요.",
+   "use": [
+    [
+     "Represent a company",
+     "회사를 대표하다"
+    ],
+    [
+     "Represent a change",
+     "변화를 나타내다"
+    ]
+   ],
+   "mcq": [
+    "He represent Korea at the Olympics last year.",
+    "He represented for Korea at the Olympics.",
+    "He representative Korea at the Olympics.",
+    "He represented Korea at the Olympics."
+   ],
+   "ans": 3,
+   "note": "represent = 대표하다, 상징하다. 뒤에 for 없이 바로 목적어. representative = 대표, 담당자.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "assume",
+   "ko": "(확인 없이) ~라고 생각하다",
+   "ex": "I assumed you were busy.",
+   "exko": "바쁘신 줄 알았어요.",
+   "use": [
+    [
+     "Assume that",
+     "~라고 생각하다"
+    ],
+    [
+     "Let's assume",
+     "~라고 가정해 봐요"
+    ]
+   ],
+   "mcq": [
+    "Don't assuming that everyone agrees.",
+    "Don't assume that everyone agrees.",
+    "Don't assume to everyone agrees.",
+    "Don't assume that everyone agree."
+   ],
+   "ans": 1,
+   "note": "assume = 확인하지 않고 그럴 거라고 생각하다. I assumed ~ = ~인 줄 알았어요. 명사는 assumption.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "describe",
+   "ko": "묘사하다, 설명하다",
+   "ex": "Can you describe the bag?",
+   "exko": "가방이 어떻게 생겼는지 말해 줄래요?",
+   "use": [
+    [
+     "Describe 사물 to",
+     "~에게 ~을 설명하다"
+    ],
+    [
+     "Hard to describe",
+     "말로 설명하기 힘든"
+    ]
+   ],
+   "mcq": [
+    "She was described the man to the police.",
+    "She description the man to the police.",
+    "She described about the man to the police.",
+    "She described the man to the police."
+   ],
+   "ans": 3,
+   "note": "describe 뒤에는 about 없이 바로 목적어가 와요. describe A to 사람 = ~에게 A를 설명하다. 명사는 description.",
+   "wk": "2027-W01"
+  },
+  {
+   "w": "identify",
+   "ko": "알아보다, 밝혀내다",
+   "ex": "Can you identify the problem?",
+   "exko": "문제가 뭔지 알아낼 수 있어요?",
+   "use": [
+    [
+     "Identify the problem",
+     "문제를 찾아내다"
+    ],
+    [
+     "Identify with",
+     "~에 공감하다"
+    ]
+   ],
+   "mcq": [
+    "We were identified three problems.",
+    "We identified of three problems.",
+    "We identity three problems.",
+    "We identified three problems."
+   ],
+   "ans": 3,
+   "note": "identify = 누구인지, 무엇인지 알아내다. 명사는 identity(신원). identify with = ~에게 공감하다.",
+   "wk": "2027-W01"
   }
  ]
 }
